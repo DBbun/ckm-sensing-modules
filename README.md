@@ -44,8 +44,9 @@ Statistics; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CG
 
 ## Requirements
 
-Python 3.11 or later with numpy, pandas and scipy. `steps_mortality/check5.py` also uses DBbun's ckm-public-data
-package for design-based survey proportions.
+Python 3.11 or later with numpy, pandas and scipy. `steps_mortality/check5.py` also uses DBbun's open ckm-public-data
+package (https://github.com/DBbun/ckm-public-data) for design-based survey proportions: clone it and pass its `src`
+folder as the second argument.
 
 ## AI disclosure
 
