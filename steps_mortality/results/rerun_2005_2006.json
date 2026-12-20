@@ -1,0 +1,309 @@
+{
+  "module": "steps_mortality",
+  "version": "0.1.0",
+  "data": "NHANES 2005-2006 (public), linked mortality public-use file through 2019-12-31",
+  "flow": {
+    "examined_age40": 2934,
+    "with_monitor_record": 2481,
+    "with_ge1_valid_day": 2376,
+    "mortality_eligible_and_valid": 2376
+  },
+  "main_2015": {
+    "follow": "2015",
+    "n": 2376,
+    "deaths": 486,
+    "ddf": 15,
+    "mean_age": 56.9,
+    "pct_women": 54.1,
+    "mean_valid_days": 5.54,
+    "mean_wear_hours": 14.03,
+    "pct_ge3_valid_days": 91.9,
+    "mean_steps": 9225.0,
+    "mean_followup_years": 9.38,
+    "knots": [
+      2947.0,
+      8902.0,
+      16355.0
+    ],
+    "covariates": [
+      "age",
+      "female",
+      "race=Mexican American",
+      "race=NH black",
+      "race=Other",
+      "educ=<HS",
+      "educ=HS",
+      "alcohol=former",
+      "alcohol=never",
+      "alcohol=unknown",
+      "smoke=current",
+      "smoke=former",
+      "bmi_cat=obese",
+      "bmi_cat=overweight",
+      "health=excellent",
+      "health=fair/poor",
+      "health=unknown",
+      "health=very good",
+      "mobility=no",
+      "mobility=yes",
+      "diabetes=borderline",
+      "diabetes=yes",
+      "stroke=yes",
+      "chd=yes",
+      "chf=yes",
+      "emphysema=yes",
+      "cancer=yes",
+      "bronchitis=current",
+      "bronchitis=former"
+    ],
+    "hr_vs_4000": {
+      "2000": {
+        "hr": 1.713,
+        "lo": 1.494,
+        "hi": 1.965
+      },
+      "6000": {
+        "hr": 0.602,
+        "lo": 0.532,
+        "hi": 0.682
+      },
+      "8000": {
+        "hr": 0.396,
+        "lo": 0.318,
+        "hi": 0.493
+      },
+      "10000": {
+        "hr": 0.301,
+        "lo": 0.223,
+        "hi": 0.405
+      },
+      "12000": {
+        "hr": 0.264,
+        "lo": 0.173,
+        "hi": 0.403
+      },
+      "16000": {
+        "hr": 0.263,
+        "lo": 0.11,
+        "hi": 0.629
+      }
+    },
+    "c_covariates": 0.861,
+    "c_with_steps": 0.876,
+    "categories": [
+      {
+        "label": "<4000",
+        "n": 331,
+        "deaths": 197,
+        "rate_per_1000py": 73.8
+      },
+      {
+        "label": "4000-7999",
+        "n": 799,
+        "deaths": 191,
+        "rate_per_1000py": 20.5
+      },
+      {
+        "label": "8000-11999",
+        "n": 760,
+        "deaths": 66,
+        "rate_per_1000py": 6.1
+      },
+      {
+        "label": ">=12000",
+        "n": 486,
+        "deaths": 32,
+        "rate_per_1000py": 4.1
+      }
+    ]
+  },
+  "sensitivity_2019": {
+    "follow": "2019",
+    "n": 2376,
+    "deaths": 702,
+    "ddf": 15,
+    "mean_age": 56.9,
+    "pct_women": 54.1,
+    "mean_valid_days": 5.54,
+    "mean_wear_hours": 14.03,
+    "pct_ge3_valid_days": 91.9,
+    "mean_steps": 9225.0,
+    "mean_followup_years": 12.68,
+    "knots": [
+      2947.0,
+      8902.0,
+      16355.0
+    ],
+    "covariates": [
+      "age",
+      "female",
+      "race=Mexican American",
+      "race=NH black",
+      "race=Other",
+      "educ=<HS",
+      "educ=HS",
+      "alcohol=former",
+      "alcohol=never",
+      "alcohol=unknown",
+      "smoke=current",
+      "smoke=former",
+      "bmi_cat=obese",
+      "bmi_cat=overweight",
+      "health=excellent",
+      "health=fair/poor",
+      "health=unknown",
+      "health=very good",
+      "mobility=no",
+      "mobility=yes",
+      "diabetes=borderline",
+      "diabetes=yes",
+      "stroke=yes",
+      "chd=yes",
+      "chf=yes",
+      "emphysema=yes",
+      "cancer=yes",
+      "bronchitis=current",
+      "bronchitis=former"
+    ],
+    "hr_vs_4000": {
+      "2000": {
+        "hr": 1.51,
+        "lo": 1.293,
+        "hi": 1.763
+      },
+      "6000": {
+        "hr": 0.678,
+        "lo": 0.59,
+        "hi": 0.779
+      },
+      "8000": {
+        "hr": 0.491,
+        "lo": 0.388,
+        "hi": 0.621
+      },
+      "10000": {
+        "hr": 0.395,
+        "lo": 0.3,
+        "hi": 0.521
+      },
+      "12000": {
+        "hr": 0.354,
+        "lo": 0.261,
+        "hi": 0.481
+      },
+      "16000": {
+        "hr": 0.344,
+        "lo": 0.199,
+        "hi": 0.596
+      }
+    },
+    "c_covariates": 0.853,
+    "c_with_steps": 0.863,
+    "categories": [
+      {
+        "label": "<4000",
+        "n": 331,
+        "deaths": 247,
+        "rate_per_1000py": 74.5
+      },
+      {
+        "label": "4000-7999",
+        "n": 799,
+        "deaths": 290,
+        "rate_per_1000py": 23.4
+      },
+      {
+        "label": "8000-11999",
+        "n": 760,
+        "deaths": 111,
+        "rate_per_1000py": 8.6
+      },
+      {
+        "label": ">=12000",
+        "n": 486,
+        "deaths": 54,
+        "rate_per_1000py": 5.6
+      }
+    ]
+  },
+  "checks": [
+    {
+      "check": "1 runs",
+      "result": "pass",
+      "detail": "pipeline completed on public NHANES 2005-2006 data"
+    },
+    {
+      "check": "2 types and ranges",
+      "result": "pass",
+      "detail": "steps 0-60000/day, wear 10-24 h on valid days, age 40-85, weights > 0, follow-up 0-200 months"
+    },
+    {
+      "check": "3 mean_age",
+      "result": "consistent",
+      "detail": "ours 56.9 vs source 56.8 (tolerance 5%)"
+    },
+    {
+      "check": "3 pct_women",
+      "result": "consistent",
+      "detail": "ours 54.1 vs source 53.5 (tolerance 5%)"
+    },
+    {
+      "check": "3 mean_valid_days",
+      "result": "consistent",
+      "detail": "ours 5.54 vs source 5.7 (tolerance 10%)"
+    },
+    {
+      "check": "3 mean_wear_hours",
+      "result": "consistent",
+      "detail": "ours 14.03 vs source 14.4 (tolerance 10%)"
+    },
+    {
+      "check": "3 mean_steps",
+      "result": "consistent",
+      "detail": "ours 9225.0 vs source 9124 (tolerance 10%)"
+    },
+    {
+      "check": "3 mean_followup_years",
+      "result": "consistent",
+      "detail": "ours 9.38 vs source 10.1 (tolerance 15%)"
+    },
+    {
+      "check": "3 HR 8000 vs 4000",
+      "result": "consistent",
+      "detail": "ours 0.40 (0.32-0.49) vs source 0.49 (0.44-0.55); consistent = confidence intervals overlap; our point estimate is outside the source's interval"
+    },
+    {
+      "check": "3 HR 12000 vs 4000",
+      "result": "consistent",
+      "detail": "ours 0.26 (0.17-0.40) vs source 0.35 (0.28-0.45); consistent = confidence intervals overlap; our point estimate is outside the source's interval"
+    },
+    {
+      "check": "4 claim: more steps, lower mortality",
+      "result": "pass",
+      "detail": "upper 95% limits below 1 for 8000 and 12000 vs 4000"
+    },
+    {
+      "check": "4 claim: graded",
+      "result": "pass",
+      "detail": "HR(12000) < HR(8000)"
+    },
+    {
+      "check": "4 claim: rates fall across categories",
+      "result": "pass",
+      "detail": "weighted rates [73.8, 20.5, 6.1, 4.1]"
+    },
+    {
+      "check": "4 claim: steps improve C",
+      "result": "pass",
+      "detail": "C 0.861 -> 0.876 (source 0.787 -> 0.824)"
+    }
+  ],
+  "known_differences": [
+    "2005-2006 only (no imputed 2003-2004 steps): about half the sample.",
+    "Diet quality (HEI-2005) not computed in version 0.1 (needs 24-hour recall scoring); model is adjusted for all other listed covariates.",
+    "Public linked mortality files run to 2019-12-31; the source's 2015-12-31 cutoff is approximated (exact interview dates are not public).",
+    "Non-wear rule implemented from its published description, not the source's code."
+  ],
+  "note": "Aggregates only; counts below 11 suppressed. Level 1 evidence (reproducing the source, partial).",
+  "seconds": 1.6
+}

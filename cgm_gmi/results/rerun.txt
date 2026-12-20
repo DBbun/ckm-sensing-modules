@@ -1,0 +1,62 @@
+Module 2 (CGM time in range and GMI) rerun; 2026-12-20
+Flow (Dexcom): {'people': 61, 'with_ge7_days': 60, 'with_ge10_days': 2, 'with_ge14_days': 1}
+
+BIG IDEAs: n=15 women 60.0% HbA1c mean 5.73 range [5.3, 6.4]; days [7.9, 8.0, 8.9] (>=10 d 0.0%, >=14 d 0.0%); mean glucose [107.0, 111.9, 120.8]; GMI [5.9, 6.0, 6.2]; TIR [96.7, 98.6, 99.2]; TBR<70 [0.0, 0.2, 0.8]; TAR>180 [0.0, 0.8, 1.9]; CV [15.8, 16.0, 19.1] (quartiles)
+CGMacros: n=45 women 64.4% HbA1c mean 6.12 range [4.6, 8.5]; days [9.9, 9.9, 9.9] (>=10 d 4.4%, >=14 d 2.2%); mean glucose [119.6, 129.5, 151.6]; GMI [6.2, 6.4, 6.9]; TIR [83.1, 93.8, 98.0]; TBR<70 [0.0, 0.0, 0.4]; TAR>180 [1.2, 5.0, 16.7]; CV [16.4, 19.2, 22.8] (quartiles)
+pooled: n=60 women 63.3% HbA1c mean 6.02 range [4.6, 8.5]; days [9.5, 9.9, 9.9] (>=10 d 3.3%, >=14 d 1.7%); mean glucose [114.7, 127.7, 144.7]; GMI [6.1, 6.4, 6.8]; TIR [87.0, 96.5, 98.6]; TBR<70 [0.0, 0.0, 0.4]; TAR>180 [0.9, 3.4, 12.8]; CV [16.0, 18.4, 21.4] (quartiles)
+
+Agreement |GMI - HbA1c| (main set) vs source Table 3:
+  0 to <0.1: ours   8.3% (3.6-18.1)   source 19% (16-22)
+      >=0.1: ours  91.7% (81.9-96.4)   source 81% (78-84)
+      >=0.2: ours  83.3% (72.0-90.7)   source 67% (63-71)
+      >=0.3: ours  73.3% (61.0-82.9)   source 51% (47-55)
+      >=0.4: ours  63.3% (50.7-74.4)   source 39% (34-43)
+      >=0.5: ours  51.7% (39.3-63.8)   source 28% (24-32)
+      >=0.6: ours  40.0% (28.6-52.6)   source 19% (15-22)
+      >=0.7: ours  33.3% (22.7-45.9)   source 12% (9-15)
+      >=0.8: ours  28.3% (18.5-40.8)   source 8% (5-10)
+      >=0.9: ours  25.0% (15.8-37.2)   source 4% (3-6)
+      >=1.0: ours  18.3% (10.6-29.9)   source 3% (2-4)
+  People with 10 or more days (source minimum): fewer than 11 people (n=<11)
+  HbA1c 5.7-6.4%: |diff|>=0.5 47.8% (29.2-67.0); >=1.0 8.7%; n=23
+  HbA1c <5.7%: |diff|>=0.5 78.3% (58.1-90.3); >=1.0 34.8%; n=23
+  HbA1c >=6.5%: |diff|>=0.5 14.3% (4.0-39.9); >=1.0 7.1%; n=14
+GMI minus HbA1c: mean 0.48 (0.36 to 0.61), n=60
+HbA1c on mean glucose: HbA1c = 2.86 + 0.0237 x glucose (slope 95% CI 0.0189-0.0285; r = 0.79); source GMI = 3.31 + 0.02392 x glucose
+Sensors (CGMacros): Libre minus Dexcom GMI -0.77 (-0.89 to -0.65); Dexcom G6 GMI-A1c 0.55 (0.39 to 0.71); Abbott Libre Pro GMI-A1c -0.22 (-0.38 to -0.06)
+
+Checks:
+  [pass] 1 runs: pipeline completed on open BIG IDEAs and CGMacros data
+  [pass] 2 formula reproduces source Table 1: GMI for 100-350 mg/dL matches to 0.1
+  [pass] 2 types and ranges: mean glucose 40-400 mg/dL, HbA1c 4-15%, days worn > 0, TBR + TIR + TAR = 100%
+  [differs] 3 share with |GMI - A1C| >=0.3: ours 73.3% (61.0-82.9) vs source 51% (47-55); consistent = intervals overlap
+  [differs] 3 share with |GMI - A1C| >=0.5: ours 51.7% (39.3-63.8) vs source 28% (24-32); consistent = intervals overlap
+  [differs] 3 share with |GMI - A1C| >=1.0: ours 18.3% (10.6-29.9) vs source 3% (2-4); consistent = intervals overlap
+  [consistent] 3 slope of A1C on mean glucose: ours 0.0237 (0.0189-0.0285) per mg/dL vs source GMI slope 0.02392
+  [pass] 4 claim: GMI and A1C often differ: 51.7% differ by 0.5 or more (lower 95% limit 39.3%; pass if at least 10%)
+  [pass] 4 claim: higher mean glucose, higher A1C: Pearson r = 0.79, p = 4.66e-14
+  [tested] 4 claim: formula may differ by sensor: Libre minus Dexcom GMI in the same people: -0.77 (-0.89 to -0.65) points, n=45
+
+Check 5 (GMI minus HbA1c by group; overall 0.48):
+  Dataset / BIG IDEAs: n=15 +0.29 (+0.13 to +0.46); |diff|>=0.5: 26.7% -> insufficient evidence
+  Dataset / CGMacros: n=45 +0.55 (+0.39 to +0.71); |diff|>=0.5: 60.0% -> consistent
+  Sex / female: n=38 +0.48 (+0.33 to +0.64); |diff|>=0.5: 47.4% -> consistent
+  Sex / male: n=22 +0.48 (+0.25 to +0.72); |diff|>=0.5: 59.1% -> insufficient evidence
+  HbA1c group / 5.7-6.4%: n=23 +0.42 (+0.25 to +0.58); |diff|>=0.5: 47.8% -> insufficient evidence
+  HbA1c group / <5.7%: n=23 +0.82 (+0.65 to +1.00); |diff|>=0.5: 78.3% -> insufficient evidence
+  HbA1c group / >=6.5%: n=14 +0.04 (-0.20 to +0.27); |diff|>=0.5: 14.3% -> insufficient evidence
+  Race and ethnicity (CGMacros only) / Black: n=<11 fewer than 11 people; estimates suppressed -> insufficient evidence
+  Race and ethnicity (CGMacros only) / Hispanic or Latino: n=34 +0.45 (+0.26 to +0.64); |diff|>=0.5: 50.0% -> consistent
+  Race and ethnicity (CGMacros only) / White: n=<11 fewer than 11 people; estimates suppressed -> insufficient evidence
+  Age (CGMacros only) / 45-59: n=25 +0.34 (+0.14 to +0.53); |diff|>=0.5: 44.0% -> insufficient evidence
+  Age (CGMacros only) / 60+: n=<11 fewer than 11 people; estimates suppressed -> insufficient evidence
+  Age (CGMacros only) / <45: n=12 +1.06 (+0.81 to +1.30); |diff|>=0.5: 100.0% -> insufficient evidence
+  Sensor (CGMacros, same people) / Dexcom G6: n=45 +0.55 (+0.39 to +0.71) -> consistent
+  Sensor (CGMacros, same people) / Abbott Libre Pro: n=45 -0.22 (-0.38 to -0.06) -> gap stated
+
+Known differences:
+  - Short CGM records: median 8.0 days (BIG IDEAs) and 9.9 days (CGMacros); only 2 of 61 people reach the source's 10-day minimum, so the main analysis uses 7 or more days.
+  - Participants include people without diabetes and with prediabetes (CGMacros groups by HbA1c <5.7, 5.7-6.4, >6.4); the source studied people with diabetes only.
+  - Sensors differ from the source's Dexcom G4 (Dexcom G6-era and Abbott Libre); CGMacros allows a same-person comparison of two sensors.
+  - CGMacros gives glucose every minute, interpolated from the sensors' 5- and 15-minute readings, so data loss cannot be measured there; time-in-range shares are computed on the interpolated series.
+  - HbA1c was measured once, at enrolment, not at the end of a 2-3 month CGM period as in the source.

@@ -1,0 +1,54 @@
+{
+  "module": "steps_mortality",
+  "analysis": "sensitivity: adjusted for HEI-2005 (continuous)",
+  "cohort_n": 2376,
+  "deaths": 486,
+  "hei_weighted_mean": 58.7,
+  "hei_missing": 88,
+  "hei_two_recall_days_pct": 90.1,
+  "without_diet": {
+    "8000": {
+      "hr": 0.396,
+      "lo": 0.318,
+      "hi": 0.493
+    },
+    "12000": {
+      "hr": 0.264,
+      "lo": 0.173,
+      "hi": 0.403
+    }
+  },
+  "with_diet": {
+    "8000": {
+      "hr": 0.402,
+      "lo": 0.321,
+      "hi": 0.504
+    },
+    "12000": {
+      "hr": 0.268,
+      "lo": 0.176,
+      "hi": 0.406
+    }
+  },
+  "hr_per_10_hei_points": {
+    "hr": 0.896,
+    "lo": 0.796,
+    "hi": 1.009
+  },
+  "c_without_diet": 0.876,
+  "c_with_diet": 0.877,
+  "source": {
+    "8000": {
+      "hr": 0.49,
+      "lo": 0.44,
+      "hi": 0.55
+    },
+    "12000": {
+      "hr": 0.35,
+      "lo": 0.28,
+      "hi": 0.45
+    }
+  },
+  "note": "Main analysis (censored about 2015-12-31). HEI-2005 scored from 24-hour recalls with USDA FPED 2005-2006 (see hei.py for the FPED-for-MPED substitutions). Aggregates only.",
+  "seconds": 1.8
+}

@@ -1,0 +1,94 @@
+Module 3 (automated cuff vs mercury) reproduction; 2026-12-20
+Flow: {'adults_examined': 5533, 'with_both_protocols': 4689, 'with_3_readings_both': 4494, 'ap_only': 561, 'op_only': 117, 'neither': 166}
+
+hypertension: AP 45.1% (41.6-48.5); OP 44.5% (41.2-47.9); ratio OP/AP 0.99 (0.94-1.04)
+stage2: AP 17.1% (14.9-19.5); OP 15.8% (13.7-18.1); ratio OP/AP 0.93 (0.81-1.05)
+stage2_age60plus: AP 33.9% (29.8-38.2); OP 29.9% (26.4-33.6); ratio OP/AP 0.88 (0.79-0.99)
+Mean AP - OP: SBP 1.5 (0.8 to 2.2); DBP -1.3 (-2.2 to -0.4); means {'AP_sbp': 123.3, 'OP_sbp': 121.8, 'AP_dbp': 72.7, 'OP_dbp': 74.0}
+
+Agreement, hypertension and stage 2 (kappa, ours vs source):
+  Total (n=4689): htn sens 86.3 spec 88.8 kappa 0.75 (0.71-0.79) src 0.75; st2 sens 69.7 spec 94.9 kappa 0.67 (0.61-0.72) src 0.67
+  Men (n=2326): htn sens 85.6 spec 86.7 kappa 0.72 (0.66-0.78) src 0.72; st2 sens 68.4 spec 93.8 kappa 0.64 (0.57-0.7) src 0.64
+  Women (n=2363): htn sens 87.1 spec 90.4 kappa 0.78 (0.73-0.82) src 0.78; st2 sens 71.0 spec 95.9 kappa 0.7 (0.63-0.77) src 0.7
+  18-39 (n=1541): htn sens 70.2 spec 90.6 kappa 0.6 (0.54-0.67) src 0.6; st2 sens 66.2 spec 97.3 kappa 0.6 (0.49-0.71) src 0.6
+  40-59 (n=1421): htn sens 85.7 spec 85.0 kappa 0.71 (0.64-0.77) src 0.71; st2 sens 67.8 spec 94.2 kappa 0.64 (0.55-0.74) src 0.64
+  60+ (n=1727): htn sens 93.1 spec 89.6 kappa 0.8 (0.75-0.86) src 0.8; st2 sens 71.8 spec 91.6 kappa 0.65 (0.57-0.73) src 0.65
+  Hispanic (n=1006): htn sens 81.0 spec 90.3 kappa 0.72 (0.64-0.8) src 0.72; st2 sens 68.4 spec 94.7 kappa 0.64 (0.57-0.71) src 0.64
+  Non-Hispanic Asian (n=654): htn sens 82.9 spec 89.6 kappa 0.73 (0.68-0.77) src 0.73; st2 sens 68.5 spec 93.1 kappa 0.62 (0.5-0.73) src 0.62
+  Non-Hispanic Black (n=1094): htn sens 90.5 spec 86.9 kappa 0.77 (0.74-0.81) src 0.77; st2 sens 78.1 spec 90.9 kappa 0.68 (0.64-0.72) src 0.68
+  Non-Hispanic White (n=1683): htn sens 86.8 spec 88.7 kappa 0.76 (0.7-0.81) src 0.76; st2 sens 68.5 spec 95.6 kappa 0.67 (0.58-0.76) src 0.67
+  Other or multiracial (n=252): htn sens 85.0 spec 86.2 kappa 0.71 (0.56-0.87); st2 sens 60.7 spec 96.3 kappa 0.6 (0.41-0.79)
+  PIR 1.3-<3.5 (n=1696): htn sens 86.1 spec 89.2 kappa 0.75 (0.68-0.82) src 0.75; st2 sens 70.9 spec 93.7 kappa 0.66 (0.58-0.73) src 0.66
+  PIR 3.5+ (n=1253): htn sens 87.5 spec 87.4 kappa 0.75 (0.67-0.82) src 0.75; st2 sens 68.1 spec 95.4 kappa 0.66 (0.56-0.75) src 0.66
+  PIR <1.3 (n=1202): htn sens 83.2 spec 90.4 kappa 0.74 (0.69-0.79) src 0.74; st2 sens 73.5 spec 95.1 kappa 0.7 (0.64-0.75) src 0.7
+  College graduate (n=1091): htn sens 85.7 spec 89.4 kappa 0.75 (0.67-0.83); st2 sens 69.2 spec 96.6 kappa 0.69 (0.62-0.76)
+  High school or less (n=1890): htn sens 87.7 spec 86.8 kappa 0.74 (0.69-0.8); st2 sens 69.7 spec 93.9 kappa 0.66 (0.58-0.74)
+  Some college (n=1478): htn sens 85.6 spec 88.6 kappa 0.74 (0.67-0.8); st2 sens 70.2 spec 93.5 kappa 0.65 (0.55-0.74)
+  Visits 0-1 (n=1556): htn sens 78.7 spec 87.0 kappa 0.66 (0.58-0.73) src 0.66; st2 sens 75.1 spec 95.3 kappa 0.7 (0.62-0.78) src 0.7
+  Visits 2-3 (n=1412): htn sens 87.6 spec 89.0 kappa 0.77 (0.7-0.83) src 0.79; st2 sens 67.1 spec 94.9 kappa 0.65 (0.54-0.75) src 0.66
+  Visits 4+ (n=1711): htn sens 89.8 spec 90.8 kappa 0.8 (0.76-0.85) src 0.76; st2 sens 67.8 spec 94.5 kappa 0.65 (0.58-0.73) src 0.64
+  BMI 25-29.9 (n=1464): htn sens 86.8 spec 88.3 kappa 0.75 (0.7-0.8); st2 sens 67.2 spec 94.9 kappa 0.65 (0.57-0.74)
+  BMI 30+ (n=1934): htn sens 88.4 spec 83.9 kappa 0.72 (0.65-0.79); st2 sens 66.5 spec 93.3 kappa 0.62 (0.54-0.69)
+  BMI under 25 (n=1262): htn sens 79.5 spec 93.8 kappa 0.75 (0.68-0.81); st2 sens 82.3 spec 97.4 kappa 0.8 (0.7-0.89)
+  Diabetes no (n=3821): htn sens 84.4 spec 89.0 kappa 0.73 (0.69-0.78) src 0.74; st2 sens 66.7 spec 95.5 kappa 0.65 (0.59-0.71) src 0.65
+  Diabetes yes (n=868): htn sens 92.8 spec 84.9 kappa 0.73 (0.63-0.84) src 0.73; st2 sens 80.1 spec 90.6 kappa 0.71 (0.61-0.8) src 0.7
+  Cuff adult (n=1294): htn sens 83.4 spec 92.8 kappa 0.77 (0.72-0.81); st2 sens 74.8 spec 97.4 kappa 0.76 (0.68-0.84)
+  Cuff extra-large (n=881): htn sens 85.5 spec 82.1 kappa 0.67 (0.56-0.78); st2 sens 63.2 spec 93.6 kappa 0.59 (0.5-0.69)
+  Cuff large (n=2514): htn sens 87.9 spec 88.2 kappa 0.76 (0.72-0.8); st2 sens 69.7 spec 94.2 kappa 0.65 (0.58-0.71)
+
+Checks:
+  [pass] 1 runs: pipeline completed on NHANES 2017-2018 public files
+  [pass] 1 sample size with_both_protocols: ours 4689 vs source 4689 (pass within 1%)
+  [pass] 1 sample size with_3_readings_both: ours 4494 vs source 4477 (pass within 1%)
+  [pass, 1 flagged] 2 types and ranges: SBP 60-270, DBP 10-160 mm Hg (1 person-means outside, kept as in the source; FAIL above 0.1%); every stage 2 case is also hypertension; age weights sum to 1
+  [consistent] 3 age-adjusted hypertension prevalence, AP: ours 45.1% (41.6-48.5) vs source 45.1% (41.5-48.7)
+  [consistent] 3 age-adjusted hypertension prevalence, OP: ours 44.5% (41.2-47.9) vs source 44.5% (41.1-48.0)
+  [consistent] 3 hypertension prevalence ratio OP/AP: ours 0.99 (0.94-1.04) vs source 0.99 (0.94-1.04)
+  [consistent] 3 age-adjusted stage2 prevalence, AP: ours 17.1% (14.9-19.5) vs source 17.1% (14.7-19.7)
+  [consistent] 3 age-adjusted stage2 prevalence, OP: ours 15.8% (13.7-18.1) vs source 15.8% (13.6-18.2)
+  [consistent] 3 stage2 prevalence ratio OP/AP: ours 0.93 (0.81-1.05) vs source 0.92 (0.81-1.04)
+  [consistent] 3 stage 2 ratio, age 60+: ours 0.88 (0.79-0.99) vs source 0.88 (0.78-0.98)
+  [consistent] 3 kappa by group (source Table 3): consistent = our 95% CI overlaps the source's
+  [consistent] 3 mean difference AP - OP, SBP: ours 1.5 (0.8 to 2.2) vs source 1.5 (SE 0.31) mm Hg
+  [consistent] 3 mean difference AP - OP, DBP: ours -1.3 (-2.2 to -0.4) vs source -1.3 (SE 0.42) mm Hg
+  [pass] 4 claim: no change in hypertension prevalence: ratio 0.99 (0.94-1.04); pass if the CI includes 1
+  [pass] 4 claim: lower stage 2 prevalence at 60+ with the automated cuff: ratio 0.88 (0.79-0.99); pass if the whole CI is below 1
+  [pass] 4 claim: good agreement (kappa >= 0.60) in every race and Hispanic-origin group: hypertension kappa: {'Non-Hispanic White': 0.76, 'Non-Hispanic Black': 0.77, 'Non-Hispanic Asian': 0.73, 'Hispanic': 0.72}
+  [pass] 4 claim: automated cuff reads SBP lower and DBP higher; largest gap with the extra-large cuff: AP - OP SBP 1.5, DBP -1.3; SBP by cuff {'Cuff adult': 1.1, 'Cuff extra-large': 4.8, 'Cuff large': 0.4}
+
+Check 5 (mean SBP difference, mercury minus automated cuff (mm Hg); consistent = group 95% CI includes the overall difference):
+  Sex / Men: n=2259 SBP -0.0 (-0.7 to +0.7); DBP -1.0 -> gap stated
+  Sex / Women: n=2235 SBP +3.0 (+2.2 to +3.8); DBP -1.5 -> gap stated
+  Age / 18-39: n=1463 SBP +1.2 (+0.4 to +2.0); DBP -1.4 -> consistent
+  Age / 40-59: n=1382 SBP +1.2 (+0.2 to +2.1); DBP -0.6 -> consistent
+  Age / 60+: n=1649 SBP +2.2 (+1.3 to +3.1); DBP -1.9 -> consistent
+  Race and Hispanic origin / Hispanic: n=961 SBP +1.0 (+0.1 to +1.9); DBP -0.7 -> consistent
+  Race and Hispanic origin / Non-Hispanic Asian: n=627 SBP +0.1 (-1.1 to +1.2); DBP -0.2 -> gap stated
+  Race and Hispanic origin / Non-Hispanic Black: n=1040 SBP +2.1 (+0.8 to +3.5); DBP -2.2 -> consistent
+  Race and Hispanic origin / Non-Hispanic White: n=1625 SBP +1.7 (+0.7 to +2.6); DBP -1.3 -> consistent
+  Race and Hispanic origin / Other or multiracial: n=241 SBP +0.8 (-0.9 to +2.5); DBP -1.4 -> consistent
+  Income-to-poverty ratio / PIR 1.3-<3.5: n=1621 SBP +1.9 (+1.1 to +2.8); DBP -2.0 -> consistent
+  Income-to-poverty ratio / PIR 3.5+: n=1215 SBP +1.0 (+0.1 to +1.8); DBP -0.6 -> consistent
+  Income-to-poverty ratio / PIR <1.3: n=1140 SBP +1.3 (+0.4 to +2.3); DBP -1.7 -> consistent
+  Education (20+) / College graduate: n=1051 SBP +1.2 (+0.4 to +2.0); DBP -0.5 -> consistent
+  Education (20+) / High school or less: n=1803 SBP +1.5 (+0.4 to +2.5); DBP -1.8 -> consistent
+  Education (20+) / Some college: n=1418 SBP +2.0 (+1.0 to +3.0); DBP -1.2 -> consistent
+  Healthcare visits, past year / Visits 0-1: n=1495 SBP +0.7 (-0.1 to +1.5); DBP -1.1 -> consistent
+  Healthcare visits, past year / Visits 2-3: n=1365 SBP +1.4 (+0.6 to +2.2); DBP -1.2 -> consistent
+  Healthcare visits, past year / Visits 4+: n=1625 SBP +2.3 (+1.5 to +3.1); DBP -1.5 -> consistent
+  Body mass index / BMI 25-29.9: n=1412 SBP +0.2 (-0.7 to +1.1); DBP -1.0 -> gap stated
+  Body mass index / BMI 30+: n=1840 SBP +3.4 (+2.3 to +4.5); DBP -2.4 -> gap stated
+  Body mass index / BMI under 25: n=1215 SBP -0.2 (-0.8 to +0.5); DBP +0.1 -> gap stated
+  Diabetes / Diabetes no: n=3674 SBP +1.3 (+0.7 to +2.0); DBP -1.1 -> consistent
+  Diabetes / Diabetes yes: n=820 SBP +2.4 (+1.1 to +3.7); DBP -2.3 -> consistent
+  Cuff size (mercury) / Cuff adult: n=1236 SBP +1.1 (+0.2 to +2.1); DBP +0.2 -> consistent
+  Cuff size (mercury) / Cuff extra-large: n=839 SBP +4.8 (+3.6 to +6.0); DBP -2.8 -> gap stated
+  Cuff size (mercury) / Cuff large: n=2419 SBP +0.4 (-0.3 to +1.2); DBP -1.4 -> gap stated
+
+Known differences:
+  - This is a reproduction on the source's own public data, not a rerun on new data.
+  - Variance by jackknife over the 30 NHANES PSUs (15 strata), not Taylor linearization; confidence intervals may differ slightly.
+  - Race and Hispanic-origin mean differences are not adjusted for age and cuff size (the companion report adjusts them).
+  - The device is a clinic-grade automated upper-arm cuff run by trained staff in a mobile examination center, not a home cuff used by the participant; the module tests the device type, not home use.
+  - Companion sample: the 17 people who came back on a second day for the BP exam cannot be identified in the public files, so they stay in (4,494 vs 4,477).
+  - Healthcare visits use HUQ051, which in 2017-2018 excludes emergency-room and home visits; the paper's question wording includes them.

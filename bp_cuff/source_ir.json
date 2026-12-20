@@ -1,0 +1,145 @@
+{
+ "module": "bp_cuff",
+ "version": "0.1.0",
+ "built_by": "Claude Code (claude-opus-5-5), drafted for DBbun LLC; Uri Kartoun reviews",
+ "note": "Intermediate representation: what the sources report, with where each number was read. Extracted by hand from the PMC full text of the primary paper (PMC9745726, read 2026-12-20 through NCBI E-utilities) and the public NCHS report PDF (stacks.cdc.gov/view/cdc/104185, read 2026-12-20). In the full engine a language model drafts this file and a second provider's model reviews it.",
+ "sources": [
+  {
+   "role": "primary",
+   "citation": "Ostchega Y, Hughes JP, Kit B, Chen TC, Nwankwo T, Commodore-Mensah Y, Graber JE, Nguyen DT. Differences in Hypertension and Stage II Hypertension by Demographic and Risk Factors, Obtained by Two Different Protocols in US Adults: National Health and Nutrition Examination Survey, 2017-2018. Am J Hypertens. 2022;35(7):619-626.",
+   "pmid": "35333925",
+   "doi": "10.1093/ajh/hpac042",
+   "pmcid": "PMC9745726"
+  },
+  {
+   "role": "companion (mean differences)",
+   "citation": "Ostchega Y, Nwankwo T, Chiappa M, Wolz M, Graber J, Nguyen DT. Comparing Blood Pressure Values Obtained by Two Different Protocols: National Health and Nutrition Examination Survey, 2017-2018. Vital Health Stat 2. 2021;(187):1-26.",
+   "pmid": "34125665",
+   "note": "PubMed lists it as Vital Health Stat 1, issue 87; the PDF says Series 2, Number 187."
+  },
+  {
+   "role": "definitions",
+   "citation": "Whelton PK, Carey RM, Aronow WS, et al. 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APHA/ASH/ASPC/NMA/PCNA Guideline for the prevention, detection, evaluation, and management of high blood pressure in adults: executive summary. J Am Coll Cardiol. 2018;71:e13-e115.",
+   "pmid": "29146535",
+   "doi": "10.1016/j.jacc.2017.11.006",
+   "note": "PMID and DOI as given in the primary paper's reference 8; not opened separately."
+  }
+ ],
+ "population": {
+  "primary": "NHANES 2017-2018 adults 18+ examined in the mobile examination center with at least 1 reading in both protocols: n = 4,689 (5,533 eligible; 166 missing both, 561 auscultatory only, 117 oscillometric only)",
+  "companion": "same survey, adults with 3 complete readings in both protocols, pregnant women (55) and 17 people who returned on a second day for BP excluded: n = 4,477 (5,461 eligible)",
+  "where": "primary, Methods 'Sample selection'; companion, Methods 'Sample Selection' and Table C"
+ },
+ "devices_and_protocols": {
+  "oscillometric": "Omron HEM-907XL, upper arm, health technician; 3 readings 60 s apart after 5 min seated rest",
+  "auscultatory": "wall-mounted mercury sphygmomanometer (Baumanometer), physician; 3 readings 30 s apart after maximum inflation level",
+  "order": "randomly assigned; the protocols were separated by other exam components (mean 47-58 min apart)",
+  "reading": "mean of up to 3 readings (primary; a single reading used if only one: n = 29 AP, n = 8 OP); mean of 3 (companion)",
+  "where": "primary, Methods 'Equipment' and 'Protocols'; companion, Results 'Randomization'"
+ },
+ "measures": {
+  "hypertension": {
+   "definition": "SBP >= 130 or DBP >= 80 mm Hg, or self-reported current use of medication for high blood pressure",
+   "nhanes": "BPQ050A == 1 (now taking prescribed medicine for HBP)",
+   "where": "primary, Methods 'Outcome variables'"
+  },
+  "stage2": {
+   "definition": "SBP >= 140 or DBP >= 90 mm Hg (no medication term)",
+   "where": "primary, Methods 'Outcome variables'"
+  },
+  "stage1_high_bp": {
+   "definition": "SBP >= 130 or DBP >= 80 mm Hg (no medication term)",
+   "where": "companion, Methods 'Outcome Variables'"
+  },
+  "age_adjustment": {
+   "value": {"18-39": 0.420263, "40-59": 0.357202, "60+": 0.222535},
+   "unit": "direct method, 2000 US census",
+   "where": "primary, Table 1 and Table 2 notes"
+  },
+  "agreement": "sensitivity, specificity and kappa, auscultatory protocol as the reference; kappa 0.60-0.80 = good",
+  "groups": "sex; age 18-39, 40-59, 60+; race and Hispanic origin (NH White, NH Black, NH Asian, Hispanic; other included overall only); income-to-poverty <1.30, 1.30-<3.50, 3.50+; education; healthcare visits 0-1, 2-3, 4+; BMI; diabetes (self-report or HbA1c >= 6.5%); cuff size (companion)",
+  "design": "MEC weights, Taylor linearization; Korn-Graubard CIs for prevalence"
+ },
+ "results": {
+  "hypertension_age_adjusted": {
+   "value": {"OP": [44.5, 41.1, 48.0], "AP": [45.1, 41.5, 48.7], "ratio_OP_AP": [0.99, 0.94, 1.04]},
+   "unit": "% [estimate, 95% CI low, high]",
+   "where": "primary, Abstract and Results"
+  },
+  "stage2_age_adjusted": {
+   "value": {"OP": [15.8, 13.6, 18.2], "AP": [17.1, 14.7, 19.7], "ratio_OP_AP": [0.92, 0.81, 1.04]},
+   "unit": "% [estimate, 95% CI low, high]",
+   "where": "primary, Results 'Between-protocol agreement' (the Abstract swaps the two protocol labels; the ratio 0.92 fits OP 15.8 / AP 17.1)"
+  },
+  "stage2_age60plus": {
+   "value": {"AP": 33.9, "OP": 29.9, "ratio_OP_AP": [0.88, 0.78, 0.98]},
+   "where": "primary, Abstract and Discussion"
+  },
+  "agreement_table3": {
+   "unit": "[sensitivity %, specificity %, kappa, kappa low, kappa high] for hypertension, then for stage 2",
+   "where": "primary, Table 3",
+   "value": {
+    "Total": [[86.3, 88.8, 0.75, 0.71, 0.79], [69.7, 94.9, 0.67, 0.61, 0.72]],
+    "Men": [[85.6, 86.7, 0.72, 0.66, 0.78], [68.4, 93.8, 0.64, 0.57, 0.70]],
+    "Women": [[87.1, 90.4, 0.78, 0.73, 0.82], [71.0, 95.9, 0.70, 0.63, 0.77]],
+    "18-39": [[70.2, 90.6, 0.60, 0.54, 0.67], [66.2, 97.3, 0.60, 0.49, 0.70]],
+    "40-59": [[85.7, 85.0, 0.71, 0.64, 0.77], [67.8, 94.2, 0.64, 0.55, 0.74]],
+    "60+": [[93.1, 89.6, 0.80, 0.75, 0.86], [71.8, 91.6, 0.65, 0.57, 0.73]],
+    "Non-Hispanic White": [[86.8, 88.7, 0.76, 0.70, 0.81], [68.5, 95.6, 0.67, 0.58, 0.76]],
+    "Non-Hispanic Black": [[90.5, 86.9, 0.77, 0.74, 0.81], [78.1, 90.9, 0.68, 0.64, 0.72]],
+    "Non-Hispanic Asian": [[82.9, 89.6, 0.73, 0.68, 0.77], [68.5, 93.1, 0.62, 0.50, 0.73]],
+    "Hispanic": [[81.0, 90.3, 0.72, 0.64, 0.80], [68.4, 94.7, 0.64, 0.57, 0.71]],
+    "PIR <1.3": [[83.3, 90.4, 0.74, 0.69, 0.79], [73.5, 95.1, 0.70, 0.65, 0.75]],
+    "PIR 1.3-<3.5": [[86.1, 89.2, 0.75, 0.68, 0.82], [70.9, 93.7, 0.66, 0.58, 0.73]],
+    "PIR 3.5+": [[87.5, 87.4, 0.75, 0.67, 0.82], [68.1, 95.4, 0.66, 0.56, 0.75]],
+    "Visits 0-1": [[78.7, 87.0, 0.66, 0.58, 0.73], [75.1, 95.3, 0.70, 0.63, 0.78]],
+    "Visits 2-3": [[89.4, 90.1, 0.79, 0.75, 0.84], [68.0, 95.0, 0.66, 0.58, 0.73]],
+    "Visits 4+": [[87.9, 89.4, 0.76, 0.69, 0.84], [66.7, 94.1, 0.64, 0.55, 0.72]],
+    "Diabetes yes": [[92.7, 85.1, 0.73, 0.63, 0.84], [79.9, 90.6, 0.70, 0.61, 0.80]],
+    "Diabetes no": [[84.6, 88.9, 0.74, 0.69, 0.78], [67.0, 95.3, 0.65, 0.59, 0.71]]
+   }
+  },
+  "mean_difference_AP_minus_OP": {
+   "unit": "mm Hg [difference, SE]; weighted; race groups adjusted for age and cuff size (least-squares means)",
+   "where": "companion, Tables C (SBP) and D (DBP); n = 4,477",
+   "sbp": {"Overall": [1.5, 0.31], "Men": [-0.1, 0.33], "Women": [3.0, 0.38], "18-39": [1.2, 0.37], "40-59": [1.1, 0.44], "60+": [2.2, 0.42],
+           "Non-Hispanic White": [1.5, 0.44], "Non-Hispanic Black": [1.8, 0.56], "Non-Hispanic Asian": [0.6, 0.54], "Hispanic": [1.2, 0.43],
+           "Cuff adult": [1.2, 0.46], "Cuff large": [0.4, 0.34], "Cuff extra-large": [4.6, 0.61]},
+   "dbp": {"Overall": [-1.3, 0.42], "Men": [-1.1, 0.39], "Women": [-1.5, 0.55], "18-39": [-1.4, 0.45], "40-59": [-0.7, 0.50], "60+": [-1.9, 0.51],
+           "Non-Hispanic White": [-1.4, 0.55], "Non-Hispanic Black": [-2.0, 0.53], "Non-Hispanic Asian": [-0.7, 0.48], "Hispanic": [-0.7, 0.51],
+           "Cuff adult": [0.2, 0.59], "Cuff large": [-1.4, 0.44], "Cuff extra-large": [-2.8, 0.52]},
+   "overall_means": {"AP_sbp": 123.3, "OP_sbp": 121.8, "AP_dbp": 72.7, "OP_dbp": 74.0}
+  },
+  "stage1_kappa_overall": {
+   "value": [0.63, 0.60, 0.67],
+   "where": "companion, Table F (n = 4,477)"
+  }
+ },
+ "claims": [
+  "Switching from the mercury (auscultatory) to the automated oscillometric protocol does not change national hypertension prevalence: age-adjusted ratio 0.99 (0.94-1.04).",
+  "Stage 2 hypertension prevalence is lower with the automated device in adults 60 and over (ratio 0.88, 0.78-0.98).",
+  "Person-level agreement is good (kappa 0.60-0.80) for hypertension in every group reported, including every race and Hispanic-origin group.",
+  "The automated device reads systolic pressure lower (1.5 mm Hg) and diastolic higher (1.3 mm Hg) than the mercury protocol; the largest gap is with the extra-large cuff (SBP 4.6, DBP -2.8)."
+ ],
+ "subgroups_reported_in_source": "Yes: sex, age, race and Hispanic origin, income, education, healthcare visits, BMI, diabetes (primary Table 3; prevalence by group only in the figures and online Supplementary Table S4, not read); sex, age, race and Hispanic origin, cuff size (companion Tables C, D, F).",
+ "planned_rerun": {
+  "datasets": [
+   {
+    "name": "NHANES 2017-2018 (cycle J)",
+    "access": "public, no registration (CDC/NCHS)",
+    "files": "BPX_J (mercury), BPXO_J (oscillometric), BPQ_J, DEMO_J, BMX_J, DIQ_J, GHB_J, HUQ_J",
+    "bytes": 12281520
+   }
+  ],
+  "status": "download pending approval (2026-12-20); variable names and codes from the NHANES documentation pages, not yet from the files",
+  "level": "Level 0 for checks 1-4 (the same public data as the source; this is a reproduction, not a rerun on new data); a Level 1 rerun needs a second dataset with paired device and reference readings, which open data do not offer"
+ },
+ "known_differences_in_this_rerun": [
+  "This is a reproduction on the source's own public data, not a rerun on new data.",
+  "Variance by jackknife over the 30 NHANES PSUs (15 strata), not Taylor linearization; confidence intervals may differ slightly.",
+  "Race and Hispanic-origin mean differences are not adjusted for age and cuff size (the companion report adjusts them).",
+  "The device is a clinic-grade automated upper-arm cuff run by trained staff in a mobile examination center, not a home cuff used by the participant; the module tests the device type, not home use.",
+  "Companion sample: the 17 people who came back on a second day for the BP exam cannot be identified in the public files, so they stay in (4,494 vs 4,477).",
+  "Healthcare visits use HUQ051, which in 2017-2018 excludes emergency-room and home visits; the paper's question wording includes them."
+ ]
+}

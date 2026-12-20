@@ -1,0 +1,1569 @@
+{
+  "module": "bp_cuff",
+  "version": "0.1.0",
+  "data": "NHANES 2017-2018 public files (CDC/NCHS)",
+  "flow": {
+    "adults_examined": 5533,
+    "with_both_protocols": 4689,
+    "with_3_readings_both": 4494,
+    "ap_only": 561,
+    "op_only": 117,
+    "neither": 166
+  },
+  "prevalence": {
+    "hypertension": {
+      "AP": {
+        "est": 45.1,
+        "lo": 41.6,
+        "hi": 48.5
+      },
+      "OP": {
+        "est": 44.5,
+        "lo": 41.2,
+        "hi": 47.9
+      },
+      "ratio_OP_AP": {
+        "est": 0.99,
+        "lo": 0.94,
+        "hi": 1.04
+      }
+    },
+    "stage2": {
+      "AP": {
+        "est": 17.1,
+        "lo": 14.9,
+        "hi": 19.5
+      },
+      "OP": {
+        "est": 15.8,
+        "lo": 13.7,
+        "hi": 18.1
+      },
+      "ratio_OP_AP": {
+        "est": 0.93,
+        "lo": 0.81,
+        "hi": 1.05
+      }
+    },
+    "stage2_age60plus": {
+      "AP": {
+        "est": 33.9,
+        "lo": 29.8,
+        "hi": 38.2
+      },
+      "OP": {
+        "est": 29.9,
+        "lo": 26.4,
+        "hi": 33.6
+      },
+      "ratio_OP_AP": {
+        "est": 0.88,
+        "lo": 0.79,
+        "hi": 0.99
+      }
+    }
+  },
+  "agreement": {
+    "Total": {
+      "n": 4689,
+      "htn": {
+        "sens": 86.3,
+        "spec": 88.8,
+        "kappa": {
+          "est": 0.75,
+          "lo": 0.71,
+          "hi": 0.79,
+          "se": 0.0202
+        },
+        "source_kappa": [
+          0.75,
+          0.71,
+          0.79
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 69.7,
+        "spec": 94.9,
+        "kappa": {
+          "est": 0.67,
+          "lo": 0.61,
+          "hi": 0.72,
+          "se": 0.0267
+        },
+        "source_kappa": [
+          0.67,
+          0.61,
+          0.72
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Men": {
+      "grouping": "Sex",
+      "n": 2326,
+      "htn": {
+        "sens": 85.6,
+        "spec": 86.7,
+        "kappa": {
+          "est": 0.72,
+          "lo": 0.66,
+          "hi": 0.78,
+          "se": 0.0288
+        },
+        "source_kappa": [
+          0.72,
+          0.66,
+          0.78
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 68.4,
+        "spec": 93.8,
+        "kappa": {
+          "est": 0.64,
+          "lo": 0.57,
+          "hi": 0.7,
+          "se": 0.0301
+        },
+        "source_kappa": [
+          0.64,
+          0.57,
+          0.7
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Women": {
+      "grouping": "Sex",
+      "n": 2363,
+      "htn": {
+        "sens": 87.1,
+        "spec": 90.4,
+        "kappa": {
+          "est": 0.78,
+          "lo": 0.73,
+          "hi": 0.82,
+          "se": 0.0192
+        },
+        "source_kappa": [
+          0.78,
+          0.73,
+          0.82
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 71.0,
+        "spec": 95.9,
+        "kappa": {
+          "est": 0.7,
+          "lo": 0.63,
+          "hi": 0.77,
+          "se": 0.0317
+        },
+        "source_kappa": [
+          0.7,
+          0.63,
+          0.77
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "18-39": {
+      "grouping": "Age",
+      "n": 1541,
+      "htn": {
+        "sens": 70.2,
+        "spec": 90.6,
+        "kappa": {
+          "est": 0.6,
+          "lo": 0.54,
+          "hi": 0.67,
+          "se": 0.0302
+        },
+        "source_kappa": [
+          0.6,
+          0.54,
+          0.67
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 66.2,
+        "spec": 97.3,
+        "kappa": {
+          "est": 0.6,
+          "lo": 0.49,
+          "hi": 0.71,
+          "se": 0.0501
+        },
+        "source_kappa": [
+          0.6,
+          0.49,
+          0.7
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "40-59": {
+      "grouping": "Age",
+      "n": 1421,
+      "htn": {
+        "sens": 85.7,
+        "spec": 85.0,
+        "kappa": {
+          "est": 0.71,
+          "lo": 0.64,
+          "hi": 0.77,
+          "se": 0.0287
+        },
+        "source_kappa": [
+          0.71,
+          0.64,
+          0.77
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 67.8,
+        "spec": 94.2,
+        "kappa": {
+          "est": 0.64,
+          "lo": 0.55,
+          "hi": 0.74,
+          "se": 0.0446
+        },
+        "source_kappa": [
+          0.64,
+          0.55,
+          0.74
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "60+": {
+      "grouping": "Age",
+      "n": 1727,
+      "htn": {
+        "sens": 93.1,
+        "spec": 89.6,
+        "kappa": {
+          "est": 0.8,
+          "lo": 0.75,
+          "hi": 0.86,
+          "se": 0.0249
+        },
+        "source_kappa": [
+          0.8,
+          0.75,
+          0.86
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 71.8,
+        "spec": 91.6,
+        "kappa": {
+          "est": 0.65,
+          "lo": 0.57,
+          "hi": 0.73,
+          "se": 0.037
+        },
+        "source_kappa": [
+          0.65,
+          0.57,
+          0.73
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Hispanic": {
+      "grouping": "Race and Hispanic origin",
+      "n": 1006,
+      "htn": {
+        "sens": 81.0,
+        "spec": 90.3,
+        "kappa": {
+          "est": 0.72,
+          "lo": 0.64,
+          "hi": 0.8,
+          "se": 0.0377
+        },
+        "source_kappa": [
+          0.72,
+          0.64,
+          0.8
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 68.4,
+        "spec": 94.7,
+        "kappa": {
+          "est": 0.64,
+          "lo": 0.57,
+          "hi": 0.71,
+          "se": 0.0335
+        },
+        "source_kappa": [
+          0.64,
+          0.57,
+          0.71
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Non-Hispanic Asian": {
+      "grouping": "Race and Hispanic origin",
+      "n": 654,
+      "htn": {
+        "sens": 82.9,
+        "spec": 89.6,
+        "kappa": {
+          "est": 0.73,
+          "lo": 0.68,
+          "hi": 0.77,
+          "se": 0.0213
+        },
+        "source_kappa": [
+          0.73,
+          0.68,
+          0.77
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 68.5,
+        "spec": 93.1,
+        "kappa": {
+          "est": 0.62,
+          "lo": 0.5,
+          "hi": 0.73,
+          "se": 0.0525
+        },
+        "source_kappa": [
+          0.62,
+          0.5,
+          0.73
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Non-Hispanic Black": {
+      "grouping": "Race and Hispanic origin",
+      "n": 1094,
+      "htn": {
+        "sens": 90.5,
+        "spec": 86.9,
+        "kappa": {
+          "est": 0.77,
+          "lo": 0.74,
+          "hi": 0.81,
+          "se": 0.0158
+        },
+        "source_kappa": [
+          0.77,
+          0.74,
+          0.81
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 78.1,
+        "spec": 90.9,
+        "kappa": {
+          "est": 0.68,
+          "lo": 0.64,
+          "hi": 0.72,
+          "se": 0.0204
+        },
+        "source_kappa": [
+          0.68,
+          0.64,
+          0.72
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Non-Hispanic White": {
+      "grouping": "Race and Hispanic origin",
+      "n": 1683,
+      "htn": {
+        "sens": 86.8,
+        "spec": 88.7,
+        "kappa": {
+          "est": 0.76,
+          "lo": 0.7,
+          "hi": 0.81,
+          "se": 0.0258
+        },
+        "source_kappa": [
+          0.76,
+          0.7,
+          0.81
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 68.5,
+        "spec": 95.6,
+        "kappa": {
+          "est": 0.67,
+          "lo": 0.58,
+          "hi": 0.76,
+          "se": 0.0424
+        },
+        "source_kappa": [
+          0.67,
+          0.58,
+          0.76
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Other or multiracial": {
+      "grouping": "Race and Hispanic origin",
+      "n": 252,
+      "htn": {
+        "sens": 85.0,
+        "spec": 86.2,
+        "kappa": {
+          "est": 0.71,
+          "lo": 0.56,
+          "hi": 0.87,
+          "se": 0.0735
+        }
+      },
+      "st2": {
+        "sens": 60.7,
+        "spec": 96.3,
+        "kappa": {
+          "est": 0.6,
+          "lo": 0.41,
+          "hi": 0.79,
+          "se": 0.0898
+        }
+      }
+    },
+    "PIR 1.3-<3.5": {
+      "grouping": "Income-to-poverty ratio",
+      "n": 1696,
+      "htn": {
+        "sens": 86.1,
+        "spec": 89.2,
+        "kappa": {
+          "est": 0.75,
+          "lo": 0.68,
+          "hi": 0.82,
+          "se": 0.0328
+        },
+        "source_kappa": [
+          0.75,
+          0.68,
+          0.82
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 70.9,
+        "spec": 93.7,
+        "kappa": {
+          "est": 0.66,
+          "lo": 0.58,
+          "hi": 0.73,
+          "se": 0.0353
+        },
+        "source_kappa": [
+          0.66,
+          0.58,
+          0.73
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "PIR 3.5+": {
+      "grouping": "Income-to-poverty ratio",
+      "n": 1253,
+      "htn": {
+        "sens": 87.5,
+        "spec": 87.4,
+        "kappa": {
+          "est": 0.75,
+          "lo": 0.67,
+          "hi": 0.82,
+          "se": 0.0353
+        },
+        "source_kappa": [
+          0.75,
+          0.67,
+          0.82
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 68.1,
+        "spec": 95.4,
+        "kappa": {
+          "est": 0.66,
+          "lo": 0.56,
+          "hi": 0.75,
+          "se": 0.0457
+        },
+        "source_kappa": [
+          0.66,
+          0.56,
+          0.75
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "PIR <1.3": {
+      "grouping": "Income-to-poverty ratio",
+      "n": 1202,
+      "htn": {
+        "sens": 83.2,
+        "spec": 90.4,
+        "kappa": {
+          "est": 0.74,
+          "lo": 0.69,
+          "hi": 0.79,
+          "se": 0.0246
+        },
+        "source_kappa": [
+          0.74,
+          0.69,
+          0.79
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 73.5,
+        "spec": 95.1,
+        "kappa": {
+          "est": 0.7,
+          "lo": 0.64,
+          "hi": 0.75,
+          "se": 0.0255
+        },
+        "source_kappa": [
+          0.7,
+          0.65,
+          0.75
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "College graduate": {
+      "grouping": "Education (20+)",
+      "n": 1091,
+      "htn": {
+        "sens": 85.7,
+        "spec": 89.4,
+        "kappa": {
+          "est": 0.75,
+          "lo": 0.67,
+          "hi": 0.83,
+          "se": 0.0384
+        }
+      },
+      "st2": {
+        "sens": 69.2,
+        "spec": 96.6,
+        "kappa": {
+          "est": 0.69,
+          "lo": 0.62,
+          "hi": 0.76,
+          "se": 0.0336
+        }
+      }
+    },
+    "High school or less": {
+      "grouping": "Education (20+)",
+      "n": 1890,
+      "htn": {
+        "sens": 87.7,
+        "spec": 86.8,
+        "kappa": {
+          "est": 0.74,
+          "lo": 0.69,
+          "hi": 0.8,
+          "se": 0.0244
+        }
+      },
+      "st2": {
+        "sens": 69.7,
+        "spec": 93.9,
+        "kappa": {
+          "est": 0.66,
+          "lo": 0.58,
+          "hi": 0.74,
+          "se": 0.0369
+        }
+      }
+    },
+    "Some college": {
+      "grouping": "Education (20+)",
+      "n": 1478,
+      "htn": {
+        "sens": 85.6,
+        "spec": 88.6,
+        "kappa": {
+          "est": 0.74,
+          "lo": 0.67,
+          "hi": 0.8,
+          "se": 0.0304
+        }
+      },
+      "st2": {
+        "sens": 70.2,
+        "spec": 93.5,
+        "kappa": {
+          "est": 0.65,
+          "lo": 0.55,
+          "hi": 0.74,
+          "se": 0.0449
+        }
+      }
+    },
+    "Visits 0-1": {
+      "grouping": "Healthcare visits, past year",
+      "n": 1556,
+      "htn": {
+        "sens": 78.7,
+        "spec": 87.0,
+        "kappa": {
+          "est": 0.66,
+          "lo": 0.58,
+          "hi": 0.73,
+          "se": 0.0348
+        },
+        "source_kappa": [
+          0.66,
+          0.58,
+          0.73
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 75.1,
+        "spec": 95.3,
+        "kappa": {
+          "est": 0.7,
+          "lo": 0.62,
+          "hi": 0.78,
+          "se": 0.0365
+        },
+        "source_kappa": [
+          0.7,
+          0.63,
+          0.78
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Visits 2-3": {
+      "grouping": "Healthcare visits, past year",
+      "n": 1412,
+      "htn": {
+        "sens": 87.6,
+        "spec": 89.0,
+        "kappa": {
+          "est": 0.77,
+          "lo": 0.7,
+          "hi": 0.83,
+          "se": 0.0307
+        },
+        "source_kappa": [
+          0.79,
+          0.75,
+          0.84
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 67.1,
+        "spec": 94.9,
+        "kappa": {
+          "est": 0.65,
+          "lo": 0.54,
+          "hi": 0.75,
+          "se": 0.0513
+        },
+        "source_kappa": [
+          0.66,
+          0.58,
+          0.73
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Visits 4+": {
+      "grouping": "Healthcare visits, past year",
+      "n": 1711,
+      "htn": {
+        "sens": 89.8,
+        "spec": 90.8,
+        "kappa": {
+          "est": 0.8,
+          "lo": 0.76,
+          "hi": 0.85,
+          "se": 0.0223
+        },
+        "source_kappa": [
+          0.76,
+          0.69,
+          0.84
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 67.8,
+        "spec": 94.5,
+        "kappa": {
+          "est": 0.65,
+          "lo": 0.58,
+          "hi": 0.73,
+          "se": 0.0359
+        },
+        "source_kappa": [
+          0.64,
+          0.55,
+          0.72
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "BMI 25-29.9": {
+      "grouping": "Body mass index",
+      "n": 1464,
+      "htn": {
+        "sens": 86.8,
+        "spec": 88.3,
+        "kappa": {
+          "est": 0.75,
+          "lo": 0.7,
+          "hi": 0.8,
+          "se": 0.0218
+        }
+      },
+      "st2": {
+        "sens": 67.2,
+        "spec": 94.9,
+        "kappa": {
+          "est": 0.65,
+          "lo": 0.57,
+          "hi": 0.74,
+          "se": 0.0397
+        }
+      }
+    },
+    "BMI 30+": {
+      "grouping": "Body mass index",
+      "n": 1934,
+      "htn": {
+        "sens": 88.4,
+        "spec": 83.9,
+        "kappa": {
+          "est": 0.72,
+          "lo": 0.65,
+          "hi": 0.79,
+          "se": 0.0336
+        }
+      },
+      "st2": {
+        "sens": 66.5,
+        "spec": 93.3,
+        "kappa": {
+          "est": 0.62,
+          "lo": 0.54,
+          "hi": 0.69,
+          "se": 0.0356
+        }
+      }
+    },
+    "BMI under 25": {
+      "grouping": "Body mass index",
+      "n": 1262,
+      "htn": {
+        "sens": 79.5,
+        "spec": 93.8,
+        "kappa": {
+          "est": 0.75,
+          "lo": 0.68,
+          "hi": 0.81,
+          "se": 0.0301
+        }
+      },
+      "st2": {
+        "sens": 82.3,
+        "spec": 97.4,
+        "kappa": {
+          "est": 0.8,
+          "lo": 0.7,
+          "hi": 0.89,
+          "se": 0.0451
+        }
+      }
+    },
+    "Diabetes no": {
+      "grouping": "Diabetes",
+      "n": 3821,
+      "htn": {
+        "sens": 84.4,
+        "spec": 89.0,
+        "kappa": {
+          "est": 0.73,
+          "lo": 0.69,
+          "hi": 0.78,
+          "se": 0.0216
+        },
+        "source_kappa": [
+          0.74,
+          0.69,
+          0.78
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 66.7,
+        "spec": 95.5,
+        "kappa": {
+          "est": 0.65,
+          "lo": 0.59,
+          "hi": 0.71,
+          "se": 0.0263
+        },
+        "source_kappa": [
+          0.65,
+          0.59,
+          0.71
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Diabetes yes": {
+      "grouping": "Diabetes",
+      "n": 868,
+      "htn": {
+        "sens": 92.8,
+        "spec": 84.9,
+        "kappa": {
+          "est": 0.73,
+          "lo": 0.63,
+          "hi": 0.84,
+          "se": 0.0497
+        },
+        "source_kappa": [
+          0.73,
+          0.63,
+          0.84
+        ],
+        "consistent_with_source": "True"
+      },
+      "st2": {
+        "sens": 80.1,
+        "spec": 90.6,
+        "kappa": {
+          "est": 0.71,
+          "lo": 0.61,
+          "hi": 0.8,
+          "se": 0.0434
+        },
+        "source_kappa": [
+          0.7,
+          0.61,
+          0.8
+        ],
+        "consistent_with_source": "True"
+      }
+    },
+    "Cuff adult": {
+      "grouping": "Cuff size (mercury)",
+      "n": 1294,
+      "htn": {
+        "sens": 83.4,
+        "spec": 92.8,
+        "kappa": {
+          "est": 0.77,
+          "lo": 0.72,
+          "hi": 0.81,
+          "se": 0.0208
+        }
+      },
+      "st2": {
+        "sens": 74.8,
+        "spec": 97.4,
+        "kappa": {
+          "est": 0.76,
+          "lo": 0.68,
+          "hi": 0.84,
+          "se": 0.0379
+        }
+      }
+    },
+    "Cuff extra-large": {
+      "grouping": "Cuff size (mercury)",
+      "n": 881,
+      "htn": {
+        "sens": 85.5,
+        "spec": 82.1,
+        "kappa": {
+          "est": 0.67,
+          "lo": 0.56,
+          "hi": 0.78,
+          "se": 0.0517
+        }
+      },
+      "st2": {
+        "sens": 63.2,
+        "spec": 93.6,
+        "kappa": {
+          "est": 0.59,
+          "lo": 0.5,
+          "hi": 0.69,
+          "se": 0.043
+        }
+      }
+    },
+    "Cuff large": {
+      "grouping": "Cuff size (mercury)",
+      "n": 2514,
+      "htn": {
+        "sens": 87.9,
+        "spec": 88.2,
+        "kappa": {
+          "est": 0.76,
+          "lo": 0.72,
+          "hi": 0.8,
+          "se": 0.0203
+        }
+      },
+      "st2": {
+        "sens": 69.7,
+        "spec": 94.2,
+        "kappa": {
+          "est": 0.65,
+          "lo": 0.58,
+          "hi": 0.71,
+          "se": 0.031
+        }
+      }
+    }
+  },
+  "mean_difference": {
+    "Overall": {
+      "n": 4494,
+      "sbp": {
+        "est": 1.5,
+        "lo": 0.8,
+        "hi": 2.2,
+        "se": 0.314
+      },
+      "dbp": {
+        "est": -1.3,
+        "lo": -2.2,
+        "hi": -0.4,
+        "se": 0.427
+      },
+      "means": {
+        "AP_sbp": 123.3,
+        "OP_sbp": 121.8,
+        "AP_dbp": 72.7,
+        "OP_dbp": 74.0
+      }
+    }
+  },
+  "checks": [
+    {
+      "check": "1 runs",
+      "result": "pass",
+      "detail": "pipeline completed on NHANES 2017-2018 public files"
+    },
+    {
+      "check": "1 sample size with_both_protocols",
+      "result": "pass",
+      "detail": "ours 4689 vs source 4689 (pass within 1%)"
+    },
+    {
+      "check": "1 sample size with_3_readings_both",
+      "result": "pass",
+      "detail": "ours 4494 vs source 4477 (pass within 1%)"
+    },
+    {
+      "check": "2 types and ranges",
+      "result": "pass, 1 flagged",
+      "detail": "SBP 60-270, DBP 10-160 mm Hg (1 person-means outside, kept as in the source; FAIL above 0.1%); every stage 2 case is also hypertension; age weights sum to 1"
+    },
+    {
+      "check": "3 age-adjusted hypertension prevalence, AP",
+      "result": "consistent",
+      "detail": "ours 45.1% (41.6-48.5) vs source 45.1% (41.5-48.7)"
+    },
+    {
+      "check": "3 age-adjusted hypertension prevalence, OP",
+      "result": "consistent",
+      "detail": "ours 44.5% (41.2-47.9) vs source 44.5% (41.1-48.0)"
+    },
+    {
+      "check": "3 hypertension prevalence ratio OP/AP",
+      "result": "consistent",
+      "detail": "ours 0.99 (0.94-1.04) vs source 0.99 (0.94-1.04)"
+    },
+    {
+      "check": "3 age-adjusted stage2 prevalence, AP",
+      "result": "consistent",
+      "detail": "ours 17.1% (14.9-19.5) vs source 17.1% (14.7-19.7)"
+    },
+    {
+      "check": "3 age-adjusted stage2 prevalence, OP",
+      "result": "consistent",
+      "detail": "ours 15.8% (13.7-18.1) vs source 15.8% (13.6-18.2)"
+    },
+    {
+      "check": "3 stage2 prevalence ratio OP/AP",
+      "result": "consistent",
+      "detail": "ours 0.93 (0.81-1.05) vs source 0.92 (0.81-1.04)"
+    },
+    {
+      "check": "3 stage 2 ratio, age 60+",
+      "result": "consistent",
+      "detail": "ours 0.88 (0.79-0.99) vs source 0.88 (0.78-0.98)"
+    },
+    {
+      "check": "3 kappa by group (source Table 3)",
+      "result": "consistent",
+      "detail": "consistent = our 95% CI overlaps the source's"
+    },
+    {
+      "check": "3 mean difference AP - OP, SBP",
+      "result": "consistent",
+      "detail": "ours 1.5 (0.8 to 2.2) vs source 1.5 (SE 0.31) mm Hg"
+    },
+    {
+      "check": "3 mean difference AP - OP, DBP",
+      "result": "consistent",
+      "detail": "ours -1.3 (-2.2 to -0.4) vs source -1.3 (SE 0.42) mm Hg"
+    },
+    {
+      "check": "4 claim: no change in hypertension prevalence",
+      "result": "pass",
+      "detail": "ratio 0.99 (0.94-1.04); pass if the CI includes 1"
+    },
+    {
+      "check": "4 claim: lower stage 2 prevalence at 60+ with the automated cuff",
+      "result": "pass",
+      "detail": "ratio 0.88 (0.79-0.99); pass if the whole CI is below 1"
+    },
+    {
+      "check": "4 claim: good agreement (kappa >= 0.60) in every race and Hispanic-origin group",
+      "result": "pass",
+      "detail": "hypertension kappa: {'Non-Hispanic White': 0.76, 'Non-Hispanic Black': 0.77, 'Non-Hispanic Asian': 0.73, 'Hispanic': 0.72}"
+    },
+    {
+      "check": "4 claim: automated cuff reads SBP lower and DBP higher; largest gap with the extra-large cuff",
+      "result": "pass",
+      "detail": "AP - OP SBP 1.5, DBP -1.3; SBP by cuff {'Cuff adult': 1.1, 'Cuff extra-large': 4.8, 'Cuff large': 0.4}"
+    }
+  ],
+  "check5": [
+    {
+      "grouping": "Sex",
+      "group": "Men",
+      "n": 2259,
+      "sbp": {
+        "est": -0.0,
+        "lo": -0.7,
+        "hi": 0.7,
+        "se": 0.33
+      },
+      "dbp": {
+        "est": -1.0,
+        "lo": -1.9,
+        "hi": -0.2,
+        "se": 0.4
+      },
+      "label": "gap stated"
+    },
+    {
+      "grouping": "Sex",
+      "group": "Women",
+      "n": 2235,
+      "sbp": {
+        "est": 3.0,
+        "lo": 2.2,
+        "hi": 3.8,
+        "se": 0.374
+      },
+      "dbp": {
+        "est": -1.5,
+        "lo": -2.7,
+        "hi": -0.3,
+        "se": 0.546
+      },
+      "label": "gap stated"
+    },
+    {
+      "grouping": "Age",
+      "group": "18-39",
+      "n": 1463,
+      "sbp": {
+        "est": 1.2,
+        "lo": 0.4,
+        "hi": 2.0,
+        "se": 0.372
+      },
+      "dbp": {
+        "est": -1.4,
+        "lo": -2.3,
+        "hi": -0.4,
+        "se": 0.451
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Age",
+      "group": "40-59",
+      "n": 1382,
+      "sbp": {
+        "est": 1.2,
+        "lo": 0.2,
+        "hi": 2.1,
+        "se": 0.452
+      },
+      "dbp": {
+        "est": -0.6,
+        "lo": -1.7,
+        "hi": 0.5,
+        "se": 0.516
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Age",
+      "group": "60+",
+      "n": 1649,
+      "sbp": {
+        "est": 2.2,
+        "lo": 1.3,
+        "hi": 3.1,
+        "se": 0.425
+      },
+      "dbp": {
+        "est": -1.9,
+        "lo": -3.0,
+        "hi": -0.8,
+        "se": 0.514
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Race and Hispanic origin",
+      "group": "Hispanic",
+      "n": 961,
+      "sbp": {
+        "est": 1.0,
+        "lo": 0.1,
+        "hi": 1.9,
+        "se": 0.417
+      },
+      "dbp": {
+        "est": -0.7,
+        "lo": -1.7,
+        "hi": 0.3,
+        "se": 0.47
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Race and Hispanic origin",
+      "group": "Non-Hispanic Asian",
+      "n": 627,
+      "sbp": {
+        "est": 0.1,
+        "lo": -1.1,
+        "hi": 1.2,
+        "se": 0.53
+      },
+      "dbp": {
+        "est": -0.2,
+        "lo": -1.2,
+        "hi": 0.9,
+        "se": 0.475
+      },
+      "label": "gap stated"
+    },
+    {
+      "grouping": "Race and Hispanic origin",
+      "group": "Non-Hispanic Black",
+      "n": 1040,
+      "sbp": {
+        "est": 2.1,
+        "lo": 0.8,
+        "hi": 3.5,
+        "se": 0.619
+      },
+      "dbp": {
+        "est": -2.2,
+        "lo": -3.3,
+        "hi": -1.1,
+        "se": 0.504
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Race and Hispanic origin",
+      "group": "Non-Hispanic White",
+      "n": 1625,
+      "sbp": {
+        "est": 1.7,
+        "lo": 0.7,
+        "hi": 2.6,
+        "se": 0.451
+      },
+      "dbp": {
+        "est": -1.3,
+        "lo": -2.5,
+        "hi": -0.1,
+        "se": 0.55
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Race and Hispanic origin",
+      "group": "Other or multiracial",
+      "n": 241,
+      "sbp": {
+        "est": 0.8,
+        "lo": -0.9,
+        "hi": 2.5,
+        "se": 0.803
+      },
+      "dbp": {
+        "est": -1.4,
+        "lo": -2.7,
+        "hi": -0.2,
+        "se": 0.598
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Income-to-poverty ratio",
+      "group": "PIR 1.3-<3.5",
+      "n": 1621,
+      "sbp": {
+        "est": 1.9,
+        "lo": 1.1,
+        "hi": 2.8,
+        "se": 0.383
+      },
+      "dbp": {
+        "est": -2.0,
+        "lo": -3.2,
+        "hi": -0.8,
+        "se": 0.583
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Income-to-poverty ratio",
+      "group": "PIR 3.5+",
+      "n": 1215,
+      "sbp": {
+        "est": 1.0,
+        "lo": 0.1,
+        "hi": 1.8,
+        "se": 0.403
+      },
+      "dbp": {
+        "est": -0.6,
+        "lo": -1.2,
+        "hi": 0.0,
+        "se": 0.285
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Income-to-poverty ratio",
+      "group": "PIR <1.3",
+      "n": 1140,
+      "sbp": {
+        "est": 1.3,
+        "lo": 0.4,
+        "hi": 2.3,
+        "se": 0.452
+      },
+      "dbp": {
+        "est": -1.7,
+        "lo": -3.1,
+        "hi": -0.2,
+        "se": 0.678
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Education (20+)",
+      "group": "College graduate",
+      "n": 1051,
+      "sbp": {
+        "est": 1.2,
+        "lo": 0.4,
+        "hi": 2.0,
+        "se": 0.378
+      },
+      "dbp": {
+        "est": -0.5,
+        "lo": -1.3,
+        "hi": 0.3,
+        "se": 0.367
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Education (20+)",
+      "group": "High school or less",
+      "n": 1803,
+      "sbp": {
+        "est": 1.5,
+        "lo": 0.4,
+        "hi": 2.5,
+        "se": 0.474
+      },
+      "dbp": {
+        "est": -1.8,
+        "lo": -3.1,
+        "hi": -0.5,
+        "se": 0.61
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Education (20+)",
+      "group": "Some college",
+      "n": 1418,
+      "sbp": {
+        "est": 2.0,
+        "lo": 1.0,
+        "hi": 3.0,
+        "se": 0.47
+      },
+      "dbp": {
+        "est": -1.2,
+        "lo": -2.2,
+        "hi": -0.2,
+        "se": 0.463
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Healthcare visits, past year",
+      "group": "Visits 0-1",
+      "n": 1495,
+      "sbp": {
+        "est": 0.7,
+        "lo": -0.1,
+        "hi": 1.5,
+        "se": 0.367
+      },
+      "dbp": {
+        "est": -1.1,
+        "lo": -2.0,
+        "hi": -0.2,
+        "se": 0.418
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Healthcare visits, past year",
+      "group": "Visits 2-3",
+      "n": 1365,
+      "sbp": {
+        "est": 1.4,
+        "lo": 0.6,
+        "hi": 2.2,
+        "se": 0.379
+      },
+      "dbp": {
+        "est": -1.2,
+        "lo": -2.4,
+        "hi": -0.1,
+        "se": 0.537
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Healthcare visits, past year",
+      "group": "Visits 4+",
+      "n": 1625,
+      "sbp": {
+        "est": 2.3,
+        "lo": 1.5,
+        "hi": 3.1,
+        "se": 0.39
+      },
+      "dbp": {
+        "est": -1.5,
+        "lo": -2.5,
+        "hi": -0.4,
+        "se": 0.498
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Body mass index",
+      "group": "BMI 25-29.9",
+      "n": 1412,
+      "sbp": {
+        "est": 0.2,
+        "lo": -0.7,
+        "hi": 1.1,
+        "se": 0.425
+      },
+      "dbp": {
+        "est": -1.0,
+        "lo": -2.0,
+        "hi": 0.1,
+        "se": 0.496
+      },
+      "label": "gap stated"
+    },
+    {
+      "grouping": "Body mass index",
+      "group": "BMI 30+",
+      "n": 1840,
+      "sbp": {
+        "est": 3.4,
+        "lo": 2.3,
+        "hi": 4.5,
+        "se": 0.519
+      },
+      "dbp": {
+        "est": -2.4,
+        "lo": -3.2,
+        "hi": -1.5,
+        "se": 0.408
+      },
+      "label": "gap stated"
+    },
+    {
+      "grouping": "Body mass index",
+      "group": "BMI under 25",
+      "n": 1215,
+      "sbp": {
+        "est": -0.2,
+        "lo": -0.8,
+        "hi": 0.5,
+        "se": 0.323
+      },
+      "dbp": {
+        "est": 0.1,
+        "lo": -1.2,
+        "hi": 1.3,
+        "se": 0.589
+      },
+      "label": "gap stated"
+    },
+    {
+      "grouping": "Diabetes",
+      "group": "Diabetes no",
+      "n": 3674,
+      "sbp": {
+        "est": 1.3,
+        "lo": 0.7,
+        "hi": 2.0,
+        "se": 0.294
+      },
+      "dbp": {
+        "est": -1.1,
+        "lo": -2.0,
+        "hi": -0.2,
+        "se": 0.43
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Diabetes",
+      "group": "Diabetes yes",
+      "n": 820,
+      "sbp": {
+        "est": 2.4,
+        "lo": 1.1,
+        "hi": 3.7,
+        "se": 0.594
+      },
+      "dbp": {
+        "est": -2.3,
+        "lo": -3.5,
+        "hi": -1.2,
+        "se": 0.545
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Cuff size (mercury)",
+      "group": "Cuff adult",
+      "n": 1236,
+      "sbp": {
+        "est": 1.1,
+        "lo": 0.2,
+        "hi": 2.1,
+        "se": 0.457
+      },
+      "dbp": {
+        "est": 0.2,
+        "lo": -0.9,
+        "hi": 1.4,
+        "se": 0.559
+      },
+      "label": "consistent"
+    },
+    {
+      "grouping": "Cuff size (mercury)",
+      "group": "Cuff extra-large",
+      "n": 839,
+      "sbp": {
+        "est": 4.8,
+        "lo": 3.6,
+        "hi": 6.0,
+        "se": 0.57
+      },
+      "dbp": {
+        "est": -2.8,
+        "lo": -3.8,
+        "hi": -1.8,
+        "se": 0.489
+      },
+      "label": "gap stated"
+    },
+    {
+      "grouping": "Cuff size (mercury)",
+      "group": "Cuff large",
+      "n": 2419,
+      "sbp": {
+        "est": 0.4,
+        "lo": -0.3,
+        "hi": 1.2,
+        "se": 0.349
+      },
+      "dbp": {
+        "est": -1.4,
+        "lo": -2.4,
+        "hi": -0.5,
+        "se": 0.449
+      },
+      "label": "gap stated"
+    }
+  ],
+  "check5_statistic": "mean SBP difference, mercury minus automated cuff (mm Hg); consistent = group 95% CI includes the overall difference",
+  "known_differences": [
+    "This is a reproduction on the source's own public data, not a rerun on new data.",
+    "Variance by jackknife over the 30 NHANES PSUs (15 strata), not Taylor linearization; confidence intervals may differ slightly.",
+    "Race and Hispanic-origin mean differences are not adjusted for age and cuff size (the companion report adjusts them).",
+    "The device is a clinic-grade automated upper-arm cuff run by trained staff in a mobile examination center, not a home cuff used by the participant; the module tests the device type, not home use.",
+    "Companion sample: the 17 people who came back on a second day for the BP exam cannot be identified in the public files, so they stay in (4,494 vs 4,477).",
+    "Healthcare visits use HUQ051, which in 2017-2018 excludes emergency-room and home visits; the paper's question wording includes them."
+  ],
+  "note": "Aggregates only; groups with fewer than 11 people suppressed. Level 0 (reproduction on the source's own public data).",
+  "seconds": 0.2
+}

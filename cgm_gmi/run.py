@@ -1,0 +1,272 @@
+"""Module 2 rerun: CGM time in range and GMI (Bergenstal 2018; Battelino 2019) on open CGM data.
+
+DBbun LLC, SCHARE Smart Devices, Phase I prototype. Written with AI assistance (Claude Code, claude-opus-5-5).
+Data: BIG IDEAs v1.1.3 and CGMacros v1.0.0 (PhysioNet, open access). Aggregates only leave this script;
+group counts below 11 are suppressed.
+
+Run:  python -I cgm_gmi/run.py <big_ideas_dir> <cgmacros_dir>
+"""
+import glob
+import json
+import os
+import sys
+import time
+
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import cgm  # noqa: E402
+
+SUPPRESS = 11
+MIN_N_LABEL = 30          # labeling rule: fewer than 30 people -> "insufficient evidence"
+MIN_DAYS = 7              # main analysis; the source asks for at least 10 (reported as a sensitivity)
+
+
+# ---------------------------------------------------------------- data
+def load_big_ideas(d):
+    demo = pd.read_csv(os.path.join(d, "Demographics.csv"), encoding="utf-8-sig")
+    demo["pid"] = demo["ID"].map(lambda i: f"BIG-{int(i):03d}")
+    people = []
+    for f in sorted(glob.glob(os.path.join(d, "Dexcom_*.csv"))):
+        pid = "BIG-" + os.path.basename(f)[7:10]
+        x = pd.read_csv(f, low_memory=False)
+        x = x[x["Event Type"] == "EGV"]
+        r = pd.DataFrame({"time": pd.to_datetime(x["Timestamp (YYYY-MM-DDThh:mm:ss)"]),
+                          "glucose": pd.to_numeric(x["Glucose Value (mg/dL)"], errors="coerce")})
+        people.append((pid, "Dexcom G6", r, None))
+    info = demo.set_index("pid")
+    rows = []
+    for pid, sensor, r, interval in people:
+        m = cgm.metrics(r, interval)
+        rows.append(dict(pid=pid, dataset="BIG IDEAs", sensor=sensor, a1c=float(info.loc[pid, "HbA1c"]),
+                         sex="female" if info.loc[pid, "Gender"].strip().upper().startswith("F") else "male",
+                         age=np.nan, race="not reported", interpolated=False, **m))
+    return rows
+
+
+RACE_MAP = {"Hispanic/Latino": "Hispanic or Latino", "White": "White",
+            "African American": "Black", "Black, African American": "Black"}
+
+
+def load_cgmacros(d):
+    bio = pd.read_csv(os.path.join(d, "bio.csv"))
+    bio.columns = [c.strip() for c in bio.columns]
+    bio["pid"] = bio["subject"].map(lambda i: f"CGM-{int(i):03d}")
+    info = bio.set_index("pid")
+    rows = []
+    for f in sorted(glob.glob(os.path.join(d, "CGMacros-0*.csv"))):
+        pid = "CGM-" + os.path.basename(f)[9:12]
+        x = pd.read_csv(f, usecols=["Timestamp", "Libre GL", "Dexcom GL"])
+        t = pd.to_datetime(x["Timestamp"])
+        for col, sensor in (("Dexcom GL", "Dexcom G6"), ("Libre GL", "Abbott Libre Pro")):
+            r = pd.DataFrame({"time": t, "glucose": x[col]})
+            m = cgm.metrics(r, interval=1.0)     # values are given every minute (interpolated by the dataset)
+            m["active_pct"] = np.nan            # data loss cannot be measured after interpolation
+            rows.append(dict(pid=pid, dataset="CGMacros", sensor=sensor, a1c=float(info.loc[pid, "A1c PDL (Lab)"]),
+                             sex="female" if str(info.loc[pid, "Gender"]).strip().upper().startswith("F") else "male",
+                             age=float(info.loc[pid, "Age"]),
+                             race=RACE_MAP.get(str(info.loc[pid, "Self-identify"]).strip(), "other"),
+                             interpolated=True, **m))
+    return rows
+
+
+def a1c_group(v):
+    return "<5.7%" if v < 5.7 else ("5.7-6.4%" if v < 6.5 else ">=6.5%")
+
+
+def age_group(v):
+    if np.isnan(v):
+        return "not reported"
+    return "<45" if v < 45 else ("45-59" if v < 60 else "60+")
+
+
+# ---------------------------------------------------------------- statistics
+def mean_ci(x):
+    x = np.asarray(x, float)
+    n = x.size
+    if n < 2:
+        return dict(n=n, mean=np.nan, lo=np.nan, hi=np.nan)
+    m, se = x.mean(), x.std(ddof=1) / np.sqrt(n)
+    q = stats.t.ppf(0.975, n - 1)
+    return dict(n=n, mean=float(m), lo=float(m - q * se), hi=float(m + q * se))
+
+
+def slope_ci(xv, yv):
+    r = stats.linregress(xv, yv)
+    q = stats.t.ppf(0.975, len(xv) - 2)
+    return dict(intercept=float(r.intercept), slope=float(r.slope),
+                lo=float(r.slope - q * r.stderr), hi=float(r.slope + q * r.stderr), r=float(r.rvalue))
+
+
+def show_n(n):
+    return n if n >= SUPPRESS else "<11"
+
+
+def describe(df):
+    q = lambda s: [round(float(v), 1) for v in np.nanpercentile(s, [25, 50, 75])] if len(s) else None
+    return dict(n=show_n(len(df)), pct_women=round(100 * (df["sex"] == "female").mean(), 1),
+                a1c_mean=round(df["a1c"].mean(), 2), a1c_range=[float(df["a1c"].min()), float(df["a1c"].max())],
+                days_worn_q=q(df["days_worn"]), mean_glucose_q=q(df["mean_glucose"]), gmi_q=q(df["gmi"]),
+                tir_q=q(df["tir_pct"]), tbr70_q=q(df["tbr70_pct"]), tar180_q=q(df["tar180_pct"]), cv_q=q(df["cv_pct"]),
+                pct_ge10_days=round(100 * (df["days_worn"] >= 10).mean(), 1),
+                pct_ge14_days=round(100 * (df["days_worn"] >= 14).mean(), 1))
+
+
+def agreement_table(df):
+    if len(df) < SUPPRESS:
+        return {"suppressed": f"fewer than 11 people (n={show_n(len(df))})"}
+    tab = cgm.agreement(df["gmi"], df["a1c"])
+    out = {}
+    for k, (cnt, n, pct) in tab.items():
+        lo, hi = cgm.wilson(cnt, n)
+        out[k] = dict(count=show_n(cnt) if cnt else 0, n=n, pct=round(pct, 1), lo=round(lo, 1), hi=round(hi, 1))
+    return out
+
+
+def group_rows(df, overall_bias):
+    """Check 5: GMI minus A1c by group, labeled by the labeling rule."""
+    specs = [("Dataset", "dataset"), ("Sex", "sex"), ("HbA1c group", "a1c_grp"),
+             ("Race and ethnicity (CGMacros only)", "race"), ("Age (CGMacros only)", "age_grp")]
+    rows = []
+    for title, col in specs:
+        for lev, g in df.groupby(col):
+            if lev == "not reported":
+                continue
+            n = len(g)
+            row = dict(grouping=title, group=str(lev), n=show_n(n))
+            if n < SUPPRESS:
+                row.update(label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
+            else:
+                b = mean_ci(g["gmi"] - g["a1c"])
+                d05 = int((np.round(np.abs(g["gmi"] - g["a1c"]), 1) >= 0.5).sum())
+                lo, hi = cgm.wilson(d05, n)
+                row.update(bias=round(b["mean"], 2), bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2),
+                           pct_diff_ge05=round(100 * d05 / n, 1), pct_lo=round(lo, 1), pct_hi=round(hi, 1))
+                if n < MIN_N_LABEL:
+                    row["label"] = "insufficient evidence"
+                elif b["lo"] <= overall_bias <= b["hi"]:
+                    row["label"] = "consistent"
+                else:
+                    row["label"] = "gap stated"
+            rows.append(row)
+    return rows
+
+
+# ---------------------------------------------------------------- main
+def main(big_dir, cgm_dir):
+    t0 = time.time()
+    src = json.load(open(os.path.join(HERE, "source_ir.json"), encoding="utf-8"))
+    allp = pd.DataFrame(load_big_ideas(big_dir) + load_cgmacros(cgm_dir))
+    allp["a1c_grp"] = allp["a1c"].map(a1c_group)
+    allp["age_grp"] = allp["age"].map(age_group)
+
+    dex = allp[allp["sensor"] == "Dexcom G6"]
+    main_set = dex[dex["days_worn"] >= MIN_DAYS].copy()
+    flow = dict(people=int(dex["pid"].nunique()), with_ge7_days=int(len(main_set)),
+                with_ge10_days=int((dex["days_worn"] >= 10).sum()), with_ge14_days=int((dex["days_worn"] >= 14).sum()))
+
+    desc = {k: describe(g) for k, g in main_set.groupby("dataset")}
+    desc["pooled"] = describe(main_set)
+    agr = agreement_table(main_set)
+    agr10 = agreement_table(main_set[main_set["days_worn"] >= 10])
+    bias = mean_ci(main_set["gmi"] - main_set["a1c"])
+    reg = slope_ci(main_set["mean_glucose"], main_set["a1c"])
+    corr = stats.pearsonr(main_set["mean_glucose"], main_set["a1c"])
+
+    # sensors in the same people (CGMacros)
+    cg = allp[(allp["dataset"] == "CGMacros") & (allp["days_worn"] >= MIN_DAYS)]
+    wide = cg.pivot(index="pid", columns="sensor", values="gmi").dropna()
+    sens = mean_ci(wide["Abbott Libre Pro"] - wide["Dexcom G6"])
+    libre = cg[cg["sensor"] == "Abbott Libre Pro"]
+    sens_bias = {"Dexcom G6": mean_ci(cg[cg.sensor == "Dexcom G6"]["gmi"] - cg[cg.sensor == "Dexcom G6"]["a1c"]),
+                 "Abbott Libre Pro": mean_ci(libre["gmi"] - libre["a1c"])}
+    agr_libre = agreement_table(libre)
+
+    # checks 1-4
+    s = src["results"]["abs_diff_gmi_a1c"]["value"]
+    chk = [("1 runs", "pass", "pipeline completed on open BIG IDEAs and CGMacros data")]
+    tab_ok = all(abs(round(float(cgm.gmi(float(k))), 1) - v) < 1e-9 for k, v in src["results"]["gmi_table1"]["value"].items())
+    chk.append(("2 formula reproduces source Table 1", "pass" if tab_ok else "FAIL", "GMI for 100-350 mg/dL matches to 0.1"))
+    rng_ok = (allp["mean_glucose"].between(40, 400).all() and allp["a1c"].between(4, 15).all()
+              and (allp["days_worn"] > 0).all() and allp[["tir_pct", "tbr70_pct", "tar180_pct"]].sum(axis=1).between(99.9, 100.1).all())
+    chk.append(("2 types and ranges", "pass" if rng_ok else "FAIL",
+                "mean glucose 40-400 mg/dL, HbA1c 4-15%, days worn > 0, TBR + TIR + TAR = 100%"))
+    for k in (">=0.3", ">=0.5", ">=1.0"):
+        o, (est, lo, hi) = agr[k], s[k]
+        ok = o["lo"] <= hi and lo <= o["hi"]
+        chk.append((f"3 share with |GMI - A1C| {k}", "consistent" if ok else "differs",
+                    f"ours {o['pct']}% ({o['lo']}-{o['hi']}) vs source {est}% ({lo}-{hi}); consistent = intervals overlap"))
+    sl_ok = reg["lo"] <= 0.02392 <= reg["hi"]
+    chk.append(("3 slope of A1C on mean glucose", "consistent" if sl_ok else "differs",
+                f"ours {reg['slope']:.4f} ({reg['lo']:.4f}-{reg['hi']:.4f}) per mg/dL vs source GMI slope 0.02392"))
+    c2 = agr[">=0.5"]
+    chk.append(("4 claim: GMI and A1C often differ", "pass" if c2["lo"] >= 10 else "FAIL",
+                f"{c2['pct']}% differ by 0.5 or more (lower 95% limit {c2['lo']}%; pass if at least 10%)"))
+    chk.append(("4 claim: higher mean glucose, higher A1C", "pass" if corr.statistic > 0 and corr.pvalue < 0.05 else "FAIL",
+                f"Pearson r = {corr.statistic:.2f}, p = {corr.pvalue:.3g}"))
+    chk.append(("4 claim: formula may differ by sensor", "tested",
+                f"Libre minus Dexcom GMI in the same people: {sens['mean']:.2f} ({sens['lo']:.2f} to {sens['hi']:.2f}) points, n={show_n(sens['n'])}"))
+
+    groups = group_rows(main_set, bias["mean"])
+    # sensor as a check 5 grouping (same CGMacros people)
+    for sname, b in sens_bias.items():
+        n = b["n"]
+        lab = "insufficient evidence" if n < MIN_N_LABEL else ("consistent" if b["lo"] <= bias["mean"] <= b["hi"] else "gap stated")
+        groups.append(dict(grouping="Sensor (CGMacros, same people)", group=sname, n=show_n(n), bias=round(b["mean"], 2),
+                           bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2), label=lab))
+
+    out = dict(module="cgm_gmi", version=src["version"],
+               data="BIG IDEAs v1.1.3 and CGMacros v1.0.0 (PhysioNet, open access)",
+               flow=flow, main_set="Dexcom G6 readings, people with at least 7 days of data",
+               describe=desc, agreement_main=agr, agreement_ge10_days=agr10,
+               bias_gmi_minus_a1c=bias, regression_a1c_on_mean_glucose=reg,
+               sensor_comparison=dict(libre_minus_dexcom_gmi=sens, bias_by_sensor=sens_bias, agreement_libre=agr_libre),
+               checks=[dict(check=a, result=b, detail=c) for a, b, c in chk], check5=groups,
+               known_differences=src["known_differences_in_this_rerun"] + [
+                   "CGMacros gives glucose every minute, interpolated from the sensors' 5- and 15-minute readings, so data "
+                   "loss cannot be measured there; time-in-range shares are computed on the interpolated series.",
+                   "HbA1c was measured once, at enrolment, not at the end of a 2-3 month CGM period as in the source."],
+               note="Aggregates only; groups with fewer than 11 people suppressed. Level 1 evidence (rerun on open data "
+                    "the module was not tuned on).",
+               seconds=round(time.time() - t0, 1))
+    os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
+    json.dump(out, open(os.path.join(HERE, "results", "rerun.json"), "w", encoding="utf-8"), indent=2, default=float)
+
+    L = [f"Module 2 (CGM time in range and GMI) rerun; {time.strftime('%Y-%m-%d')}", f"Flow (Dexcom): {flow}", ""]
+    for k, v in desc.items():
+        L.append(f"{k}: n={v['n']} women {v['pct_women']}% HbA1c mean {v['a1c_mean']} range {v['a1c_range']}; "
+                 f"days {v['days_worn_q']} (>=10 d {v['pct_ge10_days']}%, >=14 d {v['pct_ge14_days']}%); "
+                 f"mean glucose {v['mean_glucose_q']}; GMI {v['gmi_q']}; TIR {v['tir_q']}; TBR<70 {v['tbr70_q']}; "
+                 f"TAR>180 {v['tar180_q']}; CV {v['cv_q']} (quartiles)")
+    L += ["", "Agreement |GMI - HbA1c| (main set) vs source Table 3:"]
+    for k, o in agr.items():
+        e = s[k]
+        L.append(f"  {k:>9}: ours {o['pct']:5.1f}% ({o['lo']}-{o['hi']})   source {e[0]}% ({e[1]}-{e[2]})")
+    L.append(f"  People with 10 or more days (source minimum): {agr10.get('suppressed', 'see rerun.json')}")
+    for k, g in main_set.groupby("a1c_grp"):
+        a = agreement_table(g)
+        if "suppressed" not in a:
+            L.append(f"  HbA1c {k}: |diff|>=0.5 {a['>=0.5']['pct']}% ({a['>=0.5']['lo']}-{a['>=0.5']['hi']}); "
+                     f">=1.0 {a['>=1.0']['pct']}%; n={a['>=0.5']['n']}")
+    L.append(f"GMI minus HbA1c: mean {bias['mean']:.2f} ({bias['lo']:.2f} to {bias['hi']:.2f}), n={bias['n']}")
+    L.append(f"HbA1c on mean glucose: HbA1c = {reg['intercept']:.2f} + {reg['slope']:.4f} x glucose "
+             f"(slope 95% CI {reg['lo']:.4f}-{reg['hi']:.4f}; r = {reg['r']:.2f}); source GMI = 3.31 + 0.02392 x glucose")
+    L.append(f"Sensors (CGMacros): Libre minus Dexcom GMI {sens['mean']:.2f} ({sens['lo']:.2f} to {sens['hi']:.2f}); "
+             + "; ".join(f"{k} GMI-A1c {v['mean']:.2f} ({v['lo']:.2f} to {v['hi']:.2f})" for k, v in sens_bias.items()))
+    L += ["", "Checks:"] + [f"  [{b}] {a}: {c}" for a, b, c in chk]
+    L += ["", "Check 5 (GMI minus HbA1c by group; overall %.2f):" % bias["mean"]]
+    for g in groups:
+        est = (f"{g['bias']:+.2f} ({g['bias_lo']:+.2f} to {g['bias_hi']:+.2f})" if "bias" in g else g.get("note", ""))
+        extra = f"; |diff|>=0.5: {g['pct_diff_ge05']}%" if "pct_diff_ge05" in g else ""
+        L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} {est}{extra} -> {g['label']}")
+    L += ["", "Known differences:"] + [f"  - {x}" for x in out["known_differences"]]
+    txt = "\n".join(L)
+    open(os.path.join(HERE, "results", "rerun.txt"), "w", encoding="utf-8").write(txt + "\n")
+    print(txt)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])

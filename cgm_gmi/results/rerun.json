@@ -1,0 +1,570 @@
+{
+  "module": "cgm_gmi",
+  "version": "0.1.0",
+  "data": "BIG IDEAs v1.1.3 and CGMacros v1.0.0 (PhysioNet, open access)",
+  "flow": {
+    "people": 61,
+    "with_ge7_days": 60,
+    "with_ge10_days": 2,
+    "with_ge14_days": 1
+  },
+  "main_set": "Dexcom G6 readings, people with at least 7 days of data",
+  "describe": {
+    "BIG IDEAs": {
+      "n": 15,
+      "pct_women": 60.0,
+      "a1c_mean": 5.73,
+      "a1c_range": [
+        5.3,
+        6.4
+      ],
+      "days_worn_q": [
+        7.9,
+        8.0,
+        8.9
+      ],
+      "mean_glucose_q": [
+        107.0,
+        111.9,
+        120.8
+      ],
+      "gmi_q": [
+        5.9,
+        6.0,
+        6.2
+      ],
+      "tir_q": [
+        96.7,
+        98.6,
+        99.2
+      ],
+      "tbr70_q": [
+        0.0,
+        0.2,
+        0.8
+      ],
+      "tar180_q": [
+        0.0,
+        0.8,
+        1.9
+      ],
+      "cv_q": [
+        15.8,
+        16.0,
+        19.1
+      ],
+      "pct_ge10_days": 0.0,
+      "pct_ge14_days": 0.0
+    },
+    "CGMacros": {
+      "n": 45,
+      "pct_women": 64.4,
+      "a1c_mean": 6.12,
+      "a1c_range": [
+        4.6,
+        8.5
+      ],
+      "days_worn_q": [
+        9.9,
+        9.9,
+        9.9
+      ],
+      "mean_glucose_q": [
+        119.6,
+        129.5,
+        151.6
+      ],
+      "gmi_q": [
+        6.2,
+        6.4,
+        6.9
+      ],
+      "tir_q": [
+        83.1,
+        93.8,
+        98.0
+      ],
+      "tbr70_q": [
+        0.0,
+        0.0,
+        0.4
+      ],
+      "tar180_q": [
+        1.2,
+        5.0,
+        16.7
+      ],
+      "cv_q": [
+        16.4,
+        19.2,
+        22.8
+      ],
+      "pct_ge10_days": 4.4,
+      "pct_ge14_days": 2.2
+    },
+    "pooled": {
+      "n": 60,
+      "pct_women": 63.3,
+      "a1c_mean": 6.02,
+      "a1c_range": [
+        4.6,
+        8.5
+      ],
+      "days_worn_q": [
+        9.5,
+        9.9,
+        9.9
+      ],
+      "mean_glucose_q": [
+        114.7,
+        127.7,
+        144.7
+      ],
+      "gmi_q": [
+        6.1,
+        6.4,
+        6.8
+      ],
+      "tir_q": [
+        87.0,
+        96.5,
+        98.6
+      ],
+      "tbr70_q": [
+        0.0,
+        0.0,
+        0.4
+      ],
+      "tar180_q": [
+        0.9,
+        3.4,
+        12.8
+      ],
+      "cv_q": [
+        16.0,
+        18.4,
+        21.4
+      ],
+      "pct_ge10_days": 3.3,
+      "pct_ge14_days": 1.7
+    }
+  },
+  "agreement_main": {
+    "0 to <0.1": {
+      "count": "<11",
+      "n": 60,
+      "pct": 8.3,
+      "lo": 3.6,
+      "hi": 18.1
+    },
+    ">=0.1": {
+      "count": 55,
+      "n": 60,
+      "pct": 91.7,
+      "lo": 81.9,
+      "hi": 96.4
+    },
+    ">=0.2": {
+      "count": 50,
+      "n": 60,
+      "pct": 83.3,
+      "lo": 72.0,
+      "hi": 90.7
+    },
+    ">=0.3": {
+      "count": 44,
+      "n": 60,
+      "pct": 73.3,
+      "lo": 61.0,
+      "hi": 82.9
+    },
+    ">=0.4": {
+      "count": 38,
+      "n": 60,
+      "pct": 63.3,
+      "lo": 50.7,
+      "hi": 74.4
+    },
+    ">=0.5": {
+      "count": 31,
+      "n": 60,
+      "pct": 51.7,
+      "lo": 39.3,
+      "hi": 63.8
+    },
+    ">=0.6": {
+      "count": 24,
+      "n": 60,
+      "pct": 40.0,
+      "lo": 28.6,
+      "hi": 52.6
+    },
+    ">=0.7": {
+      "count": 20,
+      "n": 60,
+      "pct": 33.3,
+      "lo": 22.7,
+      "hi": 45.9
+    },
+    ">=0.8": {
+      "count": 17,
+      "n": 60,
+      "pct": 28.3,
+      "lo": 18.5,
+      "hi": 40.8
+    },
+    ">=0.9": {
+      "count": 15,
+      "n": 60,
+      "pct": 25.0,
+      "lo": 15.8,
+      "hi": 37.2
+    },
+    ">=1.0": {
+      "count": 11,
+      "n": 60,
+      "pct": 18.3,
+      "lo": 10.6,
+      "hi": 29.9
+    }
+  },
+  "agreement_ge10_days": {
+    "suppressed": "fewer than 11 people (n=<11)"
+  },
+  "bias_gmi_minus_a1c": {
+    "n": 60,
+    "mean": 0.4842079260327317,
+    "lo": 0.3557435190559875,
+    "hi": 0.6126723330094759
+  },
+  "regression_a1c_on_mean_glucose": {
+    "intercept": 2.8597170914558157,
+    "slope": 0.02366634770946809,
+    "lo": 0.01887664994253036,
+    "hi": 0.028456045476405817,
+    "r": 0.7923311444096308
+  },
+  "sensor_comparison": {
+    "libre_minus_dexcom_gmi": {
+      "n": 45,
+      "mean": -0.7660332581550067,
+      "lo": -0.8856007534786519,
+      "hi": -0.6464657628313615
+    },
+    "bias_by_sensor": {
+      "Dexcom G6": {
+        "n": 45,
+        "mean": 0.5476725567211105,
+        "lo": 0.3869240868340764,
+        "hi": 0.7084210266081445
+      },
+      "Abbott Libre Pro": {
+        "n": 45,
+        "mean": -0.21836070143389638,
+        "lo": -0.37761185588237234,
+        "hi": -0.059109546985420425
+      }
+    },
+    "agreement_libre": {
+      "0 to <0.1": {
+        "count": "<11",
+        "n": 45,
+        "pct": 8.9,
+        "lo": 3.5,
+        "hi": 20.7
+      },
+      ">=0.1": {
+        "count": 41,
+        "n": 45,
+        "pct": 91.1,
+        "lo": 79.3,
+        "hi": 96.5
+      },
+      ">=0.2": {
+        "count": 37,
+        "n": 45,
+        "pct": 82.2,
+        "lo": 68.7,
+        "hi": 90.7
+      },
+      ">=0.3": {
+        "count": 27,
+        "n": 45,
+        "pct": 60.0,
+        "lo": 45.5,
+        "hi": 73.0
+      },
+      ">=0.4": {
+        "count": 21,
+        "n": 45,
+        "pct": 46.7,
+        "lo": 32.9,
+        "hi": 60.9
+      },
+      ">=0.5": {
+        "count": 18,
+        "n": 45,
+        "pct": 40.0,
+        "lo": 27.0,
+        "hi": 54.5
+      },
+      ">=0.6": {
+        "count": 13,
+        "n": 45,
+        "pct": 28.9,
+        "lo": 17.7,
+        "hi": 43.4
+      },
+      ">=0.7": {
+        "count": "<11",
+        "n": 45,
+        "pct": 15.6,
+        "lo": 7.7,
+        "hi": 28.8
+      },
+      ">=0.8": {
+        "count": "<11",
+        "n": 45,
+        "pct": 15.6,
+        "lo": 7.7,
+        "hi": 28.8
+      },
+      ">=0.9": {
+        "count": "<11",
+        "n": 45,
+        "pct": 15.6,
+        "lo": 7.7,
+        "hi": 28.8
+      },
+      ">=1.0": {
+        "count": "<11",
+        "n": 45,
+        "pct": 11.1,
+        "lo": 4.8,
+        "hi": 23.5
+      }
+    }
+  },
+  "checks": [
+    {
+      "check": "1 runs",
+      "result": "pass",
+      "detail": "pipeline completed on open BIG IDEAs and CGMacros data"
+    },
+    {
+      "check": "2 formula reproduces source Table 1",
+      "result": "pass",
+      "detail": "GMI for 100-350 mg/dL matches to 0.1"
+    },
+    {
+      "check": "2 types and ranges",
+      "result": "pass",
+      "detail": "mean glucose 40-400 mg/dL, HbA1c 4-15%, days worn > 0, TBR + TIR + TAR = 100%"
+    },
+    {
+      "check": "3 share with |GMI - A1C| >=0.3",
+      "result": "differs",
+      "detail": "ours 73.3% (61.0-82.9) vs source 51% (47-55); consistent = intervals overlap"
+    },
+    {
+      "check": "3 share with |GMI - A1C| >=0.5",
+      "result": "differs",
+      "detail": "ours 51.7% (39.3-63.8) vs source 28% (24-32); consistent = intervals overlap"
+    },
+    {
+      "check": "3 share with |GMI - A1C| >=1.0",
+      "result": "differs",
+      "detail": "ours 18.3% (10.6-29.9) vs source 3% (2-4); consistent = intervals overlap"
+    },
+    {
+      "check": "3 slope of A1C on mean glucose",
+      "result": "consistent",
+      "detail": "ours 0.0237 (0.0189-0.0285) per mg/dL vs source GMI slope 0.02392"
+    },
+    {
+      "check": "4 claim: GMI and A1C often differ",
+      "result": "pass",
+      "detail": "51.7% differ by 0.5 or more (lower 95% limit 39.3%; pass if at least 10%)"
+    },
+    {
+      "check": "4 claim: higher mean glucose, higher A1C",
+      "result": "pass",
+      "detail": "Pearson r = 0.79, p = 4.66e-14"
+    },
+    {
+      "check": "4 claim: formula may differ by sensor",
+      "result": "tested",
+      "detail": "Libre minus Dexcom GMI in the same people: -0.77 (-0.89 to -0.65) points, n=45"
+    }
+  ],
+  "check5": [
+    {
+      "grouping": "Dataset",
+      "group": "BIG IDEAs",
+      "n": 15,
+      "bias": 0.29,
+      "bias_lo": 0.13,
+      "bias_hi": 0.46,
+      "pct_diff_ge05": 26.7,
+      "pct_lo": 10.9,
+      "pct_hi": 52.0,
+      "label": "insufficient evidence"
+    },
+    {
+      "grouping": "Dataset",
+      "group": "CGMacros",
+      "n": 45,
+      "bias": 0.55,
+      "bias_lo": 0.39,
+      "bias_hi": 0.71,
+      "pct_diff_ge05": 60.0,
+      "pct_lo": 45.5,
+      "pct_hi": 73.0,
+      "label": "consistent"
+    },
+    {
+      "grouping": "Sex",
+      "group": "female",
+      "n": 38,
+      "bias": 0.48,
+      "bias_lo": 0.33,
+      "bias_hi": 0.64,
+      "pct_diff_ge05": 47.4,
+      "pct_lo": 32.5,
+      "pct_hi": 62.7,
+      "label": "consistent"
+    },
+    {
+      "grouping": "Sex",
+      "group": "male",
+      "n": 22,
+      "bias": 0.48,
+      "bias_lo": 0.25,
+      "bias_hi": 0.72,
+      "pct_diff_ge05": 59.1,
+      "pct_lo": 38.7,
+      "pct_hi": 76.7,
+      "label": "insufficient evidence"
+    },
+    {
+      "grouping": "HbA1c group",
+      "group": "5.7-6.4%",
+      "n": 23,
+      "bias": 0.42,
+      "bias_lo": 0.25,
+      "bias_hi": 0.58,
+      "pct_diff_ge05": 47.8,
+      "pct_lo": 29.2,
+      "pct_hi": 67.0,
+      "label": "insufficient evidence"
+    },
+    {
+      "grouping": "HbA1c group",
+      "group": "<5.7%",
+      "n": 23,
+      "bias": 0.82,
+      "bias_lo": 0.65,
+      "bias_hi": 1.0,
+      "pct_diff_ge05": 78.3,
+      "pct_lo": 58.1,
+      "pct_hi": 90.3,
+      "label": "insufficient evidence"
+    },
+    {
+      "grouping": "HbA1c group",
+      "group": ">=6.5%",
+      "n": 14,
+      "bias": 0.04,
+      "bias_lo": -0.2,
+      "bias_hi": 0.27,
+      "pct_diff_ge05": 14.3,
+      "pct_lo": 4.0,
+      "pct_hi": 39.9,
+      "label": "insufficient evidence"
+    },
+    {
+      "grouping": "Race and ethnicity (CGMacros only)",
+      "group": "Black",
+      "n": "<11",
+      "label": "insufficient evidence",
+      "note": "fewer than 11 people; estimates suppressed"
+    },
+    {
+      "grouping": "Race and ethnicity (CGMacros only)",
+      "group": "Hispanic or Latino",
+      "n": 34,
+      "bias": 0.45,
+      "bias_lo": 0.26,
+      "bias_hi": 0.64,
+      "pct_diff_ge05": 50.0,
+      "pct_lo": 34.1,
+      "pct_hi": 65.9,
+      "label": "consistent"
+    },
+    {
+      "grouping": "Race and ethnicity (CGMacros only)",
+      "group": "White",
+      "n": "<11",
+      "label": "insufficient evidence",
+      "note": "fewer than 11 people; estimates suppressed"
+    },
+    {
+      "grouping": "Age (CGMacros only)",
+      "group": "45-59",
+      "n": 25,
+      "bias": 0.34,
+      "bias_lo": 0.14,
+      "bias_hi": 0.53,
+      "pct_diff_ge05": 44.0,
+      "pct_lo": 26.7,
+      "pct_hi": 62.9,
+      "label": "insufficient evidence"
+    },
+    {
+      "grouping": "Age (CGMacros only)",
+      "group": "60+",
+      "n": "<11",
+      "label": "insufficient evidence",
+      "note": "fewer than 11 people; estimates suppressed"
+    },
+    {
+      "grouping": "Age (CGMacros only)",
+      "group": "<45",
+      "n": 12,
+      "bias": 1.06,
+      "bias_lo": 0.81,
+      "bias_hi": 1.3,
+      "pct_diff_ge05": 100.0,
+      "pct_lo": 75.8,
+      "pct_hi": 100.0,
+      "label": "insufficient evidence"
+    },
+    {
+      "grouping": "Sensor (CGMacros, same people)",
+      "group": "Dexcom G6",
+      "n": 45,
+      "bias": 0.55,
+      "bias_lo": 0.39,
+      "bias_hi": 0.71,
+      "label": "consistent"
+    },
+    {
+      "grouping": "Sensor (CGMacros, same people)",
+      "group": "Abbott Libre Pro",
+      "n": 45,
+      "bias": -0.22,
+      "bias_lo": -0.38,
+      "bias_hi": -0.06,
+      "label": "gap stated"
+    }
+  ],
+  "known_differences": [
+    "Short CGM records: median 8.0 days (BIG IDEAs) and 9.9 days (CGMacros); only 2 of 61 people reach the source's 10-day minimum, so the main analysis uses 7 or more days.",
+    "Participants include people without diabetes and with prediabetes (CGMacros groups by HbA1c <5.7, 5.7-6.4, >6.4); the source studied people with diabetes only.",
+    "Sensors differ from the source's Dexcom G4 (Dexcom G6-era and Abbott Libre); CGMacros allows a same-person comparison of two sensors.",
+    "CGMacros gives glucose every minute, interpolated from the sensors' 5- and 15-minute readings, so data loss cannot be measured there; time-in-range shares are computed on the interpolated series.",
+    "HbA1c was measured once, at enrolment, not at the end of a 2-3 month CGM period as in the source."
+  ],
+  "note": "Aggregates only; groups with fewer than 11 people suppressed. Level 1 evidence (rerun on open data the module was not tuned on).",
+  "seconds": 0.6
+}

@@ -1,0 +1,202 @@
+{
+ "module": "cgm_gmi",
+ "version": "0.1.0",
+ "built_by": "Claude Code (claude-opus-5-5), drafted for DBbun LLC; Uri Kartoun reviews",
+ "note": "Intermediate representation: what the sources report, with where each number was read. Extracted by hand from the PMC full texts (PMC6196826 and PMC6973648, read 2026-12-19 through NCBI E-utilities). In the full engine a language model drafts this file and a second provider's model reviews it.",
+ "sources": [
+  {
+   "role": "primary",
+   "citation": "Bergenstal RM, Beck RW, Close KL, Grunberger G, Sacks DB, Kowalski A, Brown AS, Heinemann L, Aleppo G, Ryan DB, Riddlesworth TD, Cefalu WT. Glucose Management Indicator (GMI): A New Term for Estimating A1C From Continuous Glucose Monitoring. Diabetes Care. 2018;41(11):2275-2280.",
+   "pmid": "30224348",
+   "doi": "10.2337/dc18-1581",
+   "pmcid": "PMC6196826"
+  },
+  {
+   "role": "definitions",
+   "citation": "Battelino T, Danne T, Bergenstal RM, et al. Clinical Targets for Continuous Glucose Monitoring Data Interpretation: Recommendations From the International Consensus on Time in Range. Diabetes Care. 2019;42(8):1593-1603.",
+   "pmid": "31177185",
+   "doi": "10.2337/dci19-0028",
+   "pmcid": "PMC6973648"
+  }
+ ],
+ "population": {
+  "source_derivation": "528 adults with type 1 or type 2 diabetes from four randomized trials, Dexcom G4 sensor with 505 software; mean 48 full-day equivalents of CGM before the A1C (range 13-89 days)",
+  "where": "Bergenstal 2018, 'How Is GMI Calculated?' and Fig. 1 legend"
+ },
+ "measures": {
+  "gmi_percent": {
+   "formula": "3.31 + 0.02392 * mean_glucose_mg_dl",
+   "where": "Bergenstal 2018, Fig. 1 legend and Table 1 footnote"
+  },
+  "gmi_mmol_mol": {
+   "formula": "12.71 + 4.70587 * mean_glucose_mmol_l",
+   "where": "Bergenstal 2018, Table 1 footnote"
+  },
+  "min_days": {
+   "value": "at least 10, preferably 14 or more days of CGM data",
+   "where": "Bergenstal 2018, after Table 1"
+  },
+  "tir": {
+   "definition": "% of readings 70-180 mg/dL",
+   "where": "Battelino 2019, Table 3"
+  },
+  "tbr_level1": {
+   "definition": "% of readings <70 mg/dL"
+  },
+  "tbr_level2": {
+   "definition": "% of readings <54 mg/dL"
+  },
+  "tar_level1": {
+   "definition": "% of readings >180 mg/dL"
+  },
+  "tar_level2": {
+   "definition": "% of readings >250 mg/dL"
+  },
+  "cv": {
+   "definition": "SD/mean of glucose, %; target <=36%",
+   "where": "Battelino 2019, Table 2"
+  },
+  "sufficiency": {
+   "value": "14 days worn, CGM active >=70% of the time",
+   "where": "Battelino 2019, Table 2"
+  }
+ },
+ "results": {
+  "gmi_table1": {
+   "value": {
+    "100": 5.7,
+    "125": 6.3,
+    "150": 6.9,
+    "175": 7.5,
+    "200": 8.1,
+    "225": 8.7,
+    "250": 9.3,
+    "275": 9.9,
+    "300": 10.5,
+    "350": 11.7
+   },
+   "unit": "mean glucose mg/dL -> GMI %",
+   "where": "Bergenstal 2018, Table 1"
+  },
+  "abs_diff_gmi_a1c": {
+   "value": {
+    "0 to <0.1": [
+     19,
+     16,
+     22
+    ],
+    ">=0.1": [
+     81,
+     78,
+     84
+    ],
+    ">=0.2": [
+     67,
+     63,
+     71
+    ],
+    ">=0.3": [
+     51,
+     47,
+     55
+    ],
+    ">=0.4": [
+     39,
+     34,
+     43
+    ],
+    ">=0.5": [
+     28,
+     24,
+     32
+    ],
+    ">=0.6": [
+     19,
+     15,
+     22
+    ],
+    ">=0.7": [
+     12,
+     9,
+     15
+    ],
+    ">=0.8": [
+     8,
+     5,
+     10
+    ],
+    ">=0.9": [
+     4,
+     3,
+     6
+    ],
+    ">=1.0": [
+     3,
+     2,
+     4
+    ]
+   },
+   "unit": "% of people [estimate, 95% CI low, high]; N=528",
+   "where": "Bergenstal 2018, Table 3"
+  },
+  "targets_t1_t2": {
+   "value": {
+    "tir_gt": 70,
+    "tbr70_lt": 4,
+    "tbr54_lt": 1,
+    "tar180_lt": 25,
+    "tar250_lt": 5
+   },
+   "unit": "% of readings",
+   "where": "Battelino 2019, Table 3"
+  },
+  "targets_older_high_risk": {
+   "value": {
+    "tir_gt": 50,
+    "tbr70_lt": 1,
+    "tar250_lt": 10
+   },
+   "unit": "% of readings",
+   "where": "Battelino 2019, Table 3"
+  }
+ },
+ "claims": [
+  "GMI is a linear function of CGM mean glucose: each 25 mg/dL adds about 0.6 percentage points.",
+  "GMI and laboratory A1C often differ: in the derivation data 28% of people differ by 0.5 points or more and 3% by 1.0 or more.",
+  "The formula was derived on Dexcom G4 data in people with diabetes; the authors cannot be certain it holds for other sensors."
+ ],
+ "subgroups_reported_in_source": "None. Bergenstal 2018 reports no GMI-A1C agreement by race, ethnicity, sex, age or income; the HbA1c-glucose relation is known to differ by race in other studies (to be cited only after checking).",
+ "planned_rerun": {
+  "datasets": [
+   {
+    "name": "BIG IDEAs Lab Glycemic Variability and Wearable Device Data",
+    "version": "1.1.3",
+    "doi": "10.13026/aw6y-fc44",
+    "access": "open (PhysioNet)",
+    "license": "ODC Attribution v1.0",
+    "n": 16,
+    "cgm": "Dexcom, 5-minute",
+    "hba1c": "Demographics.csv",
+    "citation_pmid": "34079049"
+   },
+   {
+    "name": "CGMacros",
+    "version": "1.0.0",
+    "doi": "10.13026/3z8q-x658",
+    "access": "open (PhysioNet)",
+    "license": "CC BY-NC-SA 4.0 (non-commercial, share-alike)",
+    "n": 45,
+    "cgm": "Abbott Libre (15-minute) and Dexcom (5-minute) worn together",
+    "hba1c": "bio.csv, 'A1c PDL (Lab)' (unit to check: dictionary says mmol/mol, range looks like %)",
+    "citation_pmid": "40998842"
+   }
+  ],
+  "status": "download pending approval (2026-12-19); facts from the PhysioNet pages, not yet from the files",
+  "labels": "Labeling rule; most subgroups will be 'insufficient evidence' (n<30)"
+ },
+ "known_differences_in_this_rerun": [
+  "Short CGM records: median 8.0 days (BIG IDEAs) and 9.9 days (CGMacros); only 2 of 61 people reach the source's 10-day minimum, so the main analysis uses 7 or more days.",
+  "Participants include people without diabetes and with prediabetes (CGMacros groups by HbA1c <5.7, 5.7-6.4, >6.4); the source studied people with diabetes only.",
+  "Sensors differ from the source's Dexcom G4 (Dexcom G6-era and Abbott Libre); CGMacros allows a same-person comparison of two sensors."
+ ]
+}

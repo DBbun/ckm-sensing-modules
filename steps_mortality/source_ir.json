@@ -1,0 +1,69 @@
+{
+  "module": "steps_mortality",
+  "version": "0.1.0",
+  "built_by": "Claude Code (claude-opus-5-5), drafted for DBbun LLC; Uri Kartoun reviews",
+  "note": "Intermediate representation: what the source reports, with where each number was read. Extracted by hand from the PubMed abstract (E-utilities, 2026-12-19) and the PMC full text (PMC7093766, read 2026-12-19). In the full engine a language model drafts this file and a second provider's model reviews it; here it is the hand-made reference for module 1.",
+  "source": {
+    "citation": "Saint-Maurice PF, Troiano RP, Bassett DR Jr, Graubard BI, Carlson SA, Shiroma EJ, Fulton JE, Matthews CE. Association of Daily Step Count and Step Intensity With Mortality Among US Adults. JAMA. 2020;323(12):1151-1160.",
+    "pmid": "32207799",
+    "doi": "10.1001/jama.2020.1382",
+    "pmcid": "PMC7093766"
+  },
+  "population": {
+    "survey": "NHANES 2003-2004 and 2005-2006",
+    "age_min": 40,
+    "device": "ActiGraph 7164, hip, waking hours, up to 7 days",
+    "nonwear": "automated algorithm (Troiano 2008)",
+    "valid_day_min_wear_hours": 10,
+    "min_valid_days": 1,
+    "steps_per_day": "median of daily totals over valid days",
+    "note_2003_2004": "2003-2004 step counts were not released; the source imputed them (5 imputations). This module uses 2005-2006 only, where steps are public."
+  },
+  "outcome": {
+    "primary": "all-cause mortality, National Death Index",
+    "time_scale": "interview date to death or censoring",
+    "censor_date": "2015-12-31"
+  },
+  "model": {
+    "type": "Cox proportional hazards, survey-weighted (SAS PROC SURVEYPHREG), design-based variance",
+    "exposure": "restricted cubic spline, 3 knots at weighted 5th, 50th, 95th percentiles (about 3000, 9000, 16000 steps/d)",
+    "reference_steps": 4000,
+    "covariates": ["age", "sex", "race/ethnicity (NH white, NH black, Mexican American, other)", "education (<HS, HS, >HS)", "diet quality (HEI-2005, continuous)", "alcohol (never, former, current, unknown)", "smoking (never, former, current)", "BMI", "self-reported general health", "mobility limitation", "diabetes", "stroke", "coronary heart disease", "heart failure", "cancer", "chronic bronchitis", "emphysema"],
+    "missing_covariates": "missing/unknown categories"
+  },
+  "results": {
+    "n_eligible_age40": {"value": 6355, "where": "Results, first sentence"},
+    "n_analytic": {"value": 4840, "where": "abstract"},
+    "mean_age": {"value": 56.8, "where": "abstract; Table 1 weighted"},
+    "pct_women": {"value": 53.5, "where": "Table 1 weighted"},
+    "mean_valid_days": {"value": 5.7, "where": "abstract"},
+    "mean_wear_hours": {"value": 14.4, "where": "abstract"},
+    "pct_ge3_valid_days": {"value": 94, "where": "Results"},
+    "mean_steps": {"value": 9124, "where": "abstract"},
+    "deaths": {"value": 1165, "where": "abstract"},
+    "mean_followup_years": {"value": 10.1, "where": "abstract (weighted)"},
+    "steps_categories": [
+      {"label": "<4000", "n": 655, "deaths": 419, "rate_per_1000py": 76.7},
+      {"label": "4000-7999", "n": 1727, "deaths": 488, "rate_per_1000py": 21.4},
+      {"label": "8000-11999", "n": 1539, "deaths": 176, "rate_per_1000py": 6.9},
+      {"label": ">=12000", "n": 919, "deaths": 82, "rate_per_1000py": 4.8}
+    ],
+    "hr_8000_vs_4000": {"hr": 0.49, "lo": 0.44, "hi": 0.55, "where": "abstract; fully adjusted"},
+    "hr_12000_vs_4000": {"hr": 0.35, "lo": 0.28, "hi": 0.45, "where": "abstract; fully adjusted"},
+    "c_statistic_covariates": {"value": 0.787, "where": "Results"},
+    "c_statistic_with_steps": {"value": 0.824, "where": "Results"}
+  },
+  "claims": [
+    "More steps per day is associated with lower all-cause mortality (HR below 1 for 8000 and 12000 vs 4000).",
+    "The association is graded: 12000 steps/d has a lower HR than 8000 steps/d.",
+    "Unadjusted mortality rates fall across the four step categories.",
+    "Adding steps per day improves the C statistic of the covariate model."
+  ],
+  "subgroups_reported_in_source": "Table 1 by step category; sensitivity analyses by education, behaviors, comorbidities, health, mobility, follow-up length (the source's eTables, not read here). The source reports no hazard ratios by income, and race/ethnicity only as a covariate in the main tables read.",
+  "known_differences_in_this_rerun": [
+    "2005-2006 only (no imputed 2003-2004 steps): about half the sample.",
+    "Diet quality (HEI-2005) not in the main model; added in a sensitivity analysis (diet_sensitivity.py, scored with USDA FPED 2005-2006 in place of MPED), which leaves the HRs unchanged (8000 vs 4000: 0.40 without and with diet).",
+    "Public linked mortality files run to 2019-12-31; the source's 2015-12-31 cutoff is approximated (exact interview dates are not public).",
+    "Non-wear rule implemented from its published description, not the source's code."
+  ]
+}

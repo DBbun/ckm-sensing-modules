@@ -1,0 +1,6 @@
+Module 1 sensitivity analysis: adjusted for diet quality (HEI-2005); 2026-12-20
+n=2376 deaths=486; HEI-2005 weighted mean 58.7; missing recall: 88; two recall days: 90.1%
+HR 8000 vs 4000 steps/d:  without diet 0.40 (0.32-0.49)  with diet 0.40 (0.32-0.50)  source 0.49 (0.44-0.55)
+HR 12000 vs 4000 steps/d: without diet 0.26 (0.17-0.40)  with diet 0.27 (0.18-0.41)  source 0.35 (0.28-0.45)
+HR per 10 HEI-2005 points: 0.90 (0.80-1.01)
+C statistic with steps: without diet 0.876, with diet 0.877

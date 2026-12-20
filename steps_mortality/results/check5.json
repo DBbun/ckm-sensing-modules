@@ -1,0 +1,549 @@
+{
+  "module": "steps_mortality",
+  "check": "5 fairness and consistency",
+  "data": "NHANES 2005-2006 (public)",
+  "rules": {
+    "standard": ">=4 valid days, survey weights",
+    "wear-aware": ">=1 valid day, survey weights / P(>=1 valid day | age group, sex, race and ethnicity, income group, education)"
+  },
+  "panel_a_excluded": [
+    {
+      "grouping": "All",
+      "group": "All",
+      "n": 2934,
+      "standard": {
+        "pct": 29.7,
+        "lo": 27.1,
+        "hi": 32.4,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 17.8,
+        "lo": 15.7,
+        "hi": 20.3,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Age",
+      "group": "40-59",
+      "n": 1446,
+      "standard": {
+        "pct": 30.4,
+        "lo": 26.5,
+        "hi": 34.6,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 17.5,
+        "lo": 15.0,
+        "hi": 20.2,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Age",
+      "group": "60-69",
+      "n": 661,
+      "standard": {
+        "pct": 23.8,
+        "lo": 19.1,
+        "hi": 29.2,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 13.8,
+        "lo": 10.0,
+        "hi": 18.8,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Age",
+      "group": "70+",
+      "n": 827,
+      "standard": {
+        "pct": 32.8,
+        "lo": 28.8,
+        "hi": 36.9,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 22.8,
+        "lo": 19.4,
+        "hi": 26.6,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Sex",
+      "group": "Men",
+      "n": 1481,
+      "standard": {
+        "pct": 30.0,
+        "lo": 26.4,
+        "hi": 33.9,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 19.8,
+        "lo": 16.8,
+        "hi": 23.2,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Sex",
+      "group": "Women",
+      "n": 1453,
+      "standard": {
+        "pct": 29.4,
+        "lo": 27.0,
+        "hi": 31.8,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 16.1,
+        "lo": 13.8,
+        "hi": 18.7,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Race and ethnicity",
+      "group": "NH white",
+      "n": 1617,
+      "standard": {
+        "pct": 28.8,
+        "lo": 25.8,
+        "hi": 32.1,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 17.4,
+        "lo": 14.6,
+        "hi": 20.5,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Race and ethnicity",
+      "group": "NH black",
+      "n": 678,
+      "standard": {
+        "pct": 34.0,
+        "lo": 29.8,
+        "hi": 38.4,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 19.2,
+        "lo": 15.3,
+        "hi": 23.7,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Race and ethnicity",
+      "group": "Mexican American",
+      "n": 477,
+      "standard": {
+        "pct": 27.7,
+        "lo": 23.5,
+        "hi": 32.5,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 17.5,
+        "lo": 13.5,
+        "hi": 22.3,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Race and ethnicity",
+      "group": "Other",
+      "n": 162,
+      "standard": {
+        "pct": 34.1,
+        "lo": 26.7,
+        "hi": 42.4,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 21.1,
+        "lo": 14.9,
+        "hi": 29.0,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Income (PIR)",
+      "group": "<1.30",
+      "n": 680,
+      "standard": {
+        "pct": 39.4,
+        "lo": 35.7,
+        "hi": 43.2,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 23.9,
+        "lo": 22.1,
+        "hi": 25.8,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Income (PIR)",
+      "group": "1.30-3.49",
+      "n": 1092,
+      "standard": {
+        "pct": 30.1,
+        "lo": 26.6,
+        "hi": 33.8,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 17.8,
+        "lo": 13.6,
+        "hi": 23.0,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Income (PIR)",
+      "group": "3.50+",
+      "n": 1008,
+      "standard": {
+        "pct": 26.0,
+        "lo": 22.5,
+        "hi": 29.9,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 15.2,
+        "lo": 12.5,
+        "hi": 18.4,
+        "reliable": true
+      }
+    },
+    {
+      "grouping": "Income (PIR)",
+      "group": "not reported",
+      "n": 154,
+      "standard": {
+        "pct": 32.9,
+        "lo": 25.7,
+        "hi": 40.8,
+        "reliable": true
+      },
+      "wear-aware": {
+        "pct": 25.2,
+        "lo": 18.4,
+        "hi": 33.5,
+        "reliable": true
+      }
+    }
+  ],
+  "panel_b": {
+    "standard": {
+      "overall": {
+        "n": 2029,
+        "deaths": 406,
+        "hr": 0.403,
+        "lo": 0.337,
+        "hi": 0.483,
+        "ddf": 15
+      },
+      "groups": {
+        "Age": [
+          {
+            "group": "40-59",
+            "n": 983,
+            "deaths": 51,
+            "hr": 0.232,
+            "lo": 0.128,
+            "hi": 0.42,
+            "label": "consistent"
+          },
+          {
+            "group": "60-69",
+            "n": 490,
+            "deaths": 81,
+            "hr": 0.429,
+            "lo": 0.272,
+            "hi": 0.678,
+            "label": "consistent"
+          },
+          {
+            "group": "70+",
+            "n": 556,
+            "deaths": 274,
+            "hr": 0.447,
+            "lo": 0.344,
+            "hi": 0.582,
+            "label": "consistent"
+          }
+        ],
+        "Sex": [
+          {
+            "group": "Men",
+            "n": 1033,
+            "deaths": 236,
+            "hr": 0.398,
+            "lo": 0.345,
+            "hi": 0.459,
+            "label": "consistent"
+          },
+          {
+            "group": "Women",
+            "n": 996,
+            "deaths": 170,
+            "hr": 0.407,
+            "lo": 0.285,
+            "hi": 0.583,
+            "label": "consistent"
+          }
+        ],
+        "Race and ethnicity": [
+          {
+            "group": "NH white",
+            "n": 1126,
+            "deaths": 280,
+            "hr": 0.384,
+            "lo": 0.315,
+            "hi": 0.469,
+            "label": "consistent"
+          },
+          {
+            "group": "NH black",
+            "n": 447,
+            "deaths": 80,
+            "hr": 0.583,
+            "lo": 0.393,
+            "hi": 0.866,
+            "label": "consistent"
+          },
+          {
+            "group": "Mexican American",
+            "n": 349,
+            "deaths": 37,
+            "hr": 0.36,
+            "lo": 0.141,
+            "hi": 0.921,
+            "label": "consistent"
+          },
+          {
+            "group": "Other",
+            "n": 107,
+            "deaths": null,
+            "hr": 0.518,
+            "lo": 0.124,
+            "hi": 2.157,
+            "label": "consistent",
+            "note": "fewer than 11 deaths: estimate unstable"
+          }
+        ],
+        "Income (PIR)": [
+          {
+            "group": "<1.30",
+            "n": 437,
+            "deaths": 117,
+            "hr": 0.403,
+            "lo": 0.271,
+            "hi": 0.6,
+            "label": "consistent"
+          },
+          {
+            "group": "1.30-3.49",
+            "n": 755,
+            "deaths": 176,
+            "hr": 0.452,
+            "lo": 0.36,
+            "hi": 0.569,
+            "label": "consistent"
+          },
+          {
+            "group": "3.50+",
+            "n": 738,
+            "deaths": 78,
+            "hr": 0.391,
+            "lo": 0.22,
+            "hi": 0.696,
+            "label": "consistent"
+          },
+          {
+            "group": "not reported",
+            "n": 99,
+            "deaths": 35,
+            "hr": 0.23,
+            "lo": 0.071,
+            "hi": 0.746,
+            "label": "consistent"
+          }
+        ]
+      }
+    },
+    "wear-aware": {
+      "overall": {
+        "n": 2376,
+        "deaths": 486,
+        "hr": 0.406,
+        "lo": 0.326,
+        "hi": 0.505,
+        "ddf": 15
+      },
+      "groups": {
+        "Age": [
+          {
+            "group": "40-59",
+            "n": 1180,
+            "deaths": 68,
+            "hr": 0.276,
+            "lo": 0.19,
+            "hi": 0.4,
+            "label": "gap stated"
+          },
+          {
+            "group": "60-69",
+            "n": 559,
+            "deaths": 94,
+            "hr": 0.336,
+            "lo": 0.188,
+            "hi": 0.599,
+            "label": "consistent"
+          },
+          {
+            "group": "70+",
+            "n": 637,
+            "deaths": 324,
+            "hr": 0.481,
+            "lo": 0.357,
+            "hi": 0.648,
+            "label": "consistent"
+          }
+        ],
+        "Sex": [
+          {
+            "group": "Men",
+            "n": 1186,
+            "deaths": 277,
+            "hr": 0.449,
+            "lo": 0.343,
+            "hi": 0.587,
+            "label": "consistent"
+          },
+          {
+            "group": "Women",
+            "n": 1190,
+            "deaths": 209,
+            "hr": 0.358,
+            "lo": 0.257,
+            "hi": 0.497,
+            "label": "consistent"
+          }
+        ],
+        "Race and ethnicity": [
+          {
+            "group": "NH white",
+            "n": 1305,
+            "deaths": 332,
+            "hr": 0.401,
+            "lo": 0.324,
+            "hi": 0.496,
+            "label": "consistent"
+          },
+          {
+            "group": "NH black",
+            "n": 544,
+            "deaths": 94,
+            "hr": 0.524,
+            "lo": 0.356,
+            "hi": 0.772,
+            "label": "consistent"
+          },
+          {
+            "group": "Mexican American",
+            "n": 397,
+            "deaths": 48,
+            "hr": 0.447,
+            "lo": 0.139,
+            "hi": 1.439,
+            "label": "consistent"
+          },
+          {
+            "group": "Other",
+            "n": 130,
+            "deaths": 12,
+            "hr": 0.26,
+            "lo": 0.071,
+            "hi": 0.948,
+            "label": "consistent"
+          }
+        ],
+        "Income (PIR)": [
+          {
+            "group": "<1.30",
+            "n": 532,
+            "deaths": 143,
+            "hr": 0.451,
+            "lo": 0.325,
+            "hi": 0.627,
+            "label": "consistent"
+          },
+          {
+            "group": "1.30-3.49",
+            "n": 887,
+            "deaths": 211,
+            "hr": 0.436,
+            "lo": 0.344,
+            "hi": 0.551,
+            "label": "consistent"
+          },
+          {
+            "group": "3.50+",
+            "n": 842,
+            "deaths": 90,
+            "hr": 0.357,
+            "lo": 0.228,
+            "hi": 0.558,
+            "label": "consistent"
+          },
+          {
+            "group": "not reported",
+            "n": 115,
+            "deaths": 42,
+            "hr": 0.217,
+            "lo": 0.091,
+            "hi": 0.516,
+            "label": "consistent"
+          }
+        ],
+        "Wear level": [
+          {
+            "group": "1-3 valid days",
+            "n": 347,
+            "deaths": 80,
+            "hr": 0.378,
+            "lo": 0.206,
+            "hi": 0.691,
+            "label": "consistent"
+          },
+          {
+            "group": "4-7 valid days",
+            "n": 2029,
+            "deaths": 406,
+            "hr": 0.421,
+            "lo": 0.349,
+            "hi": 0.509,
+            "label": "consistent"
+          }
+        ]
+      }
+    }
+  },
+  "min_n": 30,
+  "note": "Aggregates only; counts below 11 suppressed. Real public data: this check is evidence level 3 only in the sense that the data are real and open; the module was built from this survey.",
+  "seconds": 4.3
+}
