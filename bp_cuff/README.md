@@ -10,7 +10,7 @@ DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assista
 
 Devices in the source: Omron HEM-907XL (automated, health technician) and a mercury sphygmomanometer (physician), 3 readings each.
 
-**Evidence level.** Level 0: a reproduction on the source's own public data, not a rerun on new data. NHANES stopped mercury readings after 2017-2018, and no other open dataset found so far has paired automated and reference readings in a general population. The module still runs checks 1-5; check 5 asks whether the automated cuff's gap is the same across groups, which the source reports only in part.
+**Evidence.** A reproduction on the source's own public data: real data, but not an independent check (a rerun on data the source did not use). NHANES stopped mercury readings after 2017-2018, and no other open dataset found so far has paired automated and reference readings in a general population. The module still runs checks 1-5; check 5 asks whether the automated cuff's gap is the same across groups, which the source reports only in part.
 
 ## Files
 | File | Role |
@@ -48,18 +48,15 @@ Checks 1-4: all pass or consistent. All 36 kappa values in the source's Table 3 
 
 ## Check 5 result
 Mean systolic difference, mercury minus automated cuff (overall +1.5 mm Hg):
-- **Gap stated:**
-  - Women +3.0 vs men 0.0.
-  - Obesity (BMI 30+) +3.4 vs BMI under 25 -0.2 and 25-29.9 +0.2.
-  - Extra-large cuff +4.8 vs large +0.4.
-  - Non-Hispanic Asian +0.1.
-- **Consistent:** every age, income, education, healthcare-visit and diabetes group; Hispanic, non-Hispanic Black and non-Hispanic White adults.
-- **Plain reading:** relative to the mercury reference, the automated cuff reads systolic pressure about 3 mm Hg lower in women and in people with obesity, and about 5 mm Hg lower with the extra-large cuff. It reads about the same in men and in people without obesity. Agreement on who has hypertension stays good (kappa 0.72-0.77) in every race and Hispanic-origin group.
+- **Gap stated:** extra-large cuff +4.8 (3.6 to 6.0), entirely beyond the 2 mm Hg margin.
+- **Insufficient evidence (95% CI crosses the margin):** women +3.0 (2.2 to 3.8) and men 0.0; every BMI group, including BMI 30+ at +3.4; non-Hispanic Asian and other or multiracial adults; adults with diabetes.
+- **Consistent (95% CI inside the margin):** every age, income, education and healthcare-visit group; Hispanic, non-Hispanic Black and non-Hispanic White adults; adults without diabetes; adult and large cuffs.
+- **Plain reading:** relative to the mercury reference, the automated cuff reads systolic pressure about 5 mm Hg lower with the extra-large cuff, clearly more than in other groups. In women and in people with obesity it reads about 3 mm Hg lower, but the data cannot yet say whether that differs from the overall +1.5 by more than 2 mm Hg. Agreement on who has hypertension stays good (kappa 0.72-0.77) in every race and Hispanic-origin group.
 - **What this means for a home-cuff module:** report readings by sex and arm size, and flag extra-large-cuff readings, before they enter a CKM model.
 - **Caveat:** the race and Hispanic-origin rows are not adjusted for age and cuff size (the source's are), so they do not separate race from arm size.
 
 ## Check 5
-Statistic: mean systolic difference, mercury minus automated cuff, in each group (sex, age, race and Hispanic origin, income, education, healthcare visits, BMI, diabetes, cuff size). A group is "consistent" if its 95% CI includes the overall difference, "gap stated" if not, and "insufficient evidence" under 30 people. Groups under 11 people are suppressed.
+Statistic: mean systolic difference, mercury minus automated cuff, in each group (sex, age, race and Hispanic origin, income, education, healthcare visits, BMI, diabetes, cuff size). Margin, set in advance: the overall difference plus or minus 2 mm Hg (2 mm Hg of usual systolic pressure is about 7% in vascular death rates, from a twofold difference per 20 mm Hg; Lewington et al., 2002, PMID 12493255). A group is "consistent" if its 95% CI lies inside the margin, "gap stated" if entirely outside, and "insufficient evidence" if the CI crosses a margin limit or the group has fewer than 30 people (an equivalence test; Schuirmann, 1987, PMID 3450848). The rule changed on 2026-12-20, before this rerun; the earlier rule (95% CI includes the overall value) passed wide intervals as consistent. Groups under 11 people are suppressed.
 
 ## Known differences from the source
 See `known_differences_in_this_rerun` in `source_ir.json`. In short: jackknife variance instead of Taylor linearization; race groups not adjusted for age and cuff size; a clinic-grade device run by trained staff, not a home cuff used by the participant.

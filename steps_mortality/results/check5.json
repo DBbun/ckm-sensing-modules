@@ -265,7 +265,7 @@
             "hr": 0.232,
             "lo": 0.128,
             "hi": 0.42,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "60-69",
@@ -274,7 +274,7 @@
             "hr": 0.429,
             "lo": 0.272,
             "hi": 0.678,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "70+",
@@ -283,7 +283,7 @@
             "hr": 0.447,
             "lo": 0.344,
             "hi": 0.582,
-            "label": "consistent"
+            "label": "insufficient evidence"
           }
         ],
         "Sex": [
@@ -303,7 +303,7 @@
             "hr": 0.407,
             "lo": 0.285,
             "hi": 0.583,
-            "label": "consistent"
+            "label": "insufficient evidence"
           }
         ],
         "Race and ethnicity": [
@@ -314,7 +314,7 @@
             "hr": 0.384,
             "lo": 0.315,
             "hi": 0.469,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "NH black",
@@ -323,7 +323,7 @@
             "hr": 0.583,
             "lo": 0.393,
             "hi": 0.866,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "Mexican American",
@@ -332,7 +332,7 @@
             "hr": 0.36,
             "lo": 0.141,
             "hi": 0.921,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "Other",
@@ -341,8 +341,7 @@
             "hr": 0.518,
             "lo": 0.124,
             "hi": 2.157,
-            "label": "consistent",
-            "note": "fewer than 11 deaths: estimate unstable"
+            "label": "insufficient evidence"
           }
         ],
         "Income (PIR)": [
@@ -353,7 +352,7 @@
             "hr": 0.403,
             "lo": 0.271,
             "hi": 0.6,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "1.30-3.49",
@@ -362,7 +361,7 @@
             "hr": 0.452,
             "lo": 0.36,
             "hi": 0.569,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "3.50+",
@@ -371,7 +370,7 @@
             "hr": 0.391,
             "lo": 0.22,
             "hi": 0.696,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "not reported",
@@ -380,7 +379,7 @@
             "hr": 0.23,
             "lo": 0.071,
             "hi": 0.746,
-            "label": "consistent"
+            "label": "insufficient evidence"
           }
         ]
       }
@@ -403,7 +402,7 @@
             "hr": 0.276,
             "lo": 0.19,
             "hi": 0.4,
-            "label": "gap stated"
+            "label": "insufficient evidence"
           },
           {
             "group": "60-69",
@@ -412,7 +411,7 @@
             "hr": 0.336,
             "lo": 0.188,
             "hi": 0.599,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "70+",
@@ -421,7 +420,7 @@
             "hr": 0.481,
             "lo": 0.357,
             "hi": 0.648,
-            "label": "consistent"
+            "label": "insufficient evidence"
           }
         ],
         "Sex": [
@@ -432,7 +431,7 @@
             "hr": 0.449,
             "lo": 0.343,
             "hi": 0.587,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "Women",
@@ -441,7 +440,7 @@
             "hr": 0.358,
             "lo": 0.257,
             "hi": 0.497,
-            "label": "consistent"
+            "label": "insufficient evidence"
           }
         ],
         "Race and ethnicity": [
@@ -452,7 +451,7 @@
             "hr": 0.401,
             "lo": 0.324,
             "hi": 0.496,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "NH black",
@@ -461,7 +460,7 @@
             "hr": 0.524,
             "lo": 0.356,
             "hi": 0.772,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "Mexican American",
@@ -470,7 +469,7 @@
             "hr": 0.447,
             "lo": 0.139,
             "hi": 1.439,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "Other",
@@ -479,7 +478,7 @@
             "hr": 0.26,
             "lo": 0.071,
             "hi": 0.948,
-            "label": "consistent"
+            "label": "insufficient evidence"
           }
         ],
         "Income (PIR)": [
@@ -490,7 +489,7 @@
             "hr": 0.451,
             "lo": 0.325,
             "hi": 0.627,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "1.30-3.49",
@@ -499,7 +498,7 @@
             "hr": 0.436,
             "lo": 0.344,
             "hi": 0.551,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "3.50+",
@@ -508,7 +507,7 @@
             "hr": 0.357,
             "lo": 0.228,
             "hi": 0.558,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "not reported",
@@ -517,7 +516,7 @@
             "hr": 0.217,
             "lo": 0.091,
             "hi": 0.516,
-            "label": "consistent"
+            "label": "insufficient evidence"
           }
         ],
         "Wear level": [
@@ -528,7 +527,7 @@
             "hr": 0.378,
             "lo": 0.206,
             "hi": 0.691,
-            "label": "consistent"
+            "label": "insufficient evidence"
           },
           {
             "group": "4-7 valid days",
@@ -537,7 +536,7 @@
             "hr": 0.421,
             "lo": 0.349,
             "hi": 0.509,
-            "label": "consistent"
+            "label": "insufficient evidence"
           }
         ]
       }
@@ -545,5 +544,5 @@
   },
   "min_n": 30,
   "note": "Aggregates only; counts below 11 suppressed. Real public data: this check is evidence level 3 only in the sense that the data are real and open; the module was built from this survey.",
-  "seconds": 4.3
+  "seconds": 4.4
 }

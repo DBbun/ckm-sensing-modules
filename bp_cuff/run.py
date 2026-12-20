@@ -21,6 +21,8 @@ import bp  # noqa: E402
 
 SUPPRESS = 11
 MIN_N_LABEL = 30          # labeling rule: fewer than 30 people -> "insufficient evidence"
+MARGIN_MMHG = 2.0         # check 5 margin around the overall difference; 2 mm Hg of usual systolic pressure is
+                          # about 7% in vascular death rates (twofold per 20 mm Hg; Lewington et al., 2002)
 FILES = ["DEMO_J", "BPX_J", "BPXO_J", "BPQ_J", "BMX_J", "DIQ_J", "GHB_J", "HUQ_J"]
 
 
@@ -91,6 +93,22 @@ GROUPINGS = [("Sex", "sex"), ("Age", "age_grp"), ("Race and Hispanic origin", "r
 
 
 # ---------------------------------------------------------------- statistics
+
+def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
+    """Check 5 label, rule set in advance (2026-12-20), an equivalence test on the 95% CI (Schuirmann, 1987).
+    consistent: the group's 95% CI lies inside the margin around the overall estimate;
+    gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
+    a margin limit, so the data cannot decide."""
+    if n is None or n < min_n or lo is None or hi is None:
+        return "insufficient evidence"
+    low, high = (ref / margin, ref * margin) if ratio else (ref - margin, ref + margin)
+    if low <= lo and hi <= high:
+        return "consistent"
+    if hi < low or lo > high:
+        return "gap stated"
+    return "insufficient evidence"
+
+
 def show_n(n):
     return int(n) if n >= SUPPRESS else "<11"
 
@@ -190,8 +208,7 @@ def analyze(x, src):
                 row["sbp"] = est_ci(D3, bp.w_mean(dsbp), m)
                 row["dbp"] = est_ci(D3, bp.w_mean(np.nan_to_num(ddbp)), m & okd)
                 s = row["sbp"]
-                row["label"] = ("insufficient evidence" if nn < MIN_N_LABEL else
-                                "consistent" if s["lo"] <= over <= s["hi"] else "gap stated")
+                row["label"] = equivalence_label(nn, s["lo"], s["hi"], over, MARGIN_MMHG, min_n=MIN_N_LABEL)
             group_md.append(row)
 
     # --- checks 1-4
@@ -244,7 +261,7 @@ def analyze(x, src):
 
     return dict(module="bp_cuff", version=src["version"], data="NHANES 2017-2018 public files (CDC/NCHS)",
                 flow=flow, prevalence=prev, agreement=agr, mean_difference=md, checks=[dict(check=a, result=b, detail=c) for a, b, c in chk],
-                check5=group_md, check5_statistic="mean SBP difference, mercury minus automated cuff (mm Hg); consistent = group 95% CI includes the overall difference",
+                check5=group_md, check5_statistic="mean SBP difference, mercury minus automated cuff (mm Hg); margin: overall difference +/- 2 mm Hg; consistent = group 95% CI inside the margin, gap stated = entirely outside, insufficient evidence = fewer than 30 people or CI crosses a margin limit",
                 known_differences=src["known_differences_in_this_rerun"],
                 note="Aggregates only; groups with fewer than 11 people suppressed. Level 0 (reproduction on the source's own public data).",
                 seconds=round(time.time() - t0, 1))

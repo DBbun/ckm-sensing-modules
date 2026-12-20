@@ -1,4 +1,4 @@
-Check 5 (fairness and consistency), module 1, NHANES 2005-2006; 2026-12-19
+Check 5 (fairness and consistency), module 1, NHANES 2005-2006; 2026-12-20
 
 Panel a: % of examined adults 40+ (linkage-eligible) excluded; standard (<4 valid days) vs wear-aware (<1 valid day)
   All                All              n=2934: standard 29.7% (27.1-32.4); wear-aware 17.8% (15.7-20.3)
@@ -17,33 +17,33 @@ Panel a: % of examined adults 40+ (linkage-eligible) excluded; standard (<4 vali
   Income (PIR)       not reported     n=154: standard 32.9% (25.7-40.8); wear-aware 25.2% (18.4-33.5)
 
 Panel b, standard: overall n=2029 deaths=406 HR 8000 vs 4000 = 0.40 (0.34-0.48), design df 15
-  Age                40-59            n=983 deaths=51: 0.23 (0.13-0.42)  [consistent]
-  Age                60-69            n=490 deaths=81: 0.43 (0.27-0.68)  [consistent]
-  Age                70+              n=556 deaths=274: 0.45 (0.34-0.58)  [consistent]
+  Age                40-59            n=983 deaths=51: 0.23 (0.13-0.42)  [insufficient evidence]
+  Age                60-69            n=490 deaths=81: 0.43 (0.27-0.68)  [insufficient evidence]
+  Age                70+              n=556 deaths=274: 0.45 (0.34-0.58)  [insufficient evidence]
   Sex                Men              n=1033 deaths=236: 0.40 (0.34-0.46)  [consistent]
-  Sex                Women            n=996 deaths=170: 0.41 (0.28-0.58)  [consistent]
-  Race and ethnicity NH white         n=1126 deaths=280: 0.38 (0.32-0.47)  [consistent]
-  Race and ethnicity NH black         n=447 deaths=80: 0.58 (0.39-0.87)  [consistent]
-  Race and ethnicity Mexican American n=349 deaths=37: 0.36 (0.14-0.92)  [consistent]
-  Race and ethnicity Other            n=107 deaths=None: 0.52 (0.12-2.16)  [consistent] fewer than 11 deaths: estimate unstable
-  Income (PIR)       <1.30            n=437 deaths=117: 0.40 (0.27-0.60)  [consistent]
-  Income (PIR)       1.30-3.49        n=755 deaths=176: 0.45 (0.36-0.57)  [consistent]
-  Income (PIR)       3.50+            n=738 deaths=78: 0.39 (0.22-0.70)  [consistent]
-  Income (PIR)       not reported     n=99 deaths=35: 0.23 (0.07-0.75)  [consistent]
+  Sex                Women            n=996 deaths=170: 0.41 (0.28-0.58)  [insufficient evidence]
+  Race and ethnicity NH white         n=1126 deaths=280: 0.38 (0.32-0.47)  [insufficient evidence]
+  Race and ethnicity NH black         n=447 deaths=80: 0.58 (0.39-0.87)  [insufficient evidence]
+  Race and ethnicity Mexican American n=349 deaths=37: 0.36 (0.14-0.92)  [insufficient evidence]
+  Race and ethnicity Other            n=107 deaths=None: 0.52 (0.12-2.16)  [insufficient evidence]
+  Income (PIR)       <1.30            n=437 deaths=117: 0.40 (0.27-0.60)  [insufficient evidence]
+  Income (PIR)       1.30-3.49        n=755 deaths=176: 0.45 (0.36-0.57)  [insufficient evidence]
+  Income (PIR)       3.50+            n=738 deaths=78: 0.39 (0.22-0.70)  [insufficient evidence]
+  Income (PIR)       not reported     n=99 deaths=35: 0.23 (0.07-0.75)  [insufficient evidence]
 
 Panel b, wear-aware: overall n=2376 deaths=486 HR 8000 vs 4000 = 0.41 (0.33-0.51), design df 15
-  Age                40-59            n=1180 deaths=68: 0.28 (0.19-0.40)  [gap stated]
-  Age                60-69            n=559 deaths=94: 0.34 (0.19-0.60)  [consistent]
-  Age                70+              n=637 deaths=324: 0.48 (0.36-0.65)  [consistent]
-  Sex                Men              n=1186 deaths=277: 0.45 (0.34-0.59)  [consistent]
-  Sex                Women            n=1190 deaths=209: 0.36 (0.26-0.50)  [consistent]
-  Race and ethnicity NH white         n=1305 deaths=332: 0.40 (0.32-0.50)  [consistent]
-  Race and ethnicity NH black         n=544 deaths=94: 0.52 (0.36-0.77)  [consistent]
-  Race and ethnicity Mexican American n=397 deaths=48: 0.45 (0.14-1.44)  [consistent]
-  Race and ethnicity Other            n=130 deaths=12: 0.26 (0.07-0.95)  [consistent]
-  Income (PIR)       <1.30            n=532 deaths=143: 0.45 (0.33-0.63)  [consistent]
-  Income (PIR)       1.30-3.49        n=887 deaths=211: 0.44 (0.34-0.55)  [consistent]
-  Income (PIR)       3.50+            n=842 deaths=90: 0.36 (0.23-0.56)  [consistent]
-  Income (PIR)       not reported     n=115 deaths=42: 0.22 (0.09-0.52)  [consistent]
-  Wear level         1-3 valid days   n=347 deaths=80: 0.38 (0.21-0.69)  [consistent]
-  Wear level         4-7 valid days   n=2029 deaths=406: 0.42 (0.35-0.51)  [consistent]
+  Age                40-59            n=1180 deaths=68: 0.28 (0.19-0.40)  [insufficient evidence]
+  Age                60-69            n=559 deaths=94: 0.34 (0.19-0.60)  [insufficient evidence]
+  Age                70+              n=637 deaths=324: 0.48 (0.36-0.65)  [insufficient evidence]
+  Sex                Men              n=1186 deaths=277: 0.45 (0.34-0.59)  [insufficient evidence]
+  Sex                Women            n=1190 deaths=209: 0.36 (0.26-0.50)  [insufficient evidence]
+  Race and ethnicity NH white         n=1305 deaths=332: 0.40 (0.32-0.50)  [insufficient evidence]
+  Race and ethnicity NH black         n=544 deaths=94: 0.52 (0.36-0.77)  [insufficient evidence]
+  Race and ethnicity Mexican American n=397 deaths=48: 0.45 (0.14-1.44)  [insufficient evidence]
+  Race and ethnicity Other            n=130 deaths=12: 0.26 (0.07-0.95)  [insufficient evidence]
+  Income (PIR)       <1.30            n=532 deaths=143: 0.45 (0.33-0.63)  [insufficient evidence]
+  Income (PIR)       1.30-3.49        n=887 deaths=211: 0.44 (0.34-0.55)  [insufficient evidence]
+  Income (PIR)       3.50+            n=842 deaths=90: 0.36 (0.23-0.56)  [insufficient evidence]
+  Income (PIR)       not reported     n=115 deaths=42: 0.22 (0.09-0.52)  [insufficient evidence]
+  Wear level         1-3 valid days   n=347 deaths=80: 0.38 (0.21-0.69)  [insufficient evidence]
+  Wear level         4-7 valid days   n=2029 deaths=406: 0.42 (0.35-0.51)  [insufficient evidence]

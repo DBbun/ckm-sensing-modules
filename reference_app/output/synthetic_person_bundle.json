@@ -1,0 +1,3342 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "type": "collection",
+ "timestamp": "2027-03-29T06:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e",
+   "resource": {
+    "resourceType": "Patient",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "panel-c-0001"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1968"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ba23f4bb-11dc-5f1e-808e-a9cba3206540",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Phone step counter (Apple Health export)</div>"
+    },
+    "status": "active",
+    "patient": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "owner": {
+     "reference": "urn:uuid:ba23f4bb-11dc-5f1e-808e-a9cba3206540"
+    },
+    "deviceName": [
+     {
+      "name": "Phone step counter (Apple Health export)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Smartphone pedometer"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Basic home blood pressure cuff, no app; readings typed in</div>"
+    },
+    "status": "active",
+    "patient": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "deviceName": [
+     {
+      "name": "Basic home blood pressure cuff, no app (readings typed in)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Automated upper-arm blood pressure monitor"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5f1a4046-776c-5422-84b2-d13640eea8e9",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun reference application 0.1.0</div>"
+    },
+    "status": "active",
+    "owner": {
+     "reference": "urn:uuid:ba23f4bb-11dc-5f1e-808e-a9cba3206540"
+    },
+    "deviceName": [
+     {
+      "name": "DBbun reference application",
+      "type": "user-friendly-name"
+     }
+    ],
+    "version": [
+     {
+      "value": "0.1.0"
+     }
+    ],
+    "type": {
+     "text": "Software"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1797dae4-fd00-57b2-bcfd-54951003cb7e",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-01: 4,137</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-01T00:00:00Z",
+     "end": "2027-03-02T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4137,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8703ec88-4de5-5df5-a8a3-82d564906cd8",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-02: 4,392</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02T00:00:00Z",
+     "end": "2027-03-03T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4392,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fea8fe95-925d-58b2-a156-384b568581c8",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-03: 8,827</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03T00:00:00Z",
+     "end": "2027-03-04T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 8827,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eb0695ef-7104-5c17-97f9-d72a8195d45b",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-04: 7,739</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04T00:00:00Z",
+     "end": "2027-03-05T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7739,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b29c4c57-520d-5062-b3f5-62b81ba7d2bf",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-05: 4,641</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05T00:00:00Z",
+     "end": "2027-03-06T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4641,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a9713f5e-42b0-574d-8372-1eabc1d56af9",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-06: no phone data (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06T00:00:00Z",
+     "end": "2027-03-07T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "unknown",
+       "display": "Unknown"
+      }
+     ],
+     "text": "No phone data this day; left out of averages, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9f24d944-e9a8-5960-bcbf-2db665049cc6",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-07: 5,195</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07T00:00:00Z",
+     "end": "2027-03-08T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 5195,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4a2e6766-f2ca-56a9-a807-0e07581d7bbe",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-08: 4,106</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-08T00:00:00Z",
+     "end": "2027-03-09T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4106,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8962d8d3-8537-5149-a1ce-770f60aaa939",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-09: 7,406</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-09T00:00:00Z",
+     "end": "2027-03-10T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7406,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e2582acd-d030-5799-a856-cee5a0c30d3b",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-10: 4,508</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-10T00:00:00Z",
+     "end": "2027-03-11T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4508,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:183d275d-a726-5c78-8e26-bb529739920a",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-11: 4,820</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-11T00:00:00Z",
+     "end": "2027-03-12T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4820,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fc4cb9c1-99a9-5f47-a80f-f6bfd45c8524",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-12: 5,178</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-12T00:00:00Z",
+     "end": "2027-03-13T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 5178,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:23205f58-ae7d-517d-93a4-a72e37bd7a1e",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-13: no phone data (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-13T00:00:00Z",
+     "end": "2027-03-14T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "unknown",
+       "display": "Unknown"
+      }
+     ],
+     "text": "No phone data this day; left out of averages, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a3b88228-22c9-56ab-83a2-a75a302ab3a3",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-14: no phone data (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-14T00:00:00Z",
+     "end": "2027-03-15T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "unknown",
+       "display": "Unknown"
+      }
+     ],
+     "text": "No phone data this day; left out of averages, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:04d1cff2-1b46-5084-a83c-f485153e24c4",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-15: 2,137</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-15T00:00:00Z",
+     "end": "2027-03-16T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 2137,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f6d09c31-dd02-57bd-995a-d509e5d00845",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-16: 7,142</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-16T00:00:00Z",
+     "end": "2027-03-17T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7142,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c85ab536-a561-5746-b7e6-f9b03113b25c",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-17: 8,598</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-17T00:00:00Z",
+     "end": "2027-03-18T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 8598,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c8cf0de2-d415-5a39-8021-fe7900d2d3a9",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-18: 4,041</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-18T00:00:00Z",
+     "end": "2027-03-19T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4041,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:79174af0-b0ab-5bec-89d1-55b0a76e9d0e",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-19: 6,329</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-19T00:00:00Z",
+     "end": "2027-03-20T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 6329,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:615c8942-d494-521e-b1f9-4267f13803e8",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-20: 6,221</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-20T00:00:00Z",
+     "end": "2027-03-21T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 6221,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:513440be-70a4-5a31-a91d-eaf8a0e1ac7b",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-21: 7,357</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-21T00:00:00Z",
+     "end": "2027-03-22T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7357,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9a9e0294-b186-51e2-a165-a56daedcc7db",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-22: 6,170</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-22T00:00:00Z",
+     "end": "2027-03-23T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 6170,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5beda74b-b4dd-5c88-bcd1-fe25ab602079",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-23: no phone data (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-23T00:00:00Z",
+     "end": "2027-03-24T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "unknown",
+       "display": "Unknown"
+      }
+     ],
+     "text": "No phone data this day; left out of averages, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9c81f726-624d-5f30-8cd0-01afa766d16a",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-24: 7,998</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-24T00:00:00Z",
+     "end": "2027-03-25T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7998,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c8bfc3af-1482-5c43-9de4-d05224351952",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-25: 5,513</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-25T00:00:00Z",
+     "end": "2027-03-26T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 5513,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2f2d1175-c39b-5f7c-9339-774763eca357",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-26: 6,087</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-26T00:00:00Z",
+     "end": "2027-03-27T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 6087,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2e7458c3-59bd-5bbe-a4e3-759d4fe71072",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-27: 6,893</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-27T00:00:00Z",
+     "end": "2027-03-28T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 6893,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45f95c50-b79b-5bde-972b-eaf1b9ac9a22",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Steps on 2027-03-28: 6,162</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-28T00:00:00Z",
+     "end": "2027-03-29T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 6162,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8e7e86f0-01b4-5660-9fc1-1a59400c60d1",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-01: 139/83 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-01T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 139,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 83,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bef290b5-4691-5a13-9630-916d34f09c6a",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-03: 135/87 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-03T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 135,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 87,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b45670df-b9fb-5601-98db-b707500ff899",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-04: 129/89 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-04T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 129,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 89,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a91e9e33-e9e9-5328-a68c-1bb913585795",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-07: 142/90 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-07T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 142,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 90,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:44bc02e6-3f2e-5a23-bd9a-8b86b47b8a7e",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-08: 138/89 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-08T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 138,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 89,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aa65936f-60cb-5cb0-9b8c-1a1f11dedb22",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-09: 136/86 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-09T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 136,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 86,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:89345ce2-6d66-5e93-bdf8-a385b8d6f487",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-10: 134/86 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-10T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 134,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 86,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e9a0c702-ebc2-5931-b304-8a101fbcdcb1",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-14: 132/87 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-14T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 87,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a55d3b08-86b1-51ab-a7ca-fb5e092b1d41",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-15: 131/84 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-15T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 131,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 84,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9919ab5a-fa28-51ea-b076-8a492896f6b9",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-17: 132/84 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-17T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 84,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e44f710a-7330-5040-ab62-84a849af73d8",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-19: 132/84 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-19T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 84,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eb7fc414-0815-5a54-8cc8-67629841b206",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-21: 135/82 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-21T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 135,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 82,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ecc3f31-61f2-5ccd-a473-2f73f821dd44",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-23: 132/81 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-23T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 81,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:065cd9ef-786b-5688-af15-d750f40e0188",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-24: 135/86 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-24T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 135,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 86,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bd5d8800-840e-52db-9b77-d5c5faa227af",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-25: 127/82 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-25T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 127,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 82,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a2bebcb8-f511-508e-a917-a71c4e9854fa",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-28: 129/83 mmHg (typed)</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-28T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 129,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 83,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c89046a5-9a15-59eb-92c7-ad540767868b",
+   "resource": {
+    "resourceType": "Observation",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Blood pressure on 2027-03-17: 1360/84 mmHg (typed); out of range, left out of averages</div>"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ]
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2536f947-942b-5b0f-b86f-cb68b16c898e"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+    },
+    "effectiveDateTime": "2027-03-17T12:30:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 1360,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 84,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ],
+    "note": [
+     {
+      "text": "Typed value out of the plausible range (systolic 60-270 mm Hg); left out of averages. Check the entry."
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cdfb161b-7c4f-5e4d-9f50-e6b0cf3218d4",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: phone readings, written by the DBbun reference application</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:1797dae4-fd00-57b2-bcfd-54951003cb7e"
+     },
+     {
+      "reference": "urn:uuid:8703ec88-4de5-5df5-a8a3-82d564906cd8"
+     },
+     {
+      "reference": "urn:uuid:fea8fe95-925d-58b2-a156-384b568581c8"
+     },
+     {
+      "reference": "urn:uuid:eb0695ef-7104-5c17-97f9-d72a8195d45b"
+     },
+     {
+      "reference": "urn:uuid:b29c4c57-520d-5062-b3f5-62b81ba7d2bf"
+     },
+     {
+      "reference": "urn:uuid:a9713f5e-42b0-574d-8372-1eabc1d56af9"
+     },
+     {
+      "reference": "urn:uuid:9f24d944-e9a8-5960-bcbf-2db665049cc6"
+     },
+     {
+      "reference": "urn:uuid:4a2e6766-f2ca-56a9-a807-0e07581d7bbe"
+     },
+     {
+      "reference": "urn:uuid:8962d8d3-8537-5149-a1ce-770f60aaa939"
+     },
+     {
+      "reference": "urn:uuid:e2582acd-d030-5799-a856-cee5a0c30d3b"
+     },
+     {
+      "reference": "urn:uuid:183d275d-a726-5c78-8e26-bb529739920a"
+     },
+     {
+      "reference": "urn:uuid:fc4cb9c1-99a9-5f47-a80f-f6bfd45c8524"
+     },
+     {
+      "reference": "urn:uuid:23205f58-ae7d-517d-93a4-a72e37bd7a1e"
+     },
+     {
+      "reference": "urn:uuid:a3b88228-22c9-56ab-83a2-a75a302ab3a3"
+     },
+     {
+      "reference": "urn:uuid:04d1cff2-1b46-5084-a83c-f485153e24c4"
+     },
+     {
+      "reference": "urn:uuid:f6d09c31-dd02-57bd-995a-d509e5d00845"
+     },
+     {
+      "reference": "urn:uuid:c85ab536-a561-5746-b7e6-f9b03113b25c"
+     },
+     {
+      "reference": "urn:uuid:c8cf0de2-d415-5a39-8021-fe7900d2d3a9"
+     },
+     {
+      "reference": "urn:uuid:79174af0-b0ab-5bec-89d1-55b0a76e9d0e"
+     },
+     {
+      "reference": "urn:uuid:615c8942-d494-521e-b1f9-4267f13803e8"
+     },
+     {
+      "reference": "urn:uuid:513440be-70a4-5a31-a91d-eaf8a0e1ac7b"
+     },
+     {
+      "reference": "urn:uuid:9a9e0294-b186-51e2-a165-a56daedcc7db"
+     },
+     {
+      "reference": "urn:uuid:5beda74b-b4dd-5c88-bcd1-fe25ab602079"
+     },
+     {
+      "reference": "urn:uuid:9c81f726-624d-5f30-8cd0-01afa766d16a"
+     },
+     {
+      "reference": "urn:uuid:c8bfc3af-1482-5c43-9de4-d05224351952"
+     },
+     {
+      "reference": "urn:uuid:2f2d1175-c39b-5f7c-9339-774763eca357"
+     },
+     {
+      "reference": "urn:uuid:2e7458c3-59bd-5bbe-a4e3-759d4fe71072"
+     },
+     {
+      "reference": "urn:uuid:45f95c50-b79b-5bde-972b-eaf1b9ac9a22"
+     }
+    ],
+    "recorded": "2027-03-29T06:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:db4fecae-d111-568f-b62c-e8880c7f8aca"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:5f1a4046-776c-5422-84b2-d13640eea8e9"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:ba23f4bb-11dc-5f1e-808e-a9cba3206540"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c7ced19e-7179-518b-bf4e-13054e1f3599",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: cuff readings, written by the DBbun reference application</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:8e7e86f0-01b4-5660-9fc1-1a59400c60d1"
+     },
+     {
+      "reference": "urn:uuid:bef290b5-4691-5a13-9630-916d34f09c6a"
+     },
+     {
+      "reference": "urn:uuid:b45670df-b9fb-5601-98db-b707500ff899"
+     },
+     {
+      "reference": "urn:uuid:a91e9e33-e9e9-5328-a68c-1bb913585795"
+     },
+     {
+      "reference": "urn:uuid:44bc02e6-3f2e-5a23-bd9a-8b86b47b8a7e"
+     },
+     {
+      "reference": "urn:uuid:aa65936f-60cb-5cb0-9b8c-1a1f11dedb22"
+     },
+     {
+      "reference": "urn:uuid:89345ce2-6d66-5e93-bdf8-a385b8d6f487"
+     },
+     {
+      "reference": "urn:uuid:e9a0c702-ebc2-5931-b304-8a101fbcdcb1"
+     },
+     {
+      "reference": "urn:uuid:a55d3b08-86b1-51ab-a7ca-fb5e092b1d41"
+     },
+     {
+      "reference": "urn:uuid:9919ab5a-fa28-51ea-b076-8a492896f6b9"
+     },
+     {
+      "reference": "urn:uuid:e44f710a-7330-5040-ab62-84a849af73d8"
+     },
+     {
+      "reference": "urn:uuid:eb7fc414-0815-5a54-8cc8-67629841b206"
+     },
+     {
+      "reference": "urn:uuid:0ecc3f31-61f2-5ccd-a473-2f73f821dd44"
+     },
+     {
+      "reference": "urn:uuid:065cd9ef-786b-5688-af15-d750f40e0188"
+     },
+     {
+      "reference": "urn:uuid:bd5d8800-840e-52db-9b77-d5c5faa227af"
+     },
+     {
+      "reference": "urn:uuid:a2bebcb8-f511-508e-a917-a71c4e9854fa"
+     },
+     {
+      "reference": "urn:uuid:c89046a5-9a15-59eb-92c7-ad540767868b"
+     }
+    ],
+    "recorded": "2027-03-29T06:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:13be570d-c3fd-5eeb-aace-c2099baf7b95"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:5f1a4046-776c-5422-84b2-d13640eea8e9"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:ba23f4bb-11dc-5f1e-808e-a9cba3206540"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -18,6 +18,12 @@ Challenge. Not a medical device; no clinical advice.
 
 Each module folder has its own README with the results, the known differences from the source, and how to run it.
 
+[`reference_app`](reference_app/) holds one **synthetic** person (not a real patient) for the reference application,
+and its FHIR R4 export: daily steps (LOINC 41950-7, days without phone data recorded as absent, not zero) and typed
+home blood pressure readings (LOINC 85354-9 on the FHIR core blood pressure profile), with devices and provenance. The
+official HL7 FHIR validator (7.0.10, terminology checking on) reports 0 errors and 0 warnings
+(`reference_app/output/validation_summary.txt`).
+
 ## How every module is checked
 
 - **Check 1, runs:** the code runs end to end, including a self-test on labeled synthetic data.
@@ -27,9 +33,14 @@ Each module folder has its own README with the results, the known differences fr
 - **Check 5, fairness and consistency:** one statistic is computed in each population group (for example sex, age,
   race and Hispanic origin, income, device or wear level) and labeled with the labeling rule below.
 
-**Labeling rule (check 5).** A group is labeled **insufficient evidence** if it has fewer than 30 people,
-**consistent** if its 95% confidence interval includes the overall value, and **gap stated** otherwise.
-Groups with fewer than 11 people are suppressed.
+**Labeling rule (check 5).** Each module sets, in advance, a margin around the overall value that matters in
+practice: 2 mm Hg for blood pressure (about 7% in vascular death rates; Lewington et al., Lancet 2002, PMID 12493255),
+0.5 points for GMI against HbA1c (the source's own threshold) and, for hazard ratios, x0.80 to x1.25 of the overall
+(DBbun's choice). A group is **consistent** if its 95% confidence interval lies inside the margin, **gap stated** if it
+lies entirely outside, and **insufficient evidence** if the interval crosses a margin limit or the group has fewer than
+30 people (an equivalence test; Schuirmann, J Pharmacokinet Biopharm 1987, PMID 3450848). Groups with fewer than 11
+people are suppressed. The rule changed on 2026-12-20; the earlier rule (the interval includes the overall value)
+passed wide intervals as consistent.
 
 ## Data
 

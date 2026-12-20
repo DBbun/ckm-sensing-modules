@@ -1,0 +1,14 @@
+FHIR validation of synthetic_person_bundle.json (SYNTHETIC person; test health data, not a real patient)
+
+Date:       2026-12-20
+Validator:  official HL7 FHIR validator, validator_cli.jar 7.0.10 (github.com/hapifhir/org.hl7.fhir.core), Java 21 (Eclipse Temurin)
+Command:    java -jar validator_cli.jar reference_app/output/synthetic_person_bundle.json -version 4.0.1
+FHIR:       R4 (4.0.1); packages hl7.fhir.r4.core#4.0.1, hl7.terminology.r4#6.2.0, hl7.fhir.uv.extensions.r4#5.2.0
+Terminology checking: on (tx.fhir.org); only the synthetic file's codes were sent
+
+Result:     0 errors, 0 warnings, 34 information messages
+            (each information message notes that a blood pressure Observation was validated against the
+            FHIR core blood pressure profile http://hl7.org/fhir/StructureDefinition/bp, as the LOINC code 85354-9 requires)
+Contents:   1 Patient, 1 Organization, 3 Device, 45 Observation (28 daily steps, 4 of them with dataAbsentReason;
+            17 blood pressure panels, 1 flagged out of range), 2 Provenance
+First run (before adding performers and narratives): 0 errors, 80 best-practice warnings.

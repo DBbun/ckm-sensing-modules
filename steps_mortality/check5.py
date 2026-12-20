@@ -13,9 +13,11 @@ Wear rules compared (decided 2026-12-19):
 Panel a: survey-weighted share of examined adults 40+ each rule excludes, by group (design-based CI).
 Panel b: HR for 8,000 vs 4,000 steps/day in each group under each rule, from one model per rule and grouping with
   group-specific spline terms (shared covariate effects), design-based variance. Labels (the labeling rule):
-  insufficient evidence  fewer than 30 people in the group
-  consistent             the group HR is on the same side of 1 as the overall HR and its 95% CI includes the overall HR
-  gap stated             otherwise
+  rule set in advance (2026-12-20): an equivalence test on the 95% CI (Schuirmann, 1987), with a ratio margin of
+  0.80 to 1.25 around the overall HR (a group whose HR differs from the overall by more than about a quarter).
+  consistent             the group's 95% CI lies inside overall HR x 0.80 to x 1.25
+  gap stated             it lies entirely outside
+  insufficient evidence  fewer than 30 people, or the CI crosses a margin limit, so the data cannot decide
 
 Groups: age (40-59, 60-69, 70+), sex, race and ethnicity (NHANES categories), family income-to-poverty ratio
 (<1.30, 1.30-3.49, 3.50+, not reported), and, for the wear-aware rule only, wear level (1-3 vs 4-7 valid days).
@@ -38,6 +40,7 @@ import cox  # noqa: E402
 import run  # noqa: E402
 
 MIN_N = 30
+MARGIN_RATIO = 1.25   # check 5: group HR within overall HR / 1.25 (x 0.80) to x 1.25
 SUPPRESS = 11
 GROUPINGS = {
     "Age": ("age_grp", ["40-59", "60-69", "70+"]),
@@ -123,6 +126,21 @@ def overall_hr(a, knots):
     return r, fr["ddf"]
 
 
+def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
+    """Check 5 label, rule set in advance (2026-12-20), an equivalence test on the 95% CI (Schuirmann, 1987).
+    consistent: the group's 95% CI lies inside the margin around the overall estimate;
+    gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
+    a margin limit, so the data cannot decide."""
+    if n is None or n < min_n or lo is None or hi is None:
+        return "insufficient evidence"
+    low, high = (ref / margin, ref * margin) if ratio else (ref - margin, ref + margin)
+    if low <= lo and hi <= high:
+        return "consistent"
+    if hi < low or lo > high:
+        return "gap stated"
+    return "insufficient evidence"
+
+
 def group_hrs(a, knots, col, levels, overall):
     kk = np.asarray(knots) / 1000
     B = cox.rcs_basis(a["steps"].to_numpy() / 1000, kk)
@@ -145,9 +163,7 @@ def group_hrs(a, knots, col, levels, overall):
             j = present.index(lv)
             r = cox.hr_between(fr, [2 * j, 2 * j + 1], b8, b4)
             row.update(hr=round(r["hr"], 3), lo=round(r["lo"], 3), hi=round(r["hi"], 3))
-            same_side = (r["hr"] < 1) == (overall["hr"] < 1)
-            covers = r["lo"] <= overall["hr"] <= r["hi"]
-            row["label"] = "consistent" if same_side and covers else "gap stated"
+            row["label"] = equivalence_label(n, r["lo"], r["hi"], overall["hr"], MARGIN_RATIO, ratio=True, min_n=MIN_N)
         else:
             row["label"] = "insufficient evidence"
         if d < SUPPRESS and row["label"] != "insufficient evidence":

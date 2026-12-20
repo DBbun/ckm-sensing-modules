@@ -47,10 +47,12 @@ The main analysis uses Dexcom G6 readings, the sensor family the source used, fr
 **Sensors (CGMacros, same people).** Libre gives a GMI 0.77 points lower than Dexcom (0.65-0.89). Against lab HbA1c, Dexcom reads +0.55 and Libre −0.22. This tests the source's caution that the formula was derived on one sensor.
 
 ## Check 5: fairness and consistency
-Statistic: mean GMI minus HbA1c, overall +0.48. Labels (the labeling rule in the top-level README):
-- **Insufficient evidence:** fewer than 30 people. Groups under 11 people are suppressed.
-- **Consistent:** the group's 95% CI includes the overall value.
-- **Gap stated:** otherwise.
+Statistic: mean GMI minus HbA1c, overall +0.48. Margin, set in advance: the overall value plus or minus 0.5 points, the source's own discordance threshold (Bergenstal et al., 2018). Labels (an equivalence test; Schuirmann, 1987, PMID 3450848):
+- **Consistent:** the group's 95% CI lies inside the margin.
+- **Gap stated:** it lies entirely outside.
+- **Insufficient evidence:** the CI crosses a margin limit, or fewer than 30 people. Groups under 11 people are suppressed.
+
+The rule changed on 2026-12-20, before this rerun; the earlier rule (95% CI includes the overall value) passed wide intervals as consistent. The labels below did not change.
 
 Results:
 - **Consistent:** CGMacros (n = 45), women (38), Hispanic or Latino adults (34) and the Dexcom sensor (45).

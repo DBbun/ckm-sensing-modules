@@ -37,7 +37,7 @@ Checks:
   [pass] 4 claim: higher mean glucose, higher A1C: Pearson r = 0.79, p = 4.66e-14
   [tested] 4 claim: formula may differ by sensor: Libre minus Dexcom GMI in the same people: -0.77 (-0.89 to -0.65) points, n=45
 
-Check 5 (GMI minus HbA1c by group; overall 0.48):
+Check 5 (GMI minus HbA1c by group; overall 0.48; margin +/- 0.5 points; consistent = 95% CI inside the margin, gap stated = entirely outside, insufficient evidence = fewer than 30 people or CI crosses a margin limit):
   Dataset / BIG IDEAs: n=15 +0.29 (+0.13 to +0.46); |diff|>=0.5: 26.7% -> insufficient evidence
   Dataset / CGMacros: n=45 +0.55 (+0.39 to +0.71); |diff|>=0.5: 60.0% -> consistent
   Sex / female: n=38 +0.48 (+0.33 to +0.64); |diff|>=0.5: 47.4% -> consistent

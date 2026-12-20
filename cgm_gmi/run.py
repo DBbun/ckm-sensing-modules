@@ -22,6 +22,8 @@ import cgm  # noqa: E402
 
 SUPPRESS = 11
 MIN_N_LABEL = 30          # labeling rule: fewer than 30 people -> "insufficient evidence"
+MARGIN_POINTS = 0.5       # check 5 margin around the overall GMI - A1C bias: the source's own discordance threshold
+                          # (Bergenstal et al., 2018: share of people whose GMI and A1C differ by 0.5 points or more)
 MIN_DAYS = 7              # main analysis; the source asks for at least 10 (reported as a sensitivity)
 
 
@@ -101,6 +103,22 @@ def slope_ci(xv, yv):
                 lo=float(r.slope - q * r.stderr), hi=float(r.slope + q * r.stderr), r=float(r.rvalue))
 
 
+
+def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
+    """Check 5 label, rule set in advance (2026-12-20), an equivalence test on the 95% CI (Schuirmann, 1987).
+    consistent: the group's 95% CI lies inside the margin around the overall estimate;
+    gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
+    a margin limit, so the data cannot decide."""
+    if n is None or n < min_n or lo is None or hi is None:
+        return "insufficient evidence"
+    low, high = (ref / margin, ref * margin) if ratio else (ref - margin, ref + margin)
+    if low <= lo and hi <= high:
+        return "consistent"
+    if hi < low or lo > high:
+        return "gap stated"
+    return "insufficient evidence"
+
+
 def show_n(n):
     return n if n >= SUPPRESS else "<11"
 
@@ -145,12 +163,7 @@ def group_rows(df, overall_bias):
                 lo, hi = cgm.wilson(d05, n)
                 row.update(bias=round(b["mean"], 2), bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2),
                            pct_diff_ge05=round(100 * d05 / n, 1), pct_lo=round(lo, 1), pct_hi=round(hi, 1))
-                if n < MIN_N_LABEL:
-                    row["label"] = "insufficient evidence"
-                elif b["lo"] <= overall_bias <= b["hi"]:
-                    row["label"] = "consistent"
-                else:
-                    row["label"] = "gap stated"
+                row["label"] = equivalence_label(n, b["lo"], b["hi"], overall_bias, MARGIN_POINTS, min_n=MIN_N_LABEL)
             rows.append(row)
     return rows
 
@@ -214,7 +227,7 @@ def main(big_dir, cgm_dir):
     # sensor as a check 5 grouping (same CGMacros people)
     for sname, b in sens_bias.items():
         n = b["n"]
-        lab = "insufficient evidence" if n < MIN_N_LABEL else ("consistent" if b["lo"] <= bias["mean"] <= b["hi"] else "gap stated")
+        lab = equivalence_label(n, b["lo"], b["hi"], bias["mean"], MARGIN_POINTS, min_n=MIN_N_LABEL)
         groups.append(dict(grouping="Sensor (CGMacros, same people)", group=sname, n=show_n(n), bias=round(b["mean"], 2),
                            bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2), label=lab))
 
@@ -257,7 +270,9 @@ def main(big_dir, cgm_dir):
     L.append(f"Sensors (CGMacros): Libre minus Dexcom GMI {sens['mean']:.2f} ({sens['lo']:.2f} to {sens['hi']:.2f}); "
              + "; ".join(f"{k} GMI-A1c {v['mean']:.2f} ({v['lo']:.2f} to {v['hi']:.2f})" for k, v in sens_bias.items()))
     L += ["", "Checks:"] + [f"  [{b}] {a}: {c}" for a, b, c in chk]
-    L += ["", "Check 5 (GMI minus HbA1c by group; overall %.2f):" % bias["mean"]]
+    L += ["", "Check 5 (GMI minus HbA1c by group; overall %.2f; margin +/- %.1f points; consistent = 95%% CI inside the margin, "
+          "gap stated = entirely outside, insufficient evidence = fewer than 30 people or CI crosses a margin limit):"
+          % (bias["mean"], MARGIN_POINTS)]
     for g in groups:
         est = (f"{g['bias']:+.2f} ({g['bias_lo']:+.2f} to {g['bias_hi']:+.2f})" if "bias" in g else g.get("note", ""))
         extra = f"; |diff|>=0.5: {g['pct_diff_ge05']}%" if "pct_diff_ge05" in g else ""
