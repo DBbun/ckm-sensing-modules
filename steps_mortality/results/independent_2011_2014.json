@@ -1,0 +1,851 @@
+{
+ "module": "steps_mortality",
+ "check": "independent check on NHANES 2011-2014",
+ "rules": "independent_protocol.md",
+ "date": "2026-12-22",
+ "percentiles_of_4000_8000_12000": [
+  0.106,
+  0.411,
+  0.766
+ ],
+ "flow": {
+  "examined_age40": 7149,
+  "with_monitor_record": 6277,
+  "with_a_valid_day": 6099,
+  "and_mortality_eligible": 6088
+ },
+ "results": {
+  "scsslsteps": {
+   "algorithm": "stepcount, SSL version (main)",
+   "matched": {
+    "n": 6088,
+    "deaths": 802,
+    "design_df": 32,
+    "mean_followup_years": 6.766,
+    "levels": [
+     3289.871,
+     7169.226,
+     11521.965
+    ],
+    "knots": [
+     1912.029,
+     8161.507,
+     16821.771
+    ],
+    "mean_steps": 8625.785,
+    "mean_age": 57.863,
+    "mean_valid_days": 6.417,
+    "hr": {
+     "middle": {
+      "hr": 0.489,
+      "lo": 0.409,
+      "hi": 0.585
+     },
+     "high": {
+      "hr": 0.372,
+      "lo": 0.28,
+      "hi": 0.495
+     }
+    },
+    "size": {
+     "middle": "consistent",
+     "high": "insufficient evidence"
+    },
+    "c_covariates": 0.828,
+    "c_with_steps": 0.834,
+    "rates": [
+     {
+      "n": 782,
+      "deaths": 344,
+      "per_1000_person_years": 72.837
+     },
+     {
+      "n": 1899,
+      "deaths": 262,
+      "per_1000_person_years": 17.105
+     },
+     {
+      "n": 2029,
+      "deaths": 132,
+      "per_1000_person_years": 7.769
+     },
+     {
+      "n": 1378,
+      "deaths": 64,
+      "per_1000_person_years": 6.422
+     }
+    ],
+    "claims": {
+     "lower_mortality": true,
+     "graded": true,
+     "rates_fall": true,
+     "c_improves": true
+    }
+   },
+   "as_printed": {
+    "n": 6088,
+    "deaths": 802,
+    "design_df": 32,
+    "mean_followup_years": 6.766,
+    "levels": [
+     4000.0,
+     8000.0,
+     12000.0
+    ],
+    "knots": [
+     1912.029,
+     8161.507,
+     16821.771
+    ],
+    "mean_steps": 8625.785,
+    "mean_age": 57.863,
+    "mean_valid_days": 6.417,
+    "hr": {
+     "middle": {
+      "hr": 0.514,
+      "lo": 0.433,
+      "hi": 0.609
+     },
+     "high": {
+      "hr": 0.434,
+      "lo": 0.334,
+      "hi": 0.565
+     }
+    },
+    "size": {
+     "middle": "consistent",
+     "high": "insufficient evidence"
+    },
+    "c_covariates": 0.828,
+    "c_with_steps": 0.834,
+    "rates": [
+     {
+      "n": 1020,
+      "deaths": 396,
+      "per_1000_person_years": 61.791
+     },
+     {
+      "n": 2103,
+      "deaths": 250,
+      "per_1000_person_years": 14.471
+     },
+     {
+      "n": 1741,
+      "deaths": 102,
+      "per_1000_person_years": 6.799
+     },
+     {
+      "n": 1224,
+      "deaths": 54,
+      "per_1000_person_years": 6.318
+     }
+    ],
+    "claims": {
+     "lower_mortality": true,
+     "graded": true,
+     "rates_fall": true,
+     "c_improves": true
+    }
+   },
+   "sensitivity": {
+    "without the first 24 months": {
+     "n": 5915,
+     "deaths": 629,
+     "design_df": 32,
+     "mean_followup_years": 4.89,
+     "levels": [
+      3289.871,
+      7169.226,
+      11521.965
+     ],
+     "knots": [
+      2267.469,
+      8219.951,
+      16768.408
+     ],
+     "mean_steps": 8718.974,
+     "mean_age": 57.62,
+     "mean_valid_days": 6.429,
+     "hr": {
+      "middle": {
+       "hr": 0.544,
+       "lo": 0.445,
+       "hi": 0.665
+      },
+      "high": {
+       "hr": 0.413,
+       "lo": 0.294,
+       "hi": 0.581
+      }
+     },
+     "size": {
+      "middle": "insufficient evidence",
+      "high": "insufficient evidence"
+     },
+     "c_covariates": 0.832,
+     "c_with_steps": 0.836,
+     "rates": [
+      {
+       "n": 682,
+       "deaths": 244,
+       "per_1000_person_years": 76.52
+      },
+      {
+       "n": 1856,
+       "deaths": 219,
+       "per_1000_person_years": 21.297
+      },
+      {
+       "n": 2011,
+       "deaths": 114,
+       "per_1000_person_years": 9.69
+      },
+      {
+       "n": 1366,
+       "deaths": 52,
+       "per_1000_person_years": 7.213
+      }
+     ]
+    },
+    "4 valid days": {
+     "n": 5752,
+     "deaths": 733,
+     "design_df": 32,
+     "mean_followup_years": 6.779,
+     "levels": [
+      3289.871,
+      7169.226,
+      11521.965
+     ],
+     "knots": [
+      2078.711,
+      8226.106,
+      16841.393
+     ],
+     "mean_steps": 8707.204,
+     "mean_age": 57.9,
+     "mean_valid_days": 6.64,
+     "hr": {
+      "middle": {
+       "hr": 0.486,
+       "lo": 0.4,
+       "hi": 0.59
+      },
+      "high": {
+       "hr": 0.364,
+       "lo": 0.264,
+       "hi": 0.501
+      }
+     },
+     "size": {
+      "middle": "consistent",
+      "high": "insufficient evidence"
+     },
+     "c_covariates": 0.827,
+     "c_with_steps": 0.835,
+     "rates": [
+      {
+       "n": 706,
+       "deaths": 307,
+       "per_1000_person_years": 70.247
+      },
+      {
+       "n": 1786,
+       "deaths": 246,
+       "per_1000_person_years": 17.266
+      },
+      {
+       "n": 1931,
+       "deaths": 119,
+       "per_1000_person_years": 7.317
+      },
+      {
+       "n": 1329,
+       "deaths": 61,
+       "per_1000_person_years": 6.263
+      }
+     ]
+    }
+   },
+   "groups": {
+    "Age": [
+     {
+      "group": "40-59",
+      "n": 3124,
+      "deaths": 147,
+      "hr": 0.395,
+      "lo": 0.264,
+      "hi": 0.592,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "60-69",
+      "n": 1533,
+      "deaths": 144,
+      "hr": 0.533,
+      "lo": 0.384,
+      "hi": 0.74,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "70+",
+      "n": 1431,
+      "deaths": 511,
+      "hr": 0.521,
+      "lo": 0.45,
+      "hi": 0.603,
+      "label": "consistent"
+     }
+    ],
+    "Sex": [
+     {
+      "group": "Men",
+      "n": 2889,
+      "deaths": 422,
+      "hr": 0.543,
+      "lo": 0.432,
+      "hi": 0.682,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "Women",
+      "n": 3199,
+      "deaths": 380,
+      "hr": 0.445,
+      "lo": 0.367,
+      "hi": 0.54,
+      "label": "insufficient evidence"
+     }
+    ],
+    "Race and Hispanic origin": [
+     {
+      "group": "NH white",
+      "n": 2565,
+      "deaths": 463,
+      "hr": 0.479,
+      "lo": 0.386,
+      "hi": 0.595,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "NH black",
+      "n": 1501,
+      "deaths": 188,
+      "hr": 0.579,
+      "lo": 0.457,
+      "hi": 0.734,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "NH Asian",
+      "n": 662,
+      "deaths": 39,
+      "hr": 0.323,
+      "lo": 0.187,
+      "hi": 0.556,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "Mexican American",
+      "n": 647,
+      "deaths": 49,
+      "hr": 0.572,
+      "lo": 0.394,
+      "hi": 0.83,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "Other",
+      "n": 713,
+      "deaths": 63,
+      "hr": 0.394,
+      "lo": 0.267,
+      "hi": 0.58,
+      "label": "insufficient evidence"
+     }
+    ],
+    "Income (PIR)": [
+     {
+      "group": "<1.30",
+      "n": 1801,
+      "deaths": 314,
+      "hr": 0.545,
+      "lo": 0.438,
+      "hi": 0.678,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "1.30-3.49",
+      "n": 1995,
+      "deaths": 294,
+      "hr": 0.521,
+      "lo": 0.42,
+      "hi": 0.645,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "3.50+",
+      "n": 1814,
+      "deaths": 136,
+      "hr": 0.436,
+      "lo": 0.345,
+      "hi": 0.55,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "not reported",
+      "n": 478,
+      "deaths": 58,
+      "hr": 0.411,
+      "lo": 0.227,
+      "hi": 0.743,
+      "label": "insufficient evidence"
+     }
+    ],
+    "Valid days": [
+     {
+      "group": "1-3 valid days",
+      "n": 336,
+      "deaths": 69,
+      "hr": 0.567,
+      "lo": 0.359,
+      "hi": 0.894,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "4-7 valid days",
+      "n": 5752,
+      "deaths": 733,
+      "hr": 0.493,
+      "lo": 0.408,
+      "hi": 0.595,
+      "label": "consistent"
+     }
+    ]
+   }
+  },
+  "actisteps": {
+   "algorithm": "ActiLife (second)",
+   "matched": {
+    "n": 6088,
+    "deaths": 802,
+    "design_df": 32,
+    "mean_followup_years": 6.766,
+    "levels": [
+     6644.024,
+     10409.774,
+     14247.433
+    ],
+    "knots": [
+     5316.963,
+     11280.379,
+     19042.933
+    ],
+    "mean_steps": 11583.956,
+    "mean_age": 57.863,
+    "mean_valid_days": 6.417,
+    "hr": {
+     "middle": {
+      "hr": 0.644,
+      "lo": 0.54,
+      "hi": 0.767
+     },
+     "high": {
+      "hr": 0.492,
+      "lo": 0.374,
+      "hi": 0.648
+     }
+    },
+    "size": {
+     "middle": "insufficient evidence",
+     "high": "insufficient evidence"
+    },
+    "c_covariates": 0.828,
+    "c_with_steps": 0.831,
+    "rates": [
+     {
+      "n": 741,
+      "deaths": 321,
+      "per_1000_person_years": 65.083
+     },
+     {
+      "n": 1863,
+      "deaths": 295,
+      "per_1000_person_years": 20.581
+     },
+     {
+      "n": 1989,
+      "deaths": 126,
+      "per_1000_person_years": 7.165
+     },
+     {
+      "n": 1495,
+      "deaths": 60,
+      "per_1000_person_years": 5.428
+     }
+    ],
+    "claims": {
+     "lower_mortality": true,
+     "graded": true,
+     "rates_fall": true,
+     "c_improves": true
+    }
+   },
+   "as_printed": {
+    "n": 6088,
+    "deaths": 802,
+    "design_df": 32,
+    "mean_followup_years": 6.766,
+    "levels": [
+     4000.0,
+     8000.0,
+     12000.0
+    ],
+    "knots": [
+     5316.963,
+     11280.379,
+     19042.933
+    ],
+    "mean_steps": 11583.956,
+    "mean_age": 57.863,
+    "mean_valid_days": 6.417,
+    "hr": {
+     "middle": {
+      "hr": 0.594,
+      "lo": 0.474,
+      "hi": 0.744
+     },
+     "high": {
+      "hr": 0.396,
+      "lo": 0.275,
+      "hi": 0.571
+     }
+    },
+    "size": {
+     "middle": "insufficient evidence",
+     "high": "insufficient evidence"
+    },
+    "c_covariates": 0.828,
+    "c_with_steps": 0.831,
+    "rates": [
+     {
+      "n": 135,
+      "deaths": 80,
+      "per_1000_person_years": 97.416
+     },
+     {
+      "n": 1188,
+      "deaths": 370,
+      "per_1000_person_years": 45.28
+     },
+     {
+      "n": 2194,
+      "deaths": 233,
+      "per_1000_person_years": 13.097
+     },
+     {
+      "n": 2571,
+      "deaths": 119,
+      "per_1000_person_years": 5.515
+     }
+    ],
+    "claims": {
+     "lower_mortality": true,
+     "graded": true,
+     "rates_fall": true,
+     "c_improves": true
+    }
+   },
+   "sensitivity": {
+    "without the first 24 months": {
+     "n": 5915,
+     "deaths": 629,
+     "design_df": 32,
+     "mean_followup_years": 4.89,
+     "levels": [
+      6644.024,
+      10409.774,
+      14247.433
+     ],
+     "knots": [
+      5533.222,
+      11351.0,
+      19094.965
+     ],
+     "mean_steps": 11664.901,
+     "mean_age": 57.62,
+     "mean_valid_days": 6.429,
+     "hr": {
+      "middle": {
+       "hr": 0.701,
+       "lo": 0.58,
+       "hi": 0.847
+      },
+      "high": {
+       "hr": 0.503,
+       "lo": 0.366,
+       "hi": 0.693
+      }
+     },
+     "size": {
+      "middle": "insufficient evidence",
+      "high": "insufficient evidence"
+     },
+     "c_covariates": 0.832,
+     "c_with_steps": 0.836,
+     "rates": [
+      {
+       "n": 650,
+       "deaths": 230,
+       "per_1000_person_years": 70.583
+      },
+      {
+       "n": 1814,
+       "deaths": 246,
+       "per_1000_person_years": 25.044
+      },
+      {
+       "n": 1972,
+       "deaths": 109,
+       "per_1000_person_years": 8.66
+      },
+      {
+       "n": 1479,
+       "deaths": 44,
+       "per_1000_person_years": 5.768
+      }
+     ]
+    },
+    "4 valid days": {
+     "n": 5752,
+     "deaths": 733,
+     "design_df": 32,
+     "mean_followup_years": 6.779,
+     "levels": [
+      6644.024,
+      10409.774,
+      14247.433
+     ],
+     "knots": [
+      5450.908,
+      11386.863,
+      19118.537
+     ],
+     "mean_steps": 11681.21,
+     "mean_age": 57.9,
+     "mean_valid_days": 6.64,
+     "hr": {
+      "middle": {
+       "hr": 0.624,
+       "lo": 0.521,
+       "hi": 0.749
+      },
+      "high": {
+       "hr": 0.475,
+       "lo": 0.353,
+       "hi": 0.637
+      }
+     },
+     "size": {
+      "middle": "insufficient evidence",
+      "high": "insufficient evidence"
+     },
+     "c_covariates": 0.827,
+     "c_with_steps": 0.832,
+     "rates": [
+      {
+       "n": 646,
+       "deaths": 279,
+       "per_1000_person_years": 64.072
+      },
+      {
+       "n": 1767,
+       "deaths": 285,
+       "per_1000_person_years": 20.872
+      },
+      {
+       "n": 1889,
+       "deaths": 112,
+       "per_1000_person_years": 6.577
+      },
+      {
+       "n": 1450,
+       "deaths": 57,
+       "per_1000_person_years": 5.256
+      }
+     ]
+    }
+   },
+   "groups": {
+    "Age": [
+     {
+      "group": "40-59",
+      "n": 3124,
+      "deaths": 147,
+      "hr": 0.47,
+      "lo": 0.32,
+      "hi": 0.692,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "60-69",
+      "n": 1533,
+      "deaths": 144,
+      "hr": 0.632,
+      "lo": 0.402,
+      "hi": 0.993,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "70+",
+      "n": 1431,
+      "deaths": 511,
+      "hr": 0.688,
+      "lo": 0.589,
+      "hi": 0.805,
+      "label": "insufficient evidence"
+     }
+    ],
+    "Sex": [
+     {
+      "group": "Men",
+      "n": 2889,
+      "deaths": 422,
+      "hr": 0.637,
+      "lo": 0.516,
+      "hi": 0.786,
+      "label": "consistent"
+     },
+     {
+      "group": "Women",
+      "n": 3199,
+      "deaths": 380,
+      "hr": 0.656,
+      "lo": 0.543,
+      "hi": 0.792,
+      "label": "consistent"
+     }
+    ],
+    "Race and Hispanic origin": [
+     {
+      "group": "NH white",
+      "n": 2565,
+      "deaths": 463,
+      "hr": 0.655,
+      "lo": 0.531,
+      "hi": 0.807,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "NH black",
+      "n": 1501,
+      "deaths": 188,
+      "hr": 0.615,
+      "lo": 0.475,
+      "hi": 0.796,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "NH Asian",
+      "n": 662,
+      "deaths": 39,
+      "hr": 0.72,
+      "lo": 0.422,
+      "hi": 1.229,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "Mexican American",
+      "n": 647,
+      "deaths": 49,
+      "hr": 0.673,
+      "lo": 0.407,
+      "hi": 1.112,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "Other",
+      "n": 713,
+      "deaths": 63,
+      "hr": 0.523,
+      "lo": 0.326,
+      "hi": 0.838,
+      "label": "insufficient evidence"
+     }
+    ],
+    "Income (PIR)": [
+     {
+      "group": "<1.30",
+      "n": 1801,
+      "deaths": 314,
+      "hr": 0.708,
+      "lo": 0.562,
+      "hi": 0.892,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "1.30-3.49",
+      "n": 1995,
+      "deaths": 294,
+      "hr": 0.657,
+      "lo": 0.531,
+      "hi": 0.813,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "3.50+",
+      "n": 1814,
+      "deaths": 136,
+      "hr": 0.565,
+      "lo": 0.458,
+      "hi": 0.697,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "not reported",
+      "n": 478,
+      "deaths": 58,
+      "hr": 0.667,
+      "lo": 0.348,
+      "hi": 1.279,
+      "label": "insufficient evidence"
+     }
+    ],
+    "Valid days": [
+     {
+      "group": "1-3 valid days",
+      "n": 336,
+      "deaths": 69,
+      "hr": 0.985,
+      "lo": 0.644,
+      "hi": 1.508,
+      "label": "insufficient evidence"
+     },
+     {
+      "group": "4-7 valid days",
+      "n": 5752,
+      "deaths": 733,
+      "hr": 0.633,
+      "lo": 0.528,
+      "hi": 0.758,
+      "label": "consistent"
+     }
+    ]
+   }
+  }
+ },
+ "source": {
+  "middle": {
+   "hr": 0.49,
+   "lo": 0.44,
+   "hi": 0.55
+  },
+  "high": {
+   "hr": 0.35,
+   "lo": 0.28,
+   "hi": 0.45
+  }
+ },
+ "note": "Real public data the source did not use. Aggregates only; counts below 11 suppressed.",
+ "seconds": 51.9
+}

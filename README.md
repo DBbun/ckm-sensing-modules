@@ -5,14 +5,14 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Prototype v0.1, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Prototype v0.3, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
 
 | Module | Source | Open data | What the rerun is |
 |---|---|---|---|
-| [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 accelerometry and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial; see the module README) |
+| [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 and 2011-2014 step counts and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial), then an independent check on 6,088 adults the source did not use (NHANES 2011-2014, wrist monitor) |
 | [`cgm_gmi`](cgm_gmi/) | Bergenstal et al., Diabetes Care 2018 (PMID 30224348); Battelino et al., Diabetes Care 2019 (PMID 31177185): GMI and time in range | BIG IDEAs and CGMacros (PhysioNet, open access) | A rerun on open data the sources did not use |
 | [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (no open paired dataset exists for a rerun) |
 
@@ -45,12 +45,12 @@ passed wide intervals as consistent.
 ## Data
 
 No data files are in this repository. Each module's `fetch.py` downloads the public files it needs into a folder you
-choose and writes a SHA-256 manifest; the `data_manifest*.tsv` files list the exact files behind v0.1, so a new
+choose and writes a SHA-256 manifest; the `data_manifest*.tsv` files list the exact files behind the results, so a new
 download whose hashes differ shows that the publisher changed a file. Results in `results/` are aggregates only.
 Synthetic data appear only in self-tests and are labeled as such.
 
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
-Statistics; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
+Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
 (non-commercial use only).
 
 ## Requirements
@@ -61,7 +61,7 @@ folder as the second argument.
 
 ## AI disclosure
 
-Code and documentation were written with AI assistance (Claude Code, Anthropic, model claude-opus-5-5). Uri Kartoun,
+Code and documentation were written with AI assistance (Claude Code, Anthropic, models claude-opus-5-5 and claude-opus-5-6). Uri Kartoun,
 PhD (DBbun LLC) chose the sources, the analyses and the rules, and reviews the results.
 
 ## License

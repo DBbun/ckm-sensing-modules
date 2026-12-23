@@ -52,16 +52,18 @@ def read_mortality(d):
     return m
 
 
-def code_covariates(d):
-    demo = read_xpt(d, "DEMO_D", ["RIDSTATR", "RIAGENDR", "RIDAGEYR", "RIDRETH1", "DMDEDUC2", "INDFMPIR",
+def code_covariates(d, c="D", read=None):
+    """c is the letter of the NHANES cycle in the file names; read can fetch files from more than one folder."""
+    read_xpt_, cyc = read or read_xpt, c
+    demo = read_xpt_(d, f"DEMO_{cyc}", ["RIDSTATR", "RIAGENDR", "RIDAGEYR", "RIDRETH1", "DMDEDUC2", "INDFMPIR",
                                   "RIDEXMON", "WTMEC2YR", "SDMVPSU", "SDMVSTRA"])
-    bmx = read_xpt(d, "BMX_D", ["BMXBMI"])
-    smq = read_xpt(d, "SMQ_D", ["SMQ020", "SMQ040"])
-    alq = read_xpt(d, "ALQ_D", ["ALQ101", "ALQ110", "ALQ120Q"])
-    diq = read_xpt(d, "DIQ_D", ["DIQ010"])
-    mcq = read_xpt(d, "MCQ_D", ["MCQ160B", "MCQ160C", "MCQ160F", "MCQ160G", "MCQ160K", "MCQ170K", "MCQ220"])
-    hsq = read_xpt(d, "HSQ_D", ["HSD010"])
-    pfq = read_xpt(d, "PFQ_D", ["PFQ061B", "PFQ061C"])
+    bmx = read_xpt_(d, f"BMX_{cyc}", ["BMXBMI"])
+    smq = read_xpt_(d, f"SMQ_{cyc}", ["SMQ020", "SMQ040"])
+    alq = read_xpt_(d, f"ALQ_{cyc}", ["ALQ101", "ALQ110", "ALQ120Q"])
+    diq = read_xpt_(d, f"DIQ_{cyc}", ["DIQ010"])
+    mcq = read_xpt_(d, f"MCQ_{cyc}", ["MCQ160B", "MCQ160C", "MCQ160F", "MCQ160G", "MCQ160K", "MCQ170K", "MCQ220"])
+    hsq = read_xpt_(d, f"HSQ_{cyc}", ["HSD010"])
+    pfq = read_xpt_(d, f"PFQ_{cyc}", ["PFQ061B", "PFQ061C"])
     df = demo
     for t in (bmx, smq, alq, diq, mcq, hsq, pfq):
         df = df.merge(t, on="SEQN", how="left")

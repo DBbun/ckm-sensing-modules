@@ -1,0 +1,54 @@
+Module 1 on NHANES 2011-2014, 2026-12-22. Levels are the steps at the percentiles [0.106, 0.411, 0.766] that 4,000, 8,000 and 12,000 steps have in 2005-2006
+flow {'examined_age40': 7149, 'with_monitor_record': 6277, 'with_a_valid_day': 6099, 'and_mortality_eligible': 6088}
+
+stepcount, SSL version (main), matched: n=6088 deaths=802 follow-up 6.766 y, mean steps 8626, levels [3290, 7169, 11522]
+  middle 0.49 (0.41-0.58) [consistent; source 0.49 (0.44-0.55)]   high 0.37 (0.28-0.49) [insufficient evidence; source 0.35 (0.28-0.45)]
+  claims {'lower_mortality': True, 'graded': True, 'rates_fall': True, 'c_improves': True}; C 0.828 -> 0.834; rates [72.837, 17.105, 7.769, 6.422]; groups n [782, 1899, 2029, 1378] deaths [344, 262, 132, 64]
+
+stepcount, SSL version (main), as_printed: n=6088 deaths=802 follow-up 6.766 y, mean steps 8626, levels [4000, 8000, 12000]
+  middle 0.51 (0.43-0.61) [consistent; source 0.49 (0.44-0.55)]   high 0.43 (0.33-0.56) [insufficient evidence; source 0.35 (0.28-0.45)]
+  claims {'lower_mortality': True, 'graded': True, 'rates_fall': True, 'c_improves': True}; C 0.828 -> 0.834; rates [61.791, 14.471, 6.799, 6.318]; groups n [1020, 2103, 1741, 1224] deaths [396, 250, 102, 54]
+  without the first 24 months: n=5915 deaths=629 middle 0.54 (0.45-0.67) high 0.41 (0.29-0.58)
+  4 valid days: n=5752 deaths=733 middle 0.49 (0.40-0.59) high 0.36 (0.26-0.50)
+  Age                        40-59              n=3124 deaths=147 0.40 (0.26-0.59) [insufficient evidence]
+  Age                        60-69              n=1533 deaths=144 0.53 (0.38-0.74) [insufficient evidence]
+  Age                        70+                n=1431 deaths=511 0.52 (0.45-0.60) [consistent]
+  Sex                        Men                n=2889 deaths=422 0.54 (0.43-0.68) [insufficient evidence]
+  Sex                        Women              n=3199 deaths=380 0.45 (0.37-0.54) [insufficient evidence]
+  Race and Hispanic origin   NH white           n=2565 deaths=463 0.48 (0.39-0.59) [insufficient evidence]
+  Race and Hispanic origin   NH black           n=1501 deaths=188 0.58 (0.46-0.73) [insufficient evidence]
+  Race and Hispanic origin   NH Asian           n=662 deaths=39 0.32 (0.19-0.56) [insufficient evidence]
+  Race and Hispanic origin   Mexican American   n=647 deaths=49 0.57 (0.39-0.83) [insufficient evidence]
+  Race and Hispanic origin   Other              n=713 deaths=63 0.39 (0.27-0.58) [insufficient evidence]
+  Income (PIR)               <1.30              n=1801 deaths=314 0.55 (0.44-0.68) [insufficient evidence]
+  Income (PIR)               1.30-3.49          n=1995 deaths=294 0.52 (0.42-0.65) [insufficient evidence]
+  Income (PIR)               3.50+              n=1814 deaths=136 0.44 (0.34-0.55) [insufficient evidence]
+  Income (PIR)               not reported       n=478 deaths=58 0.41 (0.23-0.74) [insufficient evidence]
+  Valid days                 1-3 valid days     n=336 deaths=69 0.57 (0.36-0.89) [insufficient evidence]
+  Valid days                 4-7 valid days     n=5752 deaths=733 0.49 (0.41-0.59) [consistent]
+
+ActiLife (second), matched: n=6088 deaths=802 follow-up 6.766 y, mean steps 11584, levels [6644, 10410, 14247]
+  middle 0.64 (0.54-0.77) [insufficient evidence; source 0.49 (0.44-0.55)]   high 0.49 (0.37-0.65) [insufficient evidence; source 0.35 (0.28-0.45)]
+  claims {'lower_mortality': True, 'graded': True, 'rates_fall': True, 'c_improves': True}; C 0.828 -> 0.831; rates [65.083, 20.581, 7.165, 5.428]; groups n [741, 1863, 1989, 1495] deaths [321, 295, 126, 60]
+
+ActiLife (second), as_printed: n=6088 deaths=802 follow-up 6.766 y, mean steps 11584, levels [4000, 8000, 12000]
+  middle 0.59 (0.47-0.74) [insufficient evidence; source 0.49 (0.44-0.55)]   high 0.40 (0.28-0.57) [insufficient evidence; source 0.35 (0.28-0.45)]
+  claims {'lower_mortality': True, 'graded': True, 'rates_fall': True, 'c_improves': True}; C 0.828 -> 0.831; rates [97.416, 45.28, 13.097, 5.515]; groups n [135, 1188, 2194, 2571] deaths [80, 370, 233, 119]
+  without the first 24 months: n=5915 deaths=629 middle 0.70 (0.58-0.85) high 0.50 (0.37-0.69)
+  4 valid days: n=5752 deaths=733 middle 0.62 (0.52-0.75) high 0.47 (0.35-0.64)
+  Age                        40-59              n=3124 deaths=147 0.47 (0.32-0.69) [insufficient evidence]
+  Age                        60-69              n=1533 deaths=144 0.63 (0.40-0.99) [insufficient evidence]
+  Age                        70+                n=1431 deaths=511 0.69 (0.59-0.81) [insufficient evidence]
+  Sex                        Men                n=2889 deaths=422 0.64 (0.52-0.79) [consistent]
+  Sex                        Women              n=3199 deaths=380 0.66 (0.54-0.79) [consistent]
+  Race and Hispanic origin   NH white           n=2565 deaths=463 0.66 (0.53-0.81) [insufficient evidence]
+  Race and Hispanic origin   NH black           n=1501 deaths=188 0.61 (0.47-0.80) [insufficient evidence]
+  Race and Hispanic origin   NH Asian           n=662 deaths=39 0.72 (0.42-1.23) [insufficient evidence]
+  Race and Hispanic origin   Mexican American   n=647 deaths=49 0.67 (0.41-1.11) [insufficient evidence]
+  Race and Hispanic origin   Other              n=713 deaths=63 0.52 (0.33-0.84) [insufficient evidence]
+  Income (PIR)               <1.30              n=1801 deaths=314 0.71 (0.56-0.89) [insufficient evidence]
+  Income (PIR)               1.30-3.49          n=1995 deaths=294 0.66 (0.53-0.81) [insufficient evidence]
+  Income (PIR)               3.50+              n=1814 deaths=136 0.56 (0.46-0.70) [insufficient evidence]
+  Income (PIR)               not reported       n=478 deaths=58 0.67 (0.35-1.28) [insufficient evidence]
+  Valid days                 1-3 valid days     n=336 deaths=69 0.98 (0.64-1.51) [insufficient evidence]
+  Valid days                 4-7 valid days     n=5752 deaths=733 0.63 (0.53-0.76) [consistent]
