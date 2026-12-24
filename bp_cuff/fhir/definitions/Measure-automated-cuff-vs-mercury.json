@@ -1,0 +1,444 @@
+{
+ "resourceType": "Measure",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Measure: mean systolic difference, mercury minus automated cuff, by group</div>"
+ },
+ "id": "automated-cuff-vs-mercury",
+ "url": "https://dbbun.com/fhir/Measure/automated-cuff-vs-mercury",
+ "version": "0.2.0",
+ "name": "AutomatedCuffVersusMercury",
+ "title": "Automated cuff against mercury, by group",
+ "status": "draft",
+ "date": "2026-12-23",
+ "publisher": "DBbun LLC",
+ "description": "Mean systolic difference between a mercury reading and an automated upper-arm cuff in the same adults, with 95% confidence limits. After Ostchega et al., 2021 and 2022.",
+ "scoring": {
+  "coding": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
+    "code": "continuous-variable",
+    "display": "Continuous Variable"
+   }
+  ]
+ },
+ "group": [
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+      "code": "mean",
+      "display": "Mean systolic difference, mercury minus automated cuff"
+     }
+    ],
+    "text": "Mean systolic difference, mercury minus automated cuff"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 18 and over with three complete readings by both methods, not pregnant"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-age",
+        "display": "Age"
+       }
+      ],
+      "text": "Age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-race-and-hispanic-origin",
+        "display": "Race and Hispanic origin"
+       }
+      ],
+      "text": "Race and Hispanic origin"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-income-to-poverty-ratio",
+        "display": "Income-to-poverty ratio"
+       }
+      ],
+      "text": "Income-to-poverty ratio"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-education-20",
+        "display": "Education (20+)"
+       }
+      ],
+      "text": "Education (20+)"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-healthcare-visits-past-year",
+        "display": "Healthcare visits, past year"
+       }
+      ],
+      "text": "Healthcare visits, past year"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-body-mass-index",
+        "display": "Body mass index"
+       }
+      ],
+      "text": "Body mass index"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-diabetes",
+        "display": "Diabetes"
+       }
+      ],
+      "text": "Diabetes"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-cuff-size-mercury",
+        "display": "Cuff size (mercury)"
+       }
+      ],
+      "text": "Cuff size (mercury)"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+      "code": "low",
+      "display": "Lower 95% confidence limit of the mean difference"
+     }
+    ],
+    "text": "Lower 95% confidence limit of the mean difference"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 18 and over with three complete readings by both methods, not pregnant"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-age",
+        "display": "Age"
+       }
+      ],
+      "text": "Age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-race-and-hispanic-origin",
+        "display": "Race and Hispanic origin"
+       }
+      ],
+      "text": "Race and Hispanic origin"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-income-to-poverty-ratio",
+        "display": "Income-to-poverty ratio"
+       }
+      ],
+      "text": "Income-to-poverty ratio"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-education-20",
+        "display": "Education (20+)"
+       }
+      ],
+      "text": "Education (20+)"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-healthcare-visits-past-year",
+        "display": "Healthcare visits, past year"
+       }
+      ],
+      "text": "Healthcare visits, past year"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-body-mass-index",
+        "display": "Body mass index"
+       }
+      ],
+      "text": "Body mass index"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-diabetes",
+        "display": "Diabetes"
+       }
+      ],
+      "text": "Diabetes"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-cuff-size-mercury",
+        "display": "Cuff size (mercury)"
+       }
+      ],
+      "text": "Cuff size (mercury)"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+      "code": "high",
+      "display": "Upper 95% confidence limit of the mean difference"
+     }
+    ],
+    "text": "Upper 95% confidence limit of the mean difference"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 18 and over with three complete readings by both methods, not pregnant"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-age",
+        "display": "Age"
+       }
+      ],
+      "text": "Age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-race-and-hispanic-origin",
+        "display": "Race and Hispanic origin"
+       }
+      ],
+      "text": "Race and Hispanic origin"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-income-to-poverty-ratio",
+        "display": "Income-to-poverty ratio"
+       }
+      ],
+      "text": "Income-to-poverty ratio"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-education-20",
+        "display": "Education (20+)"
+       }
+      ],
+      "text": "Education (20+)"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-healthcare-visits-past-year",
+        "display": "Healthcare visits, past year"
+       }
+      ],
+      "text": "Healthcare visits, past year"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-body-mass-index",
+        "display": "Body mass index"
+       }
+      ],
+      "text": "Body mass index"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-diabetes",
+        "display": "Diabetes"
+       }
+      ],
+      "text": "Diabetes"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-cuff-size-mercury",
+        "display": "Cuff size (mercury)"
+       }
+      ],
+      "text": "Cuff size (mercury)"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "tool": "official HL7 FHIR validator 7.0.10",
+ "fhir": "R4 (4.0.1)",
+ "terminology_checking": "on",
+ "errors": 0,
+ "warnings": 3,
+ "files": {
+  "fhir/SYNTHETIC_people_bundle.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 72
+  },
+  "fhir/population_result_bundle.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 30
+  },
+  "fhir/definitions/Measure-automated-cuff-vs-mercury.json": {
+   "errors": 0,
+   "warnings": 3,
+   "notes": 30
+  },
+  "fhir/definitions/CodeSystem-cuff-module-codes.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  },
+  "fhir/definitions/StructureDefinition-group-label.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  }
+ },
+ "warning_texts": [
+  "The expression language text/plain is not supported, so can't be validated"
+ ],
+ "sha256": {
+  "fhir/SYNTHETIC_people_bundle.json": "d7aa65868f99e716aca62b3ebd38c0cdaf808cf0072042131c2ec77a9f257526",
+  "fhir/population_result_bundle.json": "391083044ba8785bd7c6fb9a8242a2ba636601236d8d4033d2e383a792f7dd91",
+  "fhir/definitions/Measure-automated-cuff-vs-mercury.json": "60575d6c49395d42a81c6f51840cbb26de4d6478c1e1fac940c5563155f3f7e5",
+  "fhir/definitions/CodeSystem-cuff-module-codes.json": "139a8369d86ee4e5bdcecc134f6ebd8fca5c086dff36a25fb3537b593f03081f",
+  "fhir/definitions/StructureDefinition-group-label.json": "cf183352758cce88b95a57b35152ec9195091bcd1dc84b05ec1a357d56916b01"
+ }
+}

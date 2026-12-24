@@ -1,0 +1,63 @@
+{
+ "resourceType": "StructureDefinition",
+ "id": "group-label",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Two labels for one population group</div>"
+ },
+ "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+ "version": "0.2.0",
+ "name": "GroupLabel",
+ "title": "Fairness and consistency labels of a group",
+ "status": "draft",
+ "date": "2026-12-23",
+ "publisher": "DBbun LLC",
+ "description": "Two labels for one population group: check 5 (against the overall value) and distance from the reference (added after the first results).",
+ "fhirVersion": "4.0.1",
+ "kind": "complex-type",
+ "abstract": false,
+ "context": [
+  {
+   "type": "element",
+   "expression": "MeasureReport.group"
+  },
+  {
+   "type": "element",
+   "expression": "MeasureReport.group.stratifier.stratum"
+  }
+ ],
+ "type": "Extension",
+ "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+ "derivation": "constraint",
+ "differential": {
+  "element": [
+   {
+    "id": "Extension",
+    "path": "Extension",
+    "short": "Label of a population group",
+    "definition": "The label a group gets in the fairness and consistency check, in words.",
+    "max": "2"
+   },
+   {
+    "id": "Extension.extension",
+    "path": "Extension.extension",
+    "max": "0"
+   },
+   {
+    "id": "Extension.url",
+    "path": "Extension.url",
+    "fixedUri": "https://dbbun.com/fhir/StructureDefinition/group-label"
+   },
+   {
+    "id": "Extension.value[x]",
+    "path": "Extension.value[x]",
+    "min": 1,
+    "type": [
+     {
+      "code": "string"
+     }
+    ]
+   }
+  ]
+ }
+}

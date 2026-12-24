@@ -1,0 +1,4195 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "type": "collection",
+ "timestamp": "2026-12-23T12:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bfecd919-a24b-5a4a-887f-f63b6924e918",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun cuff module 0.2.0</div>"
+    },
+    "status": "active",
+    "owner": {
+     "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+    },
+    "deviceName": [
+     {
+      "name": "DBbun cuff module",
+      "type": "user-friendly-name"
+     }
+    ],
+    "version": [
+     {
+      "value": "0.2.0"
+     }
+    ],
+    "type": {
+     "text": "Software"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:80f7b775-bf0a-5067-9c0b-d91d391eca9d",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Mercury sphygmomanometer (simulated), cuff adult</div>"
+    },
+    "status": "active",
+    "deviceName": [
+     {
+      "name": "Mercury sphygmomanometer (simulated)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Mercury sphygmomanometer"
+    },
+    "property": [
+     {
+      "type": {
+       "text": "Cuff size"
+      },
+      "valueCode": [
+       {
+        "text": "adult"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4bafc2d2-8d47-5883-8d1c-1b50d55cf8b4",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Mercury sphygmomanometer (simulated), cuff large</div>"
+    },
+    "status": "active",
+    "deviceName": [
+     {
+      "name": "Mercury sphygmomanometer (simulated)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Mercury sphygmomanometer"
+    },
+    "property": [
+     {
+      "type": {
+       "text": "Cuff size"
+      },
+      "valueCode": [
+       {
+        "text": "large"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6e406be9-8e76-5dd0-84d2-32764dc58ec9",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Mercury sphygmomanometer (simulated), cuff extra-large</div>"
+    },
+    "status": "active",
+    "deviceName": [
+     {
+      "name": "Mercury sphygmomanometer (simulated)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Mercury sphygmomanometer"
+    },
+    "property": [
+     {
+      "type": {
+       "text": "Cuff size"
+      },
+      "valueCode": [
+       {
+        "text": "extra-large"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9b2e6306-21f5-56e9-84ca-fe97100c013c",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Automated upper-arm cuff (simulated), cuff adult</div>"
+    },
+    "status": "active",
+    "deviceName": [
+     {
+      "name": "Automated upper-arm cuff (simulated)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Automated upper-arm blood pressure monitor"
+    },
+    "property": [
+     {
+      "type": {
+       "text": "Cuff size"
+      },
+      "valueCode": [
+       {
+        "text": "adult"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:83f903cf-0ed5-591f-bc17-64ad59923245",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Automated upper-arm cuff (simulated), cuff large</div>"
+    },
+    "status": "active",
+    "deviceName": [
+     {
+      "name": "Automated upper-arm cuff (simulated)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Automated upper-arm blood pressure monitor"
+    },
+    "property": [
+     {
+      "type": {
+       "text": "Cuff size"
+      },
+      "valueCode": [
+       {
+        "text": "large"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3edb13cc-cbda-5b90-99be-ac7f07c692c0",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Automated upper-arm cuff (simulated), cuff extra-large</div>"
+    },
+    "status": "active",
+    "deviceName": [
+     {
+      "name": "Automated upper-arm cuff (simulated)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Automated upper-arm blood pressure monitor"
+    },
+    "property": [
+     {
+      "type": {
+       "text": "Cuff size"
+      },
+      "valueCode": [
+       {
+        "text": "extra-large"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:68c7f0f6-899e-585f-a533-bfc77e00ba7f",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000008"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1958"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1c07647c-f926-5294-a921-34666ba9eba2",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 1: 140/58 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:68c7f0f6-899e-585f-a533-bfc77e00ba7f"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:80f7b775-bf0a-5067-9c0b-d91d391eca9d"
+    },
+    "effectiveDateTime": "2027-03-01T09:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 140,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 58,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5b5ed59f-273d-5e13-b06b-f7464765b475",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 2: 140/64 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:68c7f0f6-899e-585f-a533-bfc77e00ba7f"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:80f7b775-bf0a-5067-9c0b-d91d391eca9d"
+    },
+    "effectiveDateTime": "2027-03-01T09:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 140,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 64,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84372f83-3871-5557-9c65-9f950d178238",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 3: 144/62 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:68c7f0f6-899e-585f-a533-bfc77e00ba7f"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:80f7b775-bf0a-5067-9c0b-d91d391eca9d"
+    },
+    "effectiveDateTime": "2027-03-01T09:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 144,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 62,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3d24bbe7-09cf-5ca9-9fb8-3384f3f2a38a",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 1: 148/64 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:68c7f0f6-899e-585f-a533-bfc77e00ba7f"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:9b2e6306-21f5-56e9-84ca-fe97100c013c"
+    },
+    "effectiveDateTime": "2027-03-01T10:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 148,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 64,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b28bb19a-f99d-5f65-821f-0487483a1615",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 2: 147/62 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:68c7f0f6-899e-585f-a533-bfc77e00ba7f"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:9b2e6306-21f5-56e9-84ca-fe97100c013c"
+    },
+    "effectiveDateTime": "2027-03-01T10:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 147,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 62,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3e424a8b-c8fb-5197-b6ee-624f5ebf6f64",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 3: not taken; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:68c7f0f6-899e-585f-a533-bfc77e00ba7f"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:9b2e6306-21f5-56e9-84ca-fe97100c013c"
+    },
+    "effectiveDateTime": "2027-03-01T10:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "dataAbsentReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+         "code": "not-performed",
+         "display": "Not Performed"
+        }
+       ],
+       "text": "Reading not taken; not counted as zero"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "dataAbsentReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+         "code": "not-performed",
+         "display": "Not Performed"
+        }
+       ],
+       "text": "Reading not taken; not counted as zero"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b164e795-9f6b-5571-9f55-11c50fbf54d5",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000014"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1967"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:86521f90-7790-545c-9edd-ea14ca954b7f",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 1: 122/68 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:b164e795-9f6b-5571-9f55-11c50fbf54d5"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:80f7b775-bf0a-5067-9c0b-d91d391eca9d"
+    },
+    "effectiveDateTime": "2027-03-01T09:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 122,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 68,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a17a6e6b-bd34-5a29-b49e-d1f5ea0c69ec",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 2: 116/74 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:b164e795-9f6b-5571-9f55-11c50fbf54d5"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:80f7b775-bf0a-5067-9c0b-d91d391eca9d"
+    },
+    "effectiveDateTime": "2027-03-01T09:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 116,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 74,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6afa9ff0-4acb-5fc2-b02d-c9725f81957c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 3: 120/70 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:b164e795-9f6b-5571-9f55-11c50fbf54d5"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:80f7b775-bf0a-5067-9c0b-d91d391eca9d"
+    },
+    "effectiveDateTime": "2027-03-01T09:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 120,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 70,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e7e4bda-d8c3-5d52-aed5-90f0a28a351c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 1: 120/59 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:b164e795-9f6b-5571-9f55-11c50fbf54d5"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:9b2e6306-21f5-56e9-84ca-fe97100c013c"
+    },
+    "effectiveDateTime": "2027-03-01T10:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 120,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 59,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6c18a3eb-8790-5543-b896-71760dcf8589",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 2: 1214/59 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:b164e795-9f6b-5571-9f55-11c50fbf54d5"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:9b2e6306-21f5-56e9-84ca-fe97100c013c"
+    },
+    "effectiveDateTime": "2027-03-01T10:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 1214,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 59,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ],
+    "note": [
+     {
+      "text": "Typed value out of the plausible range (systolic 60-270 mm Hg); left out of averages. Check the entry."
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c1dbee69-0ee9-54df-8712-1bfcd9340d9e",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 3: 116/64 mmHg; cuff adult</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:b164e795-9f6b-5571-9f55-11c50fbf54d5"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:9b2e6306-21f5-56e9-84ca-fe97100c013c"
+    },
+    "effectiveDateTime": "2027-03-01T10:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 116,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 64,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:86ac2708-3e0e-5adf-96d4-f9d923e8eea1",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000006"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1979"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:85bbf259-30b9-5f36-b138-28ab84f6210a",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 1: 120/78 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:86ac2708-3e0e-5adf-96d4-f9d923e8eea1"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4bafc2d2-8d47-5883-8d1c-1b50d55cf8b4"
+    },
+    "effectiveDateTime": "2027-03-01T09:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 120,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 78,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b705ac9-1235-520d-be3d-d9b3722b207c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 2: 110/74 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:86ac2708-3e0e-5adf-96d4-f9d923e8eea1"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4bafc2d2-8d47-5883-8d1c-1b50d55cf8b4"
+    },
+    "effectiveDateTime": "2027-03-01T09:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 110,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 74,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:33292e63-5bdf-538a-98da-40b4db6e3fd3",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 3: 122/74 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:86ac2708-3e0e-5adf-96d4-f9d923e8eea1"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4bafc2d2-8d47-5883-8d1c-1b50d55cf8b4"
+    },
+    "effectiveDateTime": "2027-03-01T09:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 122,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 74,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:26da1021-b18a-5d0b-b473-a637e6c6775b",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 1: 119/75 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:86ac2708-3e0e-5adf-96d4-f9d923e8eea1"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:83f903cf-0ed5-591f-bc17-64ad59923245"
+    },
+    "effectiveDateTime": "2027-03-01T10:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 119,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 75,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0898f9d7-8667-5d14-854f-1db149e87de8",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 2: 120/76 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:86ac2708-3e0e-5adf-96d4-f9d923e8eea1"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:83f903cf-0ed5-591f-bc17-64ad59923245"
+    },
+    "effectiveDateTime": "2027-03-01T10:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 120,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 76,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:264c8bb7-25f0-555f-874b-d43c51f015e8",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 3: 124/79 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:86ac2708-3e0e-5adf-96d4-f9d923e8eea1"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:83f903cf-0ed5-591f-bc17-64ad59923245"
+    },
+    "effectiveDateTime": "2027-03-01T10:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 124,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 79,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a1d7c8cb-a09d-54d2-a24d-64c487607b4b",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000003"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1975"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:02b21dae-6c9c-53e8-b7c2-0d70bd8e303c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 1: 132/92 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1d7c8cb-a09d-54d2-a24d-64c487607b4b"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4bafc2d2-8d47-5883-8d1c-1b50d55cf8b4"
+    },
+    "effectiveDateTime": "2027-03-01T09:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 92,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d835365b-4982-5783-8aa4-dfde815e598c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 2: 132/88 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1d7c8cb-a09d-54d2-a24d-64c487607b4b"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4bafc2d2-8d47-5883-8d1c-1b50d55cf8b4"
+    },
+    "effectiveDateTime": "2027-03-01T09:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 88,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e4e1b16d-df06-5777-9683-216230db7e3c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 3: 130/84 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1d7c8cb-a09d-54d2-a24d-64c487607b4b"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4bafc2d2-8d47-5883-8d1c-1b50d55cf8b4"
+    },
+    "effectiveDateTime": "2027-03-01T09:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 130,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 84,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e08fbd9b-cc47-51da-aa87-a7cab275a466",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 1: 127/89 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1d7c8cb-a09d-54d2-a24d-64c487607b4b"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:83f903cf-0ed5-591f-bc17-64ad59923245"
+    },
+    "effectiveDateTime": "2027-03-01T10:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 127,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 89,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:37a61cfe-591b-5df3-9e1d-f90a212c38a1",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 2: 132/91 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1d7c8cb-a09d-54d2-a24d-64c487607b4b"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:83f903cf-0ed5-591f-bc17-64ad59923245"
+    },
+    "effectiveDateTime": "2027-03-01T10:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 91,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7584a4e1-e36c-57d5-a4ba-67fabcd0a2dc",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 3: 130/88 mmHg; cuff large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1d7c8cb-a09d-54d2-a24d-64c487607b4b"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:83f903cf-0ed5-591f-bc17-64ad59923245"
+    },
+    "effectiveDateTime": "2027-03-01T10:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 130,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 88,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:73dcef76-c0c0-5d69-9fdf-86675d7f5ed9",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000044"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1986"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:28b0e8ac-7a0d-5efb-a230-4adf37cdb19b",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 1: 114/62 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:73dcef76-c0c0-5d69-9fdf-86675d7f5ed9"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:6e406be9-8e76-5dd0-84d2-32764dc58ec9"
+    },
+    "effectiveDateTime": "2027-03-01T09:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 114,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 62,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0e27e67b-a697-5da4-89f6-dd28db1b7576",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 2: 110/66 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:73dcef76-c0c0-5d69-9fdf-86675d7f5ed9"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:6e406be9-8e76-5dd0-84d2-32764dc58ec9"
+    },
+    "effectiveDateTime": "2027-03-01T09:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 110,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 66,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:88496b14-8e14-5c4f-9633-f3a5a129cbef",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 3: 108/70 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:73dcef76-c0c0-5d69-9fdf-86675d7f5ed9"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:6e406be9-8e76-5dd0-84d2-32764dc58ec9"
+    },
+    "effectiveDateTime": "2027-03-01T09:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 108,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 70,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:62f0ae88-ca5e-5f05-ab37-d96c6f16eb79",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 1: 103/74 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:73dcef76-c0c0-5d69-9fdf-86675d7f5ed9"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:3edb13cc-cbda-5b90-99be-ac7f07c692c0"
+    },
+    "effectiveDateTime": "2027-03-01T10:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 103,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 74,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:02b9411b-15c0-5ef9-8f1f-2326b084f4bc",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 2: 107/75 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:73dcef76-c0c0-5d69-9fdf-86675d7f5ed9"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:3edb13cc-cbda-5b90-99be-ac7f07c692c0"
+    },
+    "effectiveDateTime": "2027-03-01T10:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 107,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 75,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:59c3a9a7-09fc-5fa6-ad54-45b49184fb85",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 3: 104/81 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:73dcef76-c0c0-5d69-9fdf-86675d7f5ed9"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:3edb13cc-cbda-5b90-99be-ac7f07c692c0"
+    },
+    "effectiveDateTime": "2027-03-01T10:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 104,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 81,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:80338769-9ea8-5b6a-9eb0-b75f6376b958",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000077"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1948"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:510fe5d7-fcab-5110-8157-e62ab6e21441",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 1: 138/68 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:80338769-9ea8-5b6a-9eb0-b75f6376b958"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:6e406be9-8e76-5dd0-84d2-32764dc58ec9"
+    },
+    "effectiveDateTime": "2027-03-01T09:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 138,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 68,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7eb1d48-58b4-5a76-8cc1-f7f420ff4220",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 2: 138/66 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:80338769-9ea8-5b6a-9eb0-b75f6376b958"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:6e406be9-8e76-5dd0-84d2-32764dc58ec9"
+    },
+    "effectiveDateTime": "2027-03-01T09:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 138,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 66,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:651e9946-64c8-5f41-ba0c-be7e2369440d",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. mercury, reading 3: 144/70 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:80338769-9ea8-5b6a-9eb0-b75f6376b958"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:6e406be9-8e76-5dd0-84d2-32764dc58ec9"
+    },
+    "effectiveDateTime": "2027-03-01T09:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 144,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 70,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:82cf8bf2-d0de-5e20-9d84-ee71816b7951",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 1: 139/66 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:80338769-9ea8-5b6a-9eb0-b75f6376b958"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:3edb13cc-cbda-5b90-99be-ac7f07c692c0"
+    },
+    "effectiveDateTime": "2027-03-01T10:02:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 139,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 66,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:226518b5-e8bf-59b5-b00f-baa2e576aad3",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 2: 134/70 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:80338769-9ea8-5b6a-9eb0-b75f6376b958"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:3edb13cc-cbda-5b90-99be-ac7f07c692c0"
+    },
+    "effectiveDateTime": "2027-03-01T10:04:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 134,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 70,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ed0e2c3c-7900-5099-a3d0-bcc5fc1a1187",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/StructureDefinition/bp"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. automated cuff, reading 3: 145/60 mmHg; cuff extra-large</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ],
+     "text": "Blood pressure panel with all children optional"
+    },
+    "subject": {
+     "reference": "urn:uuid:80338769-9ea8-5b6a-9eb0-b75f6376b958"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:3edb13cc-cbda-5b90-99be-ac7f07c692c0"
+    },
+    "effectiveDateTime": "2027-03-01T10:06:00Z",
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ],
+       "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 145,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ],
+       "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+       "value": 60,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ],
+    "note": [
+     {
+      "text": "Average of the three readings 139/65 with the extra-large cuff: may read low: repeat, and confirm at the clinic. No reading was altered."
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6fd0efe4-7fd5-5f43-aa15-286fc259aecf",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: simulated mercury readings, cuff adult, written by the DBbun cuff module</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:1c07647c-f926-5294-a921-34666ba9eba2"
+     },
+     {
+      "reference": "urn:uuid:5b5ed59f-273d-5e13-b06b-f7464765b475"
+     },
+     {
+      "reference": "urn:uuid:84372f83-3871-5557-9c65-9f950d178238"
+     },
+     {
+      "reference": "urn:uuid:86521f90-7790-545c-9edd-ea14ca954b7f"
+     },
+     {
+      "reference": "urn:uuid:a17a6e6b-bd34-5a29-b49e-d1f5ea0c69ec"
+     },
+     {
+      "reference": "urn:uuid:6afa9ff0-4acb-5fc2-b02d-c9725f81957c"
+     }
+    ],
+    "recorded": "2026-12-23T12:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:80f7b775-bf0a-5067-9c0b-d91d391eca9d"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:bfecd919-a24b-5a4a-887f-f63b6924e918"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a8ef408a-adb6-5810-b748-39af35825b8d",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: simulated mercury readings, cuff large, written by the DBbun cuff module</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:85bbf259-30b9-5f36-b138-28ab84f6210a"
+     },
+     {
+      "reference": "urn:uuid:2b705ac9-1235-520d-be3d-d9b3722b207c"
+     },
+     {
+      "reference": "urn:uuid:33292e63-5bdf-538a-98da-40b4db6e3fd3"
+     },
+     {
+      "reference": "urn:uuid:02b21dae-6c9c-53e8-b7c2-0d70bd8e303c"
+     },
+     {
+      "reference": "urn:uuid:d835365b-4982-5783-8aa4-dfde815e598c"
+     },
+     {
+      "reference": "urn:uuid:e4e1b16d-df06-5777-9683-216230db7e3c"
+     }
+    ],
+    "recorded": "2026-12-23T12:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:4bafc2d2-8d47-5883-8d1c-1b50d55cf8b4"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:bfecd919-a24b-5a4a-887f-f63b6924e918"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0f90227c-3425-5b41-bde3-6953ffac5bd6",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: simulated mercury readings, cuff extra-large, written by the DBbun cuff module</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:28b0e8ac-7a0d-5efb-a230-4adf37cdb19b"
+     },
+     {
+      "reference": "urn:uuid:0e27e67b-a697-5da4-89f6-dd28db1b7576"
+     },
+     {
+      "reference": "urn:uuid:88496b14-8e14-5c4f-9633-f3a5a129cbef"
+     },
+     {
+      "reference": "urn:uuid:510fe5d7-fcab-5110-8157-e62ab6e21441"
+     },
+     {
+      "reference": "urn:uuid:a7eb1d48-58b4-5a76-8cc1-f7f420ff4220"
+     },
+     {
+      "reference": "urn:uuid:651e9946-64c8-5f41-ba0c-be7e2369440d"
+     }
+    ],
+    "recorded": "2026-12-23T12:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:6e406be9-8e76-5dd0-84d2-32764dc58ec9"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:bfecd919-a24b-5a4a-887f-f63b6924e918"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39fa652a-7e45-539f-9733-f59bbf2f3570",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: simulated cuff readings, cuff adult, written by the DBbun cuff module</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:3d24bbe7-09cf-5ca9-9fb8-3384f3f2a38a"
+     },
+     {
+      "reference": "urn:uuid:b28bb19a-f99d-5f65-821f-0487483a1615"
+     },
+     {
+      "reference": "urn:uuid:3e424a8b-c8fb-5197-b6ee-624f5ebf6f64"
+     },
+     {
+      "reference": "urn:uuid:5e7e4bda-d8c3-5d52-aed5-90f0a28a351c"
+     },
+     {
+      "reference": "urn:uuid:6c18a3eb-8790-5543-b896-71760dcf8589"
+     },
+     {
+      "reference": "urn:uuid:c1dbee69-0ee9-54df-8712-1bfcd9340d9e"
+     }
+    ],
+    "recorded": "2026-12-23T12:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:9b2e6306-21f5-56e9-84ca-fe97100c013c"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:bfecd919-a24b-5a4a-887f-f63b6924e918"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b0f8d1ee-c38a-5a66-a7c5-5370f09613af",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: simulated cuff readings, cuff large, written by the DBbun cuff module</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:26da1021-b18a-5d0b-b473-a637e6c6775b"
+     },
+     {
+      "reference": "urn:uuid:0898f9d7-8667-5d14-854f-1db149e87de8"
+     },
+     {
+      "reference": "urn:uuid:264c8bb7-25f0-555f-874b-d43c51f015e8"
+     },
+     {
+      "reference": "urn:uuid:e08fbd9b-cc47-51da-aa87-a7cab275a466"
+     },
+     {
+      "reference": "urn:uuid:37a61cfe-591b-5df3-9e1d-f90a212c38a1"
+     },
+     {
+      "reference": "urn:uuid:7584a4e1-e36c-57d5-a4ba-67fabcd0a2dc"
+     }
+    ],
+    "recorded": "2026-12-23T12:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:83f903cf-0ed5-591f-bc17-64ad59923245"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:bfecd919-a24b-5a4a-887f-f63b6924e918"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dccabad7-4c11-5c8f-bf2f-8f2ad22090fa",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: simulated cuff readings, cuff extra-large, written by the DBbun cuff module</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:62f0ae88-ca5e-5f05-ab37-d96c6f16eb79"
+     },
+     {
+      "reference": "urn:uuid:02b9411b-15c0-5ef9-8f1f-2326b084f4bc"
+     },
+     {
+      "reference": "urn:uuid:59c3a9a7-09fc-5fa6-ad54-45b49184fb85"
+     },
+     {
+      "reference": "urn:uuid:82cf8bf2-d0de-5e20-9d84-ee71816b7951"
+     },
+     {
+      "reference": "urn:uuid:226518b5-e8bf-59b5-b00f-baa2e576aad3"
+     },
+     {
+      "reference": "urn:uuid:ed0e2c3c-7900-5099-a3d0-bcc5fc1a1187"
+     }
+    ],
+    "recorded": "2026-12-23T12:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:3edb13cc-cbda-5b90-99be-ac7f07c692c0"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:bfecd919-a24b-5a4a-887f-f63b6924e918"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

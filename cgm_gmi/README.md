@@ -1,4 +1,4 @@
-# Module 2: CGM time in range and GMI (prototype v0.1)
+# Module 5: glucose management indicator (GMI) from CGM (prototype v0.1)
 
 DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assistance (Claude Code, claude-opus-5-5); Uri Kartoun reviews.
 
@@ -47,12 +47,12 @@ The main analysis uses Dexcom G6 readings, the sensor family the source used, fr
 **Sensors (CGMacros, same people).** Libre gives a GMI 0.77 points lower than Dexcom (0.65-0.89). Against lab HbA1c, Dexcom reads +0.55 and Libre −0.22. This tests the source's caution that the formula was derived on one sensor.
 
 ## Check 5: fairness and consistency
-Statistic: mean GMI minus HbA1c, overall +0.48. Margin, set in advance: the overall value plus or minus 0.5 points, the source's own discordance threshold (Bergenstal et al., 2018). Labels (an equivalence test; Schuirmann, 1987, PMID 3450848):
+Statistic: mean GMI minus HbA1c, overall +0.48. Margin: the overall value plus or minus 0.5 points, the source's own discordance threshold (Bergenstal et al., 2018). Labels (an equivalence test; Schuirmann, 1987, PMID 3450848):
 - **Consistent:** the group's 95% CI lies inside the margin.
 - **Gap stated:** it lies entirely outside.
 - **Insufficient evidence:** the CI crosses a margin limit, or fewer than 30 people. Groups under 11 people are suppressed.
 
-The rule changed on 2026-12-20, before this rerun; the earlier rule (95% CI includes the overall value) passed wide intervals as consistent. The labels below did not change.
+This rule and its margin were chosen on 2026-12-20, after the first group results of this module were known, and have not changed since. They replaced a rule (95% CI includes the overall value) that passed wide intervals as consistent. The labels below did not change.
 
 Results:
 - **Consistent:** CGMacros (n = 45), women (38), Hispanic or Latino adults (34) and the Dexcom sensor (45).
@@ -60,6 +60,9 @@ Results:
 - **Insufficient evidence:** BIG IDEAs, men, every HbA1c group and every age group. Black and White adults, and ages 60+, number fewer than 11 and are suppressed.
 
 These datasets are too small to say whether GMI works equally well across race and ethnicity. That gap is reported rather than hidden.
+
+## Second label: distance from the reference (added 2026-12-23)
+Is the average error itself within 0.5 points of zero? Added after the results above were known (rule: `../reference_label_protocol.md`); no earlier number or label changed. The Libre sensor is **close to the reference** (-0.22, -0.38 to -0.06), although check 5 states a gap for it. Every other group, the Dexcom sensor (+0.55, 0.39 to 0.71) and the overall value (+0.48, 0.36 to 0.61) are **insufficient evidence**: the interval crosses 0.5, or there are fewer than 30 people.
 
 ## Known differences from the source
 See `known_differences` in `results/rerun.json`:

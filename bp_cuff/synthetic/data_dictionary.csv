@@ -1,0 +1,26 @@
+column,meaning,unit,"observed, assumed or projected"
+synthetic,1 in every row: not a real person,,marker
+id,"Synthetic number, from 9000001 up; no survey number is that high",,marker
+age_group,"18-39, 40-59, 60+",,observed share (paper)
+race,"Race and Hispanic origin, the source's groups",,observed share (paper)
+sex,"Men, Women",,observed share (paper)
+age,Whole years inside the age group; 80 means 80 or over,years,assumed: even within the group
+cuff,Size of the cuff the arm needs,,"observed share by sex and race (DBbun, public files)"
+bmi,Body mass index: one value for each of three groups,kg/m2,observed share by cuff size (DBbun); value assumed
+treated,Takes medicine for high blood pressure,,observed share by age (DBbun); assumed unrelated to pressure
+diabetes,Diabetes,,observed share (paper); assumed unrelated to pressure
+income_ratio,"Income-to-poverty ratio: 0.9, 2.4 or 4.5, one value for each group",ratio,lowest group observed (paper); rest split evenly
+education,"3 high school or less, 4 some college, 5 college graduate",survey code,lowest group observed (paper); rest split evenly
+visits,"Healthcare visits in the past year: 1 (0-1), 2 (2-3), 4 (4 or more)",survey code,lowest group observed (paper); rest split evenly
+mercury_sys1,"Systolic pressure, reading 1, mercury, read to 2 mm Hg",mm Hg,projected
+mercury_dia1,"Diastolic pressure, reading 1, mercury, read to 2 mm Hg",mm Hg,projected
+cuff_sys1,"Systolic pressure, reading 1, automated cuff, read to 1 mm Hg",mm Hg,projected
+cuff_dia1,"Diastolic pressure, reading 1, automated cuff, read to 1 mm Hg",mm Hg,projected
+mercury_sys2,"Systolic pressure, reading 2, mercury, read to 2 mm Hg",mm Hg,projected
+mercury_dia2,"Diastolic pressure, reading 2, mercury, read to 2 mm Hg",mm Hg,projected
+cuff_sys2,"Systolic pressure, reading 2, automated cuff, read to 1 mm Hg",mm Hg,projected
+cuff_dia2,"Diastolic pressure, reading 2, automated cuff, read to 1 mm Hg",mm Hg,projected
+mercury_sys3,"Systolic pressure, reading 3, mercury, read to 2 mm Hg",mm Hg,projected
+mercury_dia3,"Diastolic pressure, reading 3, mercury, read to 2 mm Hg",mm Hg,projected
+cuff_sys3,"Systolic pressure, reading 3, automated cuff, read to 1 mm Hg",mm Hg,projected
+cuff_dia3,"Diastolic pressure, reading 3, automated cuff, read to 1 mm Hg",mm Hg,projected

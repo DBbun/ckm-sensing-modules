@@ -1,0 +1,161 @@
+{
+ "about": "Weighted aggregates measured by DBbun in the public NHANES 2017-2018 files because the papers do not report them. No cell under 30 people.",
+ "n": 4494,
+ "cell_minimum": 30,
+ "sd_between_readings": {
+  "ap_s": 3.58,
+  "ap_d": 3.29,
+  "op_s": 4.46,
+  "op_d": 3.11
+ },
+ "mercury_pressure_by_age_and_sex": {
+  "18-39|Men": {
+   "n": 723,
+   "sbp": 119.6,
+   "sbp_sd": 12.5,
+   "dbp": 72.7,
+   "dbp_sd": 10.9,
+   "corr": 0.59
+  },
+  "18-39|Women": {
+   "n": 740,
+   "sbp": 111.1,
+   "sbp_sd": 11.0,
+   "dbp": 68.6,
+   "dbp_sd": 9.6,
+   "corr": 0.62
+  },
+  "40-59|Men": {
+   "n": 670,
+   "sbp": 124.6,
+   "sbp_sd": 15.0,
+   "dbp": 78.2,
+   "dbp_sd": 10.2,
+   "corr": 0.58
+  },
+  "40-59|Women": {
+   "n": 712,
+   "sbp": 123.1,
+   "sbp_sd": 17.6,
+   "dbp": 75.0,
+   "dbp_sd": 10.5,
+   "corr": 0.65
+  },
+  "60+|Men": {
+   "n": 866,
+   "sbp": 131.1,
+   "sbp_sd": 17.8,
+   "dbp": 71.8,
+   "dbp_sd": 11.1,
+   "corr": 0.43
+  },
+  "60+|Women": {
+   "n": 783,
+   "sbp": 133.8,
+   "sbp_sd": 20.4,
+   "dbp": 69.5,
+   "dbp_sd": 10.9,
+   "corr": 0.4
+  }
+ },
+ "treated_by_age": {
+  "18-39": 0.029,
+  "40-59": 0.227,
+  "60+": 0.499
+ },
+ "cuff_by_sex_and_race": {
+  "Men|any": {
+   "Cuff adult": 0.1618,
+   "Cuff large": 0.6056,
+   "Cuff extra-large": 0.2325
+  },
+  "Men|Non-Hispanic White": {
+   "Cuff adult": 0.171,
+   "Cuff large": 0.5939,
+   "Cuff extra-large": 0.235
+  },
+  "Men|Non-Hispanic Black": {
+   "Cuff adult": 0.1754,
+   "Cuff large": 0.52,
+   "Cuff extra-large": 0.3046
+  },
+  "Men|Hispanic": {
+   "Cuff adult": 0.1054,
+   "Cuff large": 0.6792,
+   "Cuff extra-large": 0.2154
+  },
+  "Women|any": {
+   "Cuff adult": 0.3642,
+   "Cuff large": 0.4712,
+   "Cuff extra-large": 0.1646
+  },
+  "Women|Non-Hispanic White": {
+   "Cuff adult": 0.3802,
+   "Cuff large": 0.4647,
+   "Cuff extra-large": 0.1551
+  },
+  "Women|Non-Hispanic Black": {
+   "Cuff adult": 0.2317,
+   "Cuff large": 0.5145,
+   "Cuff extra-large": 0.2538
+  },
+  "Women|Hispanic": {
+   "Cuff adult": 0.3244,
+   "Cuff large": 0.4986,
+   "Cuff extra-large": 0.177
+  },
+  "any|Non-Hispanic White": {
+   "Cuff adult": 0.2777,
+   "Cuff large": 0.528,
+   "Cuff extra-large": 0.1942
+  },
+  "any|Non-Hispanic Black": {
+   "Cuff adult": 0.2049,
+   "Cuff large": 0.5171,
+   "Cuff extra-large": 0.278
+  },
+  "any|Non-Hispanic Asian": {
+   "Cuff adult": 0.4307,
+   "Cuff large": 0.5028,
+   "Cuff extra-large": 0.0665
+  },
+  "any|Hispanic": {
+   "Cuff adult": 0.2108,
+   "Cuff large": 0.5923,
+   "Cuff extra-large": 0.1969
+  },
+  "any|Other or multiracial": {
+   "Cuff adult": 0.1828,
+   "Cuff large": 0.5914,
+   "Cuff extra-large": 0.2258
+  }
+ },
+ "bmi_by_cuff": {
+  "Cuff adult": {
+   "BMI under 25": 0.8002,
+   "BMI 25-29.9": 0.1998
+  },
+  "Cuff large": {
+   "BMI under 25": 0.1164,
+   "BMI 25-29.9": 0.4632,
+   "BMI 30+": 0.4204
+  },
+  "Cuff extra-large": {
+   "BMI 30+": 1.0
+  }
+ },
+ "sd_of_disagreement_by_cuff": {
+  "Cuff adult": {
+   "sbp": 8.11,
+   "dbp": 7.27
+  },
+  "Cuff large": {
+   "sbp": 8.34,
+   "dbp": 7.06
+  },
+  "Cuff extra-large": {
+   "sbp": 9.73,
+   "dbp": 7.77
+  }
+ }
+}

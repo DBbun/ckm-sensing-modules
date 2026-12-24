@@ -1,0 +1,81 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "cuff-module-codes",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Names of the three statistics and nine groupings of the cuff module</div>"
+ },
+ "url": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+ "version": "0.2.0",
+ "name": "CuffModuleCodes",
+ "title": "Codes of the cuff module",
+ "status": "draft",
+ "experimental": false,
+ "date": "2026-12-23",
+ "publisher": "DBbun LLC",
+ "description": "Names of the three statistics and the groupings the cuff module reports.",
+ "caseSensitive": true,
+ "content": "complete",
+ "concept": [
+  {
+   "code": "mean",
+   "display": "Mean systolic difference, mercury minus automated cuff",
+   "definition": "Mean systolic difference, mercury minus automated cuff"
+  },
+  {
+   "code": "low",
+   "display": "Lower 95% confidence limit of the mean difference",
+   "definition": "Lower 95% confidence limit of the mean difference"
+  },
+  {
+   "code": "high",
+   "display": "Upper 95% confidence limit of the mean difference",
+   "definition": "Upper 95% confidence limit of the mean difference"
+  },
+  {
+   "code": "by-sex",
+   "display": "Sex",
+   "definition": "Grouping: Sex"
+  },
+  {
+   "code": "by-age",
+   "display": "Age",
+   "definition": "Grouping: Age"
+  },
+  {
+   "code": "by-race-and-hispanic-origin",
+   "display": "Race and Hispanic origin",
+   "definition": "Grouping: Race and Hispanic origin"
+  },
+  {
+   "code": "by-income-to-poverty-ratio",
+   "display": "Income-to-poverty ratio",
+   "definition": "Grouping: Income-to-poverty ratio"
+  },
+  {
+   "code": "by-education-20",
+   "display": "Education (20+)",
+   "definition": "Grouping: Education (20+)"
+  },
+  {
+   "code": "by-healthcare-visits-past-year",
+   "display": "Healthcare visits, past year",
+   "definition": "Grouping: Healthcare visits, past year"
+  },
+  {
+   "code": "by-body-mass-index",
+   "display": "Body mass index",
+   "definition": "Grouping: Body mass index"
+  },
+  {
+   "code": "by-diabetes",
+   "display": "Diabetes",
+   "definition": "Grouping: Diabetes"
+  },
+  {
+   "code": "by-cuff-size-mercury",
+   "display": "Cuff size (mercury)",
+   "definition": "Grouping: Cuff size (mercury)"
+  }
+ ]
+}

@@ -105,7 +105,8 @@ def slope_ci(xv, yv):
 
 
 def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
-    """Check 5 label, rule set in advance (2026-12-20), an equivalence test on the 95% CI (Schuirmann, 1987).
+    """Check 5 label, an equivalence test on the 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the
+    first group results were known.
     consistent: the group's 95% CI lies inside the margin around the overall estimate;
     gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
     a margin limit, so the data cannot decide."""
@@ -117,6 +118,13 @@ def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
     if hi < low or lo > high:
         return "gap stated"
     return "insufficient evidence"
+
+
+def reference_label(n, lo, hi, margin, min_n=30):
+    """Second label: is the average error itself close to zero? Added 2026-12-23, after the first results were
+    known, so not a rule set in advance (reference_label_protocol.md). Same margin as check 5, around zero."""
+    return {"consistent": "close to the reference", "gap stated": "off the reference"}.get(
+        equivalence_label(n, lo, hi, 0.0, margin, min_n=min_n), "insufficient evidence")
 
 
 def show_n(n):
@@ -156,7 +164,7 @@ def group_rows(df, overall_bias):
             n = len(g)
             row = dict(grouping=title, group=str(lev), n=show_n(n))
             if n < SUPPRESS:
-                row.update(label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
+                row.update(label="insufficient evidence", reference_label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
             else:
                 b = mean_ci(g["gmi"] - g["a1c"])
                 d05 = int((np.round(np.abs(g["gmi"] - g["a1c"]), 1) >= 0.5).sum())
@@ -164,6 +172,7 @@ def group_rows(df, overall_bias):
                 row.update(bias=round(b["mean"], 2), bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2),
                            pct_diff_ge05=round(100 * d05 / n, 1), pct_lo=round(lo, 1), pct_hi=round(hi, 1))
                 row["label"] = equivalence_label(n, b["lo"], b["hi"], overall_bias, MARGIN_POINTS, min_n=MIN_N_LABEL)
+                row["reference_label"] = reference_label(n, b["lo"], b["hi"], MARGIN_POINTS, min_n=MIN_N_LABEL)
             rows.append(row)
     return rows
 
@@ -229,7 +238,8 @@ def main(big_dir, cgm_dir):
         n = b["n"]
         lab = equivalence_label(n, b["lo"], b["hi"], bias["mean"], MARGIN_POINTS, min_n=MIN_N_LABEL)
         groups.append(dict(grouping="Sensor (CGMacros, same people)", group=sname, n=show_n(n), bias=round(b["mean"], 2),
-                           bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2), label=lab))
+                           bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2), label=lab,
+                           reference_label=reference_label(n, b["lo"], b["hi"], MARGIN_POINTS, min_n=MIN_N_LABEL)))
 
     out = dict(module="cgm_gmi", version=src["version"],
                data="BIG IDEAs v1.1.3 and CGMacros v1.0.0 (PhysioNet, open access)",
@@ -238,6 +248,8 @@ def main(big_dir, cgm_dir):
                bias_gmi_minus_a1c=bias, regression_a1c_on_mean_glucose=reg,
                sensor_comparison=dict(libre_minus_dexcom_gmi=sens, bias_by_sensor=sens_bias, agreement_libre=agr_libre),
                checks=[dict(check=a, result=b, detail=c) for a, b, c in chk], check5=groups,
+               overall_reference_label=reference_label(bias["n"], bias["lo"], bias["hi"], MARGIN_POINTS, min_n=MIN_N_LABEL),
+               reference_label_statistic="second label (added 2026-12-23, after the first results): close to the reference = group 95% CI inside +/- 0.5 points around zero, off the reference = entirely outside, otherwise insufficient evidence",
                known_differences=src["known_differences_in_this_rerun"] + [
                    "CGMacros gives glucose every minute, interpolated from the sensors' 5- and 15-minute readings, so data "
                    "loss cannot be measured there; time-in-range shares are computed on the interpolated series.",
@@ -248,7 +260,7 @@ def main(big_dir, cgm_dir):
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
     json.dump(out, open(os.path.join(HERE, "results", "rerun.json"), "w", encoding="utf-8"), indent=2, default=float)
 
-    L = [f"Module 2 (CGM time in range and GMI) rerun; {time.strftime('%Y-%m-%d')}", f"Flow (Dexcom): {flow}", ""]
+    L = [f"Module 5 (GMI from CGM) rerun; {time.strftime('%Y-%m-%d')}", f"Flow (Dexcom): {flow}", ""]
     for k, v in desc.items():
         L.append(f"{k}: n={v['n']} women {v['pct_women']}% HbA1c mean {v['a1c_mean']} range {v['a1c_range']}; "
                  f"days {v['days_worn_q']} (>=10 d {v['pct_ge10_days']}%, >=14 d {v['pct_ge14_days']}%); "
@@ -272,11 +284,11 @@ def main(big_dir, cgm_dir):
     L += ["", "Checks:"] + [f"  [{b}] {a}: {c}" for a, b, c in chk]
     L += ["", "Check 5 (GMI minus HbA1c by group; overall %.2f; margin +/- %.1f points; consistent = 95%% CI inside the margin, "
           "gap stated = entirely outside, insufficient evidence = fewer than 30 people or CI crosses a margin limit):"
-          % (bias["mean"], MARGIN_POINTS)]
+          % (bias["mean"], MARGIN_POINTS), "  " + out["reference_label_statistic"], f"  Overall: {out['overall_reference_label']}"]
     for g in groups:
         est = (f"{g['bias']:+.2f} ({g['bias_lo']:+.2f} to {g['bias_hi']:+.2f})" if "bias" in g else g.get("note", ""))
         extra = f"; |diff|>=0.5: {g['pct_diff_ge05']}%" if "pct_diff_ge05" in g else ""
-        L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} {est}{extra} -> {g['label']}")
+        L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} {est}{extra} -> {g['label']}; {g['reference_label']}")
     L += ["", "Known differences:"] + [f"  - {x}" for x in out["known_differences"]]
     txt = "\n".join(L)
     open(os.path.join(HERE, "results", "rerun.txt"), "w", encoding="utf-8").write(txt + "\n")

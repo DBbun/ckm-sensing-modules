@@ -13,7 +13,8 @@ Wear rules compared (decided 2026-12-19):
 Panel a: survey-weighted share of examined adults 40+ each rule excludes, by group (design-based CI).
 Panel b: HR for 8,000 vs 4,000 steps/day in each group under each rule, from one model per rule and grouping with
   group-specific spline terms (shared covariate effects), design-based variance. Labels (the labeling rule):
-  rule set in advance (2026-12-20): an equivalence test on the 95% CI (Schuirmann, 1987), with a ratio margin of
+  an equivalence test on the 95% CI (Schuirmann, 1987); margin chosen 2026-12-20, after the first group results
+  were known, and unchanged since: a ratio margin of
   0.80 to 1.25 around the overall HR (a group whose HR differs from the overall by more than about a quarter).
   consistent             the group's 95% CI lies inside overall HR x 0.80 to x 1.25
   gap stated             it lies entirely outside
@@ -127,7 +128,8 @@ def overall_hr(a, knots):
 
 
 def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
-    """Check 5 label, rule set in advance (2026-12-20), an equivalence test on the 95% CI (Schuirmann, 1987).
+    """Check 5 label, an equivalence test on the 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the
+    first group results were known.
     consistent: the group's 95% CI lies inside the margin around the overall estimate;
     gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
     a margin limit, so the data cannot decide."""

@@ -1,6 +1,10 @@
-# Module 3: automated upper-arm cuff vs mercury sphygmomanometer (prototype v0.1)
+# Module 7: automated upper-arm cuff vs mercury sphygmomanometer (v0.2, complete, reproduction only)
 
-DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assistance (Claude Code, claude-opus-5-5); Uri Kartoun reviews.
+DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assistance (Claude Code: claude-opus-5-5 for v0.1, claude-opus-5-6 for v0.2); Uri Kartoun reviews.
+
+**Start here:** `report/module7_report.pdf`, two pages.
+
+**Complete, not validated.** Every part of a finished module exists and is made by one command (`build_module.py`; the list is in `module.json`). There is no independent check, because no other open dataset has both kinds of reading, and nothing here says how a home cuff performs. Rules, and what did not go by them: `complete_module_protocol.md`.
 
 **Why this module.** Home blood-pressure cuffs are automated oscillometric devices. Before a home cuff reading enters a CKM model, it should be known how close it is to a reference reading, and whether the gap is the same in every group. NHANES 2017-2018 measured the same adults with both methods, in random order. The data are public.
 
@@ -19,6 +23,17 @@ Devices in the source: Omron HEM-907XL (automated, health technician) and a merc
 | `bp.py` | Mean of readings, BP categories (2017 ACC/AHA), delete-one-PSU jackknife, age adjustment, kappa, Korn-Graubard CIs; self-test on synthetic data |
 | `fetch.py` | Downloads 8 NHANES 2017-2018 files (about 12.3 MB) with a SHA-256 manifest |
 | `run.py` | Reproduction, checks 1-4 and check 5; writes `results/reproduction.*`. `--synthetic` tests the pipeline on synthetic people |
+| `build_module.py` | Makes everything below with one command and stops if a part is missing or a condition set in advance fails |
+| `companion.py` | Synthetic people, scenarios, and `run_companion(...)`, a function other code can call |
+| `message_test.py` | The message for readings just under the limit, and its test on the real data |
+| `fhir_export.py` | FHIR R4: six synthetic people, and the real result as a MeasureReport |
+| `make_docs.py` | Report, figure, datasheet, data dictionary |
+| `inputs.json` | Aggregates the papers do not report, measured in the public files; no cell under 30 people |
+| `synthetic/` | **Synthetic** people, data dictionary, datasheet |
+| `results/virtual_cohort.json`, `scenarios.json`, `message_test.json` | Scores of the synthetic people, stress tests, test of the message |
+| `fhir/` | The export, its definitions, and the validator's result (0 errors) |
+| `report/` | The report (PDF and HTML) |
+| `module.json` | Parts with checksums, release rule, record of model use |
 | `data_manifest.tsv` | SHA-256 manifest of the 8 NHANES files behind v0.1 (downloaded 2026-12-20) |
 | `results/reproduction.txt`, `.json` | Aggregates only; groups under 11 people suppressed |
 
@@ -28,6 +43,9 @@ python -I bp_cuff/bp.py
 python -I bp_cuff/run.py --synthetic
 python -I bp_cuff/fetch.py <data_dir>/nhanes_2017
 python -I bp_cuff/run.py   <data_dir>/nhanes_2017
+python -I bp_cuff/build_module.py <data_dir>/nhanes_2017 --java <java> --validator <validator_cli.jar>
+python -I bp_cuff/companion.py --set readings=1 --set margin=3
+python -I bp_cuff/test_module.py
 ```
 
 ## Result, v0.1 (2026-12-20)
@@ -56,7 +74,23 @@ Mean systolic difference, mercury minus automated cuff (overall +1.5 mm Hg):
 - **Caveat:** the race and Hispanic-origin rows are not adjusted for age and cuff size (the source's are), so they do not separate race from arm size.
 
 ## Check 5
-Statistic: mean systolic difference, mercury minus automated cuff, in each group (sex, age, race and Hispanic origin, income, education, healthcare visits, BMI, diabetes, cuff size). Margin, set in advance: the overall difference plus or minus 2 mm Hg (2 mm Hg of usual systolic pressure is about 7% in vascular death rates, from a twofold difference per 20 mm Hg; Lewington et al., 2002, PMID 12493255). A group is "consistent" if its 95% CI lies inside the margin, "gap stated" if entirely outside, and "insufficient evidence" if the CI crosses a margin limit or the group has fewer than 30 people (an equivalence test; Schuirmann, 1987, PMID 3450848). The rule changed on 2026-12-20, before this rerun; the earlier rule (95% CI includes the overall value) passed wide intervals as consistent. Groups under 11 people are suppressed.
+Statistic: mean systolic difference, mercury minus automated cuff, in each group (sex, age, race and Hispanic origin, income, education, healthcare visits, BMI, diabetes, cuff size). Margin: the overall difference plus or minus 2 mm Hg (2 mm Hg of usual systolic pressure is about 7% in vascular death rates, from a twofold difference per 20 mm Hg; Lewington et al., 2002, PMID 12493255). A group is "consistent" if its 95% CI lies inside the margin, "gap stated" if entirely outside, and "insufficient evidence" if the CI crosses a margin limit or the group has fewer than 30 people (an equivalence test; Schuirmann, 1987, PMID 3450848). This rule and its margin were chosen on 2026-12-20, after the first group results of this module were known, and have not changed since. They replaced a rule (95% CI includes the overall value) that passed wide intervals as consistent. Groups under 11 people are suppressed.
+
+## Second label: distance from the reference (added 2026-12-23)
+Check 5 compares a group with the overall value, so a cuff that is wrong by the same amount for everyone would pass. A second label asks whether the group's average error is itself close to zero, with the same 2 mm Hg. It was added after the results above were known (rule: `../reference_label_protocol.md`); no earlier number or label changed. Corrected the same day: ages 18-39 had been called close because the upper limit, 2.006, was rounded to 2.0 before the label was given.
+- **Off the reference:** women (+3.0), BMI 30 or more (+3.4), extra-large cuff (+4.8).
+- **Close to the reference:** men, Hispanic and non-Hispanic Asian adults, BMI under 25 and 25-29.9, large cuff, adults without diabetes, the highest income and education groups, and people with 0-1 healthcare visits.
+- **Insufficient evidence:** the other 14 groups, and the overall value (+1.5, 0.8 to 2.2).
+
+These groups overlap (women, BMI and cuff size), and the label does not say which one is the cause.
+
+**Who is measured with the extra-large cuff** (`cuff_share.py`, `results/cuff_share.json`): 19.8% of adults; 27.4% (24.7-30.2) of non-Hispanic Black, 19.3% (16.0-23.1) of non-Hispanic White and 6.8% (5.0-9.1) of non-Hispanic Asian adults. Income shows no clear difference (19.5% below 1.3 times poverty, 18.0% at 3.5 or more). Of people at 140/90 or higher on mercury, the automated cuff also finds 63.2% (48.4-76.4) with the extra-large cuff and 74.8% (63.7-84.0) with the adult cuff; the intervals overlap, so this difference is not clear. In NHANES this is the size of the mercury cuff; makers of home cuffs define "extra-large" in other ways.
+
+## Readings just under the limit (added 2026-12-23)
+Of 881 people measured with the extra-large cuff, 35 had an automated reading under 140/90 with a systolic value within 4.8 mm Hg of 140. On mercury, 66% (46-82) of them were at 140/90 or higher, against 7% (4-12) of those with lower readings. The same window finds 45% with the adult cuff and 48% with the large one, so a reading just under the limit deserves a repeat with any cuff. Repeating raises the share of high people found with the extra-large cuff from 63% to 71%, still less than with the other cuffs (85% and 81%; the intervals overlap). Not an independent test: the 4.8 comes from the same people.
+
+## Synthetic people and scenarios (added 2026-12-23; synthetic, not evidence)
+The synthetic people match the 12 values they were built from and 25 of 57 held out (28 before one change; see `complete_module_protocol.md`). They have too much high blood pressure, so the scenarios show direction, not size. A regular cuff for everyone turns the average error from 1.4 mm Hg too low into 5.0 too high; one typing error in 100 readings makes check 2 fail; a cuff that reads 4 mm Hg lower for everyone changes no check 5 label, and only the second label shows it.
 
 ## Known differences from the source
 See `known_differences_in_this_rerun` in `source_ir.json`. In short: jackknife variance instead of Taylor linearization; race groups not adjusted for age and cuff size; a clinic-grade device run by trained staff, not a home cuff used by the participant.

@@ -1,0 +1,2876 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-23T12:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:81a4603f-da31-5f47-b71d-55aa8849a366",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates, NHANES 2017-2018 (public files). Mean systolic difference 1.5 mm Hg (0.8 to 2.2) in 4494 adults, and for 27 groups. Evidence level: reproduction only, not an independent check.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/automated-cuff-vs-mercury|0.2.0",
+    "date": "2026-12-23T12:00:00Z",
+    "reporter": {
+     "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
+    },
+    "period": {
+     "start": "2017",
+     "end": "2018"
+    },
+    "group": [
+     {
+      "extension": [
+       {
+        "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+        "valueString": "against the reference (added after the first results): insufficient evidence"
+       }
+      ],
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+         "code": "mean",
+         "display": "Mean systolic difference, mercury minus automated cuff"
+        }
+       ],
+       "text": "Mean systolic difference, mercury minus automated cuff"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 4494
+       }
+      ],
+      "measureScore": {
+       "value": 1.5,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: insufficient evidence"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2259
+           }
+          ],
+          "measureScore": {
+           "value": -0.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: insufficient evidence"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): off the reference"
+           }
+          ],
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2235
+           }
+          ],
+          "measureScore": {
+           "value": 3.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "18-39"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1463
+           }
+          ],
+          "measureScore": {
+           "value": 1.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1382
+           }
+          ],
+          "measureScore": {
+           "value": 1.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "60+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1649
+           }
+          ],
+          "measureScore": {
+           "value": 2.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "Hispanic"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 961
+           }
+          ],
+          "measureScore": {
+           "value": 1.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: insufficient evidence"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "Non-Hispanic Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 627
+           }
+          ],
+          "measureScore": {
+           "value": 0.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1040
+           }
+          ],
+          "measureScore": {
+           "value": 2.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1625
+           }
+          ],
+          "measureScore": {
+           "value": 1.7,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: insufficient evidence"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Other or multiracial"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 241
+           }
+          ],
+          "measureScore": {
+           "value": 0.8,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-income-to-poverty-ratio",
+            "display": "Income-to-poverty ratio"
+           }
+          ],
+          "text": "Income-to-poverty ratio"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "PIR 1.3-<3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1621
+           }
+          ],
+          "measureScore": {
+           "value": 1.9,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "PIR 3.5+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1215
+           }
+          ],
+          "measureScore": {
+           "value": 1.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "PIR <1.3"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1140
+           }
+          ],
+          "measureScore": {
+           "value": 1.3,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-education-20",
+            "display": "Education (20+)"
+           }
+          ],
+          "text": "Education (20+)"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "College graduate"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1051
+           }
+          ],
+          "measureScore": {
+           "value": 1.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "High school or less"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1803
+           }
+          ],
+          "measureScore": {
+           "value": 1.5,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Some college"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1418
+           }
+          ],
+          "measureScore": {
+           "value": 2.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-healthcare-visits-past-year",
+            "display": "Healthcare visits, past year"
+           }
+          ],
+          "text": "Healthcare visits, past year"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "Visits 0-1"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1495
+           }
+          ],
+          "measureScore": {
+           "value": 0.7,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Visits 2-3"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1365
+           }
+          ],
+          "measureScore": {
+           "value": 1.4,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Visits 4+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1625
+           }
+          ],
+          "measureScore": {
+           "value": 2.3,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-body-mass-index",
+            "display": "Body mass index"
+           }
+          ],
+          "text": "Body mass index"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: insufficient evidence"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "BMI 25-29.9"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1412
+           }
+          ],
+          "measureScore": {
+           "value": 0.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: insufficient evidence"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): off the reference"
+           }
+          ],
+          "value": {
+           "text": "BMI 30+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1840
+           }
+          ],
+          "measureScore": {
+           "value": 3.4,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: insufficient evidence"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "BMI under 25"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1215
+           }
+          ],
+          "measureScore": {
+           "value": -0.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-diabetes",
+            "display": "Diabetes"
+           }
+          ],
+          "text": "Diabetes"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "Diabetes no"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3674
+           }
+          ],
+          "measureScore": {
+           "value": 1.3,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: insufficient evidence"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Diabetes yes"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 820
+           }
+          ],
+          "measureScore": {
+           "value": 2.4,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-cuff-size-mercury",
+            "display": "Cuff size (mercury)"
+           }
+          ],
+          "text": "Cuff size (mercury)"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Cuff adult"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1236
+           }
+          ],
+          "measureScore": {
+           "value": 1.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: gap stated"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): off the reference"
+           }
+          ],
+          "value": {
+           "text": "Cuff extra-large"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 839
+           }
+          ],
+          "measureScore": {
+           "value": 4.8,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "check 5, against the overall value: consistent"
+           },
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
+            "valueString": "against the reference (added after the first results): close to the reference"
+           }
+          ],
+          "value": {
+           "text": "Cuff large"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2419
+           }
+          ],
+          "measureScore": {
+           "value": 0.4,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+         "code": "low",
+         "display": "Lower 95% confidence limit of the mean difference"
+        }
+       ],
+       "text": "Lower 95% confidence limit of the mean difference"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 4494
+       }
+      ],
+      "measureScore": {
+       "value": 0.8,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2259
+           }
+          ],
+          "measureScore": {
+           "value": -0.7,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2235
+           }
+          ],
+          "measureScore": {
+           "value": 2.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "18-39"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1463
+           }
+          ],
+          "measureScore": {
+           "value": 0.4,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1382
+           }
+          ],
+          "measureScore": {
+           "value": 0.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "60+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1649
+           }
+          ],
+          "measureScore": {
+           "value": 1.3,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Hispanic"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 961
+           }
+          ],
+          "measureScore": {
+           "value": 0.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 627
+           }
+          ],
+          "measureScore": {
+           "value": -1.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1040
+           }
+          ],
+          "measureScore": {
+           "value": 0.8,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1625
+           }
+          ],
+          "measureScore": {
+           "value": 0.7,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Other or multiracial"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 241
+           }
+          ],
+          "measureScore": {
+           "value": -0.9,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-income-to-poverty-ratio",
+            "display": "Income-to-poverty ratio"
+           }
+          ],
+          "text": "Income-to-poverty ratio"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "PIR 1.3-<3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1621
+           }
+          ],
+          "measureScore": {
+           "value": 1.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "PIR 3.5+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1215
+           }
+          ],
+          "measureScore": {
+           "value": 0.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "PIR <1.3"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1140
+           }
+          ],
+          "measureScore": {
+           "value": 0.4,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-education-20",
+            "display": "Education (20+)"
+           }
+          ],
+          "text": "Education (20+)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "College graduate"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1051
+           }
+          ],
+          "measureScore": {
+           "value": 0.4,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "High school or less"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1803
+           }
+          ],
+          "measureScore": {
+           "value": 0.4,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Some college"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1418
+           }
+          ],
+          "measureScore": {
+           "value": 1.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-healthcare-visits-past-year",
+            "display": "Healthcare visits, past year"
+           }
+          ],
+          "text": "Healthcare visits, past year"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Visits 0-1"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1495
+           }
+          ],
+          "measureScore": {
+           "value": -0.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Visits 2-3"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1365
+           }
+          ],
+          "measureScore": {
+           "value": 0.6,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Visits 4+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1625
+           }
+          ],
+          "measureScore": {
+           "value": 1.5,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-body-mass-index",
+            "display": "Body mass index"
+           }
+          ],
+          "text": "Body mass index"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "BMI 25-29.9"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1412
+           }
+          ],
+          "measureScore": {
+           "value": -0.7,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "BMI 30+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1840
+           }
+          ],
+          "measureScore": {
+           "value": 2.3,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "BMI under 25"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1215
+           }
+          ],
+          "measureScore": {
+           "value": -0.8,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-diabetes",
+            "display": "Diabetes"
+           }
+          ],
+          "text": "Diabetes"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Diabetes no"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3674
+           }
+          ],
+          "measureScore": {
+           "value": 0.7,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Diabetes yes"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 820
+           }
+          ],
+          "measureScore": {
+           "value": 1.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-cuff-size-mercury",
+            "display": "Cuff size (mercury)"
+           }
+          ],
+          "text": "Cuff size (mercury)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Cuff adult"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1236
+           }
+          ],
+          "measureScore": {
+           "value": 0.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Cuff extra-large"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 839
+           }
+          ],
+          "measureScore": {
+           "value": 3.6,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Cuff large"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2419
+           }
+          ],
+          "measureScore": {
+           "value": -0.3,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+         "code": "high",
+         "display": "Upper 95% confidence limit of the mean difference"
+        }
+       ],
+       "text": "Upper 95% confidence limit of the mean difference"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 4494
+       }
+      ],
+      "measureScore": {
+       "value": 2.2,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2259
+           }
+          ],
+          "measureScore": {
+           "value": 0.7,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2235
+           }
+          ],
+          "measureScore": {
+           "value": 3.8,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "18-39"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1463
+           }
+          ],
+          "measureScore": {
+           "value": 2.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1382
+           }
+          ],
+          "measureScore": {
+           "value": 2.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "60+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1649
+           }
+          ],
+          "measureScore": {
+           "value": 3.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Hispanic"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 961
+           }
+          ],
+          "measureScore": {
+           "value": 1.9,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 627
+           }
+          ],
+          "measureScore": {
+           "value": 1.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1040
+           }
+          ],
+          "measureScore": {
+           "value": 3.5,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1625
+           }
+          ],
+          "measureScore": {
+           "value": 2.6,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Other or multiracial"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 241
+           }
+          ],
+          "measureScore": {
+           "value": 2.5,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-income-to-poverty-ratio",
+            "display": "Income-to-poverty ratio"
+           }
+          ],
+          "text": "Income-to-poverty ratio"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "PIR 1.3-<3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1621
+           }
+          ],
+          "measureScore": {
+           "value": 2.8,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "PIR 3.5+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1215
+           }
+          ],
+          "measureScore": {
+           "value": 1.8,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "PIR <1.3"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1140
+           }
+          ],
+          "measureScore": {
+           "value": 2.3,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-education-20",
+            "display": "Education (20+)"
+           }
+          ],
+          "text": "Education (20+)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "College graduate"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1051
+           }
+          ],
+          "measureScore": {
+           "value": 2.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "High school or less"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1803
+           }
+          ],
+          "measureScore": {
+           "value": 2.5,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Some college"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1418
+           }
+          ],
+          "measureScore": {
+           "value": 3.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-healthcare-visits-past-year",
+            "display": "Healthcare visits, past year"
+           }
+          ],
+          "text": "Healthcare visits, past year"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Visits 0-1"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1495
+           }
+          ],
+          "measureScore": {
+           "value": 1.5,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Visits 2-3"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1365
+           }
+          ],
+          "measureScore": {
+           "value": 2.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Visits 4+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1625
+           }
+          ],
+          "measureScore": {
+           "value": 3.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-body-mass-index",
+            "display": "Body mass index"
+           }
+          ],
+          "text": "Body mass index"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "BMI 25-29.9"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1412
+           }
+          ],
+          "measureScore": {
+           "value": 1.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "BMI 30+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1840
+           }
+          ],
+          "measureScore": {
+           "value": 4.5,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "BMI under 25"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1215
+           }
+          ],
+          "measureScore": {
+           "value": 0.5,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-diabetes",
+            "display": "Diabetes"
+           }
+          ],
+          "text": "Diabetes"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Diabetes no"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3674
+           }
+          ],
+          "measureScore": {
+           "value": 2.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Diabetes yes"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 820
+           }
+          ],
+          "measureScore": {
+           "value": 3.7,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+            "code": "by-cuff-size-mercury",
+            "display": "Cuff size (mercury)"
+           }
+          ],
+          "text": "Cuff size (mercury)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Cuff adult"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1236
+           }
+          ],
+          "measureScore": {
+           "value": 2.1,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Cuff extra-large"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 839
+           }
+          ],
+          "measureScore": {
+           "value": 6.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Cuff large"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2419
+           }
+          ],
+          "measureScore": {
+           "value": 1.2,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

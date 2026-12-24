@@ -1,0 +1,1308 @@
+{
+ "label": "SYNTHETIC people; level 1, reproduction. Not evidence about real people.",
+ "people": 4477,
+ "seed": 1,
+ "first_score": {
+  "built from": {
+   "matched": 12,
+   "of": 12
+  },
+  "held out": {
+   "matched": 28,
+   "of": 57
+  }
+ },
+ "first_score_note": "The score under the rules written in advance. All of the disagreement between methods sat in the cuff.",
+ "counts": {
+  "built from": {
+   "matched": 12,
+   "of": 12
+  },
+  "held out": {
+   "matched": 25,
+   "of": 57
+  }
+ },
+ "counts_note": "After one change, made because the first score was low: the disagreement is shared by both methods, since both have the same spread in the public files. Not a blind score.",
+ "spread_over_20_seeds": {
+  "built from": [
+   10,
+   12
+  ],
+  "held out": [
+   23,
+   34
+  ]
+ },
+ "values": [
+  {
+   "kind": "built from",
+   "what": "mean difference sbp, Overall",
+   "synthetic": [
+    1.5,
+    1.2,
+    1.7
+   ],
+   "paper": [
+    1.5,
+    0.89,
+    2.11
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference sbp, Men",
+   "synthetic": [
+    -0.1,
+    -0.4,
+    0.3
+   ],
+   "paper": [
+    -0.1,
+    -0.75,
+    0.55
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference sbp, Women",
+   "synthetic": [
+    3.0,
+    2.5,
+    3.4
+   ],
+   "paper": [
+    3.0,
+    2.26,
+    3.74
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference sbp, 18-39",
+   "synthetic": [
+    1.1,
+    0.7,
+    1.5
+   ],
+   "paper": [
+    1.2,
+    0.47,
+    1.93
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference sbp, 40-59",
+   "synthetic": [
+    1.8,
+    1.2,
+    2.4
+   ],
+   "paper": [
+    1.1,
+    0.24,
+    1.96
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference sbp, 60+",
+   "synthetic": [
+    1.6,
+    1.0,
+    2.1
+   ],
+   "paper": [
+    2.2,
+    1.38,
+    3.02
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference sbp, Non-Hispanic White",
+   "synthetic": [
+    1.6,
+    1.2,
+    2.1
+   ],
+   "paper": [
+    1.5,
+    0.64,
+    2.36
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference sbp, Non-Hispanic Black",
+   "synthetic": [
+    1.2,
+    0.1,
+    2.2
+   ],
+   "paper": [
+    1.8,
+    0.7,
+    2.9
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference sbp, Non-Hispanic Asian",
+   "synthetic": [
+    1.2,
+    -0.4,
+    2.7
+   ],
+   "paper": [
+    0.6,
+    -0.46,
+    1.66
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference sbp, Hispanic",
+   "synthetic": [
+    1.3,
+    0.6,
+    2.0
+   ],
+   "paper": [
+    1.2,
+    0.36,
+    2.04
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference sbp, Cuff adult",
+   "synthetic": [
+    1.2,
+    0.7,
+    1.6
+   ],
+   "paper": [
+    1.2,
+    0.3,
+    2.1
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference sbp, Cuff large",
+   "synthetic": [
+    0.5,
+    0.1,
+    0.9
+   ],
+   "paper": [
+    0.4,
+    -0.27,
+    1.07
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference sbp, Cuff extra-large",
+   "synthetic": [
+    4.5,
+    3.7,
+    5.3
+   ],
+   "paper": [
+    4.6,
+    3.4,
+    5.8
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference dbp, Overall",
+   "synthetic": [
+    -1.4,
+    -1.6,
+    -1.2
+   ],
+   "paper": [
+    -1.3,
+    -2.12,
+    -0.48
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference dbp, Men",
+   "synthetic": [
+    -1.3,
+    -1.6,
+    -1.0
+   ],
+   "paper": [
+    -1.1,
+    -1.86,
+    -0.34
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference dbp, Women",
+   "synthetic": [
+    -1.4,
+    -1.8,
+    -1.0
+   ],
+   "paper": [
+    -1.5,
+    -2.58,
+    -0.42
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference dbp, 18-39",
+   "synthetic": [
+    -1.3,
+    -1.8,
+    -0.7
+   ],
+   "paper": [
+    -1.4,
+    -2.28,
+    -0.52
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference dbp, 40-59",
+   "synthetic": [
+    -1.6,
+    -2.0,
+    -1.2
+   ],
+   "paper": [
+    -0.7,
+    -1.68,
+    0.28
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference dbp, 60+",
+   "synthetic": [
+    -1.2,
+    -1.6,
+    -0.8
+   ],
+   "paper": [
+    -1.9,
+    -2.9,
+    -0.9
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference dbp, Non-Hispanic White",
+   "synthetic": [
+    -1.5,
+    -1.7,
+    -1.3
+   ],
+   "paper": [
+    -1.4,
+    -2.48,
+    -0.32
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference dbp, Non-Hispanic Black",
+   "synthetic": [
+    -0.7,
+    -1.7,
+    0.3
+   ],
+   "paper": [
+    -2.0,
+    -3.04,
+    -0.96
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference dbp, Non-Hispanic Asian",
+   "synthetic": [
+    -1.7,
+    -3.0,
+    -0.4
+   ],
+   "paper": [
+    -0.7,
+    -1.64,
+    0.24
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "mean difference dbp, Hispanic",
+   "synthetic": [
+    -1.3,
+    -1.9,
+    -0.8
+   ],
+   "paper": [
+    -0.7,
+    -1.7,
+    0.3
+   ],
+   "matched": false
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference dbp, Cuff adult",
+   "synthetic": [
+    0.2,
+    -0.2,
+    0.7
+   ],
+   "paper": [
+    0.2,
+    -0.96,
+    1.36
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference dbp, Cuff large",
+   "synthetic": [
+    -1.6,
+    -1.9,
+    -1.3
+   ],
+   "paper": [
+    -1.4,
+    -2.26,
+    -0.54
+   ],
+   "matched": true
+  },
+  {
+   "kind": "built from",
+   "what": "mean difference dbp, Cuff extra-large",
+   "synthetic": [
+    -2.9,
+    -3.5,
+    -2.3
+   ],
+   "paper": [
+    -2.8,
+    -3.82,
+    -1.78
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Total",
+   "synthetic": [
+    0.7,
+    0.68,
+    0.72
+   ],
+   "paper": [
+    0.75,
+    0.71,
+    0.79
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Total",
+   "synthetic": [
+    0.62,
+    0.59,
+    0.65
+   ],
+   "paper": [
+    0.67,
+    0.61,
+    0.72
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Men",
+   "synthetic": [
+    0.66,
+    0.62,
+    0.71
+   ],
+   "paper": [
+    0.72,
+    0.66,
+    0.78
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Men",
+   "synthetic": [
+    0.59,
+    0.55,
+    0.64
+   ],
+   "paper": [
+    0.64,
+    0.57,
+    0.7
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Women",
+   "synthetic": [
+    0.72,
+    0.69,
+    0.75
+   ],
+   "paper": [
+    0.78,
+    0.73,
+    0.82
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Women",
+   "synthetic": [
+    0.64,
+    0.6,
+    0.69
+   ],
+   "paper": [
+    0.7,
+    0.63,
+    0.77
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, 18-39",
+   "synthetic": [
+    0.54,
+    0.5,
+    0.58
+   ],
+   "paper": [
+    0.6,
+    0.54,
+    0.67
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, 18-39",
+   "synthetic": [
+    0.45,
+    0.36,
+    0.55
+   ],
+   "paper": [
+    0.6,
+    0.49,
+    0.7
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, 40-59",
+   "synthetic": [
+    0.64,
+    0.6,
+    0.68
+   ],
+   "paper": [
+    0.71,
+    0.64,
+    0.77
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, 40-59",
+   "synthetic": [
+    0.57,
+    0.51,
+    0.62
+   ],
+   "paper": [
+    0.64,
+    0.55,
+    0.74
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, 60+",
+   "synthetic": [
+    0.77,
+    0.72,
+    0.81
+   ],
+   "paper": [
+    0.8,
+    0.75,
+    0.86
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, 60+",
+   "synthetic": [
+    0.64,
+    0.59,
+    0.69
+   ],
+   "paper": [
+    0.65,
+    0.57,
+    0.73
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Non-Hispanic White",
+   "synthetic": [
+    0.68,
+    0.66,
+    0.71
+   ],
+   "paper": [
+    0.76,
+    0.7,
+    0.81
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Non-Hispanic White",
+   "synthetic": [
+    0.62,
+    0.57,
+    0.67
+   ],
+   "paper": [
+    0.67,
+    0.58,
+    0.76
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Non-Hispanic Black",
+   "synthetic": [
+    0.74,
+    0.68,
+    0.81
+   ],
+   "paper": [
+    0.77,
+    0.74,
+    0.81
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Non-Hispanic Black",
+   "synthetic": [
+    0.59,
+    0.48,
+    0.7
+   ],
+   "paper": [
+    0.68,
+    0.64,
+    0.72
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Non-Hispanic Asian",
+   "synthetic": [
+    0.77,
+    0.65,
+    0.88
+   ],
+   "paper": [
+    0.73,
+    0.68,
+    0.77
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Non-Hispanic Asian",
+   "synthetic": [
+    0.57,
+    0.41,
+    0.73
+   ],
+   "paper": [
+    0.62,
+    0.5,
+    0.73
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Hispanic",
+   "synthetic": [
+    0.69,
+    0.63,
+    0.76
+   ],
+   "paper": [
+    0.72,
+    0.64,
+    0.8
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Hispanic",
+   "synthetic": [
+    0.65,
+    0.55,
+    0.75
+   ],
+   "paper": [
+    0.64,
+    0.57,
+    0.71
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, PIR <1.3",
+   "synthetic": [
+    0.72,
+    0.66,
+    0.78
+   ],
+   "paper": [
+    0.74,
+    0.69,
+    0.79
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, PIR <1.3",
+   "synthetic": [
+    0.66,
+    0.6,
+    0.73
+   ],
+   "paper": [
+    0.7,
+    0.65,
+    0.75
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, PIR 1.3-<3.5",
+   "synthetic": [
+    0.68,
+    0.65,
+    0.71
+   ],
+   "paper": [
+    0.75,
+    0.68,
+    0.82
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, PIR 1.3-<3.5",
+   "synthetic": [
+    0.61,
+    0.55,
+    0.67
+   ],
+   "paper": [
+    0.66,
+    0.58,
+    0.73
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, PIR 3.5+",
+   "synthetic": [
+    0.71,
+    0.68,
+    0.74
+   ],
+   "paper": [
+    0.75,
+    0.67,
+    0.82
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, PIR 3.5+",
+   "synthetic": [
+    0.6,
+    0.55,
+    0.65
+   ],
+   "paper": [
+    0.66,
+    0.56,
+    0.75
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Visits 0-1",
+   "synthetic": [
+    0.7,
+    0.67,
+    0.74
+   ],
+   "paper": [
+    0.66,
+    0.58,
+    0.73
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Visits 0-1",
+   "synthetic": [
+    0.64,
+    0.57,
+    0.7
+   ],
+   "paper": [
+    0.7,
+    0.63,
+    0.78
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Visits 2-3",
+   "synthetic": [
+    0.72,
+    0.68,
+    0.76
+   ],
+   "paper": [
+    0.79,
+    0.75,
+    0.84
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Visits 2-3",
+   "synthetic": [
+    0.61,
+    0.55,
+    0.68
+   ],
+   "paper": [
+    0.66,
+    0.58,
+    0.73
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Visits 4+",
+   "synthetic": [
+    0.67,
+    0.63,
+    0.71
+   ],
+   "paper": [
+    0.76,
+    0.69,
+    0.84
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Visits 4+",
+   "synthetic": [
+    0.6,
+    0.55,
+    0.66
+   ],
+   "paper": [
+    0.64,
+    0.55,
+    0.72
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Diabetes yes",
+   "synthetic": [
+    0.69,
+    0.62,
+    0.76
+   ],
+   "paper": [
+    0.73,
+    0.63,
+    0.84
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Diabetes yes",
+   "synthetic": [
+    0.64,
+    0.55,
+    0.72
+   ],
+   "paper": [
+    0.7,
+    0.61,
+    0.8
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "kappa htn, Diabetes no",
+   "synthetic": [
+    0.7,
+    0.68,
+    0.72
+   ],
+   "paper": [
+    0.74,
+    0.69,
+    0.78
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "kappa st2, Diabetes no",
+   "synthetic": [
+    0.62,
+    0.58,
+    0.65
+   ],
+   "paper": [
+    0.65,
+    0.59,
+    0.71
+   ],
+   "matched": true
+  },
+  {
+   "kind": "held out",
+   "what": "hypertension AP",
+   "synthetic": [
+    52.4,
+    50.8,
+    54.0
+   ],
+   "paper": [
+    45.1,
+    41.5,
+    48.7
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "hypertension OP",
+   "synthetic": [
+    53.8,
+    52.2,
+    55.4
+   ],
+   "paper": [
+    44.5,
+    41.1,
+    48.0
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "hypertension ratio_OP_AP",
+   "synthetic": [
+    1.03,
+    1.0,
+    1.05
+   ],
+   "paper": [
+    0.99,
+    0.94,
+    1.04
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "stage2 AP",
+   "synthetic": [
+    18.7,
+    17.5,
+    20.0
+   ],
+   "paper": [
+    17.1,
+    14.7,
+    19.7
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "stage2 OP",
+   "synthetic": [
+    18.7,
+    17.4,
+    19.9
+   ],
+   "paper": [
+    15.8,
+    13.6,
+    18.2
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "stage2 ratio_OP_AP",
+   "synthetic": [
+    1.0,
+    0.94,
+    1.06
+   ],
+   "paper": [
+    0.92,
+    0.81,
+    1.04
+   ],
+   "matched": false
+  },
+  {
+   "kind": "held out",
+   "what": "stage2 ratio, 60+",
+   "synthetic": [
+    0.95,
+    0.89,
+    1.0
+   ],
+   "paper": [
+    0.88,
+    0.78,
+    0.98
+   ],
+   "matched": false
+  }
+ ],
+ "inputs": [
+  {
+   "label": "observed",
+   "what": "share, 18-39",
+   "value": 37.1,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, 40-59",
+   "value": 34.1,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, 60+",
+   "value": 28.8,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, women",
+   "value": 51.1,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, Non-Hispanic White",
+   "value": 63.9,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, Non-Hispanic Black",
+   "value": 11.0,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, Non-Hispanic Asian",
+   "value": 5.5,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, Hispanic",
+   "value": 14.7,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, diabetes",
+   "value": 13.6,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, income ratio under 1.3",
+   "value": 20.1,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, high school or less",
+   "value": 39.0,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "share, 0-1 healthcare visits",
+   "value": 33.0,
+   "basis": "Ostchega et al., 2022, sample characteristics (%)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, sbp, Overall",
+   "value": 1.5,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, sbp, Men",
+   "value": -0.1,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, sbp, Women",
+   "value": 3.0,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, sbp, Cuff adult",
+   "value": 1.2,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, sbp, Cuff large",
+   "value": 0.4,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, sbp, Cuff extra-large",
+   "value": 4.6,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, dbp, Overall",
+   "value": -1.3,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, dbp, Men",
+   "value": -1.1,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, dbp, Women",
+   "value": -1.5,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, dbp, Cuff adult",
+   "value": 0.2,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, dbp, Cuff large",
+   "value": -1.4,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "mercury minus automated, dbp, Cuff extra-large",
+   "value": -2.8,
+   "basis": "Ostchega et al., 2021, Tables C and D (mm Hg)"
+  },
+  {
+   "label": "observed",
+   "what": "sd between readings",
+   "value": "see inputs.json",
+   "basis": "measured by DBbun in the public NHANES 2017-2018 files"
+  },
+  {
+   "label": "observed",
+   "what": "mercury pressure by age and sex",
+   "value": "see inputs.json",
+   "basis": "measured by DBbun in the public NHANES 2017-2018 files"
+  },
+  {
+   "label": "observed",
+   "what": "treated by age",
+   "value": "see inputs.json",
+   "basis": "measured by DBbun in the public NHANES 2017-2018 files"
+  },
+  {
+   "label": "observed",
+   "what": "cuff by sex and race",
+   "value": "see inputs.json",
+   "basis": "measured by DBbun in the public NHANES 2017-2018 files"
+  },
+  {
+   "label": "observed",
+   "what": "bmi by cuff",
+   "value": "see inputs.json",
+   "basis": "measured by DBbun in the public NHANES 2017-2018 files"
+  },
+  {
+   "label": "observed",
+   "what": "sd of disagreement by cuff",
+   "value": "see inputs.json",
+   "basis": "measured by DBbun in the public NHANES 2017-2018 files"
+  },
+  {
+   "label": "observed",
+   "what": "effect of a regular cuff (scenario only)",
+   "value": {
+    "Cuff adult": 0.0,
+    "Cuff large": 4.8,
+    "Cuff extra-large": 19.5
+   },
+   "basis": "Ishigami et al., 2023 (mm Hg)"
+  },
+  {
+   "label": "assumed",
+   "what": "shape of pressure, reading spread and disagreement",
+   "value": "normal",
+   "basis": "not reported"
+  },
+  {
+   "label": "assumed",
+   "what": "age, sex, race",
+   "value": "independent of each other",
+   "basis": "not reported"
+  },
+  {
+   "label": "assumed",
+   "what": "diabetes, income, education, visits",
+   "value": "unrelated to pressure within an age and sex group",
+   "basis": "not reported"
+  },
+  {
+   "label": "assumed",
+   "what": "error by sex and by cuff size",
+   "value": "the two parts add up",
+   "basis": "not reported"
+  },
+  {
+   "label": "assumed",
+   "what": "disagreement between the methods",
+   "value": "half of its variance in each (both have the same spread in the public files)",
+   "basis": "not reported"
+  },
+  {
+   "label": "assumed",
+   "what": "the other income, education and visit levels",
+   "value": "split evenly; the paper reports only one level of each",
+   "basis": "not reported"
+  },
+  {
+   "label": "assumed",
+   "what": "typing errors, missing readings, extra error",
+   "value": "the values named in each scenario",
+   "basis": "not reported"
+  }
+ ]
+}

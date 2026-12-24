@@ -1,0 +1,132 @@
+{
+ "module": "7. Automated cuff against mercury",
+ "version": "0.2.0",
+ "date": "2026-12-23",
+ "status": "complete, reproduction only",
+ "status_meaning": "Every part exists. Not independently validated: no other open dataset has both kinds of reading. Clinic device; home cuffs are untested.",
+ "release_rule": {
+  "checks 1, 2 and 4 pass": true,
+  "check 3 misses, published": [],
+  "check 5 labels (never block)": {
+   "consistent": 18,
+   "gap stated": 1,
+   "insufficient evidence": 8
+  },
+  "labels against the reference (added after the first results)": {
+   "close to the reference": 10,
+   "insufficient evidence": 14,
+   "off the reference": 3
+  }
+ },
+ "conditions_set_in_advance": {
+  "typing errors kept: check 2 fails in every draw": true,
+  "same error for everyone: no check 5 label changes": true,
+  "same error for everyone: groups that were close are no longer close": true,
+  "FHIR validator: 0 errors": true
+ },
+ "synthetic_people": {
+  "first_score": {
+   "built from": {
+    "matched": 12,
+    "of": 12
+   },
+   "held out": {
+    "matched": 28,
+    "of": 57
+   }
+  },
+  "after_one_change": {
+   "built from": {
+    "matched": 12,
+    "of": 12
+   },
+   "held out": {
+    "matched": 25,
+    "of": 57
+   }
+  }
+ },
+ "fhir_validation": {
+  "tool": "official HL7 FHIR validator 7.0.10",
+  "terminology_checking": "on",
+  "errors": 0,
+  "warnings": 3
+ },
+ "model_calls": {
+  "by_this_code": "none: no part of the module calls a language model when it runs",
+  "used_to_write_it": [
+   "Claude Code, claude-opus-5-5 (version 0.1)",
+   "Claude Code, claude-opus-5-6 (version 0.2)"
+  ],
+  "reviewed_by": "Uri Kartoun"
+ },
+ "parts": {
+  "code": {
+   "bp.py": "882adaf4626fb16b9dcf0514c913c1c3ce6bf6b646c46b8a9d6c2e98846dd171",
+   "run.py": "a9d8a79beb3580ec3da6e921880f4b22c0ac2b4285b996d80c416dcd76a1825d",
+   "fetch.py": "c7c1d9b9d8a4858b4df242c911bbdc5e7d0ceb2f1acaa86859b94d9843967628",
+   "companion.py": "2851adf9aa593f88e14a51126686f3eeb829b3e54570421b12a9be2a88282c61",
+   "message_test.py": "2fb2511a43d80ced96385ba0acd3543e276fe57bb0f190da8a993a427e83434a",
+   "fhir_export.py": "bf935d203b3be350e51ee4cf0addb1d498764d8b1799282771b66264efce3fa5",
+   "make_docs.py": "429f0291d3e7d05026bc0d6f57a2b2f9b2368f2bb215e021b007aaff03850a4d",
+   "build_module.py": "40de96ec13d3f5040aec418def158959df7b9360f8c384ab56bb452717bd02a3"
+  },
+  "source's reported numbers, with where each was read": {
+   "source_ir.json": "812ff77cfea305260b9444dc6e5b29fdaa9b1c6002f699363275e7bbfbd13308"
+  },
+  "labeled synthetic data": {
+   "synthetic/SYNTHETIC_people.csv": "fc87862f7ba47e68bc0c51a350b1f6cc34fa6d866992ae4213fb66f7f158c6fc"
+  },
+  "figures": {
+   "report/figure.png": "0a836542210e88832042b499e1c9de28819a724105498c270c18d0c9f83450b8"
+  },
+  "scenarios that rerun with other assumptions": {
+   "companion.py": "2851adf9aa593f88e14a51126686f3eeb829b3e54570421b12a9be2a88282c61",
+   "results/scenarios.json": "d75c0c96fd93bef5edf67f34d6666c90c26073dafa4a9ec27497fd345795545e"
+  },
+  "results of every check": {
+   "results/reproduction.json": "94fbcd12ea18b5e5200f4a58aae2c2dd87bf0cc9a5e2d61274a763c309b20b71",
+   "results/virtual_cohort.json": "aa0b9fcc849175777ead32775c4fb285d0958c96400e909119017820a8aa30eb",
+   "results/message_test.json": "eaff53ed98413481fe83deda6e00fa759f23cf69db6f0612c0938acbef872d9e"
+  },
+  "inputs labeled observed or assumed, results labeled projected": {
+   "results/virtual_cohort.json": "aa0b9fcc849175777ead32775c4fb285d0958c96400e909119017820a8aa30eb",
+   "synthetic/data_dictionary.csv": "bc2e34595d2d90b0aa58e575d3690cd169224c2901f4095006cda410b1e27e72",
+   "inputs.json": "049024f1f2a731740e279ab09793d5d0737cec6daddd96cc8f214458f637c0ee"
+  },
+  "function other code can call": {
+   "companion.py": "2851adf9aa593f88e14a51126686f3eeb829b3e54570421b12a9be2a88282c61"
+  },
+  "FHIR export, people and population result": {
+   "fhir/SYNTHETIC_people_bundle.json": "d7aa65868f99e716aca62b3ebd38c0cdaf808cf0072042131c2ec77a9f257526",
+   "fhir/population_result_bundle.json": "391083044ba8785bd7c6fb9a8242a2ba636601236d8d4033d2e383a792f7dd91",
+   "fhir/definitions/Measure-automated-cuff-vs-mercury.json": "60575d6c49395d42a81c6f51840cbb26de4d6478c1e1fac940c5563155f3f7e5",
+   "fhir/definitions/CodeSystem-cuff-module-codes.json": "139a8369d86ee4e5bdcecc134f6ebd8fca5c086dff36a25fb3537b593f03081f",
+   "fhir/definitions/StructureDefinition-group-label.json": "cf183352758cce88b95a57b35152ec9195091bcd1dc84b05ec1a357d56916b01",
+   "fhir/validation.json": "92d1c9979e79a7c5fe49dc36ad80a5f68c3b110b5e4b0c4fd6332222e6711e37"
+  },
+  "data dictionary": {
+   "synthetic/data_dictionary.csv": "bc2e34595d2d90b0aa58e575d3690cd169224c2901f4095006cda410b1e27e72"
+  },
+  "datasheet": {
+   "synthetic/DATASHEET.md": "90db166c5fda49ddd2a2e6c88dff1cb9d599c49cccb94b4a74d73706b3f22451"
+  },
+  "report a person can read": {
+   "report/module7_report.html": "658edf7ee1746b5bd089065ce35b77f289adc614543e0140ee6090505bb9fae8",
+   "report/module7_report.pdf": "07c25b540839a49bce4872e722b016dea881cf2c94cd3da192441c196f45f911"
+  },
+  "real-data files with checksums": {
+   "data_manifest.tsv": "7ecd898dfa41e012a3b006582942970d1b78956b29e6a59bf7e5855875c3bb67"
+  },
+  "rules written in advance": {
+   "complete_module_protocol.md": "deea87e0554c719966912358b33e3852d79b08b244c05b7fe3396942fa45e33f",
+   "../reference_label_protocol.md": "e4681ec8dd14aa29a44e7be98308ed84e7f798e1459ba417be4a2ef899c788c0"
+  }
+ },
+ "not_included": [
+  "independent check (no open data)",
+  "home cuffs (no open data)",
+  "a web address for the function (Phase II)",
+  "mapping to common data elements (Phase II)"
+ ]
+}

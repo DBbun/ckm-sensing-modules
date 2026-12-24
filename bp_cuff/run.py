@@ -1,4 +1,4 @@
-"""Module 3: automated upper-arm cuff vs mercury sphygmomanometer (Ostchega et al. 2022; NCHS report 2021).
+"""Module 7: automated upper-arm cuff vs mercury sphygmomanometer (Ostchega et al. 2022; NCHS report 2021).
 
 DBbun LLC, SCHARE Smart Devices, Phase I prototype. Written with AI assistance (Claude Code, claude-opus-5-5).
 Data: NHANES 2017-2018 public files (no registration). Aggregates only leave this script; group counts
@@ -35,7 +35,11 @@ def read_xpt(path):
 
 
 def build(d):
-    t = {f: read_xpt(os.path.join(d, f + ".xpt")) for f in FILES}
+    return from_tables({f: read_xpt(os.path.join(d, f + ".xpt")) for f in FILES})
+
+
+def from_tables(t):
+    """The survey files (or synthetic people written in the same layout, companion.py) -> one row per adult."""
     df = t["DEMO_J"]
     for f in FILES[1:]:
         df = df.merge(t[f], on="SEQN", how="left")
@@ -95,7 +99,8 @@ GROUPINGS = [("Sex", "sex"), ("Age", "age_grp"), ("Race and Hispanic origin", "r
 # ---------------------------------------------------------------- statistics
 
 def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
-    """Check 5 label, rule set in advance (2026-12-20), an equivalence test on the 95% CI (Schuirmann, 1987).
+    """Check 5 label, an equivalence test on the 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the
+    first group results were known.
     consistent: the group's 95% CI lies inside the margin around the overall estimate;
     gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
     a margin limit, so the data cannot decide."""
@@ -109,6 +114,13 @@ def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
     return "insufficient evidence"
 
 
+def reference_label(n, lo, hi, margin, min_n=30):
+    """Second label: is the average error itself close to zero? Added 2026-12-23, after the first results were
+    known, so not a rule set in advance (reference_label_protocol.md). Same margin as check 5, around zero."""
+    return {"consistent": "close to the reference", "gap stated": "off the reference"}.get(
+        equivalence_label(n, lo, hi, 0.0, margin, min_n=min_n), "insufficient evidence")
+
+
 def show_n(n):
     return int(n) if n >= SUPPRESS else "<11"
 
@@ -118,6 +130,12 @@ def est_ci(D, fn, mask=None, digits=1, scale=1.0):
     lo, hi = D.ci(e, se)
     r = lambda v: round(v * scale, digits)
     return dict(est=r(e), lo=r(lo), hi=r(hi), se=round(se * scale, digits + 2))
+
+
+def raw_ci(D, fn, mask=None):
+    """Unrounded estimate and 95% CI. Labels use these: a label must not depend on rounding for display."""
+    e, se = D.estimate(fn, mask)
+    return (e,) + D.ci(e, se)
 
 
 def prevalence(D, y, n, fn=None, mask=None):
@@ -145,7 +163,7 @@ def overlaps(a_lo, a_hi, b_lo, b_hi):
 
 
 # ---------------------------------------------------------------- analysis
-def analyze(x, src):
+def analyze(x, src, margin=MARGIN_MMHG):
     t0 = time.time()
     both = x[(x["ap_n"] >= 1) & (x["op_n"] >= 1)].reset_index(drop=True)      # primary sample (n = 4,689)
     # companion sample (n = 4,477): no pregnancy, 3 complete readings in both protocols
@@ -195,20 +213,23 @@ def analyze(x, src):
                           means=dict(AP_sbp=est_ci(D3, bp.w_mean(three["ap_sbp"]))["est"], OP_sbp=est_ci(D3, bp.w_mean(three["op_sbp"]))["est"],
                                      AP_dbp=est_ci(D3, bp.w_mean(np.nan_to_num(three["ap_dbp"])), okd)["est"],
                                      OP_dbp=est_ci(D3, bp.w_mean(np.nan_to_num(three["op_dbp"])), okd)["est"]))}
+    o3 = dict(zip(("est", "lo", "hi"), raw_ci(D3, bp.w_mean(dsbp))))
+    md["Overall"]["reference_label"] = reference_label(len(three), o3["lo"], o3["hi"], margin, min_n=MIN_N_LABEL)
     group_md = []
-    over = md["Overall"]["sbp"]["est"]
+    over = o3["est"]
     for title, col in GROUPINGS:
         for lev in sorted(three[col].dropna().unique()):
             m = (three[col] == lev).values
             nn = int(m.sum())
             row = dict(grouping=title, group=lev, n=show_n(nn))
             if nn < SUPPRESS:
-                row.update(label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
+                row.update(label="insufficient evidence", reference_label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
             else:
                 row["sbp"] = est_ci(D3, bp.w_mean(dsbp), m)
                 row["dbp"] = est_ci(D3, bp.w_mean(np.nan_to_num(ddbp)), m & okd)
-                s = row["sbp"]
-                row["label"] = equivalence_label(nn, s["lo"], s["hi"], over, MARGIN_MMHG, min_n=MIN_N_LABEL)
+                s = dict(zip(("est", "lo", "hi"), raw_ci(D3, bp.w_mean(dsbp), m)))
+                row["label"] = equivalence_label(nn, s["lo"], s["hi"], over, margin, min_n=MIN_N_LABEL)
+                row["reference_label"] = reference_label(nn, s["lo"], s["hi"], margin, min_n=MIN_N_LABEL)
             group_md.append(row)
 
     # --- checks 1-4
@@ -262,13 +283,14 @@ def analyze(x, src):
     return dict(module="bp_cuff", version=src["version"], data="NHANES 2017-2018 public files (CDC/NCHS)",
                 flow=flow, prevalence=prev, agreement=agr, mean_difference=md, checks=[dict(check=a, result=b, detail=c) for a, b, c in chk],
                 check5=group_md, check5_statistic="mean SBP difference, mercury minus automated cuff (mm Hg); margin: overall difference +/- 2 mm Hg; consistent = group 95% CI inside the margin, gap stated = entirely outside, insufficient evidence = fewer than 30 people or CI crosses a margin limit",
+                reference_label_statistic="second label (added 2026-12-23, after the first results): close to the reference = group 95% CI inside +/- 2 mm Hg around zero, off the reference = entirely outside, otherwise insufficient evidence",
                 known_differences=src["known_differences_in_this_rerun"],
                 note="Aggregates only; groups with fewer than 11 people suppressed. Level 0 (reproduction on the source's own public data).",
                 seconds=round(time.time() - t0, 1))
 
 
 def report(out, src):
-    L = [f"Module 3 (automated cuff vs mercury) reproduction; {time.strftime('%Y-%m-%d')}", f"Flow: {out['flow']}", ""]
+    L = [f"Module 7 (automated cuff vs mercury) reproduction; {time.strftime('%Y-%m-%d')}", f"Flow: {out['flow']}", ""]
     for k, v in out["prevalence"].items():
         L.append(f"{k}: AP {v['AP']['est']}% ({v['AP']['lo']}-{v['AP']['hi']}); OP {v['OP']['est']}% ({v['OP']['lo']}-{v['OP']['hi']}); "
                  f"ratio OP/AP {v['ratio_OP_AP']['est']} ({v['ratio_OP_AP']['lo']}-{v['ratio_OP_AP']['hi']})")
@@ -286,14 +308,15 @@ def report(out, src):
             parts.append(f"{k} sens {a[k]['sens']} spec {a[k]['spec']} kappa {kk['est']} ({kk['lo']}-{kk['hi']}){srcs}")
         L.append(f"  {lev} (n={a['n']}): " + "; ".join(parts))
     L += ["", "Checks:"] + [f"  [{c['result']}] {c['check']}: {c['detail']}" for c in out["checks"]]
-    L += ["", "Check 5 (" + out["check5_statistic"] + "):"]
+    L += ["", "Check 5 (" + out["check5_statistic"] + "):", "  " + out["reference_label_statistic"],
+          f"  Overall: {out['mean_difference']['Overall']['reference_label']}"]
     for g in out["check5"]:
         if "sbp" in g:
             s, d = g["sbp"], g["dbp"]
             L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} SBP {s['est']:+.1f} ({s['lo']:+.1f} to {s['hi']:+.1f}); "
-                     f"DBP {d['est']:+.1f} -> {g['label']}")
+                     f"DBP {d['est']:+.1f} -> {g['label']}; {g['reference_label']}")
         else:
-            L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} -> {g['label']}")
+            L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} -> {g['label']}; {g['reference_label']}")
     L += ["", "Known differences:"] + [f"  - {k}" for k in out["known_differences"]]
     return "\n".join(L)
 

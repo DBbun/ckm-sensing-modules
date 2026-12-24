@@ -1,4 +1,4 @@
-"""Blood-pressure readings, categories and survey statistics for module 3 (automated cuff vs mercury).
+"""Blood-pressure readings, categories and survey statistics for module 7 (automated cuff vs mercury).
 
 DBbun LLC, SCHARE Smart Devices, Phase I prototype. Written with AI assistance (Claude Code, claude-opus-5-5).
 Survey variance: delete-one-PSU jackknife (JKn) over NHANES strata and PSUs, t with (PSUs - strata) df.

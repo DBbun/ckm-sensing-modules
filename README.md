@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Prototype v0.3, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.4, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -14,7 +14,7 @@ Challenge. Not a medical device; no clinical advice.
 |---|---|---|---|
 | [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 and 2011-2014 step counts and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial), then an independent check on 6,088 adults the source did not use (NHANES 2011-2014, wrist monitor) |
 | [`cgm_gmi`](cgm_gmi/) | Bergenstal et al., Diabetes Care 2018 (PMID 30224348); Battelino et al., Diabetes Care 2019 (PMID 31177185): GMI and time in range | BIG IDEAs and CGMacros (PhysioNet, open access) | A rerun on open data the sources did not use |
-| [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (no open paired dataset exists for a rerun) |
+| [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (no open paired dataset exists for a rerun). Complete end to end: synthetic people, scenarios, FHIR export and a two-page [report](bp_cuff/report/module7_report.pdf) |
 
 Each module folder has its own README with the results, the known differences from the source, and how to run it.
 
@@ -33,21 +33,28 @@ official HL7 FHIR validator (7.0.10, terminology checking on) reports 0 errors a
 - **Check 5, fairness and consistency:** one statistic is computed in each population group (for example sex, age,
   race and Hispanic origin, income, device or wear level) and labeled with the labeling rule below.
 
-**Labeling rule (check 5).** Each module sets, in advance, a margin around the overall value that matters in
+**Labeling rule (check 5).** Each module uses a margin around the overall value that matters in
 practice: 2 mm Hg for blood pressure (about 7% in vascular death rates; Lewington et al., Lancet 2002, PMID 12493255),
 0.5 points for GMI against HbA1c (the source's own threshold) and, for hazard ratios, x0.80 to x1.25 of the overall
 (DBbun's choice). A group is **consistent** if its 95% confidence interval lies inside the margin, **gap stated** if it
 lies entirely outside, and **insufficient evidence** if the interval crosses a margin limit or the group has fewer than
 30 people (an equivalence test; Schuirmann, J Pharmacokinet Biopharm 1987, PMID 3450848). Groups with fewer than 11
-people are suppressed. The rule changed on 2026-12-20; the earlier rule (the interval includes the overall value)
-passed wide intervals as consistent.
+people are suppressed. The rule and its margins were chosen on 2026-12-20, after the first group results of all
+three modules were known; they replaced a rule (the interval includes the overall value) that passed wide intervals as
+consistent. **Correction:** version 0.3 said the margins were set in advance. That is true only of the independent check
+of the steps module on NHANES 2011-2014, whose rules were written down before it was run.
+
+**Second label, modules that compare a device with a reference.** A device that is wrong by the same amount for everyone
+would pass check 5. These modules therefore also ask whether each group's average error is inside the same margin around
+zero: close to the reference, off the reference, or insufficient evidence. This label was added after the first results
+were known (`reference_label_protocol.md`).
 
 ## Data
 
-No data files are in this repository. Each module's `fetch.py` downloads the public files it needs into a folder you
+No files with data from real people are in this repository. Each module's `fetch.py` downloads the public files it needs into a folder you
 choose and writes a SHA-256 manifest; the `data_manifest*.tsv` files list the exact files behind the results, so a new
 download whose hashes differ shows that the publisher changed a file. Results in `results/` are aggregates only.
-Synthetic data appear only in self-tests and are labeled as such.
+Synthetic data (self-tests, `reference_app/` and `bp_cuff/synthetic/`) are labeled as such.
 
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
