@@ -6,11 +6,11 @@
  },
  "id": "automated-cuff-vs-mercury",
  "url": "https://dbbun.com/fhir/Measure/automated-cuff-vs-mercury",
- "version": "0.2.0",
+ "version": "0.3.0",
  "name": "AutomatedCuffVersusMercury",
  "title": "Automated cuff against mercury, by group",
  "status": "draft",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "publisher": "DBbun LLC",
  "description": "Mean systolic difference between a mercury reading and an automated upper-arm cuff in the same adults, with 95% confidence limits. After Ostchega et al., 2021 and 2022.",
  "scoring": {
@@ -159,6 +159,18 @@
       ],
       "text": "Cuff size (mercury)"
      }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-cuff-size-automated-device",
+        "display": "Cuff size (automated device)"
+       }
+      ],
+      "text": "Cuff size (automated device)"
+     }
     }
    ]
   },
@@ -298,6 +310,18 @@
       ],
       "text": "Cuff size (mercury)"
      }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-cuff-size-automated-device",
+        "display": "Cuff size (automated device)"
+       }
+      ],
+      "text": "Cuff size (automated device)"
+     }
     }
    ]
   },
@@ -436,6 +460,18 @@
        }
       ],
       "text": "Cuff size (mercury)"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
+        "code": "by-cuff-size-automated-device",
+        "display": "Cuff size (automated device)"
+       }
+      ],
+      "text": "Cuff size (automated device)"
      }
     }
    ]

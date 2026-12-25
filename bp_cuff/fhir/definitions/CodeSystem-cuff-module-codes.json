@@ -3,15 +3,15 @@
  "id": "cuff-module-codes",
  "text": {
   "status": "generated",
-  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Names of the three statistics and nine groupings of the cuff module</div>"
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Names of the three statistics and ten groupings of the cuff module</div>"
  },
  "url": "urn:uuid:85a53e51-8492-56ef-9bf1-31dc3040b3ac",
- "version": "0.2.0",
+ "version": "0.3.0",
  "name": "CuffModuleCodes",
  "title": "Codes of the cuff module",
  "status": "draft",
  "experimental": false,
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "publisher": "DBbun LLC",
  "description": "Names of the three statistics and the groupings the cuff module reports.",
  "caseSensitive": true,
@@ -76,6 +76,11 @@
    "code": "by-cuff-size-mercury",
    "display": "Cuff size (mercury)",
    "definition": "Grouping: Cuff size (mercury)"
+  },
+  {
+   "code": "by-cuff-size-automated-device",
+   "display": "Cuff size (automated device)",
+   "definition": "Grouping: Cuff size (automated device)"
   }
  ]
 }

@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.4, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.5, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -23,6 +23,12 @@ and its FHIR R4 export: daily steps (LOINC 41950-7, days without phone data reco
 home blood pressure readings (LOINC 85354-9 on the FHIR core blood pressure profile), with devices and provenance. The
 official HL7 FHIR validator (7.0.10, terminology checking on) reports 0 errors and 0 warnings
 (`reference_app/output/validation_summary.txt`).
+
+**Correction in version 0.5 (`bp_cuff`).** Up to version 0.4, texts about "the extra-large cuff" went by the size of the
+mercury cuff (4.8 mm Hg), not the automated device's own. With its own extra-large cuff, the automated device read 11.1 mm Hg
+below mercury (95% CI 9.0 to 13.2, 299 adults). The message for readings just under the limit was tested again on that basis;
+the earlier test is withdrawn. The reproduction of the source did not change. See
+[`automated_cuff_protocol.md`](bp_cuff/automated_cuff_protocol.md).
 
 ## How every module is checked
 

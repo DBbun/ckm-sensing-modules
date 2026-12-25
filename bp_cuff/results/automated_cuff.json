@@ -1,0 +1,320 @@
+{
+ "data": "NHANES 2017-2018, public files; aggregates only",
+ "rule": "automated_cuff_protocol.md (a correction: some numbers were known before the rule)",
+ "n": 4494,
+ "overall": 1.5,
+ "by_automated_cuff": {
+  "Cuff small": {
+   "n": 26,
+   "note": "fewer than 30 people; not estimated"
+  },
+  "Cuff regular": {
+   "n": 1884,
+   "sbp": {
+    "est": -0.4,
+    "lo": -1.2,
+    "hi": 0.3,
+    "se": 0.35
+   },
+   "dbp": {
+    "est": -0.5,
+    "lo": -1.6,
+    "hi": 0.5,
+    "se": 0.501
+   },
+   "label": "insufficient evidence",
+   "reference_label": "close to the reference",
+   "arm_cm_5_50_95": [
+    24.1,
+    29.1,
+    31.8
+   ]
+  },
+  "Cuff large": {
+   "n": 2285,
+   "sbp": {
+    "est": 1.6,
+    "lo": 0.8,
+    "hi": 2.4,
+    "se": 0.372
+   },
+   "dbp": {
+    "est": -1.8,
+    "lo": -2.7,
+    "hi": -0.9,
+    "se": 0.432
+   },
+   "label": "consistent",
+   "reference_label": "insufficient evidence",
+   "arm_cm_5_50_95": [
+    32.2,
+    35.5,
+    40.7
+   ]
+  },
+  "Cuff extra-large": {
+   "n": 299,
+   "sbp": {
+    "est": 11.1,
+    "lo": 9.0,
+    "hi": 13.2,
+    "se": 0.981
+   },
+   "dbp": {
+    "est": -1.4,
+    "lo": -3.2,
+    "hi": 0.3,
+    "se": 0.843
+   },
+   "label": "gap stated",
+   "reference_label": "off the reference",
+   "arm_cm_5_50_95": [
+    42.0,
+    44.0,
+    50.0
+   ]
+  }
+ },
+ "by_both_cuffs": {
+  "mercury adult, automated regular": {
+   "n": 1201,
+   "sbp": {
+    "est": 1.1,
+    "lo": 0.1,
+    "hi": 2.1,
+    "se": 0.481
+   },
+   "dbp": {
+    "est": 0.2,
+    "lo": -1.0,
+    "hi": 1.4,
+    "se": 0.559
+   },
+   "label": "consistent",
+   "reference_label": "insufficient evidence",
+   "arm_cm_5_50_95": [
+    23.5,
+    27.8,
+    29.9
+   ]
+  },
+  "mercury large, automated regular": {
+   "n": 683,
+   "sbp": {
+    "est": -3.2,
+    "lo": -4.2,
+    "hi": -2.3,
+    "se": 0.455
+   },
+   "dbp": {
+    "est": -2.0,
+    "lo": -3.2,
+    "hi": -0.8,
+    "se": 0.559
+   },
+   "label": "gap stated",
+   "reference_label": "off the reference",
+   "arm_cm_5_50_95": [
+    29.6,
+    31.0,
+    32.4
+   ]
+  },
+  "mercury large, automated large": {
+   "n": 1735,
+   "sbp": {
+    "est": 1.7,
+    "lo": 0.9,
+    "hi": 2.5,
+    "se": 0.378
+   },
+   "dbp": {
+    "est": -1.3,
+    "lo": -2.2,
+    "hi": -0.3,
+    "se": 0.437
+   },
+   "label": "consistent",
+   "reference_label": "insufficient evidence",
+   "arm_cm_5_50_95": [
+    32.1,
+    34.5,
+    37.7
+   ]
+  },
+  "mercury extra-large, automated large": {
+   "n": 540,
+   "sbp": {
+    "est": 1.2,
+    "lo": 0.1,
+    "hi": 2.3,
+    "se": 0.523
+   },
+   "dbp": {
+    "est": -3.6,
+    "lo": -4.6,
+    "hi": -2.5,
+    "se": 0.502
+   },
+   "label": "consistent",
+   "reference_label": "insufficient evidence",
+   "arm_cm_5_50_95": [
+    37.6,
+    39.4,
+    41.7
+   ]
+  },
+  "mercury extra-large, automated extra-large": {
+   "n": 299,
+   "sbp": {
+    "est": 11.1,
+    "lo": 9.0,
+    "hi": 13.2,
+    "se": 0.981
+   },
+   "dbp": {
+    "est": -1.4,
+    "lo": -3.2,
+    "hi": 0.3,
+    "se": 0.843
+   },
+   "label": "gap stated",
+   "reference_label": "off the reference",
+   "arm_cm_5_50_95": [
+    42.0,
+    44.0,
+    50.0
+   ]
+  }
+ },
+ "extra_large_by_arm": {
+  "arm under 48 cm (mercury cuff made for it)": {
+   "n": 249,
+   "sbp": {
+    "est": 9.8,
+    "lo": 7.5,
+    "hi": 12.0,
+    "se": 1.05
+   },
+   "dbp": {
+    "est": -2.1,
+    "lo": -4.3,
+    "hi": 0.1,
+    "se": 1.024
+   },
+   "label": "gap stated",
+   "reference_label": "off the reference",
+   "arm_cm_5_50_95": [
+    42.0,
+    43.6,
+    47.3
+   ]
+  },
+  "arm 48 cm or more (beyond the mercury cuff's range)": {
+   "n": 40,
+   "sbp": {
+    "est": 17.3,
+    "lo": 14.0,
+    "hi": 20.6,
+    "se": 1.536
+   },
+   "dbp": {
+    "est": 1.6,
+    "lo": -0.7,
+    "hi": 4.0,
+    "se": 1.09
+   },
+   "label": "gap stated",
+   "reference_label": "off the reference",
+   "arm_cm_5_50_95": [
+    48.1,
+    49.5,
+    54.0
+   ]
+  }
+ },
+ "share_with_automated_extra_large_pct": {
+  "Everyone": {
+   "n": 4806,
+   "est": 7.3,
+   "lo": 5.8,
+   "hi": 9.1
+  },
+  "Men": {
+   "n": 2374,
+   "est": 7.8,
+   "lo": 5.5,
+   "hi": 10.5
+  },
+  "Women": {
+   "n": 2432,
+   "est": 6.9,
+   "lo": 5.0,
+   "hi": 9.1
+  },
+  "18-39": {
+   "n": 1590,
+   "est": 8.3,
+   "lo": 5.4,
+   "hi": 12.0
+  },
+  "40-59": {
+   "n": 1459,
+   "est": 9.1,
+   "lo": 7.1,
+   "hi": 11.4
+  },
+  "60+": {
+   "n": 1757,
+   "est": 4.0,
+   "lo": 3.0,
+   "hi": 5.1
+  },
+  "Hispanic": {
+   "n": 1043,
+   "est": 4.5,
+   "lo": 2.7,
+   "hi": 7.0
+  },
+  "Non-Hispanic Asian": {
+   "n": 669,
+   "note": "fewer than 11 with this cuff; suppressed"
+  },
+  "Non-Hispanic Black": {
+   "n": 1122,
+   "est": 12.4,
+   "lo": 10.4,
+   "hi": 14.7
+  },
+  "Non-Hispanic White": {
+   "n": 1719,
+   "est": 7.4,
+   "lo": 5.4,
+   "hi": 9.9
+  },
+  "Other or multiracial": {
+   "n": 253,
+   "est": 9.1,
+   "lo": 3.6,
+   "hi": 18.3
+  },
+  "PIR 1.3-<3.5": {
+   "n": 1726,
+   "est": 8.6,
+   "lo": 6.1,
+   "hi": 11.6
+  },
+  "PIR 3.5+": {
+   "n": 1278,
+   "est": 5.9,
+   "lo": 3.8,
+   "hi": 8.8
+  },
+  "PIR <1.3": {
+   "n": 1241,
+   "est": 6.6,
+   "lo": 5.1,
+   "hi": 8.3
+  }
+ }
+}

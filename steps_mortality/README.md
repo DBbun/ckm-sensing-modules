@@ -100,4 +100,5 @@ in the population: the percentiles that 4,000, 8,000 and 12,000 steps have in 20
 
 ## Notes
 - pandas reads SAS transport zeros as about 5.4e-79; both readers round them to 0 (this matters for the non-wear rule, which looks for zero counts).
+- Impossible minutes (count at the monitor's maximum of 32,767, 300 or more steps in a minute, or no step value) are left as recorded in the main run. Setting them to missing changes none of the reported numbers (2026-12-24; rules written before the run, in DBbun's private repository).
 - No data files are committed. Synthetic data appear only in the self-tests and are labeled as such.

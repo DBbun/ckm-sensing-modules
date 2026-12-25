@@ -31,6 +31,18 @@ NONWEAR_MIN = 60      # minutes of zero counts that make a non-wear window
 ALLOW_LEN = 2         # longest allowed interruption, minutes
 ALLOW_MAX = 100       # highest count allowed inside an interruption
 DAY = 1440
+STORE_MAX = 32767     # largest count the monitor stores: off the scale, not activity
+STEP_MAX = 300        # steps in one minute (five a second) that nobody walks or runs; DBbun's own wide limit
+
+
+def impossible(counts, steps=None):
+    """True where a minute cannot be real or has no step value."""
+    c = np.asarray(counts, dtype=float)
+    out = (c >= STORE_MAX) | (c < 0)
+    if steps is not None:
+        s = np.asarray(steps, dtype=float)
+        out |= np.isnan(s) | (s >= STEP_MAX) | (s < 0)
+    return out
 
 
 def nonwear_mask(counts):
@@ -69,9 +81,14 @@ def nonwear_mask(counts):
     return out
 
 
-def person_days(seqn, paxn, counts, steps):
-    """Per-day wear minutes and step totals for one person (arrays sorted by PAXN)."""
+def person_days(seqn, paxn, counts, steps, drop_impossible=False):
+    """Per-day wear minutes and step totals for one person (arrays sorted by PAXN).
+    drop_impossible: such minutes are missing: not worn time, no steps. Off in the recorded main run."""
     nw = nonwear_mask(counts)
+    if drop_impossible:
+        bad = impossible(counts, steps)
+        nw = nw | bad
+        steps = np.where(bad, 0.0, np.asarray(steps, dtype=float))
     day = (np.asarray(paxn, dtype=int) - 1) // DAY
     df = pd.DataFrame({"day": day, "wear": ~nw, "steps": np.nan_to_num(np.asarray(steps, dtype=float)),
                        "rec": 1})
@@ -133,6 +150,12 @@ def _self_test():
     assert not m[107:166].any()
     # 30 zeros, a count of 150 (not allowed), 40 zeros -> both windows < 60 -> wear
     assert not m[171:].any()
+    # impossible minutes: off-scale count, 300 steps, no step value; none is worn time or adds steps
+    c, st = np.full(DAY, 500.0), np.full(DAY, 10.0)
+    c[5], st[6], st[7] = STORE_MAX, STEP_MAX, np.nan
+    a, b = (person_days(1, np.arange(1, DAY + 1), c, st, drop_impossible=d).iloc[0] for d in (False, True))
+    assert (a["wear_min"], a["steps"]) == (DAY, 10 * (DAY - 2) + STEP_MAX)
+    assert (b["wear_min"], b["steps"]) == (DAY - 3, 10 * (DAY - 3))
     print("wear.py self-test passed (synthetic minutes)")
 
 

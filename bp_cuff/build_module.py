@@ -16,22 +16,23 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import automated_cuff  # noqa: E402
 import companion     # noqa: E402
 import fhir_export   # noqa: E402
 import make_docs     # noqa: E402
 import message_test  # noqa: E402
 import run           # noqa: E402
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 FHIR = ["fhir/SYNTHETIC_people_bundle.json", "fhir/population_result_bundle.json", "fhir/definitions/Measure-automated-cuff-vs-mercury.json",
         "fhir/definitions/CodeSystem-cuff-module-codes.json", "fhir/definitions/StructureDefinition-group-label.json"]
 PARTS = {                                           # what a finished module contains (section 1 of the rules): files that hold it
-    "code": ["bp.py", "run.py", "fetch.py", "companion.py", "message_test.py", "fhir_export.py", "make_docs.py", "build_module.py"],
+    "code": ["bp.py", "run.py", "fetch.py", "companion.py", "automated_cuff.py", "message_test.py", "fhir_export.py", "make_docs.py", "build_module.py"],
     "source's reported numbers, with where each was read": ["source_ir.json"],
     "labeled synthetic data": ["synthetic/SYNTHETIC_people.csv"],
     "figures": ["report/figure.png"],
     "scenarios that rerun with other assumptions": ["companion.py", "results/scenarios.json"],
-    "results of every check": ["results/reproduction.json", "results/virtual_cohort.json", "results/message_test.json"],
+    "results of every check": ["results/reproduction.json", "results/virtual_cohort.json", "results/automated_cuff.json", "results/message_test.json"],
     "inputs labeled observed or assumed, results labeled projected": ["results/virtual_cohort.json", "synthetic/data_dictionary.csv", "inputs.json"],
     "function other code can call": ["companion.py"],
     "FHIR export, people and population result": FHIR + ["fhir/validation.json"],
@@ -39,7 +40,7 @@ PARTS = {                                           # what a finished module con
     "datasheet": ["synthetic/DATASHEET.md"],
     "report a person can read": ["report/module7_report.html", "report/module7_report.pdf"],
     "real-data files with checksums": ["data_manifest.tsv"],
-    "rules written in advance": ["complete_module_protocol.md", "../reference_label_protocol.md"],
+    "rules written in advance": ["complete_module_protocol.md", "automated_cuff_protocol.md", "../reference_label_protocol.md"],
 }
 
 
@@ -83,13 +84,16 @@ def manifest(v):
             "same error for everyone: no check 5 label changes": S["same error for everyone"]["check5_labels_changed"] == 0,
             "same error for everyone: groups that were close are no longer close": S["same error for everyone"]["second_label_close_mean"] < S["baseline"]["second_label_close_mean"] / 10,
             "FHIR validator: 0 errors": v["errors"] == 0}
-    m = dict(module="7. Automated cuff against mercury", version=VERSION, date="2026-12-23", status="complete, reproduction only",
+    A, M = load("results/automated_cuff.json")["by_automated_cuff"], load("results/message_test.json")
+    m = dict(module="7. Automated cuff against mercury", version=VERSION, date="2026-12-24", status="complete, reproduction only",
              status_meaning="Every part exists. Not independently validated: no other open dataset has both kinds of reading. Clinic device; home cuffs are untested.",
              release_rule={"checks 1, 2 and 4 pass": ok("1") and ok("2") and ok("4"), "check 3 misses, published": [c["check"] for c in R["checks"] if c["check"].startswith("3") and c["result"] != "consistent"],
                            "check 5 labels (never block)": labels("label"), "labels against the reference (added after the first results)": labels("reference_label")},
+             correction_2026_12_24=dict(what="texts and the message now go by the automated device's own cuff size, not the mercury cuff's (automated_cuff_protocol.md)",
+                                        systolic_difference_by_automated_cuff={k: v["sbp"]["est"] for k, v in A.items() if "sbp" in v}, message_decision=M["decision"]),
              conditions_set_in_advance=must, synthetic_people=dict(first_score=V["first_score"], after_one_change=V["counts"]),
              fhir_validation={k: v[k] for k in ("tool", "terminology_checking", "errors", "warnings")},
-             model_calls=dict(by_this_code="none: no part of the module calls a language model when it runs", used_to_write_it=["Claude Code, claude-opus-5-5 (version 0.1)", "Claude Code, claude-opus-5-6 (version 0.2)"],
+             model_calls=dict(by_this_code="none: no part of the module calls a language model when it runs", used_to_write_it=["Claude Code, claude-opus-5-5 (version 0.1)", "Claude Code, claude-opus-5-6 (versions 0.2 and 0.3)"],
                               reviewed_by="Uri Kartoun"),
              parts={k: {f: sha(f) for f in fs} for k, fs in PARTS.items()} if not missing else {},
              not_included=["independent check (no open data)", "home cuffs (no open data)", "a web address for the function (Phase II)", "mapping to common data elements (Phase II)"])
@@ -105,6 +109,7 @@ def main():
     if a.data:
         run.main([a.data])
         companion.dump(companion.measure(a.data), "inputs.json")
+        automated_cuff.main(a.data)
         message_test.main(a.data)
     companion.main(["--all"])
     fhir_export.main()

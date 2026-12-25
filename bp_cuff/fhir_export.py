@@ -23,17 +23,18 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import companion     # noqa: E402
+import automated_cuff  # noqa: E402
 import message_test  # noqa: E402
 
 OUT = os.path.join(HERE, "fhir")
 NS = uuid.UUID("0b0b7a0e-3c55-4b43-9d0c-6f5a7f2f9e07")
 BASE = "https://dbbun.com/fhir/"
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 LOINC, UCUM = "http://loinc.org", "http://unitsofmeasure.org"
 HL7 = "http://terminology.hl7.org/CodeSystem/"
 HTEST = {"system": HL7 + "v3-ActReason", "code": "HTEST", "display": "test health data"}
 DAY = dt.datetime(2027, 3, 1, 9, 0, tzinfo=dt.timezone.utc)          # synthetic calendar
-PRODUCED = "2026-12-23T12:00:00Z"
+PRODUCED = "2026-12-24T12:00:00Z"
 LOCAL = "urn:uuid:" + str(uuid.uuid5(NS, "codes"))                     # this module's own short code list; resolved from the file, not online
 EXT = BASE + "StructureDefinition/group-label"
 
@@ -107,7 +108,7 @@ def people_bundle():
                 if typo:
                     note.append("Typed value out of the plausible range (systolic 60-270 mm Hg); left out of averages. Check the entry.")
                 if msg and k == "cuff" and i == 3:
-                    note.append(f"Average of the three readings {mean[0]:.0f}/{mean[1]:.0f} with the extra-large cuff: {msg}. No reading was altered.")
+                    note.append(f"Average of the three readings {mean[0]:.0f}/{mean[1]:.0f} with the automated extra-large cuff, just under 130/80: {msg}. No reading was altered.")
                     notes["message"] += 1
                 if note:
                     o["note"] = [{"text": t} for t in note]
@@ -134,7 +135,7 @@ def slug(t):
 
 
 def code_list(titles):
-    return {"resourceType": "CodeSystem", "id": "cuff-module-codes", "text": {"status": "generated", "div": '<div xmlns="http://www.w3.org/1999/xhtml">Names of the three statistics and nine groupings of the cuff module</div>'},
+    return {"resourceType": "CodeSystem", "id": "cuff-module-codes", "text": {"status": "generated", "div": '<div xmlns="http://www.w3.org/1999/xhtml">Names of the three statistics and ten groupings of the cuff module</div>'},
             "url": LOCAL, "version": VERSION, "name": "CuffModuleCodes", "title": "Codes of the cuff module", "status": "draft", "experimental": False, "date": PRODUCED[:10], "publisher": "DBbun LLC",
             "description": "Names of the three statistics and the groupings the cuff module reports.", "caseSensitive": True, "content": "complete",
             "concept": [{"code": k, "display": t, "definition": t} for k, _, t in SCORES] + [{"code": slug(t), "display": t, "definition": f"Grouping: {t}"} for t in titles]}
@@ -190,6 +191,8 @@ def result_bundle(R):
 def main():
     with open(os.path.join(HERE, "results", "reproduction.json"), encoding="utf-8") as f:
         R = json.load(f)
+    with open(os.path.join(HERE, "results", "automated_cuff.json"), encoding="utf-8") as f:
+        R = automated_cuff.with_rows(R, json.load(f))
     people, notes = people_bundle()
     result, measure, codes, n = result_bundle(R)
     for name, o in (("SYNTHETIC_people_bundle.json", people), ("population_result_bundle.json", result), ("definitions/Measure-automated-cuff-vs-mercury.json", measure), ("definitions/CodeSystem-cuff-module-codes.json", codes),

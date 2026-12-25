@@ -6,11 +6,11 @@
   "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Two labels for one population group</div>"
  },
  "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
- "version": "0.2.0",
+ "version": "0.3.0",
  "name": "GroupLabel",
  "title": "Fairness and consistency labels of a group",
  "status": "draft",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "publisher": "DBbun LLC",
  "description": "Two labels for one population group: check 5 (against the overall value) and distance from the reference (added after the first results).",
  "fhirVersion": "4.0.1",

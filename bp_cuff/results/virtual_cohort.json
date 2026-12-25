@@ -1288,6 +1288,12 @@
   },
   {
    "label": "assumed",
+   "what": "cuff size",
+   "value": "the same for both devices; the paper gives the error by mercury cuff size, so it is too small for the automated extra-large cuff (automated_cuff_protocol.md)",
+   "basis": "not reported"
+  },
+  {
+   "label": "assumed",
    "what": "disagreement between the methods",
    "value": "half of its variance in each (both have the same spread in the public files)",
    "basis": "not reported"

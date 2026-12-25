@@ -1,111 +1,426 @@
 {
- "data": "NHANES 2017-2018, adults 18+ with both readings and a recorded cuff size",
- "evidence": "reproduction level: the 4.8 mm Hg comes from the same people",
- "rule": "automated reading under 140/90, systolic within 4.8 mm Hg of 140; the message itself is only for the extra-large cuff",
- "n": 4689,
+ "data": "NHANES 2017-2018, adults 18+ with both readings and a recorded size of the automated cuff",
+ "evidence": "reproduction level: the window comes from the same people",
+ "rule": "average automated reading under the limit, systolic within the window; the message itself is only for the automated extra-large cuff, window 11, limit 130/80",
+ "n": 4662,
  "results": {
-  "Cuff adult": {
-   "people": 1294,
-   "in_window": {
-    "n": 1294,
-    "est": 4.2,
-    "lo": 2.7,
-    "hi": 6.1
+  "130/80": {
+   "within 5": {
+    "Cuff regular": {
+     "people": 1969,
+     "reached": {
+      "n": 1969,
+      "est": 5.8,
+      "lo": 4.0,
+      "hi": 8.0
+     },
+     "high_on_mercury_in_window": {
+      "n": 125,
+      "est": 44.3,
+      "lo": 29.2,
+      "hi": 60.2
+     },
+     "high_on_mercury_below_window": {
+      "n": 1037,
+      "est": 9.3,
+      "lo": 6.7,
+      "hi": 12.5
+     },
+     "found_without_message": {
+      "n": 824,
+      "est": 76.1,
+      "lo": 70.2,
+      "hi": 81.4
+     },
+     "found_with_message": {
+      "n": 824,
+      "est": 83.6,
+      "lo": 78.0,
+      "hi": 88.3
+     },
+     "works": true
+    },
+    "Cuff large": {
+     "people": 2375,
+     "reached": {
+      "n": 2375,
+      "est": 6.3,
+      "lo": 4.3,
+      "hi": 8.8
+     },
+     "high_on_mercury_in_window": {
+      "n": 147,
+      "est": 38.6,
+      "lo": 25.8,
+      "hi": 52.6
+     },
+     "high_on_mercury_below_window": {
+      "n": 1174,
+      "est": 11.4,
+      "lo": 8.9,
+      "hi": 14.1
+     },
+     "found_without_message": {
+      "n": 1062,
+      "est": 78.4,
+      "lo": 73.5,
+      "hi": 82.8
+     },
+     "found_with_message": {
+      "n": 1062,
+      "est": 84.6,
+      "lo": 81.2,
+      "hi": 87.6
+     },
+     "works": true
+    },
+    "Cuff extra-large": {
+     "people": 318,
+     "reached": {
+      "n": 318,
+      "est": 2.9,
+      "lo": 0.3,
+      "hi": 11.0
+     },
+     "high_on_mercury_in_window": {
+      "n": "<11"
+     },
+     "high_on_mercury_below_window": {
+      "n": 166,
+      "est": 31.0,
+      "lo": 20.0,
+      "hi": 43.8
+     },
+     "found_without_message": {
+      "n": 184,
+      "est": 63.7,
+      "lo": 50.9,
+      "hi": 75.2
+     },
+     "found_with_message": {
+      "n": 184,
+      "est": 68.8,
+      "lo": 55.7,
+      "hi": 80.1
+     },
+     "works": false
+    }
    },
-   "high_on_mercury_in_window": {
-    "n": 61,
-    "est": 44.8,
-    "lo": 29.8,
-    "hi": 60.4
-   },
-   "high_on_mercury_below_window": {
-    "n": 938,
-    "est": 3.7,
-    "lo": 2.2,
-    "hi": 5.6
-   },
-   "found_without_message": {
-    "n": 326,
-    "est": 74.8,
-    "lo": 63.7,
-    "hi": 84.0
-   },
-   "found_with_message": {
-    "n": 326,
-    "est": 84.6,
-    "lo": 76.8,
-    "hi": 90.7
-   },
-   "intervals_apart": true
+   "within 11": {
+    "Cuff regular": {
+     "people": 1969,
+     "reached": {
+      "n": 1969,
+      "est": 16.4,
+      "lo": 14.0,
+      "hi": 18.9
+     },
+     "high_on_mercury_in_window": {
+      "n": 327,
+      "est": 33.4,
+      "lo": 23.6,
+      "hi": 44.4
+     },
+     "high_on_mercury_below_window": {
+      "n": 835,
+      "est": 5.5,
+      "lo": 3.7,
+      "hi": 7.7
+     },
+     "found_without_message": {
+      "n": 824,
+      "est": 76.1,
+      "lo": 70.2,
+      "hi": 81.4
+     },
+     "found_with_message": {
+      "n": 824,
+      "est": 92.0,
+      "lo": 88.4,
+      "hi": 94.8
+     },
+     "works": true
+    },
+    "Cuff large": {
+     "people": 2375,
+     "reached": {
+      "n": 2375,
+      "est": 17.3,
+      "lo": 13.9,
+      "hi": 21.2
+     },
+     "high_on_mercury_in_window": {
+      "n": 397,
+      "est": 31.4,
+      "lo": 23.2,
+      "hi": 40.5
+     },
+     "high_on_mercury_below_window": {
+      "n": 924,
+      "est": 7.3,
+      "lo": 5.2,
+      "hi": 9.9
+     },
+     "found_without_message": {
+      "n": 1062,
+      "est": 78.4,
+      "lo": 73.5,
+      "hi": 82.8
+     },
+     "found_with_message": {
+      "n": 1062,
+      "est": 92.1,
+      "lo": 89.6,
+      "hi": 94.2
+     },
+     "works": true
+    },
+    "Cuff extra-large": {
+     "people": 318,
+     "reached": {
+      "n": 318,
+      "est": 11.0,
+      "lo": 6.3,
+      "hi": 17.4
+     },
+     "high_on_mercury_in_window": {
+      "n": 32,
+      "est": 82.5,
+      "lo": 60.1,
+      "hi": 95.3
+     },
+     "high_on_mercury_below_window": {
+      "n": 140,
+      "est": 23.1,
+      "lo": 13.6,
+      "hi": 35.0
+     },
+     "found_without_message": {
+      "n": 184,
+      "est": 63.7,
+      "lo": 50.9,
+      "hi": 75.2
+     },
+     "found_with_message": {
+      "n": 184,
+      "est": 80.2,
+      "lo": 70.7,
+      "hi": 87.7
+     },
+     "works": true
+    }
+   }
   },
-  "Cuff large": {
-   "people": 2514,
-   "in_window": {
-    "n": 2514,
-    "est": 4.1,
-    "lo": 3.1,
-    "hi": 5.3
+  "140/90": {
+   "within 5": {
+    "Cuff regular": {
+     "people": 1969,
+     "reached": {
+      "n": 1969,
+      "est": 5.4,
+      "lo": 4.2,
+      "hi": 6.8
+     },
+     "high_on_mercury_in_window": {
+      "n": 112,
+      "est": 43.7,
+      "lo": 30.4,
+      "hi": 57.7
+     },
+     "high_on_mercury_below_window": {
+      "n": 1384,
+      "est": 3.7,
+      "lo": 2.1,
+      "hi": 5.8
+     },
+     "found_without_message": {
+      "n": 477,
+      "est": 71.6,
+      "lo": 59.3,
+      "hi": 82.0
+     },
+     "found_with_message": {
+      "n": 477,
+      "est": 84.6,
+      "lo": 77.7,
+      "hi": 90.0
+     },
+     "works": true
+    },
+    "Cuff large": {
+     "people": 2375,
+     "reached": {
+      "n": 2375,
+      "est": 3.8,
+      "lo": 3.0,
+      "hi": 4.7
+     },
+     "high_on_mercury_in_window": {
+      "n": 117,
+      "est": 49.5,
+      "lo": 34.5,
+      "hi": 64.6
+     },
+     "high_on_mercury_below_window": {
+      "n": 1745,
+      "est": 4.5,
+      "lo": 2.8,
+      "hi": 7.0
+     },
+     "found_without_message": {
+      "n": 521,
+      "est": 70.5,
+      "lo": 62.5,
+      "hi": 77.6
+     },
+     "found_with_message": {
+      "n": 521,
+      "est": 80.6,
+      "lo": 72.0,
+      "hi": 87.4
+     },
+     "works": true
+    },
+    "Cuff extra-large": {
+     "people": 318,
+     "reached": {
+      "n": 318,
+      "est": 1.1,
+      "lo": 0.2,
+      "hi": 3.1
+     },
+     "high_on_mercury_in_window": {
+      "n": "<11"
+     },
+     "high_on_mercury_below_window": {
+      "n": 239,
+      "est": 10.7,
+      "lo": 5.6,
+      "hi": 18.0
+     },
+     "found_without_message": {
+      "n": 96,
+      "est": 57.5,
+      "lo": 39.7,
+      "hi": 74.0
+     },
+     "found_with_message": {
+      "n": 96,
+      "est": 61.6,
+      "lo": 43.4,
+      "hi": 77.7
+     },
+     "works": false
+    }
    },
-   "high_on_mercury_in_window": {
-    "n": 127,
-    "est": 47.7,
-    "lo": 29.2,
-    "hi": 66.6
-   },
-   "high_on_mercury_below_window": {
-    "n": 1833,
-    "est": 4.4,
-    "lo": 3.2,
-    "hi": 5.9
-   },
-   "found_without_message": {
-    "n": 551,
-    "est": 69.7,
-    "lo": 61.2,
-    "hi": 77.3
-   },
-   "found_with_message": {
-    "n": 551,
-    "est": 80.6,
-    "lo": 74.3,
-    "hi": 86.0
-   },
-   "intervals_apart": true
-  },
-  "Cuff extra-large": {
-   "people": 881,
-   "in_window": {
-    "n": 881,
-    "est": 2.5,
-    "lo": 1.3,
-    "hi": 4.3
-   },
-   "high_on_mercury_in_window": {
-    "n": 35,
-    "est": 65.5,
-    "lo": 46.1,
-    "hi": 81.7
-   },
-   "high_on_mercury_below_window": {
-    "n": 636,
-    "est": 7.3,
-    "lo": 3.8,
-    "hi": 12.5
-   },
-   "found_without_message": {
-    "n": 221,
-    "est": 63.2,
-    "lo": 48.4,
-    "hi": 76.4
-   },
-   "found_with_message": {
-    "n": 221,
-    "est": 71.2,
-    "lo": 55.2,
-    "hi": 84.1
-   },
-   "intervals_apart": true
+   "within 11": {
+    "Cuff regular": {
+     "people": 1969,
+     "reached": {
+      "n": 1969,
+      "est": 13.8,
+      "lo": 11.6,
+      "hi": 16.3
+     },
+     "high_on_mercury_in_window": {
+      "n": 278,
+      "est": 28.0,
+      "lo": 18.3,
+      "hi": 39.5
+     },
+     "high_on_mercury_below_window": {
+      "n": 1218,
+      "est": 1.9,
+      "lo": 0.8,
+      "hi": 3.8
+     },
+     "found_without_message": {
+      "n": 477,
+      "est": 71.6,
+      "lo": 59.3,
+      "hi": 82.0
+     },
+     "found_with_message": {
+      "n": 477,
+      "est": 92.7,
+      "lo": 86.7,
+      "hi": 96.6
+     },
+     "works": true
+    },
+    "Cuff large": {
+     "people": 2375,
+     "reached": {
+      "n": 2375,
+      "est": 12.0,
+      "lo": 10.1,
+      "hi": 14.0
+     },
+     "high_on_mercury_in_window": {
+      "n": 322,
+      "est": 28.8,
+      "lo": 19.9,
+      "hi": 39.1
+     },
+     "high_on_mercury_below_window": {
+      "n": 1540,
+      "est": 2.8,
+      "lo": 1.4,
+      "hi": 5.0
+     },
+     "found_without_message": {
+      "n": 521,
+      "est": 70.5,
+      "lo": 62.5,
+      "hi": 77.6
+     },
+     "found_with_message": {
+      "n": 521,
+      "est": 89.1,
+      "lo": 81.7,
+      "hi": 94.3
+     },
+     "works": true
+    },
+    "Cuff extra-large": {
+     "people": 318,
+     "reached": {
+      "n": 318,
+      "est": 6.2,
+      "lo": 1.4,
+      "hi": 16.6
+     },
+     "high_on_mercury_in_window": {
+      "n": 24,
+      "est": 30.2,
+      "lo": 6.9,
+      "hi": 65.1
+     },
+     "high_on_mercury_below_window": {
+      "n": 224,
+      "est": 10.2,
+      "lo": 4.9,
+      "hi": 18.1
+     },
+     "found_without_message": {
+      "n": 96,
+      "est": 57.5,
+      "lo": 39.7,
+      "hi": 74.0
+     },
+     "found_with_message": {
+      "n": 96,
+      "est": 65.7,
+      "lo": 47.4,
+      "hi": 81.1
+     },
+     "works": false
+    }
+   }
   }
  },
- "decision": "the message stays as worded; the same window works with other cuffs too: Cuff adult, Cuff large"
+ "decision": {
+  "message_for_the_extra_large_cuff": "stays",
+  "repeat_any_reading_just_under_the_limit": "stays"
+ }
 }

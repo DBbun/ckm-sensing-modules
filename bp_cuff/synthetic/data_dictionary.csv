@@ -5,7 +5,7 @@ age_group,"18-39, 40-59, 60+",,observed share (paper)
 race,"Race and Hispanic origin, the source's groups",,observed share (paper)
 sex,"Men, Women",,observed share (paper)
 age,Whole years inside the age group; 80 means 80 or over,years,assumed: even within the group
-cuff,Size of the cuff the arm needs,,"observed share by sex and race (DBbun, public files)"
+cuff,"Size of the cuff the arm needs, the same for both devices here",,"observed share by sex and race (DBbun, public files)"
 bmi,Body mass index: one value for each of three groups,kg/m2,observed share by cuff size (DBbun); value assumed
 treated,Takes medicine for high blood pressure,,observed share by age (DBbun); assumed unrelated to pressure
 diabetes,Diabetes,,observed share (paper); assumed unrelated to pressure

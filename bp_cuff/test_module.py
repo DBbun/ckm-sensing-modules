@@ -11,6 +11,7 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import automated_cuff  # noqa: E402
 import build_module   # noqa: E402
 import companion as c  # noqa: E402
 import fhir_export    # noqa: E402
@@ -71,8 +72,20 @@ check("labels do not depend on rounding", run.reference_label(100, 0.4, 2.006, 2
 
 # the message
 m = message_test.message
-check("message: only inside the window, only this cuff", m(135.2, 80, "Cuff extra-large") and m(139.9, 89, "Cuff extra-large") and not m(135.1, 80, "Cuff extra-large") and not m(140, 80, "Cuff extra-large")
-      and not m(137, 90, "Cuff extra-large") and not m(137, 80, "Cuff large"))
+XL = "Cuff extra-large"
+check("message: only inside the window, only this cuff", m(119, 79, XL) and m(129.9, 70, XL) and not m(118.9, 70, XL) and not m(130, 70, XL) and not m(125, 80, XL) and not m(125, 70, "Cuff large")
+      and m(135, 85, XL, (140, 90)) and not m(128.9, 85, XL, (140, 90)))
+
+# whose cuff: the automated device's own size, not the mercury cuff's
+real, auto = build_module.load("results/reproduction.json"), build_module.load("results/automated_cuff.json")
+x = run.synthetic(n=6000)
+x["cuff_auto_grp"] = np.where(np.arange(len(x)) % 3 == 0, XL, "Cuff regular")
+x["op_sbp"] = x["ap_sbp"] - np.where(x["cuff_auto_grp"] == XL, 9.0, 0.0)
+g = automated_cuff.analyze(x)["by_automated_cuff"]
+check("a planted error of 9 comes out by the automated cuff only", abs(g[XL]["sbp"]["est"] - 9) < 0.01 and abs(g["Cuff regular"]["sbp"]["est"]) < 0.01)
+check("no difference from fewer than 30 people", all("sbp" not in v for t in ("by_automated_cuff", "by_both_cuffs", "extra_large_by_arm") for v in auto[t].values() if not isinstance(v["n"], int) or v["n"] < 30))
+check("same people and overall value as check 5", auto["n"] == real["mean_difference"]["Overall"]["n"] and auto["overall"] == real["mean_difference"]["Overall"]["sbp"]["est"])
+check("window is the measured difference", message_test.WINDOW == round(auto["by_automated_cuff"][XL]["sbp"]["est"]))
 
 # FHIR
 with open(os.path.join(HERE, "fhir", "SYNTHETIC_people_bundle.json"), encoding="utf-8") as f:
@@ -80,7 +93,7 @@ with open(os.path.join(HERE, "fhir", "SYNTHETIC_people_bundle.json"), encoding="
 tag = lambda r: any(t["code"] == "HTEST" for t in r.get("meta", {}).get("security", []))
 check("every synthetic person and reading is tagged as test data", tag(B) and all(tag(x["resource"]) for x in B["entry"] if x["resource"]["resourceType"] in ("Patient", "Observation")))
 check("files are what the code makes", B == json.loads(json.dumps(fhir_export.people_bundle()[0])))
-real = fhir_export.result_bundle(build_module.load("results/reproduction.json"))[0]
+real = fhir_export.result_bundle(automated_cuff.with_rows(real, auto))[0]
 counts = [p["count"] for g in real["entry"][1]["resource"]["group"] for s in g["stratifier"] for t in s["stratum"] for p in t["population"]]
 check("no real group under 11 people, real result not tagged as test data", min(counts) >= 11 and not tag(real))
 

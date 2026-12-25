@@ -54,6 +54,7 @@ def from_tables(t):
         "age": df["RIDAGEYR"].values, "female": (df["RIAGENDR"] == 2).values,
         "eth": df["RIDRETH3"].values, "pir": df["INDFMPIR"].values, "educ": df["DMDEDUC2"].values,
         "visits": df["HUQ051"].values, "bmi": df["BMXBMI"].values, "cuff": df["BPACSZ"].values,
+        "cuff_auto": df["BPAOCSZ"].values, "arm": df["BMXARMC"].values,      # the automated device's own cuff; upper-arm circumference, cm
         "diab": ((df["DIQ010"] == 1) | (df["LBXGH"] >= 6.5)).values,
         "diab_known": (df["DIQ010"].isin([1, 2, 3]) | df["LBXGH"].notna()).values,
         "meds": (df["BPQ050A"] == 1).values,
@@ -83,7 +84,8 @@ def add_groups(x):
                                       5: "Visits 4+", 6: "Visits 4+", 7: "Visits 4+", 8: "Visits 4+"})
     x["bmi_grp"] = pd.cut(x["bmi"], [0, 24.999, 29.999, 200], labels=["BMI under 25", "BMI 25-29.9", "BMI 30+"]).astype(str)
     x["diab_grp"] = np.where(~x["diab_known"], None, np.where(x["diab"], "Diabetes yes", "Diabetes no"))
-    x["cuff_grp"] = x["cuff"].map({2: "Cuff adult", 3: "Cuff adult", 4: "Cuff large", 5: "Cuff extra-large"})
+    x["cuff_grp"] = x["cuff"].map({2: "Cuff adult", 3: "Cuff adult", 4: "Cuff large", 5: "Cuff extra-large"})      # mercury cuff, as in the source
+    x["cuff_auto_grp"] = x["cuff_auto"].map({2: "Cuff small", 3: "Cuff regular", 4: "Cuff large", 5: "Cuff extra-large"})
     for p in ("ap", "op"):
         h, s2, s1 = bp.categories(x[f"{p}_sbp"], x[f"{p}_dbp"], x["meds"])
         x[f"{p}_htn"], x[f"{p}_st2"], x[f"{p}_st1"] = h, s2, s1
@@ -330,7 +332,7 @@ def synthetic(n=4000, seed=3):
     x = pd.DataFrame(dict(w=rng.uniform(5e3, 5e4, n), strata=rng.integers(134, 149, n), psu=rng.integers(1, 3, n), age=age,
                           female=rng.random(n) < 0.5, eth=rng.choice([1, 2, 3, 4, 6, 7], n), pir=rng.uniform(0, 5, n),
                           educ=rng.choice([1, 2, 3, 4, 5], n), visits=rng.choice(range(9), n), bmi=rng.normal(29, 6, n),
-                          cuff=rng.choice([2, 3, 4, 5], n), diab=rng.random(n) < 0.14, diab_known=True, meds=rng.random(n) < 0.2,
+                          cuff=rng.choice([2, 3, 4, 5], n), cuff_auto=rng.choice([3, 4, 5], n), arm=np.nan, diab=rng.random(n) < 0.14, diab_known=True, meds=rng.random(n) < 0.2,
                           ap_sbp=true_s + rng.normal(0, 5, n), ap_dbp=true_d + rng.normal(0, 5, n),
                           op_sbp=true_s - 1.5 + rng.normal(0, 5, n), op_dbp=true_d + 1.3 + rng.normal(0, 5, n),
                           ap_n=3, op_n=3, pregnant=False, ap_complete3=True, op_complete3=True))

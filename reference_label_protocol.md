@@ -23,3 +23,5 @@ It is about the average error in a group. A group can be close on average while 
 2. After the rerun, every number and every check 5 label in both result files must be the same as before; only the new label is added.
 
 **Corrected 2026-12-23, after the run:** the cuff module gave its labels from intervals rounded to one decimal. With the unrounded interval, ages 18-39 (upper limit 2.006) move from close to insufficient evidence. The glucose module already used unrounded intervals.
+
+**Clarified 2026-12-24:** "cuff size" in module 7's check 5 groups is the size of the mercury cuff, as in its source. By the automated device's own cuff, the extra-large size is off the reference by 11.1 mm Hg (bp_cuff/automated_cuff_protocol.md).

@@ -270,8 +270,8 @@ def survey_tables(P, seed):
                          DMDEDUC2=np.where(P["age"] >= 20, P["education"], np.nan), RIDEXPRG=np.nan)),
         "BPX_J": f(dict(BPACSZ=P["cuff"].map(CUFFS).values, **{f"BPXSY{k}": P[f"mercury_sys{k}"].values for k in (1, 2, 3)}, BPXSY4=np.nan,
                         **{f"BPXDI{k}": P[f"mercury_dia{k}"].values for k in (1, 2, 3)}, BPXDI4=np.nan)),
-        "BPXO_J": f({**{f"BPXOSY{k}": P[f"cuff_sys{k}"].values for k in (1, 2, 3)}, **{f"BPXODI{k}": P[f"cuff_dia{k}"].values for k in (1, 2, 3)}}),
-        "BPQ_J": f(dict(BPQ050A=pick("treated", 1, 2))), "BMX_J": f(dict(BMXBMI=P["bmi"].values)), "DIQ_J": f(dict(DIQ010=pick("diabetes", 1, 2))),
+        "BPXO_J": f({"BPAOCSZ": P["cuff"].map(CUFFS).values, **{f"BPXOSY{k}": P[f"cuff_sys{k}"].values for k in (1, 2, 3)}, **{f"BPXODI{k}": P[f"cuff_dia{k}"].values for k in (1, 2, 3)}}),
+        "BPQ_J": f(dict(BPQ050A=pick("treated", 1, 2))), "BMX_J": f(dict(BMXBMI=P["bmi"].values, BMXARMC=np.nan)), "DIQ_J": f(dict(DIQ010=pick("diabetes", 1, 2))),
         "GHB_J": f(dict(LBXGH=pick("diabetes", 7.0, 5.4))), "HUQ_J": f(dict(HUQ051=P["visits"].values))}
 
 
@@ -349,7 +349,7 @@ def provenance(I, src):
             L.append(dict(label="observed", what=k.replace("_", " "), value="see inputs.json", basis="measured by DBbun in the public NHANES 2017-2018 files"))
     L.append(dict(label="observed", what="effect of a regular cuff (scenario only)", value=REGULAR_CUFF, basis="Ishigami et al., 2023 (mm Hg)"))
     for w, v in (("shape of pressure, reading spread and disagreement", "normal"), ("age, sex, race", "independent of each other"),
-                 ("diabetes, income, education, visits", "unrelated to pressure within an age and sex group"), ("error by sex and by cuff size", "the two parts add up"), ("disagreement between the methods", "half of its variance in each (both have the same spread in the public files)"),
+                 ("diabetes, income, education, visits", "unrelated to pressure within an age and sex group"), ("error by sex and by cuff size", "the two parts add up"), ("cuff size", "the same for both devices; the paper gives the error by mercury cuff size, so it is too small for the automated extra-large cuff (automated_cuff_protocol.md)"), ("disagreement between the methods", "half of its variance in each (both have the same spread in the public files)"),
                  ("the other income, education and visit levels", "split evenly; the paper reports only one level of each"), ("typing errors, missing readings, extra error", "the values named in each scenario")):
         L.append(dict(label="assumed", what=w, value=v, basis="not reported"))
     return L

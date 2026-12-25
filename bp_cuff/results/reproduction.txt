@@ -1,4 +1,4 @@
-Module 7 (automated cuff vs mercury) reproduction; 2026-12-23
+Module 7 (automated cuff vs mercury) reproduction; 2026-12-24
 Flow: {'adults_examined': 5533, 'with_both_protocols': 4689, 'with_3_readings_both': 4494, 'ap_only': 561, 'op_only': 117, 'neither': 166}
 
 hypertension: AP 45.1% (41.6-48.5); OP 44.5% (41.2-47.9); ratio OP/AP 0.99 (0.94-1.04)
