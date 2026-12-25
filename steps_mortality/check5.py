@@ -24,7 +24,7 @@ Groups: age (40-59, 60-69, 70+), sex, race and ethnicity (NHANES categories), fa
 (<1.30, 1.30-3.49, 3.50+, not reported), and, for the wear-aware rule only, wear level (1-3 vs 4-7 valid days).
 
 Run:  python -I steps_mortality/check5.py <data_dir> <shared_src_dir>
-Writes Modules/steps_mortality/results/check5.json and .txt.
+Writes steps_mortality/results/check5.json and .txt.
 """
 import json
 import os

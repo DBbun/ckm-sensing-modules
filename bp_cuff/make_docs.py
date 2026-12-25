@@ -209,7 +209,7 @@ def report(R, C, V, S, M, F, png):
 <ul><li>A cuff that is wrong by the same amount for everyone changes no label against everyone's average. Only the label against mercury shows it.</li>
 <li>One typing error in 100 readings distorts every result unless the range check removes it.</li></ul>
 <p><b>How good are the synthetic people?</b> They match the {c1['built from']['of']} values they were built from. Of {c1['held out']['of']} values held out, they matched {f1['held out']['matched']} at first, and {c1['held out']['matched']} after one change to how the two methods disagree. They have too much high blood pressure ({htn['synthetic'][0]:.0f}% by mercury, source {htn['paper'][0]:.0f}%), because real pressure does not follow a normal curve and treatment is not random. So read the table for direction, not for size.</p>
-<h2>Use it</h2>
+<h2>Use it</h2><p>From the folder that holds <code>bp_cuff</code>:</p>
 <ul><li>All: <code>python -I bp_cuff/build_module.py &lt;nhanes_2017_dir&gt;</code></li>
 <li>Another assumption: <code>python -I bp_cuff/companion.py --set readings=1 --set margin=3</code>, or <code>companion.run_companion(readings=1)</code> from other code. There is no web address yet.</li>
 <li>FHIR R4: six synthetic people, and the real result as a MeasureReport. Official HL7 validator: {e(F)}.</li>

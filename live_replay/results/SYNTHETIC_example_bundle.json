@@ -1,0 +1,334 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "type": "collection",
+ "timestamp": "2027-01-03T23:55:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589",
+   "resource": {
+    "resourceType": "Patient",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person, not a real patient</div>"
+    },
+    "gender": "unknown"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5966c8a0-81e4-5ce9-89c7-98afb816a929",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "99504-3"
+      }
+     ],
+     "text": "Glucose, sensor"
+    },
+    "subject": {
+     "reference": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589"
+    },
+    "effectiveDateTime": "2027-01-03T23:30:00Z",
+    "valueQuantity": {
+     "value": 79,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Glucose, sensor: 79 mg/dL</div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:657731c4-128c-5fd1-a066-c0dc91670d11",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "99504-3"
+      }
+     ],
+     "text": "Glucose, sensor"
+    },
+    "subject": {
+     "reference": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589"
+    },
+    "effectiveDateTime": "2027-01-03T23:35:00Z",
+    "valueQuantity": {
+     "value": 77,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Glucose, sensor: 77 mg/dL</div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:65f7ae76-e8bc-5991-8d8d-7f8f3190cc89",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "99504-3"
+      }
+     ],
+     "text": "Glucose, sensor"
+    },
+    "subject": {
+     "reference": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589"
+    },
+    "effectiveDateTime": "2027-01-03T23:40:00Z",
+    "valueQuantity": {
+     "value": 77,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Glucose, sensor: 77 mg/dL</div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8a915cfd-5927-5fd8-933b-96c3ef3d0451",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "99504-3"
+      }
+     ],
+     "text": "Glucose, sensor"
+    },
+    "subject": {
+     "reference": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589"
+    },
+    "effectiveDateTime": "2027-01-03T23:45:00Z",
+    "valueQuantity": {
+     "value": 64,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Glucose, sensor: 64 mg/dL</div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:517a62dc-75c0-5987-a07b-0ed6b00b7f79",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "99504-3"
+      }
+     ],
+     "text": "Glucose, sensor"
+    },
+    "subject": {
+     "reference": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589"
+    },
+    "effectiveDateTime": "2027-01-03T23:50:00Z",
+    "valueQuantity": {
+     "value": 77,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Glucose, sensor: 77 mg/dL</div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c94867c7-099d-537e-a9a2-176b5ff30a38",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "99504-3"
+      }
+     ],
+     "text": "Glucose, sensor"
+    },
+    "subject": {
+     "reference": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589"
+    },
+    "effectiveDateTime": "2027-01-03T23:55:00Z",
+    "valueQuantity": {
+     "value": 83,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Glucose, sensor: 83 mg/dL</div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b205dc76-c02d-55a2-a0d4-c969b9a8578b",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "97506-0"
+      }
+     ],
+     "text": "Glucose management indicator"
+    },
+    "subject": {
+     "reference": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589"
+    },
+    "effectivePeriod": {
+     "start": "2027-01-01T00:00:00Z",
+     "end": "2027-01-03T23:55:00Z"
+    },
+    "valueQuantity": {
+     "value": 6.1,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "note": [
+     {
+      "text": "834 readings over 3.0 days; 97% of the expected readings received; newest reading 0 minutes old; too little data"
+     }
+    ],
+    "performer": [
+     {
+      "reference": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Glucose management indicator: 6.1 %. 834 readings over 3.0 days; 97% of the expected readings received; newest reading 0 minutes old; too little data</div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f7442130-f743-5cda-8194-0b57a9710845",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "97510-2"
+      }
+     ],
+     "text": "Glucose measurements in range out of Total glucose measurements during reporting period"
+    },
+    "subject": {
+     "reference": "urn:uuid:648588ba-f3f8-5033-af03-da167a2e7589"
+    },
+    "effectivePeriod": {
+     "start": "2027-01-01T00:00:00Z",
+     "end": "2027-01-03T23:55:00Z"
+    },
+    "valueQuantity": {
+     "value": 91.6,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "note": [
+     {
+      "text": "834 readings over 3.0 days; 97% of the expected readings received; newest reading 0 minutes old; too little data"
+     }
+    ],
+    "performer": [
+     {
+      "reference": "urn:uuid:ede9975c-2f1d-5de7-a1cf-87c632490ed0"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Glucose measurements in range out of Total glucose measurements during reporting period: 91.6 %. 834 readings over 3.0 days; 97% of the expected readings received; newest reading 0 minutes old; too little data</div>"
+    }
+   }
+  }
+ ]
+}

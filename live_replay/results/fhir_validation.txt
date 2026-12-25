@@ -1,0 +1,9 @@
+FHIR validation of SYNTHETIC_example_bundle.json (SYNTHETIC person; test health data, not a real patient)
+
+Date:       2026-12-24
+Validator:  official HL7 FHIR validator, validator_cli.jar 7.0.10, Java 21
+Command:    java -jar validator_cli.jar live_replay/results/SYNTHETIC_example_bundle.json -version 4.0.1
+Terminology checking: on (tx.fhir.org); only the synthetic file's codes were sent
+Result:     0 errors, 0 warnings, 1 note ("All OK")
+Contents:   1 Patient, 1 Organization, 6 glucose readings as they come in, 2 results as they go out (GMI, time in range;
+            status "preliminary", because there are only 3 days of data)

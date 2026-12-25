@@ -1,0 +1,11 @@
+{
+ "people": 15,
+ "readings": 90,
+ "minutes_planned": 30.0,
+ "minutes_taken": 30.0,
+ "delay_ms": {
+  "median": 2.2,
+  "p95": 3.5,
+  "longest": 4.5
+ }
+}

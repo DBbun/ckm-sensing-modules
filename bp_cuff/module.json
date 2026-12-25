@@ -81,7 +81,7 @@
    "automated_cuff.py": "f271fd917377b99c99ef2d981bb6c209de93eb856d4045d3610b12d16f683b9d",
    "message_test.py": "30293d72deff91fa1450becb72bc2a8d1c09033d4d4a8611858538c23abd72db",
    "fhir_export.py": "8738f4609247bbe2994881a4e5ff0c32a5a323cb645f841bf41c5384df7e31f8",
-   "make_docs.py": "f2e4b2f432f6ab1377b2ecbf4edab1997bfa2215d37c3c2eed74af009de15707",
+   "make_docs.py": "77505c07f38c22b87e1d71ad90686b1ee92a6a578179d48386eb509a433ef989",
    "build_module.py": "7c75262a6f1527e38db27b3138ceb61e18f8542065e4f5d75450c1a5b67988f9"
   },
   "source's reported numbers, with where each was read": {
@@ -126,8 +126,8 @@
    "synthetic/DATASHEET.md": "e38c62b3548ba3bba977d3a443be184d7ff58dbcf70652a7b157053e0a19b8e5"
   },
   "report a person can read": {
-   "report/module7_report.html": "347b6f457471b2297a31da2257287e215915c310edb01d616b3fde2783df3d09",
-   "report/module7_report.pdf": "b7f6ab5266e4177d719dbd52dedec43e6be8c5b56b056140943a762787ede937"
+   "report/module7_report.html": "5726b4eac2fd4dfe0abf6894a7a5a51f4fc903561a807d1d827a982358c2dda1",
+   "report/module7_report.pdf": "552af2b017a684ea644795e784d12461b9859bde25eac575459833928bf2db4f"
   },
   "real-data files with checksums": {
    "data_manifest.tsv": "7ecd898dfa41e012a3b006582942970d1b78956b29e6a59bf7e5855875c3bb67"

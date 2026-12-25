@@ -9,7 +9,7 @@ partial reproduction (see source_ir.json, known_differences_in_this_rerun). The 
 
 Run (after fetch.py and wear.py):
   python -I steps_mortality/run.py <data_dir>
-Writes Modules/steps_mortality/results/rerun_2005_2006.json and .txt.
+Writes steps_mortality/results/rerun_2005_2006.json and .txt.
 """
 import json
 import os
