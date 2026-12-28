@@ -64,6 +64,8 @@ single sentences, with their place in the paper. `movement_wrist_week` holds the
 
 ## Known faults, left as the engine wrote them
 
+- **All three modules, check 5, numbers of people.** The numbers of people in the part on who is left out include people who were interviewed
+  but not examined: 6,229 (examined: 6,045), 18,045 (17,348) and 11,329 (10,907). The percentages and labels are right.
 - **`movement_wrist_age_sex`, check 5.** The share of people left out (21.2%) was counted from age 3, though the module is about adults. For
   ages 20 and over it is 19.3% (95% CI 18.0 to 20.7), calculated after the run. The 84 values are not affected.
 - **`movement_wrist_age_sex`, simulated people.** They wear the monitor on more days than real people (6.0 to 6.8 against 4.7 to 6.3), so
