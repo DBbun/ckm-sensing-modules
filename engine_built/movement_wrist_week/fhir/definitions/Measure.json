@@ -1,0 +1,594 @@
+{
+ "resourceType": "Measure",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Measure: Differences in physical activity between weekdays and weekend days among U.S. children and adults: Cross-sectional analysis of NHANES 2011\u20132014 data, by group</div>"
+ },
+ "id": "movement-wrist-week",
+ "url": "https://dbbun.com/fhir/Measure/movement-wrist-week",
+ "version": "0.1.0",
+ "name": "EngineMovementWristWeek",
+ "title": "Differences in physical activity between weekdays and weekend days among U.S. children and adults: Cross-sectional analysis of NHANES 2011\u20132014 data",
+ "status": "draft",
+ "date": "2026-12-28",
+ "publisher": "DBbun LLC",
+ "description": "Results of the rerun of a published study by group of people, with 95% limits. Study: Differences in physical activity between weekdays and weekend days among U.S. children and adults: Cross-sectional analysis of NHANES 2011\u20132014 data",
+ "scoring": {
+  "coding": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
+    "code": "continuous-variable",
+    "display": "Continuous Variable"
+   }
+  ]
+ },
+ "group": [
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "all-adults-weekday-daily-mims-units-value",
+      "display": "All adults, weekday daily MIMS-units, value"
+     }
+    ],
+    "text": "All adults, weekday daily MIMS-units, value"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "all-adults-weekday-daily-mims-units-lower-95-limit",
+      "display": "All adults, weekday daily MIMS-units, lower 95% limit"
+     }
+    ],
+    "text": "All adults, weekday daily MIMS-units, lower 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "all-adults-weekday-daily-mims-units-upper-95-limit",
+      "display": "All adults, weekday daily MIMS-units, upper 95% limit"
+     }
+    ],
+    "text": "All adults, weekday daily MIMS-units, upper 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "all-adults-weekend-daily-mims-units-value",
+      "display": "All adults, weekend daily MIMS-units, value"
+     }
+    ],
+    "text": "All adults, weekend daily MIMS-units, value"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "all-adults-weekend-daily-mims-units-lower-95-limit",
+      "display": "All adults, weekend daily MIMS-units, lower 95% limit"
+     }
+    ],
+    "text": "All adults, weekend daily MIMS-units, lower 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "all-adults-weekend-daily-mims-units-upper-95-limit",
+      "display": "All adults, weekend daily MIMS-units, upper 95% limit"
+     }
+    ],
+    "text": "All adults, weekend daily MIMS-units, upper 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "percent-of-examined-people-left-out-by-the-wear-rule-value",
+      "display": "Percent of examined people left out by the wear rule, value"
+     }
+    ],
+    "text": "Percent of examined people left out by the wear rule, value"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-sex",
+        "display": "Grouping by sex"
+       }
+      ],
+      "text": "Grouping by sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-age",
+        "display": "Grouping by age"
+       }
+      ],
+      "text": "Grouping by age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-race",
+        "display": "Grouping by race"
+       }
+      ],
+      "text": "Grouping by race"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-income",
+        "display": "Grouping by income"
+       }
+      ],
+      "text": "Grouping by income"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-education",
+        "display": "Grouping by education"
+       }
+      ],
+      "text": "Grouping by education"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-bmi",
+        "display": "Grouping by bmi"
+       }
+      ],
+      "text": "Grouping by bmi"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "percent-of-examined-people-left-out-by-the-wear-rule-lo-4b46b4d9",
+      "display": "Percent of examined people left out by the wear rule, lower 95% limit"
+     }
+    ],
+    "text": "Percent of examined people left out by the wear rule, lower 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-sex",
+        "display": "Grouping by sex"
+       }
+      ],
+      "text": "Grouping by sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-age",
+        "display": "Grouping by age"
+       }
+      ],
+      "text": "Grouping by age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-race",
+        "display": "Grouping by race"
+       }
+      ],
+      "text": "Grouping by race"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-income",
+        "display": "Grouping by income"
+       }
+      ],
+      "text": "Grouping by income"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-education",
+        "display": "Grouping by education"
+       }
+      ],
+      "text": "Grouping by education"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-bmi",
+        "display": "Grouping by bmi"
+       }
+      ],
+      "text": "Grouping by bmi"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+      "code": "percent-of-examined-people-left-out-by-the-wear-rule-up-3f6cd55f",
+      "display": "Percent of examined people left out by the wear rule, upper 95% limit"
+     }
+    ],
+    "text": "Percent of examined people left out by the wear rule, upper 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 20 and over; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-sex",
+        "display": "Grouping by sex"
+       }
+      ],
+      "text": "Grouping by sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-age",
+        "display": "Grouping by age"
+       }
+      ],
+      "text": "Grouping by age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-race",
+        "display": "Grouping by race"
+       }
+      ],
+      "text": "Grouping by race"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-income",
+        "display": "Grouping by income"
+       }
+      ],
+      "text": "Grouping by income"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-education",
+        "display": "Grouping by education"
+       }
+      ],
+      "text": "Grouping by education"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+        "code": "grouping-by-bmi",
+        "display": "Grouping by bmi"
+       }
+      ],
+      "text": "Grouping by bmi"
+     }
+    }
+   ]
+  }
+ ]
+}

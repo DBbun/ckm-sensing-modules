@@ -1,0 +1,3180 @@
+{
+ "note": "SYNTHETIC cohort and streams. Never evidence about real people.",
+ "plan": "activity_youth_6_19_20261227_192320.json",
+ "title": "Physical Activity in US Youth: Impact of Race/Ethnicity, Age, Gender, & Weight Status",
+ "plan_drafted_by": "the engine (claude-opus-5-5), checked by code",
+ "seed": 2,
+ "people": 3106,
+ "level1": {
+  "built_from": {
+   "consistent": 42,
+   "of": 42
+  },
+  "held_out": {
+   "consistent": 28,
+   "of": 30
+  }
+ },
+ "by_table": {
+  "Table 4, held_out": "10 of 12",
+  "Table 4, built_from": "24 of 24",
+  "Table 5, held_out": "18 of 18",
+  "Table 5, built_from": "18 of 18"
+ },
+ "estimates": [
+  {
+   "id": "mod_minday_nhw_age6_11",
+   "group": "Non-Hispanic White, 6\u201311 y",
+   "statistic": "mean",
+   "source": 74.1,
+   "source_ci": [
+    70.1801,
+    78.0199
+   ],
+   "locator": "Table 4 r6",
+   "engine": 71.474,
+   "engine_ci": [
+    69.124,
+    73.823
+   ],
+   "n": 912,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhw_age12_15",
+   "group": "Non-Hispanic White, 12\u201315 y",
+   "statistic": "mean",
+   "source": 27.4,
+   "source_ci": [
+    25.048,
+    29.752
+   ],
+   "locator": "Table 4 r6",
+   "engine": 27.048,
+   "engine_ci": [
+    25.481,
+    28.616
+   ],
+   "n": 723,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhw_age16_19",
+   "group": "Non-Hispanic White, 16\u201319 y",
+   "statistic": "mean",
+   "source": 22.0,
+   "source_ci": [
+    18.8641,
+    25.1359
+   ],
+   "locator": "Table 4 r6",
+   "engine": 21.694,
+   "engine_ci": [
+    20.258,
+    23.131
+   ],
+   "n": 537,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhb_age6_11",
+   "group": "Non-Hispanic Black, 6\u201311 y",
+   "statistic": "mean",
+   "source": 79.7,
+   "source_ci": [
+    74.4081,
+    84.9919
+   ],
+   "locator": "Table 4 r7",
+   "engine": 76.957,
+   "engine_ci": [
+    70.154,
+    83.761
+   ],
+   "n": 216,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhb_age12_15",
+   "group": "Non-Hispanic Black, 12\u201315 y",
+   "statistic": "mean",
+   "source": 33.5,
+   "source_ci": [
+    29.9721,
+    37.0279
+   ],
+   "locator": "Table 4 r7",
+   "engine": 33.4,
+   "engine_ci": [
+    29.385,
+    37.414
+   ],
+   "n": 172,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhb_age16_19",
+   "group": "Non-Hispanic Black, 16\u201319 y",
+   "statistic": "mean",
+   "source": 26.7,
+   "source_ci": [
+    22.5841,
+    30.8159
+   ],
+   "locator": "Table 4 r7",
+   "engine": 26.62,
+   "engine_ci": [
+    23.122,
+    30.117
+   ],
+   "n": 127,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_ma_age6_11",
+   "group": "Mexican American, 6\u201311 y",
+   "statistic": "mean",
+   "source": 71.4,
+   "source_ci": [
+    68.2641,
+    74.5359
+   ],
+   "locator": "Table 4 r8",
+   "engine": 72.704,
+   "engine_ci": [
+    65.939,
+    79.47
+   ],
+   "n": 176,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_ma_age12_15",
+   "group": "Mexican American, 12\u201315 y",
+   "statistic": "mean",
+   "source": 32.3,
+   "source_ci": [
+    28.9681,
+    35.6319
+   ],
+   "locator": "Table 4 r8",
+   "engine": 33.748,
+   "engine_ci": [
+    29.84,
+    37.657
+   ],
+   "n": 140,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_ma_age16_19",
+   "group": "Mexican American, 16\u201319 y",
+   "statistic": "mean",
+   "source": 26.2,
+   "source_ci": [
+    23.0641,
+    29.3359
+   ],
+   "locator": "Table 4 r8",
+   "engine": 27.277,
+   "engine_ci": [
+    22.615,
+    31.94
+   ],
+   "n": 103,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_allre_age6_11",
+   "group": "All ethnicities, 6\u201311 y",
+   "statistic": "mean",
+   "source": 74.7,
+   "source_ci": [
+    71.9561,
+    77.4439
+   ],
+   "locator": "Table 4 r9",
+   "engine": 72.549,
+   "engine_ci": [
+    70.599,
+    74.499
+   ],
+   "n": 1304,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_allre_age12_15",
+   "group": "All ethnicities, 12\u201315 y",
+   "statistic": "mean",
+   "source": 29.0,
+   "source_ci": [
+    27.04,
+    30.96
+   ],
+   "locator": "Table 4 r9",
+   "engine": 29.01,
+   "engine_ci": [
+    27.342,
+    30.677
+   ],
+   "n": 1035,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_allre_age16_19",
+   "group": "All ethnicities, 16\u201319 y",
+   "statistic": "mean",
+   "source": 23.3,
+   "source_ci": [
+    20.752,
+    25.848
+   ],
+   "locator": "Table 4 r9",
+   "engine": 23.259,
+   "engine_ci": [
+    21.83,
+    24.688
+   ],
+   "n": 767,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhw_age6_11",
+   "group": "Non-Hispanic White, 6\u201311 y",
+   "statistic": "mean",
+   "source": 12.4,
+   "source_ci": [
+    11.028,
+    13.772
+   ],
+   "locator": "Table 4 r10",
+   "engine": 12.209,
+   "engine_ci": [
+    11.341,
+    13.078
+   ],
+   "n": 912,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhw_age12_15",
+   "group": "Non-Hispanic White, 12\u201315 y",
+   "statistic": "mean",
+   "source": 4.0,
+   "source_ci": [
+    3.216,
+    4.784
+   ],
+   "locator": "Table 4 r10",
+   "engine": 3.96,
+   "engine_ci": [
+    3.466,
+    4.455
+   ],
+   "n": 723,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhw_age16_19",
+   "group": "Non-Hispanic White, 16\u201319 y",
+   "statistic": "mean",
+   "source": 2.3,
+   "source_ci": [
+    1.516,
+    3.084
+   ],
+   "locator": "Table 4 r10",
+   "engine": 2.276,
+   "engine_ci": [
+    1.909,
+    2.643
+   ],
+   "n": 537,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhb_age6_11",
+   "group": "Non-Hispanic Black, 6\u201311 y",
+   "statistic": "mean",
+   "source": 17.0,
+   "source_ci": [
+    15.432,
+    18.568
+   ],
+   "locator": "Table 4 r11",
+   "engine": 16.802,
+   "engine_ci": [
+    13.373,
+    20.231
+   ],
+   "n": 216,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhb_age12_15",
+   "group": "Non-Hispanic Black, 12\u201315 y",
+   "statistic": "mean",
+   "source": 5.0,
+   "source_ci": [
+    4.216,
+    5.784
+   ],
+   "locator": "Table 4 r11",
+   "engine": 4.984,
+   "engine_ci": [
+    3.788,
+    6.18
+   ],
+   "n": 172,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhb_age16_19",
+   "group": "Non-Hispanic Black, 16\u201319 y",
+   "statistic": "mean",
+   "source": 2.1,
+   "source_ci": [
+    1.512,
+    2.688
+   ],
+   "locator": "Table 4 r11",
+   "engine": 2.093,
+   "engine_ci": [
+    1.609,
+    2.577
+   ],
+   "n": 127,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_ma_age6_11",
+   "group": "Mexican American, 6\u201311 y",
+   "statistic": "mean",
+   "source": 13.6,
+   "source_ci": [
+    11.836,
+    15.364
+   ],
+   "locator": "Table 4 r12",
+   "engine": 14.72,
+   "engine_ci": [
+    11.18,
+    18.26
+   ],
+   "n": 176,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_ma_age12_15",
+   "group": "Mexican American, 12\u201315 y",
+   "statistic": "mean",
+   "source": 5.0,
+   "source_ci": [
+    4.216,
+    5.784
+   ],
+   "locator": "Table 4 r12",
+   "engine": 5.417,
+   "engine_ci": [
+    4.198,
+    6.635
+   ],
+   "n": 140,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_ma_age16_19",
+   "group": "Mexican American, 16\u201319 y",
+   "statistic": "mean",
+   "source": 2.0,
+   "source_ci": [
+    1.608,
+    2.392
+   ],
+   "locator": "Table 4 r12",
+   "engine": 2.168,
+   "engine_ci": [
+    1.394,
+    2.943
+   ],
+   "n": 103,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_allre_age6_11",
+   "group": "All ethnicities, 6\u201311 y",
+   "statistic": "mean",
+   "source": 13.3,
+   "source_ci": [
+    12.124,
+    14.476
+   ],
+   "locator": "Table 4 r13",
+   "engine": 13.308,
+   "engine_ci": [
+    12.564,
+    14.053
+   ],
+   "n": 1304,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_allre_age12_15",
+   "group": "All ethnicities, 12\u201315 y",
+   "statistic": "mean",
+   "source": 4.3,
+   "source_ci": [
+    3.712,
+    4.888
+   ],
+   "locator": "Table 4 r13",
+   "engine": 4.328,
+   "engine_ci": [
+    3.842,
+    4.814
+   ],
+   "n": 1035,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_allre_age16_19",
+   "group": "All ethnicities, 16\u201319 y",
+   "statistic": "mean",
+   "source": 2.2,
+   "source_ci": [
+    1.612,
+    2.788
+   ],
+   "locator": "Table 4 r13",
+   "engine": 2.232,
+   "engine_ci": [
+    1.95,
+    2.513
+   ],
+   "n": 767,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhw_age6_11",
+   "group": "Non-Hispanic White, 6\u201311 y",
+   "statistic": "mean",
+   "source": 86.6,
+   "source_ci": [
+    81.8961,
+    91.3039
+   ],
+   "locator": "Table 4 r14",
+   "engine": 83.683,
+   "engine_ci": [
+    80.605,
+    86.761
+   ],
+   "n": 912,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhw_age12_15",
+   "group": "Non-Hispanic White, 12\u201315 y",
+   "statistic": "mean",
+   "source": 31.4,
+   "source_ci": [
+    28.4601,
+    34.3399
+   ],
+   "locator": "Table 4 r14",
+   "engine": 31.009,
+   "engine_ci": [
+    28.972,
+    33.046
+   ],
+   "n": 723,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhw_age16_19",
+   "group": "Non-Hispanic White, 16\u201319 y",
+   "statistic": "mean",
+   "source": 24.3,
+   "source_ci": [
+    20.9681,
+    27.6319
+   ],
+   "locator": "Table 4 r14",
+   "engine": 23.971,
+   "engine_ci": [
+    22.19,
+    25.752
+   ],
+   "n": 537,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhb_age6_11",
+   "group": "Non-Hispanic Black, 6\u201311 y",
+   "statistic": "mean",
+   "source": 96.7,
+   "source_ci": [
+    90.2321,
+    103.1679
+   ],
+   "locator": "Table 4 r15",
+   "engine": 93.759,
+   "engine_ci": [
+    83.796,
+    103.722
+   ],
+   "n": 216,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhb_age12_15",
+   "group": "Non-Hispanic Black, 12\u201315 y",
+   "statistic": "mean",
+   "source": 38.5,
+   "source_ci": [
+    34.3841,
+    42.6159
+   ],
+   "locator": "Table 4 r15",
+   "engine": 38.383,
+   "engine_ci": [
+    33.21,
+    43.557
+   ],
+   "n": 172,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhb_age16_19",
+   "group": "Non-Hispanic Black, 16\u201319 y",
+   "statistic": "mean",
+   "source": 28.8,
+   "source_ci": [
+    24.6841,
+    32.9159
+   ],
+   "locator": "Table 4 r15",
+   "engine": 28.713,
+   "engine_ci": [
+    24.745,
+    32.681
+   ],
+   "n": 127,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_ma_age6_11",
+   "group": "Mexican American, 6\u201311 y",
+   "statistic": "mean",
+   "source": 85.1,
+   "source_ci": [
+    80.5921,
+    89.6079
+   ],
+   "locator": "Table 4 r16",
+   "engine": 87.424,
+   "engine_ci": [
+    77.317,
+    97.532
+   ],
+   "n": 176,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_ma_age12_15",
+   "group": "Mexican American, 12\u201315 y",
+   "statistic": "mean",
+   "source": 37.3,
+   "source_ci": [
+    33.3801,
+    41.2199
+   ],
+   "locator": "Table 4 r16",
+   "engine": 39.165,
+   "engine_ci": [
+    34.081,
+    44.248
+   ],
+   "n": 140,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_ma_age16_19",
+   "group": "Mexican American, 16\u201319 y",
+   "statistic": "mean",
+   "source": 28.2,
+   "source_ci": [
+    25.0641,
+    31.3359
+   ],
+   "locator": "Table 4 r16",
+   "engine": 29.446,
+   "engine_ci": [
+    24.032,
+    34.859
+   ],
+   "n": 103,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_allre_age6_11",
+   "group": "All ethnicities, 6\u201311 y",
+   "statistic": "mean",
+   "source": 88.0,
+   "source_ci": [
+    84.4721,
+    91.5279
+   ],
+   "locator": "Table 4 r17",
+   "engine": 85.857,
+   "engine_ci": [
+    83.252,
+    88.462
+   ],
+   "n": 1304,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_allre_age12_15",
+   "group": "All ethnicities, 12\u201315 y",
+   "statistic": "mean",
+   "source": 33.3,
+   "source_ci": [
+    30.752,
+    35.848
+   ],
+   "locator": "Table 4 r17",
+   "engine": 33.338,
+   "engine_ci": [
+    31.2,
+    35.476
+   ],
+   "n": 1035,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_allre_age16_19",
+   "group": "All ethnicities, 16\u201319 y",
+   "statistic": "mean",
+   "source": 25.5,
+   "source_ci": [
+    22.7561,
+    28.2439
+   ],
+   "locator": "Table 4 r17",
+   "engine": 25.491,
+   "engine_ci": [
+    23.8,
+    27.181
+   ],
+   "n": 767,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhw_male",
+   "group": "Non-Hispanic White, male",
+   "statistic": "mean",
+   "source": 52.4,
+   "source_ci": [
+    48.4801,
+    56.3199
+   ],
+   "locator": "Table 5 r6",
+   "engine": 51.268,
+   "engine_ci": [
+    48.81,
+    53.727
+   ],
+   "n": 1097,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhw_female",
+   "group": "Non-Hispanic White, female",
+   "statistic": "mean",
+   "source": 37.8,
+   "source_ci": [
+    34.8601,
+    40.7399
+   ],
+   "locator": "Table 5 r6",
+   "engine": 37.351,
+   "engine_ci": [
+    34.548,
+    40.155
+   ],
+   "n": 1075,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhw_bothsex",
+   "group": "Non-Hispanic White, both genders",
+   "statistic": "mean",
+   "source": 45.3,
+   "source_ci": [
+    42.948,
+    47.652
+   ],
+   "locator": "Table 5 r6",
+   "engine": 44.379,
+   "engine_ci": [
+    42.617,
+    46.141
+   ],
+   "n": 2172,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhb_male",
+   "group": "Non-Hispanic Black, male",
+   "statistic": "mean",
+   "source": 61.1,
+   "source_ci": [
+    56.7881,
+    65.4119
+   ],
+   "locator": "Table 5 r7",
+   "engine": 59.291,
+   "engine_ci": [
+    54.134,
+    64.449
+   ],
+   "n": 260,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhb_female",
+   "group": "Non-Hispanic Black, female",
+   "statistic": "mean",
+   "source": 40.6,
+   "source_ci": [
+    36.2881,
+    44.9119
+   ],
+   "locator": "Table 5 r7",
+   "engine": 40.519,
+   "engine_ci": [
+    36.794,
+    44.244
+   ],
+   "n": 255,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_nhb_bothsex",
+   "group": "Non-Hispanic Black, both genders",
+   "statistic": "mean",
+   "source": 51.0,
+   "source_ci": [
+    47.2761,
+    54.7239
+   ],
+   "locator": "Table 5 r7",
+   "engine": 49.997,
+   "engine_ci": [
+    46.117,
+    53.877
+   ],
+   "n": 515,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_ma_male",
+   "group": "Mexican American, male",
+   "statistic": "mean",
+   "source": 57.9,
+   "source_ci": [
+    54.1761,
+    61.6239
+   ],
+   "locator": "Table 5 r8",
+   "engine": 56.653,
+   "engine_ci": [
+    51.813,
+    61.493
+   ],
+   "n": 212,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_ma_female",
+   "group": "Mexican American, female",
+   "statistic": "mean",
+   "source": 40.5,
+   "source_ci": [
+    37.1681,
+    43.8319
+   ],
+   "locator": "Table 5 r8",
+   "engine": 40.172,
+   "engine_ci": [
+    35.535,
+    44.809
+   ],
+   "n": 207,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_ma_bothsex",
+   "group": "Mexican American, both genders",
+   "statistic": "mean",
+   "source": 49.3,
+   "source_ci": [
+    46.752,
+    51.848
+   ],
+   "locator": "Table 5 r8",
+   "engine": 48.518,
+   "engine_ci": [
+    45.187,
+    51.85
+   ],
+   "n": 419,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_allre_male",
+   "group": "All ethnicities, male",
+   "statistic": "mean",
+   "source": 54.6,
+   "source_ci": [
+    51.2681,
+    57.9319
+   ],
+   "locator": "Table 5 r9",
+   "engine": 53.327,
+   "engine_ci": [
+    51.103,
+    55.551
+   ],
+   "n": 1569,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_allre_female",
+   "group": "All ethnicities, female",
+   "statistic": "mean",
+   "source": 38.6,
+   "source_ci": [
+    36.836,
+    40.364
+   ],
+   "locator": "Table 5 r9",
+   "engine": 38.255,
+   "engine_ci": [
+    36.681,
+    39.829
+   ],
+   "n": 1537,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mod_minday_allre_bothsex",
+   "group": "All ethnicities, both genders",
+   "statistic": "mean",
+   "source": 46.8,
+   "source_ci": [
+    44.84,
+    48.76
+   ],
+   "locator": "Table 5 r9",
+   "engine": 45.869,
+   "engine_ci": [
+    44.61,
+    47.127
+   ],
+   "n": 3106,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhw_male",
+   "group": "Non-Hispanic White, male",
+   "statistic": "mean",
+   "source": 8.2,
+   "source_ci": [
+    7.024,
+    9.376
+   ],
+   "locator": "Table 5 r10",
+   "engine": 8.182,
+   "engine_ci": [
+    7.394,
+    8.97
+   ],
+   "n": 1097,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhw_female",
+   "group": "Non-Hispanic White, female",
+   "statistic": "mean",
+   "source": 5.8,
+   "source_ci": [
+    5.016,
+    6.584
+   ],
+   "locator": "Table 5 r10",
+   "engine": 5.809,
+   "engine_ci": [
+    4.856,
+    6.762
+   ],
+   "n": 1075,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhw_bothsex",
+   "group": "Non-Hispanic White, both genders",
+   "statistic": "mean",
+   "source": 7.0,
+   "source_ci": [
+    6.216,
+    7.784
+   ],
+   "locator": "Table 5 r10",
+   "engine": 7.008,
+   "engine_ci": [
+    6.487,
+    7.528
+   ],
+   "n": 2172,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhb_male",
+   "group": "Non-Hispanic Black, male",
+   "statistic": "mean",
+   "source": 12.5,
+   "source_ci": [
+    11.128,
+    13.872
+   ],
+   "locator": "Table 5 r11",
+   "engine": 12.372,
+   "engine_ci": [
+    9.609,
+    15.136
+   ],
+   "n": 260,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhb_female",
+   "group": "Non-Hispanic Black, female",
+   "statistic": "mean",
+   "source": 6.0,
+   "source_ci": [
+    4.824,
+    7.176
+   ],
+   "locator": "Table 5 r11",
+   "engine": 6.022,
+   "engine_ci": [
+    4.743,
+    7.3
+   ],
+   "n": 255,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_nhb_bothsex",
+   "group": "Non-Hispanic Black, both genders",
+   "statistic": "mean",
+   "source": 9.2,
+   "source_ci": [
+    8.22,
+    10.18
+   ],
+   "locator": "Table 5 r11",
+   "engine": 9.228,
+   "engine_ci": [
+    7.509,
+    10.947
+   ],
+   "n": 515,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_ma_male",
+   "group": "Mexican American, male",
+   "statistic": "mean",
+   "source": 11.1,
+   "source_ci": [
+    9.532,
+    12.668
+   ],
+   "locator": "Table 5 r12",
+   "engine": 11.083,
+   "engine_ci": [
+    8.267,
+    13.899
+   ],
+   "n": 212,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_ma_female",
+   "group": "Mexican American, female",
+   "statistic": "mean",
+   "source": 5.9,
+   "source_ci": [
+    4.724,
+    7.076
+   ],
+   "locator": "Table 5 r12",
+   "engine": 5.907,
+   "engine_ci": [
+    4.687,
+    7.127
+   ],
+   "n": 207,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_ma_bothsex",
+   "group": "Mexican American, both genders",
+   "statistic": "mean",
+   "source": 8.4,
+   "source_ci": [
+    7.42,
+    9.38
+   ],
+   "locator": "Table 5 r12",
+   "engine": 8.526,
+   "engine_ci": [
+    7.017,
+    10.035
+   ],
+   "n": 419,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_allre_male",
+   "group": "All ethnicities, male",
+   "statistic": "mean",
+   "source": 9.3,
+   "source_ci": [
+    8.32,
+    10.28
+   ],
+   "locator": "Table 5 r13",
+   "engine": 9.269,
+   "engine_ci": [
+    8.396,
+    10.143
+   ],
+   "n": 1569,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_allre_female",
+   "group": "All ethnicities, female",
+   "statistic": "mean",
+   "source": 5.8,
+   "source_ci": [
+    5.408,
+    6.192
+   ],
+   "locator": "Table 5 r13",
+   "engine": 5.857,
+   "engine_ci": [
+    5.273,
+    6.44
+   ],
+   "n": 1537,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "vig_minday_allre_bothsex",
+   "group": "All ethnicities, both genders",
+   "statistic": "mean",
+   "source": 7.6,
+   "source_ci": [
+    7.012,
+    8.188
+   ],
+   "locator": "Table 5 r13",
+   "engine": 7.581,
+   "engine_ci": [
+    7.182,
+    7.979
+   ],
+   "n": 3106,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhw_male",
+   "group": "Non-Hispanic White, male",
+   "statistic": "mean",
+   "source": 60.5,
+   "source_ci": [
+    55.7961,
+    65.2039
+   ],
+   "locator": "Table 5 r14",
+   "engine": 59.45,
+   "engine_ci": [
+    56.267,
+    62.634
+   ],
+   "n": 1097,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhw_female",
+   "group": "Non-Hispanic White, female",
+   "statistic": "mean",
+   "source": 43.6,
+   "source_ci": [
+    40.0721,
+    47.1279
+   ],
+   "locator": "Table 5 r14",
+   "engine": 43.16,
+   "engine_ci": [
+    39.443,
+    46.878
+   ],
+   "n": 1075,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhw_bothsex",
+   "group": "Non-Hispanic White, both genders",
+   "statistic": "mean",
+   "source": 52.3,
+   "source_ci": [
+    49.3601,
+    55.2399
+   ],
+   "locator": "Table 5 r14",
+   "engine": 51.386,
+   "engine_ci": [
+    49.145,
+    53.628
+   ],
+   "n": 2172,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhb_male",
+   "group": "Non-Hispanic Black, male",
+   "statistic": "mean",
+   "source": 73.7,
+   "source_ci": [
+    68.2121,
+    79.1879
+   ],
+   "locator": "Table 5 r15",
+   "engine": 71.664,
+   "engine_ci": [
+    64.014,
+    79.313
+   ],
+   "n": 260,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhb_female",
+   "group": "Non-Hispanic Black, female",
+   "statistic": "mean",
+   "source": 46.9,
+   "source_ci": [
+    41.6081,
+    52.1919
+   ],
+   "locator": "Table 5 r15",
+   "engine": 46.541,
+   "engine_ci": [
+    41.628,
+    51.454
+   ],
+   "n": 255,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_nhb_bothsex",
+   "group": "Non-Hispanic Black, both genders",
+   "statistic": "mean",
+   "source": 60.2,
+   "source_ci": [
+    55.4961,
+    64.9039
+   ],
+   "locator": "Table 5 r15",
+   "engine": 59.225,
+   "engine_ci": [
+    53.764,
+    64.686
+   ],
+   "n": 515,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_ma_male",
+   "group": "Mexican American, male",
+   "statistic": "mean",
+   "source": 69.0,
+   "source_ci": [
+    64.1001,
+    73.8999
+   ],
+   "locator": "Table 5 r16",
+   "engine": 67.737,
+   "engine_ci": [
+    60.229,
+    75.244
+   ],
+   "n": 212,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_ma_female",
+   "group": "Mexican American, female",
+   "statistic": "mean",
+   "source": 46.5,
+   "source_ci": [
+    41.2081,
+    51.7919
+   ],
+   "locator": "Table 5 r16",
+   "engine": 46.079,
+   "engine_ci": [
+    40.361,
+    51.797
+   ],
+   "n": 207,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_ma_bothsex",
+   "group": "Mexican American, both genders",
+   "statistic": "mean",
+   "source": 57.7,
+   "source_ci": [
+    54.1721,
+    61.2279
+   ],
+   "locator": "Table 5 r16",
+   "engine": 57.045,
+   "engine_ci": [
+    52.416,
+    61.673
+   ],
+   "n": 419,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_allre_male",
+   "group": "All ethnicities, male",
+   "statistic": "mean",
+   "source": 63.8,
+   "source_ci": [
+    59.8801,
+    67.7199
+   ],
+   "locator": "Table 5 r17",
+   "engine": 62.596,
+   "engine_ci": [
+    59.559,
+    65.633
+   ],
+   "n": 1569,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_allre_female",
+   "group": "All ethnicities, female",
+   "statistic": "mean",
+   "source": 44.4,
+   "source_ci": [
+    42.244,
+    46.556
+   ],
+   "locator": "Table 5 r17",
+   "engine": 44.112,
+   "engine_ci": [
+    42.002,
+    46.223
+   ],
+   "n": 1537,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mvpa_minday_allre_bothsex",
+   "group": "All ethnicities, both genders",
+   "statistic": "mean",
+   "source": 54.4,
+   "source_ci": [
+    52.048,
+    56.752
+   ],
+   "locator": "Table 5 r17",
+   "engine": 53.449,
+   "engine_ci": [
+    51.831,
+    55.068
+   ],
+   "n": 3106,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  }
+ ],
+ "provenance_counts": {
+  "observed": 52,
+  "derived": 11,
+  "assumed": 39
+ },
+ "provenance": [
+  {
+   "kind": "observed",
+   "what": "share age=age6_11",
+   "value": 42.0,
+   "basis": "Table 1 r6"
+  },
+  {
+   "kind": "observed",
+   "what": "share age=age12_15",
+   "value": 33.3,
+   "basis": "Table 1 r8"
+  },
+  {
+   "kind": "observed",
+   "what": "share age=age16_19",
+   "value": 24.7,
+   "basis": "Table 1 r10"
+  },
+  {
+   "kind": "assumed",
+   "what": "share sex=male",
+   "value": 50.5,
+   "basis": "complement of the 49.5% female reported"
+  },
+  {
+   "kind": "observed",
+   "what": "share sex=female",
+   "value": 49.5,
+   "basis": "General Results p1"
+  },
+  {
+   "kind": "observed",
+   "what": "share race=nhw",
+   "value": 69.9,
+   "basis": "General Results p1"
+  },
+  {
+   "kind": "observed",
+   "what": "share race=nhb",
+   "value": 16.6,
+   "basis": "General Results p1"
+  },
+  {
+   "kind": "observed",
+   "what": "share race=ma",
+   "value": 13.5,
+   "basis": "General Results p1"
+  },
+  {
+   "kind": "assumed",
+   "what": "joint distribution of age, sex, race",
+   "value": "independent",
+   "basis": "the paper gives each one alone"
+  },
+  {
+   "kind": "assumed",
+   "what": "survey design effect",
+   "value": 2.0,
+   "basis": "typical NHANES complex sample design"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_allre_bothsex",
+   "value": 54.4,
+   "basis": "Table 5 r17 (mvpa_minday_allre_bothsex)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_allre_age6_11",
+   "value": 88.0,
+   "basis": "Table 4 r17 (mvpa_minday_allre_age6_11)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_allre_age12_15",
+   "value": 33.3,
+   "basis": "Table 4 r17 (mvpa_minday_allre_age12_15)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_allre_age16_19",
+   "value": 25.5,
+   "basis": "Table 4 r17 (mvpa_minday_allre_age16_19)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_allre_male",
+   "value": 63.8,
+   "basis": "Table 5 r17 (mvpa_minday_allre_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_allre_female",
+   "value": 44.4,
+   "basis": "Table 5 r17 (mvpa_minday_allre_female)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhw_age6_11",
+   "value": 86.6,
+   "basis": "Table 4 r14 (mvpa_minday_nhw_age6_11)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhw_age12_15",
+   "value": 31.4,
+   "basis": "Table 4 r14 (mvpa_minday_nhw_age12_15)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhw_age16_19",
+   "value": 24.3,
+   "basis": "Table 4 r14 (mvpa_minday_nhw_age16_19)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhb_age6_11",
+   "value": 96.7,
+   "basis": "Table 4 r15 (mvpa_minday_nhb_age6_11)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhb_age12_15",
+   "value": 38.5,
+   "basis": "Table 4 r15 (mvpa_minday_nhb_age12_15)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhb_age16_19",
+   "value": 28.8,
+   "basis": "Table 4 r15 (mvpa_minday_nhb_age16_19)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_ma_age6_11",
+   "value": 85.1,
+   "basis": "Table 4 r16 (mvpa_minday_ma_age6_11)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_ma_age12_15",
+   "value": 37.3,
+   "basis": "Table 4 r16 (mvpa_minday_ma_age12_15)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_ma_age16_19",
+   "value": 28.2,
+   "basis": "Table 4 r16 (mvpa_minday_ma_age16_19)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhw_male",
+   "value": 60.5,
+   "basis": "Table 5 r14 (mvpa_minday_nhw_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhw_female",
+   "value": 43.6,
+   "basis": "Table 5 r14 (mvpa_minday_nhw_female)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhb_male",
+   "value": 73.7,
+   "basis": "Table 5 r15 (mvpa_minday_nhb_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_nhb_female",
+   "value": 46.9,
+   "basis": "Table 5 r15 (mvpa_minday_nhb_female)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_ma_male",
+   "value": 69.0,
+   "basis": "Table 5 r16 (mvpa_minday_ma_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "mvpa_minday_ma_female",
+   "value": 46.5,
+   "basis": "Table 5 r16 (mvpa_minday_ma_female)"
+  },
+  {
+   "kind": "derived",
+   "what": "person-to-person SD, mvpa_minday_allre_bothsex",
+   "value": 35.7,
+   "basis": "reported CI, n and design effect, less the spread between groups"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_allre_bothsex",
+   "value": 7.6,
+   "basis": "Table 5 r13 (vig_minday_allre_bothsex)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_allre_age6_11",
+   "value": 13.3,
+   "basis": "Table 4 r13 (vig_minday_allre_age6_11)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_allre_age12_15",
+   "value": 4.3,
+   "basis": "Table 4 r13 (vig_minday_allre_age12_15)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_allre_age16_19",
+   "value": 2.2,
+   "basis": "Table 4 r13 (vig_minday_allre_age16_19)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_allre_male",
+   "value": 9.3,
+   "basis": "Table 5 r13 (vig_minday_allre_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_allre_female",
+   "value": 5.8,
+   "basis": "Table 5 r13 (vig_minday_allre_female)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhw_age6_11",
+   "value": 12.4,
+   "basis": "Table 4 r10 (vig_minday_nhw_age6_11)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhw_age12_15",
+   "value": 4.0,
+   "basis": "Table 4 r10 (vig_minday_nhw_age12_15)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhw_age16_19",
+   "value": 2.3,
+   "basis": "Table 4 r10 (vig_minday_nhw_age16_19)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhb_age6_11",
+   "value": 17.0,
+   "basis": "Table 4 r11 (vig_minday_nhb_age6_11)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhb_age12_15",
+   "value": 5.0,
+   "basis": "Table 4 r11 (vig_minday_nhb_age12_15)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhb_age16_19",
+   "value": 2.1,
+   "basis": "Table 4 r11 (vig_minday_nhb_age16_19)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_ma_age6_11",
+   "value": 13.6,
+   "basis": "Table 4 r12 (vig_minday_ma_age6_11)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_ma_age12_15",
+   "value": 5.0,
+   "basis": "Table 4 r12 (vig_minday_ma_age12_15)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_ma_age16_19",
+   "value": 2.0,
+   "basis": "Table 4 r12 (vig_minday_ma_age16_19)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhw_male",
+   "value": 8.2,
+   "basis": "Table 5 r10 (vig_minday_nhw_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhw_female",
+   "value": 5.8,
+   "basis": "Table 5 r10 (vig_minday_nhw_female)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhb_male",
+   "value": 12.5,
+   "basis": "Table 5 r11 (vig_minday_nhb_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_nhb_female",
+   "value": 6.0,
+   "basis": "Table 5 r11 (vig_minday_nhb_female)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_ma_male",
+   "value": 11.1,
+   "basis": "Table 5 r12 (vig_minday_ma_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "vig_minday_ma_female",
+   "value": 5.9,
+   "basis": "Table 5 r12 (vig_minday_ma_female)"
+  },
+  {
+   "kind": "derived",
+   "what": "person-to-person SD, vig_minday_allre_bothsex",
+   "value": 10.4,
+   "basis": "reported CI, n and design effect, less the spread between groups"
+  },
+  {
+   "kind": "assumed",
+   "what": "a person active at one cut point is active at all",
+   "value": 1.0,
+   "basis": "correlation; not reported"
+  },
+  {
+   "kind": "observed",
+   "what": "sedentary minutes a day",
+   "value": 250.1,
+   "basis": "Table 5 r5"
+  },
+  {
+   "kind": "assumed",
+   "what": "SD of sedentary minutes",
+   "value": 70.0,
+   "basis": "sedentary minutes vary widely by age in youth NHANES"
+  },
+  {
+   "kind": "assumed",
+   "what": "wear minutes a day",
+   "value": 790.0,
+   "basis": "typical NHANES youth wear time on valid days"
+  },
+  {
+   "kind": "assumed",
+   "what": "SD of wear minutes",
+   "value": 80.0,
+   "basis": "typical spread of youth accelerometer wear time"
+  },
+  {
+   "kind": "assumed",
+   "what": "sedentary time with wear time and with activity",
+   "value": "0.6, -0.3",
+   "basis": "correlations; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "income",
+   "value": "three levels, a third of people each",
+   "basis": "not taken from the study and not linked to activity, so an adjustment for income changes little"
+  },
+  {
+   "kind": "assumed",
+   "what": "worn days under age 20",
+   "value": "as at 20-39",
+   "basis": "the wear model was fitted on adults"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 6-6",
+   "value": 1400.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 6"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 7-7",
+   "value": 1515.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 7"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 8-8",
+   "value": 1638.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 8"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 9-9",
+   "value": 1770.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 9"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 10-10",
+   "value": 1910.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 10"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 11-11",
+   "value": 2059.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 11"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 12-12",
+   "value": 2220.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 12"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 13-13",
+   "value": 2393.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 13"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 14-14",
+   "value": 2580.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 14"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 15-15",
+   "value": 2781.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 15"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 16-16",
+   "value": 3000.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 16"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point mvpa, ages 17-17",
+   "value": 3239.0,
+   "basis": "the Freedson equation the paper cites, 4 METs at age 17"
+  },
+  {
+   "kind": "observed",
+   "what": "cut point mvpa, ages 18-19",
+   "value": 2020.0,
+   "basis": "Physical Activity p1"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 6-6",
+   "value": 3758.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 6"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 7-7",
+   "value": 3947.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 7"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 8-8",
+   "value": 4147.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 8"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 9-9",
+   "value": 4360.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 9"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 10-10",
+   "value": 4588.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 10"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 11-11",
+   "value": 4832.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 11"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 12-12",
+   "value": 5094.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 12"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 13-13",
+   "value": 5375.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 13"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 14-14",
+   "value": 5679.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 14"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 15-15",
+   "value": 6007.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 15"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 16-16",
+   "value": 6363.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 16"
+  },
+  {
+   "kind": "assumed",
+   "what": "cut point vig, ages 17-17",
+   "value": 6751.0,
+   "basis": "the Freedson equation the paper cites, 7 METs at age 17"
+  },
+  {
+   "kind": "observed",
+   "what": "cut point vig, ages 18-19",
+   "value": 5999.0,
+   "basis": "Physical Activity p1"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: drift_minutes",
+   "value": 4.255,
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: noise_share",
+   "value": 0.271,
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: session_share",
+   "value": 0.44,
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: session_minutes",
+   "value": 34.052,
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: session_boost",
+   "value": 4.968,
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: session_jitter",
+   "value": 0.274,
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: day_spread",
+   "value": {
+    "500": 0.358,
+    "1000": 0.471,
+    "2020": 0.681,
+    "5999": 1.141
+   },
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: wear_sd_people",
+   "value": 92.7,
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "derived",
+   "what": "stream: wear_sd_days",
+   "value": 111.9,
+   "basis": "aggregate of public NHANES 2005-2006 minute data (fit_rhythm.py)"
+  },
+  {
+   "kind": "assumed",
+   "what": "stream: day_sd",
+   "value": 0.3,
+   "basis": "day-to-day variation of a person's steps, on the log scale"
+  },
+  {
+   "kind": "assumed",
+   "what": "stream: wake_hour",
+   "value": 7.0,
+   "basis": "device put on; 1 h later at weekends"
+  },
+  {
+   "kind": "assumed",
+   "what": "stream: vehicle_share",
+   "value": 0.5,
+   "basis": "share of worn days with a 40-minute car or bus ride: low counts, false steps"
+  },
+  {
+   "kind": "assumed",
+   "what": "stream: still_share",
+   "value": 0.4,
+   "basis": "share of sedentary minutes with no movement at all"
+  },
+  {
+   "kind": "assumed",
+   "what": "stream: counts_per_step",
+   "value": 28.0,
+   "basis": "activity counts for each step beyond the fourth in a minute, on top of 500"
+  }
+ ],
+ "level2_stress": {
+  "half of the worn days lost at random": {
+   "mod_minday_nhw_age6_11": {
+    "base": 71.474,
+    "stressed": 70.476,
+    "n": 402
+   },
+   "mod_minday_nhw_age12_15": {
+    "base": 27.048,
+    "stressed": 27.487,
+    "n": 321
+   },
+   "mod_minday_nhw_age16_19": {
+    "base": 21.694,
+    "stressed": 22.119,
+    "n": 236
+   },
+   "mod_minday_nhw_male": {
+    "base": 51.268,
+    "stressed": 51.034,
+    "n": 488
+   },
+   "mod_minday_nhw_female": {
+    "base": 37.351,
+    "stressed": 37.22,
+    "n": 471
+   },
+   "mod_minday_nhw_bothsex": {
+    "base": 44.379,
+    "stressed": 44.196,
+    "n": 959
+   },
+   "mod_minday_nhb_age6_11": {
+    "base": 76.957,
+    "stressed": 76.469,
+    "n": 98
+   },
+   "mod_minday_nhb_age12_15": {
+    "base": 33.4,
+    "stressed": 32.001,
+    "n": 76
+   },
+   "mod_minday_nhb_age16_19": {
+    "base": 26.62,
+    "stressed": 21.782,
+    "n": 52
+   },
+   "mod_minday_nhb_male": {
+    "base": 59.291,
+    "stressed": 57.544,
+    "n": 116
+   },
+   "mod_minday_nhb_female": {
+    "base": 40.519,
+    "stressed": 38.437,
+    "n": 110
+   },
+   "mod_minday_nhb_bothsex": {
+    "base": 49.997,
+    "stressed": 48.082,
+    "n": 226
+   },
+   "mod_minday_ma_age6_11": {
+    "base": 72.704,
+    "stressed": 70.258,
+    "n": 68
+   },
+   "mod_minday_ma_age12_15": {
+    "base": 33.748,
+    "stressed": 34.524,
+    "n": 58
+   },
+   "mod_minday_ma_age16_19": {
+    "base": 27.277,
+    "stressed": 32.366,
+    "n": 46
+   },
+   "mod_minday_ma_male": {
+    "base": 56.653,
+    "stressed": 57.614,
+    "n": 93
+   },
+   "mod_minday_ma_female": {
+    "base": 40.172,
+    "stressed": 40.449,
+    "n": 79
+   },
+   "mod_minday_ma_bothsex": {
+    "base": 48.518,
+    "stressed": 49.139,
+    "n": 172
+   },
+   "mod_minday_allre_age6_11": {
+    "base": 72.549,
+    "stressed": 71.445,
+    "n": 568
+   },
+   "mod_minday_allre_age12_15": {
+    "base": 29.01,
+    "stressed": 29.184,
+    "n": 455
+   },
+   "mod_minday_allre_age16_19": {
+    "base": 23.259,
+    "stressed": 23.437,
+    "n": 334
+   },
+   "mod_minday_allre_male": {
+    "base": 53.327,
+    "stressed": 53.003,
+    "n": 697
+   },
+   "mod_minday_allre_female": {
+    "base": 38.255,
+    "stressed": 37.856,
+    "n": 660
+   },
+   "mod_minday_allre_bothsex": {
+    "base": 45.869,
+    "stressed": 45.507,
+    "n": 1357
+   },
+   "vig_minday_nhw_age6_11": {
+    "base": 12.209,
+    "stressed": 11.51,
+    "n": 402
+   },
+   "vig_minday_nhw_age12_15": {
+    "base": 3.96,
+    "stressed": 4.124,
+    "n": 321
+   },
+   "vig_minday_nhw_age16_19": {
+    "base": 2.276,
+    "stressed": 2.421,
+    "n": 236
+   },
+   "vig_minday_nhw_male": {
+    "base": 8.182,
+    "stressed": 7.913,
+    "n": 488
+   },
+   "vig_minday_nhw_female": {
+    "base": 5.809,
+    "stressed": 5.665,
+    "n": 471
+   },
+   "vig_minday_nhw_bothsex": {
+    "base": 7.008,
+    "stressed": 6.801,
+    "n": 959
+   },
+   "vig_minday_nhb_age6_11": {
+    "base": 16.802,
+    "stressed": 17.451,
+    "n": 98
+   },
+   "vig_minday_nhb_age12_15": {
+    "base": 4.984,
+    "stressed": 4.364,
+    "n": 76
+   },
+   "vig_minday_nhb_age16_19": {
+    "base": 2.093,
+    "stressed": 1.408,
+    "n": 52
+   },
+   "vig_minday_nhb_male": {
+    "base": 12.372,
+    "stressed": 12.756,
+    "n": 116
+   },
+   "vig_minday_nhb_female": {
+    "base": 6.022,
+    "stressed": 5.397,
+    "n": 110
+   },
+   "vig_minday_nhb_bothsex": {
+    "base": 9.228,
+    "stressed": 9.113,
+    "n": 226
+   },
+   "vig_minday_ma_age6_11": {
+    "base": 14.72,
+    "stressed": 14.652,
+    "n": 68
+   },
+   "vig_minday_ma_age12_15": {
+    "base": 5.417,
+    "stressed": 5.954,
+    "n": 58
+   },
+   "vig_minday_ma_age16_19": {
+    "base": 2.168,
+    "stressed": 3.173,
+    "n": 46
+   },
+   "vig_minday_ma_male": {
+    "base": 11.083,
+    "stressed": 11.441,
+    "n": 93
+   },
+   "vig_minday_ma_female": {
+    "base": 5.907,
+    "stressed": 6.417,
+    "n": 79
+   },
+   "vig_minday_ma_bothsex": {
+    "base": 8.526,
+    "stressed": 8.956,
+    "n": 172
+   },
+   "vig_minday_allre_age6_11": {
+    "base": 13.308,
+    "stressed": 12.916,
+    "n": 568
+   },
+   "vig_minday_allre_age12_15": {
+    "base": 4.328,
+    "stressed": 4.414,
+    "n": 455
+   },
+   "vig_minday_allre_age16_19": {
+    "base": 2.232,
+    "stressed": 2.355,
+    "n": 334
+   },
+   "vig_minday_allre_male": {
+    "base": 9.269,
+    "stressed": 9.193,
+    "n": 697
+   },
+   "vig_minday_allre_female": {
+    "base": 5.857,
+    "stressed": 5.721,
+    "n": 660
+   },
+   "vig_minday_allre_bothsex": {
+    "base": 7.581,
+    "stressed": 7.475,
+    "n": 1357
+   },
+   "mvpa_minday_nhw_age6_11": {
+    "base": 83.683,
+    "stressed": 81.986,
+    "n": 402
+   },
+   "mvpa_minday_nhw_age12_15": {
+    "base": 31.009,
+    "stressed": 31.611,
+    "n": 321
+   },
+   "mvpa_minday_nhw_age16_19": {
+    "base": 23.971,
+    "stressed": 24.541,
+    "n": 236
+   },
+   "mvpa_minday_nhw_male": {
+    "base": 59.45,
+    "stressed": 58.947,
+    "n": 488
+   },
+   "mvpa_minday_nhw_female": {
+    "base": 43.16,
+    "stressed": 42.885,
+    "n": 471
+   },
+   "mvpa_minday_nhw_bothsex": {
+    "base": 51.386,
+    "stressed": 50.997,
+    "n": 959
+   },
+   "mvpa_minday_nhb_age6_11": {
+    "base": 93.759,
+    "stressed": 93.92,
+    "n": 98
+   },
+   "mvpa_minday_nhb_age12_15": {
+    "base": 38.383,
+    "stressed": 36.365,
+    "n": 76
+   },
+   "mvpa_minday_nhb_age16_19": {
+    "base": 28.713,
+    "stressed": 23.19,
+    "n": 52
+   },
+   "mvpa_minday_nhb_male": {
+    "base": 71.664,
+    "stressed": 70.3,
+    "n": 116
+   },
+   "mvpa_minday_nhb_female": {
+    "base": 46.541,
+    "stressed": 43.835,
+    "n": 110
+   },
+   "mvpa_minday_nhb_bothsex": {
+    "base": 59.225,
+    "stressed": 57.195,
+    "n": 226
+   },
+   "mvpa_minday_ma_age6_11": {
+    "base": 87.424,
+    "stressed": 84.909,
+    "n": 68
+   },
+   "mvpa_minday_ma_age12_15": {
+    "base": 39.165,
+    "stressed": 40.478,
+    "n": 58
+   },
+   "mvpa_minday_ma_age16_19": {
+    "base": 29.446,
+    "stressed": 35.539,
+    "n": 46
+   },
+   "mvpa_minday_ma_male": {
+    "base": 67.737,
+    "stressed": 69.054,
+    "n": 93
+   },
+   "mvpa_minday_ma_female": {
+    "base": 46.079,
+    "stressed": 46.866,
+    "n": 79
+   },
+   "mvpa_minday_ma_bothsex": {
+    "base": 57.045,
+    "stressed": 58.095,
+    "n": 172
+   },
+   "mvpa_minday_allre_age6_11": {
+    "base": 85.857,
+    "stressed": 84.362,
+    "n": 568
+   },
+   "mvpa_minday_allre_age12_15": {
+    "base": 33.338,
+    "stressed": 33.597,
+    "n": 455
+   },
+   "mvpa_minday_allre_age16_19": {
+    "base": 25.491,
+    "stressed": 25.792,
+    "n": 334
+   },
+   "mvpa_minday_allre_male": {
+    "base": 62.596,
+    "stressed": 62.196,
+    "n": 697
+   },
+   "mvpa_minday_allre_female": {
+    "base": 44.112,
+    "stressed": 43.577,
+    "n": 660
+   },
+   "mvpa_minday_allre_bothsex": {
+    "base": 53.449,
+    "stressed": 52.982,
+    "n": 1357
+   }
+  },
+  "device left at home on quieter days": {
+   "mod_minday_nhw_age6_11": {
+    "base": 71.474,
+    "stressed": 84.608,
+    "n": 908
+   },
+   "mod_minday_nhw_age12_15": {
+    "base": 27.048,
+    "stressed": 31.833,
+    "n": 723
+   },
+   "mod_minday_nhw_age16_19": {
+    "base": 21.694,
+    "stressed": 25.637,
+    "n": 537
+   },
+   "mod_minday_nhw_male": {
+    "base": 51.268,
+    "stressed": 60.537,
+    "n": 1094
+   },
+   "mod_minday_nhw_female": {
+    "base": 37.351,
+    "stressed": 44.224,
+    "n": 1074
+   },
+   "mod_minday_nhw_bothsex": {
+    "base": 44.379,
+    "stressed": 52.461,
+    "n": 2168
+   },
+   "mod_minday_nhb_age6_11": {
+    "base": 76.957,
+    "stressed": 90.264,
+    "n": 215
+   },
+   "mod_minday_nhb_age12_15": {
+    "base": 33.4,
+    "stressed": 38.795,
+    "n": 172
+   },
+   "mod_minday_nhb_age16_19": {
+    "base": 26.62,
+    "stressed": 31.789,
+    "n": 127
+   },
+   "mod_minday_nhb_male": {
+    "base": 59.291,
+    "stressed": 69.412,
+    "n": 259
+   },
+   "mod_minday_nhb_female": {
+    "base": 40.519,
+    "stressed": 47.686,
+    "n": 255
+   },
+   "mod_minday_nhb_bothsex": {
+    "base": 49.997,
+    "stressed": 58.655,
+    "n": 514
+   },
+   "mod_minday_ma_age6_11": {
+    "base": 72.704,
+    "stressed": 88.08,
+    "n": 176
+   },
+   "mod_minday_ma_age12_15": {
+    "base": 33.748,
+    "stressed": 40.095,
+    "n": 140
+   },
+   "mod_minday_ma_age16_19": {
+    "base": 27.277,
+    "stressed": 32.275,
+    "n": 103
+   },
+   "mod_minday_ma_male": {
+    "base": 56.653,
+    "stressed": 67.657,
+    "n": 212
+   },
+   "mod_minday_ma_female": {
+    "base": 40.172,
+    "stressed": 48.753,
+    "n": 207
+   },
+   "mod_minday_ma_bothsex": {
+    "base": 48.518,
+    "stressed": 58.327,
+    "n": 419
+   },
+   "mod_minday_allre_age6_11": {
+    "base": 72.549,
+    "stressed": 86.014,
+    "n": 1299
+   },
+   "mod_minday_allre_age12_15": {
+    "base": 29.01,
+    "stressed": 34.108,
+    "n": 1035
+   },
+   "mod_minday_allre_age16_19": {
+    "base": 23.259,
+    "stressed": 27.546,
+    "n": 767
+   },
+   "mod_minday_allre_male": {
+    "base": 53.327,
+    "stressed": 62.971,
+    "n": 1565
+   },
+   "mod_minday_allre_female": {
+    "base": 38.255,
+    "stressed": 45.407,
+    "n": 1536
+   },
+   "mod_minday_allre_bothsex": {
+    "base": 45.869,
+    "stressed": 54.279,
+    "n": 3101
+   },
+   "vig_minday_nhw_age6_11": {
+    "base": 12.209,
+    "stressed": 15.482,
+    "n": 908
+   },
+   "vig_minday_nhw_age12_15": {
+    "base": 3.96,
+    "stressed": 4.93,
+    "n": 723
+   },
+   "vig_minday_nhw_age16_19": {
+    "base": 2.276,
+    "stressed": 2.836,
+    "n": 537
+   },
+   "vig_minday_nhw_male": {
+    "base": 8.182,
+    "stressed": 10.315,
+    "n": 1094
+   },
+   "vig_minday_nhw_female": {
+    "base": 5.809,
+    "stressed": 7.341,
+    "n": 1074
+   },
+   "vig_minday_nhw_bothsex": {
+    "base": 7.008,
+    "stressed": 8.843,
+    "n": 2168
+   },
+   "vig_minday_nhb_age6_11": {
+    "base": 16.802,
+    "stressed": 21.326,
+    "n": 215
+   },
+   "vig_minday_nhb_age12_15": {
+    "base": 4.984,
+    "stressed": 6.022,
+    "n": 172
+   },
+   "vig_minday_nhb_age16_19": {
+    "base": 2.093,
+    "stressed": 2.67,
+    "n": 127
+   },
+   "vig_minday_nhb_male": {
+    "base": 12.372,
+    "stressed": 15.604,
+    "n": 259
+   },
+   "vig_minday_nhb_female": {
+    "base": 6.022,
+    "stressed": 7.546,
+    "n": 255
+   },
+   "vig_minday_nhb_bothsex": {
+    "base": 9.228,
+    "stressed": 11.614,
+    "n": 514
+   },
+   "vig_minday_ma_age6_11": {
+    "base": 14.72,
+    "stressed": 19.426,
+    "n": 176
+   },
+   "vig_minday_ma_age12_15": {
+    "base": 5.417,
+    "stressed": 6.825,
+    "n": 140
+   },
+   "vig_minday_ma_age16_19": {
+    "base": 2.168,
+    "stressed": 2.694,
+    "n": 103
+   },
+   "vig_minday_ma_male": {
+    "base": 11.083,
+    "stressed": 14.361,
+    "n": 212
+   },
+   "vig_minday_ma_female": {
+    "base": 5.907,
+    "stressed": 7.767,
+    "n": 207
+   },
+   "vig_minday_ma_bothsex": {
+    "base": 8.526,
+    "stressed": 11.104,
+    "n": 419
+   },
+   "vig_minday_allre_age6_11": {
+    "base": 13.308,
+    "stressed": 16.982,
+    "n": 1299
+   },
+   "vig_minday_allre_age12_15": {
+    "base": 4.328,
+    "stressed": 5.369,
+    "n": 1035
+   },
+   "vig_minday_allre_age16_19": {
+    "base": 2.232,
+    "stressed": 2.79,
+    "n": 767
+   },
+   "vig_minday_allre_male": {
+    "base": 9.269,
+    "stressed": 11.739,
+    "n": 1565
+   },
+   "vig_minday_allre_female": {
+    "base": 5.857,
+    "stressed": 7.431,
+    "n": 1536
+   },
+   "vig_minday_allre_bothsex": {
+    "base": 7.581,
+    "stressed": 9.607,
+    "n": 3101
+   },
+   "mvpa_minday_nhw_age6_11": {
+    "base": 83.683,
+    "stressed": 100.091,
+    "n": 908
+   },
+   "mvpa_minday_nhw_age12_15": {
+    "base": 31.009,
+    "stressed": 36.764,
+    "n": 723
+   },
+   "mvpa_minday_nhw_age16_19": {
+    "base": 23.971,
+    "stressed": 28.473,
+    "n": 537
+   },
+   "mvpa_minday_nhw_male": {
+    "base": 59.45,
+    "stressed": 70.852,
+    "n": 1094
+   },
+   "mvpa_minday_nhw_female": {
+    "base": 43.16,
+    "stressed": 51.565,
+    "n": 1074
+   },
+   "mvpa_minday_nhw_bothsex": {
+    "base": 51.386,
+    "stressed": 61.304,
+    "n": 2168
+   },
+   "mvpa_minday_nhb_age6_11": {
+    "base": 93.759,
+    "stressed": 111.59,
+    "n": 215
+   },
+   "mvpa_minday_nhb_age12_15": {
+    "base": 38.383,
+    "stressed": 44.818,
+    "n": 172
+   },
+   "mvpa_minday_nhb_age16_19": {
+    "base": 28.713,
+    "stressed": 34.458,
+    "n": 127
+   },
+   "mvpa_minday_nhb_male": {
+    "base": 71.664,
+    "stressed": 85.016,
+    "n": 259
+   },
+   "mvpa_minday_nhb_female": {
+    "base": 46.541,
+    "stressed": 55.233,
+    "n": 255
+   },
+   "mvpa_minday_nhb_bothsex": {
+    "base": 59.225,
+    "stressed": 70.27,
+    "n": 514
+   },
+   "mvpa_minday_ma_age6_11": {
+    "base": 87.424,
+    "stressed": 107.506,
+    "n": 176
+   },
+   "mvpa_minday_ma_age12_15": {
+    "base": 39.165,
+    "stressed": 46.92,
+    "n": 140
+   },
+   "mvpa_minday_ma_age16_19": {
+    "base": 29.446,
+    "stressed": 34.97,
+    "n": 103
+   },
+   "mvpa_minday_ma_male": {
+    "base": 67.737,
+    "stressed": 82.018,
+    "n": 212
+   },
+   "mvpa_minday_ma_female": {
+    "base": 46.079,
+    "stressed": 56.521,
+    "n": 207
+   },
+   "mvpa_minday_ma_bothsex": {
+    "base": 57.045,
+    "stressed": 69.431,
+    "n": 419
+   },
+   "mvpa_minday_allre_age6_11": {
+    "base": 85.857,
+    "stressed": 102.996,
+    "n": 1299
+   },
+   "mvpa_minday_allre_age12_15": {
+    "base": 33.338,
+    "stressed": 39.477,
+    "n": 1035
+   },
+   "mvpa_minday_allre_age16_19": {
+    "base": 25.491,
+    "stressed": 30.336,
+    "n": 767
+   },
+   "mvpa_minday_allre_male": {
+    "base": 62.596,
+    "stressed": 74.711,
+    "n": 1565
+   },
+   "mvpa_minday_allre_female": {
+    "base": 44.112,
+    "stressed": 52.838,
+    "n": 1536
+   },
+   "mvpa_minday_allre_bothsex": {
+    "base": 53.449,
+    "stressed": 63.887,
+    "n": 3101
+   }
+  },
+  "counts read 10% low": {
+   "mod_minday_nhw_age6_11": {
+    "base": 71.474,
+    "stressed": 62.571,
+    "n": 912
+   },
+   "mod_minday_nhw_age12_15": {
+    "base": 27.048,
+    "stressed": 22.824,
+    "n": 723
+   },
+   "mod_minday_nhw_age16_19": {
+    "base": 21.694,
+    "stressed": 18.433,
+    "n": 537
+   },
+   "mod_minday_nhw_male": {
+    "base": 51.268,
+    "stressed": 44.418,
+    "n": 1097
+   },
+   "mod_minday_nhw_female": {
+    "base": 37.351,
+    "stressed": 32.318,
+    "n": 1075
+   },
+   "mod_minday_nhw_bothsex": {
+    "base": 44.379,
+    "stressed": 38.428,
+    "n": 2172
+   },
+   "mod_minday_nhb_age6_11": {
+    "base": 76.957,
+    "stressed": 68.563,
+    "n": 216
+   },
+   "mod_minday_nhb_age12_15": {
+    "base": 33.4,
+    "stressed": 28.236,
+    "n": 172
+   },
+   "mod_minday_nhb_age16_19": {
+    "base": 26.62,
+    "stressed": 21.832,
+    "n": 127
+   },
+   "mod_minday_nhb_male": {
+    "base": 59.291,
+    "stressed": 52.183,
+    "n": 260
+   },
+   "mod_minday_nhb_female": {
+    "base": 40.519,
+    "stressed": 34.79,
+    "n": 255
+   },
+   "mod_minday_nhb_bothsex": {
+    "base": 49.997,
+    "stressed": 43.571,
+    "n": 515
+   },
+   "mod_minday_ma_age6_11": {
+    "base": 72.704,
+    "stressed": 64.481,
+    "n": 176
+   },
+   "mod_minday_ma_age12_15": {
+    "base": 33.748,
+    "stressed": 28.746,
+    "n": 140
+   },
+   "mod_minday_ma_age16_19": {
+    "base": 27.277,
+    "stressed": 22.595,
+    "n": 103
+   },
+   "mod_minday_ma_male": {
+    "base": 56.653,
+    "stressed": 49.828,
+    "n": 212
+   },
+   "mod_minday_ma_female": {
+    "base": 40.172,
+    "stressed": 34.461,
+    "n": 207
+   },
+   "mod_minday_ma_bothsex": {
+    "base": 48.518,
+    "stressed": 42.242,
+    "n": 419
+   },
+   "mod_minday_allre_age6_11": {
+    "base": 72.549,
+    "stressed": 63.822,
+    "n": 1304
+   },
+   "mod_minday_allre_age12_15": {
+    "base": 29.01,
+    "stressed": 24.524,
+    "n": 1035
+   },
+   "mod_minday_allre_age16_19": {
+    "base": 23.259,
+    "stressed": 19.554,
+    "n": 767
+   },
+   "mod_minday_allre_male": {
+    "base": 53.327,
+    "stressed": 46.437,
+    "n": 1569
+   },
+   "mod_minday_allre_female": {
+    "base": 38.255,
+    "stressed": 33.016,
+    "n": 1537
+   },
+   "mod_minday_allre_bothsex": {
+    "base": 45.869,
+    "stressed": 39.795,
+    "n": 3106
+   },
+   "vig_minday_nhw_age6_11": {
+    "base": 12.209,
+    "stressed": 9.146,
+    "n": 912
+   },
+   "vig_minday_nhw_age12_15": {
+    "base": 3.96,
+    "stressed": 2.639,
+    "n": 723
+   },
+   "vig_minday_nhw_age16_19": {
+    "base": 2.276,
+    "stressed": 1.333,
+    "n": 537
+   },
+   "vig_minday_nhw_male": {
+    "base": 8.182,
+    "stressed": 5.92,
+    "n": 1097
+   },
+   "vig_minday_nhw_female": {
+    "base": 5.809,
+    "stressed": 4.158,
+    "n": 1075
+   },
+   "vig_minday_nhw_bothsex": {
+    "base": 7.008,
+    "stressed": 5.048,
+    "n": 2172
+   },
+   "vig_minday_nhb_age6_11": {
+    "base": 16.802,
+    "stressed": 13.044,
+    "n": 216
+   },
+   "vig_minday_nhb_age12_15": {
+    "base": 4.984,
+    "stressed": 3.271,
+    "n": 172
+   },
+   "vig_minday_nhb_age16_19": {
+    "base": 2.093,
+    "stressed": 1.124,
+    "n": 127
+   },
+   "vig_minday_nhb_male": {
+    "base": 12.372,
+    "stressed": 9.338,
+    "n": 260
+   },
+   "vig_minday_nhb_female": {
+    "base": 6.022,
+    "stressed": 4.294,
+    "n": 255
+   },
+   "vig_minday_nhb_bothsex": {
+    "base": 9.228,
+    "stressed": 6.841,
+    "n": 515
+   },
+   "vig_minday_ma_age6_11": {
+    "base": 14.72,
+    "stressed": 11.265,
+    "n": 176
+   },
+   "vig_minday_ma_age12_15": {
+    "base": 5.417,
+    "stressed": 3.641,
+    "n": 140
+   },
+   "vig_minday_ma_age16_19": {
+    "base": 2.168,
+    "stressed": 1.198,
+    "n": 103
+   },
+   "vig_minday_ma_male": {
+    "base": 11.083,
+    "stressed": 8.233,
+    "n": 212
+   },
+   "vig_minday_ma_female": {
+    "base": 5.907,
+    "stressed": 4.206,
+    "n": 207
+   },
+   "vig_minday_ma_bothsex": {
+    "base": 8.526,
+    "stressed": 6.243,
+    "n": 419
+   },
+   "vig_minday_allre_age6_11": {
+    "base": 13.308,
+    "stressed": 10.077,
+    "n": 1304
+   },
+   "vig_minday_allre_age12_15": {
+    "base": 4.328,
+    "stressed": 2.88,
+    "n": 1035
+   },
+   "vig_minday_allre_age16_19": {
+    "base": 2.232,
+    "stressed": 1.28,
+    "n": 767
+   },
+   "vig_minday_allre_male": {
+    "base": 9.269,
+    "stressed": 6.8,
+    "n": 1569
+   },
+   "vig_minday_allre_female": {
+    "base": 5.857,
+    "stressed": 4.186,
+    "n": 1537
+   },
+   "vig_minday_allre_bothsex": {
+    "base": 7.581,
+    "stressed": 5.506,
+    "n": 3106
+   },
+   "mvpa_minday_nhw_age6_11": {
+    "base": 83.683,
+    "stressed": 71.717,
+    "n": 912
+   },
+   "mvpa_minday_nhw_age12_15": {
+    "base": 31.009,
+    "stressed": 25.462,
+    "n": 723
+   },
+   "mvpa_minday_nhw_age16_19": {
+    "base": 23.971,
+    "stressed": 19.766,
+    "n": 537
+   },
+   "mvpa_minday_nhw_male": {
+    "base": 59.45,
+    "stressed": 50.338,
+    "n": 1097
+   },
+   "mvpa_minday_nhw_female": {
+    "base": 43.16,
+    "stressed": 36.476,
+    "n": 1075
+   },
+   "mvpa_minday_nhw_bothsex": {
+    "base": 51.386,
+    "stressed": 43.476,
+    "n": 2172
+   },
+   "mvpa_minday_nhb_age6_11": {
+    "base": 93.759,
+    "stressed": 81.608,
+    "n": 216
+   },
+   "mvpa_minday_nhb_age12_15": {
+    "base": 38.383,
+    "stressed": 31.508,
+    "n": 172
+   },
+   "mvpa_minday_nhb_age16_19": {
+    "base": 28.713,
+    "stressed": 22.956,
+    "n": 127
+   },
+   "mvpa_minday_nhb_male": {
+    "base": 71.664,
+    "stressed": 61.521,
+    "n": 260
+   },
+   "mvpa_minday_nhb_female": {
+    "base": 46.541,
+    "stressed": 39.085,
+    "n": 255
+   },
+   "mvpa_minday_nhb_bothsex": {
+    "base": 59.225,
+    "stressed": 50.412,
+    "n": 515
+   },
+   "mvpa_minday_ma_age6_11": {
+    "base": 87.424,
+    "stressed": 75.747,
+    "n": 176
+   },
+   "mvpa_minday_ma_age12_15": {
+    "base": 39.165,
+    "stressed": 32.387,
+    "n": 140
+   },
+   "mvpa_minday_ma_age16_19": {
+    "base": 29.446,
+    "stressed": 23.793,
+    "n": 103
+   },
+   "mvpa_minday_ma_male": {
+    "base": 67.737,
+    "stressed": 58.061,
+    "n": 212
+   },
+   "mvpa_minday_ma_female": {
+    "base": 46.079,
+    "stressed": 38.667,
+    "n": 207
+   },
+   "mvpa_minday_ma_bothsex": {
+    "base": 57.045,
+    "stressed": 48.486,
+    "n": 419
+   },
+   "mvpa_minday_allre_age6_11": {
+    "base": 85.857,
+    "stressed": 73.899,
+    "n": 1304
+   },
+   "mvpa_minday_allre_age12_15": {
+    "base": 33.338,
+    "stressed": 27.404,
+    "n": 1035
+   },
+   "mvpa_minday_allre_age16_19": {
+    "base": 25.491,
+    "stressed": 20.834,
+    "n": 767
+   },
+   "mvpa_minday_allre_male": {
+    "base": 62.596,
+    "stressed": 53.236,
+    "n": 1569
+   },
+   "mvpa_minday_allre_female": {
+    "base": 44.112,
+    "stressed": 37.202,
+    "n": 1537
+   },
+   "mvpa_minday_allre_bothsex": {
+    "base": 53.449,
+    "stressed": 45.302,
+    "n": 3106
+   }
+  }
+ },
+ "direction": null,
+ "seconds": 17.6
+}

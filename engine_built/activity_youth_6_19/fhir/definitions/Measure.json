@@ -1,0 +1,651 @@
+{
+ "resourceType": "Measure",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Measure: Physical Activity in US Youth: Impact of Race/Ethnicity, Age, Gender, &amp; Weight Status, by group</div>"
+ },
+ "id": "activity-youth-6-19",
+ "url": "https://dbbun.com/fhir/Measure/activity-youth-6-19",
+ "version": "0.1.0",
+ "name": "EngineActivityYouth619",
+ "title": "Physical Activity in US Youth: Impact of Race/Ethnicity, Age, Gender, & Weight Status",
+ "status": "draft",
+ "date": "2026-12-28",
+ "publisher": "DBbun LLC",
+ "description": "Results of the rerun of a published study by group of people, with 95% limits. Study: Physical Activity in US Youth: Impact of Race/Ethnicity, Age, Gender, & Weight Status",
+ "scoring": {
+  "coding": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
+    "code": "continuous-variable",
+    "display": "Continuous Variable"
+   }
+  ]
+ },
+ "group": [
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-all-youth-value",
+      "display": "Mean MVPA minutes/day, all youth, value"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, all youth, value"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-all-youth-lower-95-limit",
+      "display": "Mean MVPA minutes/day, all youth, lower 95% limit"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, all youth, lower 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-all-youth-upper-95-limit",
+      "display": "Mean MVPA minutes/day, all youth, upper 95% limit"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, all youth, upper 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-males-value",
+      "display": "Mean MVPA minutes/day, males, value"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, males, value"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-males-lower-95-limit",
+      "display": "Mean MVPA minutes/day, males, lower 95% limit"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, males, lower 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-males-upper-95-limit",
+      "display": "Mean MVPA minutes/day, males, upper 95% limit"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, males, upper 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-females-value",
+      "display": "Mean MVPA minutes/day, females, value"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, females, value"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-females-lower-95-limit",
+      "display": "Mean MVPA minutes/day, females, lower 95% limit"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, females, lower 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "mean-mvpa-minutes-day-females-upper-95-limit",
+      "display": "Mean MVPA minutes/day, females, upper 95% limit"
+     }
+    ],
+    "text": "Mean MVPA minutes/day, females, upper 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-worn-days",
+        "display": "Grouping by worn days"
+       }
+      ],
+      "text": "Grouping by worn days"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "percent-of-examined-people-left-out-by-the-wear-rule-value",
+      "display": "Percent of examined people left out by the wear rule, value"
+     }
+    ],
+    "text": "Percent of examined people left out by the wear rule, value"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-sex",
+        "display": "Grouping by sex"
+       }
+      ],
+      "text": "Grouping by sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-age",
+        "display": "Grouping by age"
+       }
+      ],
+      "text": "Grouping by age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-race",
+        "display": "Grouping by race"
+       }
+      ],
+      "text": "Grouping by race"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-income",
+        "display": "Grouping by income"
+       }
+      ],
+      "text": "Grouping by income"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "percent-of-examined-people-left-out-by-the-wear-rule-lo-4b46b4d9",
+      "display": "Percent of examined people left out by the wear rule, lower 95% limit"
+     }
+    ],
+    "text": "Percent of examined people left out by the wear rule, lower 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-sex",
+        "display": "Grouping by sex"
+       }
+      ],
+      "text": "Grouping by sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-age",
+        "display": "Grouping by age"
+       }
+      ],
+      "text": "Grouping by age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-race",
+        "display": "Grouping by race"
+       }
+      ],
+      "text": "Grouping by race"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-income",
+        "display": "Grouping by income"
+       }
+      ],
+      "text": "Grouping by income"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+      "code": "percent-of-examined-people-left-out-by-the-wear-rule-up-3f6cd55f",
+      "display": "Percent of examined people left out by the wear rule, upper 95% limit"
+     }
+    ],
+    "text": "Percent of examined people left out by the wear rule, upper 95% limit"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Examined people aged 6 to 19, Non-Hispanic White, Non-Hispanic Black, Mexican American; the study's exclusions apply"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-sex",
+        "display": "Grouping by sex"
+       }
+      ],
+      "text": "Grouping by sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-age",
+        "display": "Grouping by age"
+       }
+      ],
+      "text": "Grouping by age"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-race",
+        "display": "Grouping by race"
+       }
+      ],
+      "text": "Grouping by race"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+        "code": "grouping-by-income",
+        "display": "Grouping by income"
+       }
+      ],
+      "text": "Grouping by income"
+     }
+    }
+   ]
+  }
+ ]
+}

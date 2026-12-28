@@ -1,0 +1,344 @@
+{
+ "mims_wkday_mean_total": {
+  "value": 13936.432943950298,
+  "ci_low": 13795.455933219106,
+  "ci_high": 14077.40995468149,
+  "n": 6611
+ },
+ "mims_wkend_mean_total": {
+  "value": 13290.069700982956,
+  "ci_low": 13115.352540784665,
+  "ci_high": 13464.786861181248,
+  "n": 6611
+ },
+ "mims_diff_wkday_wkend_total": {
+  "value": 646.3632429673412,
+  "ci_low": 531.2528404855709,
+  "ci_high": 761.4736454491115,
+  "n": 6611
+ },
+ "mims_wkday_mean_age20_39": {
+  "value": 14881.306483584078,
+  "ci_low": 14660.956761350282,
+  "ci_high": 15101.656205817873,
+  "n": 2154
+ },
+ "mims_wkend_mean_age20_39": {
+  "value": 14282.056496088195,
+  "ci_low": 13995.952973558793,
+  "ci_high": 14568.160018617597,
+  "n": 2154
+ },
+ "mims_diff_wkday_wkend_age20_39": {
+  "value": 599.2499874958829,
+  "ci_low": 353.91245977846927,
+  "ci_high": 844.5875152132966,
+  "n": 2154
+ },
+ "mims_wkday_mean_age40_59": {
+  "value": 14345.374860711905,
+  "ci_low": 14131.576668289197,
+  "ci_high": 14559.173053134613,
+  "n": 2343
+ },
+ "mims_wkend_mean_age40_59": {
+  "value": 13571.87666400824,
+  "ci_low": 13400.17046869362,
+  "ci_high": 13743.58285932286,
+  "n": 2343
+ },
+ "mims_diff_wkday_wkend_age40_59": {
+  "value": 773.498196703666,
+  "ci_low": 604.603615389892,
+  "ci_high": 942.3927780174402,
+  "n": 2343
+ },
+ "mims_wkday_mean_age60plus": {
+  "value": 12054.786413779453,
+  "ci_low": 11841.988669978684,
+  "ci_high": 12267.584157580222,
+  "n": 2114
+ },
+ "mims_wkend_mean_age60plus": {
+  "value": 11524.264953151476,
+  "ci_low": 11242.027313902121,
+  "ci_high": 11806.502592400831,
+  "n": 2114
+ },
+ "mims_diff_wkday_wkend_age60plus": {
+  "value": 530.521460627977,
+  "ci_low": 385.1434624676176,
+  "ci_high": 675.8994587883365,
+  "n": 2114
+ },
+ "mims_wkday_mean_male": {
+  "value": 13589.385141229484,
+  "ci_low": 13366.461078560997,
+  "ci_high": 13812.309203897972,
+  "n": 3259
+ },
+ "mims_wkend_mean_male": {
+  "value": 12736.330159205108,
+  "ci_low": 12459.976171446691,
+  "ci_high": 13012.684146963526,
+  "n": 3259
+ },
+ "mims_diff_wkday_wkend_male": {
+  "value": 853.0549820243756,
+  "ci_low": 651.9404030753473,
+  "ci_high": 1054.169560973404,
+  "n": 3259
+ },
+ "mims_wkday_mean_female": {
+  "value": 14256.87719002352,
+  "ci_low": 14150.759337278216,
+  "ci_high": 14362.995042768825,
+  "n": 3352
+ },
+ "mims_wkend_mean_female": {
+  "value": 13801.36136914741,
+  "ci_low": 13623.374263424832,
+  "ci_high": 13979.348474869987,
+  "n": 3352
+ },
+ "mims_diff_wkday_wkend_female": {
+  "value": 455.5158208761078,
+  "ci_low": 312.99273100900416,
+  "ci_high": 598.0389107432114,
+  "n": 3352
+ },
+ "mims_wkday_mean_not_in_relationship": {
+  "value": 13795.090271122843,
+  "ci_low": 13624.93888924979,
+  "ci_high": 13965.241652995895,
+  "n": 2653
+ },
+ "mims_wkend_mean_not_in_relationship": {
+  "value": 13005.164739266902,
+  "ci_low": 12815.122313964497,
+  "ci_high": 13195.207164569307,
+  "n": 2653
+ },
+ "mims_diff_wkday_wkend_not_in_relationship": {
+  "value": 789.9255318559412,
+  "ci_low": 614.1502486264454,
+  "ci_high": 965.7008150854371,
+  "n": 2653
+ },
+ "mims_wkday_mean_in_relationship": {
+  "value": 14017.95417072761,
+  "ci_low": 13828.386692628917,
+  "ci_high": 14207.521648826301,
+  "n": 3956
+ },
+ "mims_wkend_mean_in_relationship": {
+  "value": 13453.855736808011,
+  "ci_low": 13255.69732627009,
+  "ci_high": 13652.014147345932,
+  "n": 3956
+ },
+ "mims_diff_wkday_wkend_in_relationship": {
+  "value": 564.0984339195974,
+  "ci_low": 398.9484231234601,
+  "ci_high": 729.2484447157346,
+  "n": 3956
+ },
+ "mims_wkday_mean_nh_white": {
+  "value": 13446.23698017668,
+  "ci_low": 13295.107554499142,
+  "ci_high": 13597.366405854218,
+  "n": 2687
+ },
+ "mims_wkend_mean_nh_white": {
+  "value": 12982.917717376751,
+  "ci_low": 12787.195725236412,
+  "ci_high": 13178.63970951709,
+  "n": 2687
+ },
+ "mims_diff_wkday_wkend_nh_white": {
+  "value": 463.3192627999275,
+  "ci_low": 296.42570448738917,
+  "ci_high": 630.2128211124659,
+  "n": 2687
+ },
+ "mims_wkday_mean_nh_black_other": {
+  "value": 14066.551471468214,
+  "ci_low": 13791.595358898468,
+  "ci_high": 14341.50758403796,
+  "n": 1675
+ },
+ "mims_wkend_mean_nh_black_other": {
+  "value": 13390.502087819128,
+  "ci_low": 13128.909210907836,
+  "ci_high": 13652.09496473042,
+  "n": 1675
+ },
+ "mims_diff_wkday_wkend_nh_black_other": {
+  "value": 676.0493836490883,
+  "ci_low": 481.4806259907741,
+  "ci_high": 870.6181413074025,
+  "n": 1675
+ },
+ "mims_wkday_mean_nh_asian": {
+  "value": 13978.496298971537,
+  "ci_low": 13596.225688973844,
+  "ci_high": 14360.76690896923,
+  "n": 803
+ },
+ "mims_wkend_mean_nh_asian": {
+  "value": 13692.442661675102,
+  "ci_low": 13382.374083050481,
+  "ci_high": 14002.511240299724,
+  "n": 803
+ },
+ "mims_diff_wkday_wkend_nh_asian": {
+  "value": 286.05363729643494,
+  "ci_low": 48.01372556563112,
+  "ci_high": 524.0935490272387,
+  "n": 803
+ },
+ "mims_wkday_mean_hispanic": {
+  "value": 16030.129865205272,
+  "ci_low": 15786.627052536696,
+  "ci_high": 16273.632677873848,
+  "n": 1446
+ },
+ "mims_wkend_mean_hispanic": {
+  "value": 14446.460970635546,
+  "ci_low": 14167.381076245283,
+  "ci_high": 14725.540865025809,
+  "n": 1446
+ },
+ "mims_diff_wkday_wkend_hispanic": {
+  "value": 1583.6688945697272,
+  "ci_low": 1329.4196559579573,
+  "ci_high": 1837.918133181497,
+  "n": 1446
+ },
+ "mims_wkday_mean_edu_hs_or_below": {
+  "value": 14690.275512139446,
+  "ci_low": 14435.022772245176,
+  "ci_high": 14945.528252033715,
+  "n": 2845
+ },
+ "mims_wkend_mean_edu_hs_or_below": {
+  "value": 13564.01671855422,
+  "ci_low": 13325.862334303423,
+  "ci_high": 13802.171102805016,
+  "n": 2845
+ },
+ "mims_diff_wkday_wkend_edu_hs_or_below": {
+  "value": 1126.2587935852291,
+  "ci_low": 954.8152988862508,
+  "ci_high": 1297.7022882842075,
+  "n": 2845
+ },
+ "mims_wkday_mean_edu_above_hs": {
+  "value": 13509.565513742378,
+  "ci_low": 13361.883056429451,
+  "ci_high": 13657.247971055305,
+  "n": 3764
+ },
+ "mims_wkend_mean_edu_above_hs": {
+  "value": 13133.860421271012,
+  "ci_low": 12955.129060480665,
+  "ci_high": 13312.59178206136,
+  "n": 3764
+ },
+ "mims_diff_wkday_wkend_edu_above_hs": {
+  "value": 375.70509247136744,
+  "ci_low": 244.36809750544725,
+  "ci_high": 507.0420874372876,
+  "n": 3764
+ },
+ "mims_wkday_mean_pir_low": {
+  "value": 14516.0534906001,
+  "ci_low": 14256.223625422217,
+  "ci_high": 14775.883355777982,
+  "n": 2005
+ },
+ "mims_wkend_mean_pir_low": {
+  "value": 13647.358449233478,
+  "ci_low": 13388.269756041902,
+  "ci_high": 13906.447142425053,
+  "n": 2005
+ },
+ "mims_diff_wkday_wkend_pir_low": {
+  "value": 868.6950413666207,
+  "ci_low": 646.5249376990403,
+  "ci_high": 1090.865145034201,
+  "n": 2005
+ },
+ "mims_wkday_mean_pir_middle": {
+  "value": 14044.904468142886,
+  "ci_low": 13801.659034654338,
+  "ci_high": 14288.149901631434,
+  "n": 2160
+ },
+ "mims_wkend_mean_pir_middle": {
+  "value": 13124.06527922837,
+  "ci_low": 12847.367965741121,
+  "ci_high": 13400.76259271562,
+  "n": 2160
+ },
+ "mims_diff_wkday_wkend_pir_middle": {
+  "value": 920.8391889145165,
+  "ci_low": 747.9815234227534,
+  "ci_high": 1093.6968544062795,
+  "n": 2160
+ },
+ "mims_wkday_mean_pir_high": {
+  "value": 13441.575929670807,
+  "ci_low": 13273.461041273924,
+  "ci_high": 13609.690818067691,
+  "n": 1964
+ },
+ "mims_wkend_mean_pir_high": {
+  "value": 13188.392398292888,
+  "ci_low": 12942.34210514028,
+  "ci_high": 13434.442691445496,
+  "n": 1964
+ },
+ "mims_diff_wkday_wkend_pir_high": {
+  "value": 253.18353137791996,
+  "ci_low": 23.36514612786999,
+  "ci_high": 483.00191662796993,
+  "n": 1964
+ },
+ "mims_wkday_mean_not_owob": {
+  "value": 14367.468752583793,
+  "ci_low": 14117.69227577335,
+  "ci_high": 14617.245229394235,
+  "n": 1997
+ },
+ "mims_wkend_mean_not_owob": {
+  "value": 13971.233989425577,
+  "ci_low": 13643.263783520488,
+  "ci_high": 14299.204195330665,
+  "n": 1997
+ },
+ "mims_diff_wkday_wkend_not_owob": {
+  "value": 396.2347631582175,
+  "ci_low": 163.74277886691053,
+  "ci_high": 628.7267474495245,
+  "n": 1997
+ },
+ "mims_wkday_mean_owob": {
+  "value": 13754.441122783674,
+  "ci_low": 13579.961349592371,
+  "ci_high": 13928.920895974976,
+  "n": 4592
+ },
+ "mims_wkend_mean_owob": {
+  "value": 13004.873628733882,
+  "ci_low": 12827.472478032509,
+  "ci_high": 13182.274779435254,
+  "n": 4592
+ },
+ "mims_diff_wkday_wkend_owob": {
+  "value": 749.5674940497914,
+  "ci_low": 659.4447514564299,
+  "ci_high": 839.690236643153,
+  "n": 4592
+ }
+}

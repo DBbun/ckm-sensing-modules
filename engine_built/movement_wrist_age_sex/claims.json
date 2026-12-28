@@ -1,0 +1,187 @@
+{
+ "quantities": [
+  {
+   "prefix": "mims_mean_",
+   "quantity": "mims_units_per_day"
+  },
+  {
+   "prefix": "wakewear_mean_",
+   "quantity": "wear_sleep_or_nonwear_minutes_per_day"
+  },
+  {
+   "prefix": "nonwear_mean_",
+   "quantity": "wear_sleep_or_nonwear_minutes_per_day"
+  },
+  {
+   "prefix": "sleepwear_mean_",
+   "quantity": "wear_sleep_or_nonwear_minutes_per_day"
+  },
+  {
+   "prefix": "unknown_mean_",
+   "quantity": "wear_sleep_or_nonwear_minutes_per_day"
+  },
+  {
+   "prefix": "validdays_mean_",
+   "quantity": "valid_days"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "in_words": "Adult women generally move more by MIMS-units than adult men.",
+   "locator": "Abstract p3",
+   "kind": "greater",
+   "left": "mims_mean_female_40_49",
+   "right": "mims_mean_male_40_49",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 736.0,
+   "printed_se": 246.6367908718212
+  },
+  {
+   "id": "c2",
+   "in_words": "Men aged 80 and older have the lowest activity among men.",
+   "locator": "Abstract p3",
+   "kind": "greater",
+   "left": "mims_mean_male_70_79",
+   "right": "mims_mean_male_80plus",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 1464.0,
+   "printed_se": 255.97923242344555
+  },
+  {
+   "id": "c3",
+   "in_words": "Women aged 80 and older have the lowest activity among women.",
+   "locator": "Abstract p3",
+   "kind": "greater",
+   "left": "mims_mean_female_70_79",
+   "right": "mims_mean_female_80plus",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 2003.0,
+   "printed_se": 288.06811566340417
+  },
+  {
+   "id": "c4",
+   "in_words": "Females recorded higher mean activity than males, including in the youngest adult group.",
+   "locator": "RESULTS p2",
+   "kind": "greater",
+   "left": "mims_mean_female_20_29",
+   "right": "mims_mean_male_20_29",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 439.0,
+   "printed_se": 223.2678042505935
+  },
+  {
+   "id": "c5",
+   "in_words": "Mean activity declines with age in adult men.",
+   "locator": "RESULTS p2",
+   "kind": "greater",
+   "left": "mims_mean_male_20_29",
+   "right": "mims_mean_male_60_69",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 2314.0,
+   "printed_se": 240.0612496856963
+  },
+  {
+   "id": "c6",
+   "in_words": "Average wake wear minutes are similar for men and women.",
+   "locator": "RESULTS p2",
+   "kind": "no_clear_difference",
+   "left": "wakewear_mean_female_30_39",
+   "right": "wakewear_mean_male_30_39",
+   "limit": null,
+   "main": false,
+   "clear_in_print": false,
+   "printed_difference": -0.6000000000000227,
+   "printed_se": 5.966571982705445
+  },
+  {
+   "id": "c7",
+   "in_words": "Wake wear is lowest in adults aged 80 and older, here shown for men.",
+   "locator": "RESULTS p2",
+   "kind": "greater",
+   "left": "wakewear_mean_male_70_79",
+   "right": "wakewear_mean_male_80plus",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 38.5,
+   "printed_se": 11.205823947216942
+  },
+  {
+   "id": "c8",
+   "in_words": "The average number of valid days is at most the upper end of the reported range.",
+   "locator": "RESULTS p1",
+   "kind": "at_most",
+   "left": "validdays_mean_male_80plus",
+   "right": "",
+   "limit": 6.3,
+   "main": false,
+   "clear_in_print": false,
+   "printed_difference": -0.0,
+   "printed_se": 0.10000183676843052
+  },
+  {
+   "id": "c9",
+   "in_words": "The average number of valid days is at least the lower end of the reported range.",
+   "locator": "RESULTS p1",
+   "kind": "at_least",
+   "left": "validdays_mean_male_20_29",
+   "right": "",
+   "limit": 4.2,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 0.5,
+   "printed_se": 0.10000183676843052
+  }
+ ],
+ "group_results": [
+  {
+   "id": "mims_mean_female_40_49",
+   "label": "Females aged 40\u201349 (largest female adult group)"
+  },
+  {
+   "id": "mims_mean_male_60_69",
+   "label": "Males aged 60\u201369 (largest male adult group)"
+  }
+ ],
+ "ages": {
+  "low": 3,
+  "high": null,
+  "quote": "The analytical sample included 14,705 participants ages \u2265 3 years.",
+  "locator": "Abstract p3"
+ },
+ "races": [],
+ "wear_rule": null,
+ "wrist_rule": {
+  "days": 1,
+  "weekdays": 0,
+  "weekend_days": 0,
+  "days_quote": "Participants with \u2265 1 valid day were included.",
+  "days_locator": "Abstract p2",
+  "nonwear_below": 5,
+  "nonwear_unit": "percent of the day",
+  "nonwear_quote": "in which less than 5% of time was considered non-wear (i.e., < 72 min)",
+  "nonwear_locator": "Participants p2",
+  "sleep_below_hours": 17,
+  "sleep_quote": "less than 17 hours were recorded as sleep-wear",
+  "sleep_locator": "Participants p2",
+  "minutes": 1440,
+  "minutes_are": "with data",
+  "minutes_quote": "A valid day was defined as having 1440 minutes of accelerometer data (i.e., 24 hours)",
+  "minutes_locator": "Participants p2",
+  "first_and_last_day_dropped": true,
+  "other_wrist_left_out": true
+ },
+ "set_aside": [],
+ "errors": []
+}

@@ -1,0 +1,2162 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-28T00:35:50Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:56f1d1d1-839e-53c6-906a-5ca1ad99cd46",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e9adcb72-1d21-5358-9934-70a41d06f4a4",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates from public files. 4 results for everyone and by group (17 rows). Evidence level: reproduction only, not an independent check.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/activity-youth-6-19|0.1.0",
+    "date": "2026-12-28T00:35:50Z",
+    "reporter": {
+     "reference": "urn:uuid:56f1d1d1-839e-53c6-906a-5ca1ad99cd46"
+    },
+    "period": {
+     "start": "2003",
+     "end": "2006"
+    },
+    "group": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-all-youth-value",
+         "display": "Mean MVPA minutes/day, all youth, value"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, all youth, value"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 3104
+       }
+      ],
+      "measureScore": {
+       "value": 53.201,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1280
+           }
+          ],
+          "measureScore": {
+           "value": 53.102,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1824
+           }
+          ],
+          "measureScore": {
+           "value": 59.215,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-all-youth-lower-95-limit",
+         "display": "Mean MVPA minutes/day, all youth, lower 95% limit"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, all youth, lower 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 3104
+       }
+      ],
+      "measureScore": {
+       "value": 50.877,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1280
+           }
+          ],
+          "measureScore": {
+           "value": 49.125,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1824
+           }
+          ],
+          "measureScore": {
+           "value": 56.132,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-all-youth-upper-95-limit",
+         "display": "Mean MVPA minutes/day, all youth, upper 95% limit"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, all youth, upper 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 3104
+       }
+      ],
+      "measureScore": {
+       "value": 55.525,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1280
+           }
+          ],
+          "measureScore": {
+           "value": 57.079,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1824
+           }
+          ],
+          "measureScore": {
+           "value": 62.299,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-males-value",
+         "display": "Mean MVPA minutes/day, males, value"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, males, value"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1563
+       }
+      ],
+      "measureScore": {
+       "value": 62.177,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 639
+           }
+          ],
+          "measureScore": {
+           "value": 64.355,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 924
+           }
+          ],
+          "measureScore": {
+           "value": 67.701,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-males-lower-95-limit",
+         "display": "Mean MVPA minutes/day, males, lower 95% limit"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, males, lower 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1563
+       }
+      ],
+      "measureScore": {
+       "value": 58.244,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 639
+           }
+          ],
+          "measureScore": {
+           "value": 58.727,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 924
+           }
+          ],
+          "measureScore": {
+           "value": 63.206,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-males-upper-95-limit",
+         "display": "Mean MVPA minutes/day, males, upper 95% limit"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, males, upper 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1563
+       }
+      ],
+      "measureScore": {
+       "value": 66.109,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 639
+           }
+          ],
+          "measureScore": {
+           "value": 69.982,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 924
+           }
+          ],
+          "measureScore": {
+           "value": 72.195,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-females-value",
+         "display": "Mean MVPA minutes/day, females, value"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, females, value"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1541
+       }
+      ],
+      "measureScore": {
+       "value": 43.755,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 641
+           }
+          ],
+          "measureScore": {
+           "value": 42.213,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 900
+           }
+          ],
+          "measureScore": {
+           "value": 49.735,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-females-lower-95-limit",
+         "display": "Mean MVPA minutes/day, females, lower 95% limit"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, females, lower 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1541
+       }
+      ],
+      "measureScore": {
+       "value": 41.398,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 641
+           }
+          ],
+          "measureScore": {
+           "value": 38.069,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 900
+           }
+          ],
+          "measureScore": {
+           "value": 45.563,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "mean-mvpa-minutes-day-females-upper-95-limit",
+         "display": "Mean MVPA minutes/day, females, upper 95% limit"
+        }
+       ],
+       "text": "Mean MVPA minutes/day, females, upper 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1541
+       }
+      ],
+      "measureScore": {
+       "value": 46.111,
+       "unit": "min/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "min/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 641
+           }
+          ],
+          "measureScore": {
+           "value": 46.356,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 900
+           }
+          ],
+          "measureScore": {
+           "value": 53.907,
+           "unit": "min/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "min/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "percent-of-examined-people-left-out-by-the-wear-rule-value",
+         "display": "Percent of examined people left out by the wear rule, value"
+        }
+       ],
+       "text": "Percent of examined people left out by the wear rule, value"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6229
+       }
+      ],
+      "measureScore": {
+       "value": 44.876,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-sex",
+            "display": "Grouping by sex"
+           }
+          ],
+          "text": "Grouping by sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "Female"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3121
+           }
+          ],
+          "measureScore": {
+           "value": 44.823,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "Male"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3108
+           }
+          ],
+          "measureScore": {
+           "value": 44.926,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-age",
+            "display": "Grouping by age"
+           }
+          ],
+          "text": "Grouping by age"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "12-15"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2092
+           }
+          ],
+          "measureScore": {
+           "value": 43.814,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "gap stated"
+           }
+          ],
+          "value": {
+           "text": "16-19"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2167
+           }
+          ],
+          "measureScore": {
+           "value": 56.137,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "6-11"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1970
+           }
+          ],
+          "measureScore": {
+           "value": 37.711,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-race",
+            "display": "Grouping by race"
+           }
+          ],
+          "text": "Grouping by race"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2132
+           }
+          ],
+          "measureScore": {
+           "value": 38.308,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2314
+           }
+          ],
+          "measureScore": {
+           "value": 44.644,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1783
+           }
+          ],
+          "measureScore": {
+           "value": 46.238,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-income",
+            "display": "Grouping by income"
+           }
+          ],
+          "text": "Grouping by income"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "1.3 to below 3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2183
+           }
+          ],
+          "measureScore": {
+           "value": 43.791,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "3.5 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1267
+           }
+          ],
+          "measureScore": {
+           "value": 42.196,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "below 1.3 times poverty"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2462
+           }
+          ],
+          "measureScore": {
+           "value": 47.574,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "percent-of-examined-people-left-out-by-the-wear-rule-lo-4b46b4d9",
+         "display": "Percent of examined people left out by the wear rule, lower 95% limit"
+        }
+       ],
+       "text": "Percent of examined people left out by the wear rule, lower 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6229
+       }
+      ],
+      "measureScore": {
+       "value": 41.869,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-sex",
+            "display": "Grouping by sex"
+           }
+          ],
+          "text": "Grouping by sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Female"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3121
+           }
+          ],
+          "measureScore": {
+           "value": 41.348,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Male"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3108
+           }
+          ],
+          "measureScore": {
+           "value": 41.89,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-age",
+            "display": "Grouping by age"
+           }
+          ],
+          "text": "Grouping by age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "12-15"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2092
+           }
+          ],
+          "measureScore": {
+           "value": 40.498,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "16-19"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2167
+           }
+          ],
+          "measureScore": {
+           "value": 52.307,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "6-11"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1970
+           }
+          ],
+          "measureScore": {
+           "value": 33.64,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-race",
+            "display": "Grouping by race"
+           }
+          ],
+          "text": "Grouping by race"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2132
+           }
+          ],
+          "measureScore": {
+           "value": 34.8,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2314
+           }
+          ],
+          "measureScore": {
+           "value": 41.193,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1783
+           }
+          ],
+          "measureScore": {
+           "value": 42.368,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-income",
+            "display": "Grouping by income"
+           }
+          ],
+          "text": "Grouping by income"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "1.3 to below 3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2183
+           }
+          ],
+          "measureScore": {
+           "value": 39.684,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "3.5 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1267
+           }
+          ],
+          "measureScore": {
+           "value": 37.886,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "below 1.3 times poverty"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2462
+           }
+          ],
+          "measureScore": {
+           "value": 42.934,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+         "code": "percent-of-examined-people-left-out-by-the-wear-rule-up-3f6cd55f",
+         "display": "Percent of examined people left out by the wear rule, upper 95% limit"
+        }
+       ],
+       "text": "Percent of examined people left out by the wear rule, upper 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6229
+       }
+      ],
+      "measureScore": {
+       "value": 47.911,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-sex",
+            "display": "Grouping by sex"
+           }
+          ],
+          "text": "Grouping by sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Female"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3121
+           }
+          ],
+          "measureScore": {
+           "value": 48.335,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Male"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3108
+           }
+          ],
+          "measureScore": {
+           "value": 47.991,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-age",
+            "display": "Grouping by age"
+           }
+          ],
+          "text": "Grouping by age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "12-15"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2092
+           }
+          ],
+          "measureScore": {
+           "value": 47.173,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "16-19"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2167
+           }
+          ],
+          "measureScore": {
+           "value": 59.913,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "6-11"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1970
+           }
+          ],
+          "measureScore": {
+           "value": 41.915,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-race",
+            "display": "Grouping by race"
+           }
+          ],
+          "text": "Grouping by race"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2132
+           }
+          ],
+          "measureScore": {
+           "value": 41.909,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2314
+           }
+          ],
+          "measureScore": {
+           "value": 48.134,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1783
+           }
+          ],
+          "measureScore": {
+           "value": 50.142,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+            "code": "grouping-by-income",
+            "display": "Grouping by income"
+           }
+          ],
+          "text": "Grouping by income"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "1.3 to below 3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2183
+           }
+          ],
+          "measureScore": {
+           "value": 47.962,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "3.5 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1267
+           }
+          ],
+          "measureScore": {
+           "value": 46.595,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "below 1.3 times poverty"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2462
+           }
+          ],
+          "measureScore": {
+           "value": 52.246,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

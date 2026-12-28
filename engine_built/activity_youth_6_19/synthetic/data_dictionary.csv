@@ -1,0 +1,19 @@
+file,column,meaning,unit,origin
+SYNTHETIC_people.csv,SYNTHETIC_ID,"Synthetic number, from 9000001 up; no survey number is that high",,marker
+SYNTHETIC_people.csv,age,Age or age group,years,from the plan
+SYNTHETIC_people.csv,sex,Sex,,from the plan
+SYNTHETIC_people.csv,race,"Race and Hispanic origin, the paper's groups",,from the plan
+SYNTHETIC_people.csv,minutes_2220,Average minutes a day at or above the cut point for the person's age (typical: 2220 counts a minute),min/d,from the plan
+SYNTHETIC_people.csv,minutes_5094,Average minutes a day at or above the cut point for the person's age (typical: 5094 counts a minute),min/d,from the plan
+SYNTHETIC_people.csv,sedentary,Average sedentary minutes on a worn day,min/d,from the plan
+SYNTHETIC_people.csv,weartime,Average worn minutes on a worn day,min/d,from the plan
+SYNTHETIC_people.csv,age_years,Whole years inside the age group,years,assumed: even within the group
+SYNTHETIC_people.csv,cut_2220,"The paper's cut point at this person's age, where 2220 is the typical one",counts/min,from the plan
+SYNTHETIC_people.csv,cut_5094,"The paper's cut point at this person's age, where 5094 is the typical one",counts/min,from the plan
+SYNTHETIC_stream_sample.csv,SYNTHETIC_ID,"Synthetic number, from 9000001 up; no survey number is that high",,marker
+SYNTHETIC_stream_sample.csv,day,"Day of the week worn, 1 to 7",,marker
+SYNTHETIC_stream_sample.csv,minute,"Minute of the day, 0 to 1439",,marker
+SYNTHETIC_stream_sample.csv,counts,Activity counts in that minute,counts/min,projected
+SYNTHETIC_stream_sample.csv,steps,Steps in that minute,steps/min,projected
+SYNTHETIC_stream_sample.csv,car_or_bus,Look-alike movement from a ride,,assumed
+SYNTHETIC_stream_sample.csv,worn_day,1 if the monitor was worn that day,,projected

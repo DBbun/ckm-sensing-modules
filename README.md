@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.6, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.7, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -15,6 +15,12 @@ Challenge. Not a medical device; no clinical advice.
 | [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 and 2011-2014 step counts and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial), then an independent check on 6,088 adults the source did not use (NHANES 2011-2014, wrist monitor) |
 | [`cgm_gmi`](cgm_gmi/) | Bergenstal et al., Diabetes Care 2018 (PMID 30224348); Battelino et al., Diabetes Care 2019 (PMID 31177185): GMI and time in range | BIG IDEAs and CGMacros (PhysioNet, open access) | A rerun on open data the sources did not use |
 | [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (no open paired dataset exists for a rerun). Complete end to end: synthetic people, scenarios, FHIR export and a two-page [report](bp_cuff/report/module7_report.pdf) |
+
+**Built by the engine.** The modules above were built by hand with AI coding help. [`engine_built/`](engine_built/) holds three that DBbun's
+engine made from a published study with one command, with no file edited by hand: activity at ages 6 to 19 (Belcher et al., 2010, PMID 21084930),
+and movement of adults from a wrist monitor by age and sex (Belcher et al., 2021, PMID 34115727) and on weekdays and weekend days (To et al.,
+2022, PMID 35813401). The model that wrote the code was not shown the results; the code matched all 213 published values that were compared. They are reproductions
+on the studies' own public data, not independent checks. Their faults are listed there, and `engine_built/run.py` reruns them.
 
 [`live_replay`](live_replay/) is not a module of its own: it sends the recorded readings of BIG IDEAs one by one, as HL7
 FHIR messages, to a small receiver on the same computer that keeps the measures of `cgm_gmi` up to date. For all 16 people
@@ -47,11 +53,11 @@ the earlier test is withdrawn. The reproduction of the source did not change. Se
 **Labeling rule (check 5).** Each module uses a margin around the overall value that matters in
 practice: 2 mm Hg for blood pressure (about 7% in vascular death rates; Lewington et al., Lancet 2002, PMID 12493255),
 0.5 points for GMI against HbA1c (the source's own threshold) and, for hazard ratios, x0.80 to x1.25 of the overall
-(DBbun's choice). A group is **consistent** if its 95% confidence interval lies inside the margin, **gap stated** if it
+(DBbun's choice). The modules in `engine_built/` use x0.80 to x1.25 for activity and movement, and 5 in every 100 people for the share left out. A group is **consistent** if its 95% confidence interval lies inside the margin, **gap stated** if it
 lies entirely outside, and **insufficient evidence** if the interval crosses a margin limit or the group has fewer than
 30 people (an equivalence test; Schuirmann, J Pharmacokinet Biopharm 1987, PMID 3450848). Groups with fewer than 11
-people are suppressed. The rule and its margins were chosen on 2026-12-20, after the first group results of all
-three modules were known; they replaced a rule (the interval includes the overall value) that passed wide intervals as
+people are suppressed. The rule and its margins were chosen on 2026-12-20, after the first group results of the
+three modules built by hand were known; they replaced a rule (the interval includes the overall value) that passed wide intervals as
 consistent. **Correction:** version 0.3 said the margins were set in advance. That is true only of the independent check
 of the steps module on NHANES 2011-2014, whose rules were written down before it was run.
 
@@ -62,10 +68,10 @@ were known (`reference_label_protocol.md`).
 
 ## Data
 
-No files with data from real people are in this repository. Each module's `fetch.py` downloads the public files it needs into a folder you
+No files with data from real people are in this repository. Each module's `fetch.py` (for `engine_built/`, its `run.py`) downloads the public files it needs into a folder you
 choose and writes a SHA-256 manifest; the `data_manifest*.tsv` files list the exact files behind the results, so a new
 download whose hashes differ shows that the publisher changed a file. Results in `results/` are aggregates only.
-Synthetic data (self-tests, `reference_app/` and `bp_cuff/synthetic/`) are labeled as such.
+Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/` and the `synthetic/` folders in `engine_built/`) are labeled as such.
 
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
@@ -79,7 +85,8 @@ folder as the second argument.
 
 ## AI disclosure
 
-Code and documentation were written with AI assistance (Claude Code, Anthropic, models claude-opus-5-5 and claude-opus-5-6). Uri Kartoun,
+Code and documentation were written with AI assistance (Claude Code, Anthropic, models claude-opus-5-5 and claude-opus-5-6). The code and texts of
+the modules in `engine_built/` were written by claude-opus-5-5 inside DBbun's engine. Uri Kartoun,
 PhD (DBbun LLC) chose the sources, the analyses and the rules, and reviews the results.
 
 ## License

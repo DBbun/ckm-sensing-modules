@@ -1,0 +1,189 @@
+{
+ "result": "pass",
+ "typical_size": 0.984,
+ "rule": "see check4 in Engine/claims.py; standard errors from the 95% intervals, the two sides treated as independent",
+ "claims": [
+  {
+   "id": "c1",
+   "in_words": "Adults were more active on weekdays than on weekend days.",
+   "kind": "greater",
+   "left": "mims_wkday_mean_total",
+   "right": "mims_wkend_mean_total",
+   "limit": null,
+   "locator": "Abstract p1",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 646.3632,
+   "ci": [
+    421.8625,
+    870.864
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c2",
+   "in_words": "The weekday-weekend difference in adults was larger for men than for women.",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_male",
+   "right": "mims_diff_wkday_wkend_female",
+   "limit": null,
+   "locator": "Abstract p1",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 397.5392,
+   "ci": [
+    151.0439,
+    644.0344
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c3",
+   "in_words": "The weekday-weekend difference in adults was larger for Hispanic than for Non-Hispanic White adults.",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_hispanic",
+   "right": "mims_diff_wkday_wkend_nh_white",
+   "limit": null,
+   "locator": "Abstract p1",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 1120.3496,
+   "ci": [
+    816.2179,
+    1424.4814
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c4",
+   "in_words": "The weekday-weekend difference in adults was larger for those with high school or less than for those with more education.",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_edu_hs_or_below",
+   "right": "mims_diff_wkday_wkend_edu_above_hs",
+   "limit": null,
+   "locator": "Abstract p1",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 750.5537,
+   "ci": [
+    534.5855,
+    966.5219
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c5",
+   "in_words": "Younger adults were more active on weekdays than adults aged 60 and over.",
+   "kind": "greater",
+   "left": "mims_wkday_mean_age20_39",
+   "right": "mims_wkday_mean_age60plus",
+   "limit": null,
+   "locator": "Results p2",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 2826.5201,
+   "ci": [
+    2520.192,
+    3132.8481
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c6",
+   "in_words": "Women were more active than men on weekend days.",
+   "kind": "greater",
+   "left": "mims_wkend_mean_female",
+   "right": "mims_wkend_mean_male",
+   "limit": null,
+   "locator": "Results p2",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 1065.0312,
+   "ci": [
+    736.3202,
+    1393.7422
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c7",
+   "in_words": "Adults with education above high school were less active on weekdays than those with high school or less.",
+   "kind": "greater",
+   "left": "mims_wkday_mean_edu_hs_or_below",
+   "right": "mims_wkday_mean_edu_above_hs",
+   "limit": null,
+   "locator": "Results p2",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 1180.71,
+   "ci": [
+    885.8133,
+    1475.6067
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c8",
+   "in_words": "The weekday-weekend difference was larger for overweight/obese adults than for not overweight adults.",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_owob",
+   "right": "mims_diff_wkday_wkend_not_owob",
+   "limit": null,
+   "locator": "Results p3",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 353.3327,
+   "ci": [
+    103.9843,
+    602.6811
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c9",
+   "in_words": "The weekday-weekend difference was larger for adults with middle than with high poverty income ratio.",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_pir_middle",
+   "right": "mims_diff_wkday_wkend_pir_high",
+   "limit": null,
+   "locator": "Results p3",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 667.6557,
+   "ci": [
+    380.0861,
+    955.2252
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c10",
+   "in_words": "The weekday-weekend difference was larger for Hispanic than for Non-Hispanic Asian adults.",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_hispanic",
+   "right": "mims_diff_wkday_wkend_nh_asian",
+   "limit": null,
+   "locator": "Results p3",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 1297.6153,
+   "ci": [
+    949.3256,
+    1645.9049
+   ],
+   "result": "reproduced",
+   "ok": true
+  }
+ ],
+ "set_aside": [],
+ "faults": []
+}

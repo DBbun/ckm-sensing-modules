@@ -1,0 +1,2191 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "type": "collection",
+ "timestamp": "2026-12-28T20:29:34Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16e26d0e-d62f-5870-92d9-37a0d704d59f",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun engine module movement_wrist_week</div>"
+    },
+    "status": "active",
+    "owner": {
+     "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+    },
+    "deviceName": [
+     {
+      "name": "DBbun engine module movement_wrist_week",
+      "type": "user-friendly-name"
+     }
+    ],
+    "version": [
+     {
+      "value": "0.1.0"
+     }
+    ],
+    "type": {
+     "text": "Software"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Wrist-worn activity monitor (simulated)</div>"
+    },
+    "status": "active",
+    "deviceName": [
+     {
+      "name": "Wrist-worn activity monitor (simulated)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Wrist-worn activity monitor"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000006"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1981"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ba0adba8-c973-5fe0-a693-9a1121dc5037",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 2, Movement (MIMS units) that day: 16879.3</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-that-day",
+       "display": "Movement (MIMS units) that day"
+      }
+     ],
+     "text": "Movement (MIMS units) that day"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-02"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 16879.3,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a415d5e7-27a4-5088-99d8-0f2bd1f10a9d",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 2, Minutes awake with the monitor on: 1017.0</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on",
+       "display": "Minutes awake with the monitor on"
+      }
+     ],
+     "text": "Minutes awake with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-02"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 1017.0,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:279b1c50-0b1b-58c5-a351-2aa4f5975b9f",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 2, Minutes asleep with the monitor on: 420.2</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on",
+       "display": "Minutes asleep with the monitor on"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-02"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 420.2,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:322364af-a174-503e-b5b9-84ff55e3083c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 3, Movement (MIMS units) that day: 13281.1</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-that-day",
+       "display": "Movement (MIMS units) that day"
+      }
+     ],
+     "text": "Movement (MIMS units) that day"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03",
+     "end": "2027-03-03"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 13281.1,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:08fe3eb7-5e10-5bb4-8109-7d44ef2501e2",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 3, Minutes awake with the monitor on: 993.4</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on",
+       "display": "Minutes awake with the monitor on"
+      }
+     ],
+     "text": "Minutes awake with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03",
+     "end": "2027-03-03"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 993.4,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6d7fdbb6-e6e7-5032-8634-acdcac9c2dd1",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 3, Minutes asleep with the monitor on: 443.3</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on",
+       "display": "Minutes asleep with the monitor on"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03",
+     "end": "2027-03-03"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 443.3,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:97b1a955-3f2d-5d8c-94a4-6a20a9a37fe7",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 4, Movement (MIMS units) that day: 7290.6</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-that-day",
+       "display": "Movement (MIMS units) that day"
+      }
+     ],
+     "text": "Movement (MIMS units) that day"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04",
+     "end": "2027-03-04"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 7290.6,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dca1a1a3-769a-51ff-a4f7-60ef9f0756ef",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 4, Minutes awake with the monitor on: 946.1</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on",
+       "display": "Minutes awake with the monitor on"
+      }
+     ],
+     "text": "Minutes awake with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04",
+     "end": "2027-03-04"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 946.1,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:30aacd60-c8f8-58f5-b203-c05107b51a23",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 4, Minutes asleep with the monitor on: 478.5</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on",
+       "display": "Minutes asleep with the monitor on"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04",
+     "end": "2027-03-04"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 478.5,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:87cf5cae-3bdd-5b63-bb6f-325ee46705ad",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 5, Movement (MIMS units) that day: 13879.0</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-that-day",
+       "display": "Movement (MIMS units) that day"
+      }
+     ],
+     "text": "Movement (MIMS units) that day"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05",
+     "end": "2027-03-05"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 13879.0,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a21d5379-6ae7-5863-bfe9-2cda278d2589",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 5, Minutes awake with the monitor on: 996.3</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on",
+       "display": "Minutes awake with the monitor on"
+      }
+     ],
+     "text": "Minutes awake with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05",
+     "end": "2027-03-05"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 996.3,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a289e759-6837-5e9e-8625-e3fe99fb7db8",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 5, Minutes asleep with the monitor on: 424.4</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on",
+       "display": "Minutes asleep with the monitor on"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05",
+     "end": "2027-03-05"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 424.4,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ad92974f-9aa2-5ca9-80a9-dd6af4e2801b",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 6, Movement (MIMS units) that day: monitor not worn</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-that-day",
+       "display": "Movement (MIMS units) that day"
+      }
+     ],
+     "text": "Movement (MIMS units) that day"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06",
+     "end": "2027-03-06"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Device not worn that day; not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:34c4965f-e094-558c-ab20-ce155142a3a3",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 6, Minutes awake with the monitor on: monitor not worn</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on",
+       "display": "Minutes awake with the monitor on"
+      }
+     ],
+     "text": "Minutes awake with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06",
+     "end": "2027-03-06"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Device not worn that day; not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:862c3420-a31a-5043-ade1-0de525006845",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 6, Minutes asleep with the monitor on: monitor not worn</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on",
+       "display": "Minutes asleep with the monitor on"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06",
+     "end": "2027-03-06"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Device not worn that day; not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7d67890e-f1b9-5e82-98eb-463d2e606a6c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 7, Movement (MIMS units) that day: 11498.5</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-that-day",
+       "display": "Movement (MIMS units) that day"
+      }
+     ],
+     "text": "Movement (MIMS units) that day"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07",
+     "end": "2027-03-07"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 11498.5,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:24aa3b25-f0dd-5571-a08e-b0d1af2d4e84",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 7, Minutes awake with the monitor on: 898.3</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on",
+       "display": "Minutes awake with the monitor on"
+      }
+     ],
+     "text": "Minutes awake with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07",
+     "end": "2027-03-07"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 898.3,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f91e1b55-fefa-5cc3-ba38-296f715b65fb",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 7, Minutes asleep with the monitor on: 514.5</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on",
+       "display": "Minutes asleep with the monitor on"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07",
+     "end": "2027-03-07"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 514.5,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2d7c559c-497a-5c76-b40f-2fcf4aa6ceb2",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 8, Movement (MIMS units) that day: 14630.9</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-that-day",
+       "display": "Movement (MIMS units) that day"
+      }
+     ],
+     "text": "Movement (MIMS units) that day"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-08",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 14630.9,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa15f781-41bd-54ad-9a07-da40de23471f",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 8, Minutes awake with the monitor on: 969.8</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on",
+       "display": "Minutes awake with the monitor on"
+      }
+     ],
+     "text": "Minutes awake with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-08",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 969.8,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9c51b6d2-685a-5995-bdc2-6b1200c4fe27",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Day 8, Minutes asleep with the monitor on: 449.5</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on",
+       "display": "Minutes asleep with the monitor on"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ec2fbd2-d850-5453-b8f8-57dfb399969a"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-08",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 449.5,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:28bcfb33-5829-5c5a-909b-cc10bba56c79",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000001"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1992"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ccd13ebe-f688-57f6-9f85-75a211ab46c0",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Movement (MIMS units) that day, average of the full worn days: 30963.9</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-average-of-the-full-worn-days",
+       "display": "Movement (MIMS units), average of the full worn days"
+      }
+     ],
+     "text": "Movement (MIMS units), average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:28bcfb33-5829-5c5a-909b-cc10bba56c79"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 30963.9,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84599962-aae7-5b10-89f8-df889b642ae0",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Minutes awake with the monitor on, average of the full worn days: 975.6</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on-average-of-the-full-worn-days",
+       "display": "Minutes awake with the monitor on, average of the full worn days"
+      }
+     ],
+     "text": "Minutes awake with the monitor on, average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:28bcfb33-5829-5c5a-909b-cc10bba56c79"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 975.6,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4a454eab-448b-52c9-88e2-d5cd96df8f16",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Minutes asleep with the monitor on, average of the full worn days: 453.9</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on-average-of-the-full-worn-days",
+       "display": "Minutes asleep with the monitor on, average of the full worn days"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on, average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:28bcfb33-5829-5c5a-909b-cc10bba56c79"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 453.9,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1d926c07-ddfa-5259-bf53-072161d6cb07",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000002"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1972"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6f799456-e620-5b74-89e4-00165760e236",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Movement (MIMS units) that day, average of the full worn days: 18322.8</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-average-of-the-full-worn-days",
+       "display": "Movement (MIMS units), average of the full worn days"
+      }
+     ],
+     "text": "Movement (MIMS units), average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:1d926c07-ddfa-5259-bf53-072161d6cb07"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 18322.8,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bf953f8b-cee0-507a-8fa0-f41db84b92c2",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Minutes awake with the monitor on, average of the full worn days: 1065.2</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on-average-of-the-full-worn-days",
+       "display": "Minutes awake with the monitor on, average of the full worn days"
+      }
+     ],
+     "text": "Minutes awake with the monitor on, average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:1d926c07-ddfa-5259-bf53-072161d6cb07"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 1065.2,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b4569d2e-011b-5e2f-9e65-c50510d1ae87",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Minutes asleep with the monitor on, average of the full worn days: 363.9</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on-average-of-the-full-worn-days",
+       "display": "Minutes asleep with the monitor on, average of the full worn days"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on, average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:1d926c07-ddfa-5259-bf53-072161d6cb07"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 363.9,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ed3bd4d8-1039-520f-b579-f26cac222bf7",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000003"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1998"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:456cad90-bb5c-53e4-880b-21b71a2db1c4",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Movement (MIMS units) that day, average of the full worn days: 10282.8</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "movement-mims-units-average-of-the-full-worn-days",
+       "display": "Movement (MIMS units), average of the full worn days"
+      }
+     ],
+     "text": "Movement (MIMS units), average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:ed3bd4d8-1039-520f-b579-f26cac222bf7"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 10282.8,
+     "unit": "{MIMS}/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "{MIMS}/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:926d0f6e-cfa1-5c0b-9fb7-04dfdb26ee1a",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Minutes awake with the monitor on, average of the full worn days: 760.0</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-awake-with-the-monitor-on-average-of-the-full-worn-days",
+       "display": "Minutes awake with the monitor on, average of the full worn days"
+      }
+     ],
+     "text": "Minutes awake with the monitor on, average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:ed3bd4d8-1039-520f-b579-f26cac222bf7"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 760.0,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b24e333-8f47-533d-8e0d-921d4087bd39",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Minutes asleep with the monitor on, average of the full worn days: 668.7</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+       "code": "minutes-asleep-with-the-monitor-on-average-of-the-full-worn-days",
+       "display": "Minutes asleep with the monitor on, average of the full worn days"
+      }
+     ],
+     "text": "Minutes asleep with the monitor on, average of the full worn days"
+    },
+    "subject": {
+     "reference": "urn:uuid:ed3bd4d8-1039-520f-b579-f26cac222bf7"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02",
+     "end": "2027-03-08"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+    },
+    "valueQuantity": {
+     "value": 668.7,
+     "unit": "min/d",
+     "system": "http://unitsofmeasure.org",
+     "code": "min/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e9646ae1-401c-537e-a610-7102b64f4e6e",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: simulated readings written by the DBbun engine</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:ba0adba8-c973-5fe0-a693-9a1121dc5037"
+     },
+     {
+      "reference": "urn:uuid:a415d5e7-27a4-5088-99d8-0f2bd1f10a9d"
+     },
+     {
+      "reference": "urn:uuid:279b1c50-0b1b-58c5-a351-2aa4f5975b9f"
+     },
+     {
+      "reference": "urn:uuid:322364af-a174-503e-b5b9-84ff55e3083c"
+     },
+     {
+      "reference": "urn:uuid:08fe3eb7-5e10-5bb4-8109-7d44ef2501e2"
+     },
+     {
+      "reference": "urn:uuid:6d7fdbb6-e6e7-5032-8634-acdcac9c2dd1"
+     },
+     {
+      "reference": "urn:uuid:97b1a955-3f2d-5d8c-94a4-6a20a9a37fe7"
+     },
+     {
+      "reference": "urn:uuid:dca1a1a3-769a-51ff-a4f7-60ef9f0756ef"
+     },
+     {
+      "reference": "urn:uuid:30aacd60-c8f8-58f5-b203-c05107b51a23"
+     },
+     {
+      "reference": "urn:uuid:87cf5cae-3bdd-5b63-bb6f-325ee46705ad"
+     },
+     {
+      "reference": "urn:uuid:a21d5379-6ae7-5863-bfe9-2cda278d2589"
+     },
+     {
+      "reference": "urn:uuid:a289e759-6837-5e9e-8625-e3fe99fb7db8"
+     },
+     {
+      "reference": "urn:uuid:ad92974f-9aa2-5ca9-80a9-dd6af4e2801b"
+     },
+     {
+      "reference": "urn:uuid:34c4965f-e094-558c-ab20-ce155142a3a3"
+     },
+     {
+      "reference": "urn:uuid:862c3420-a31a-5043-ade1-0de525006845"
+     },
+     {
+      "reference": "urn:uuid:7d67890e-f1b9-5e82-98eb-463d2e606a6c"
+     },
+     {
+      "reference": "urn:uuid:24aa3b25-f0dd-5571-a08e-b0d1af2d4e84"
+     },
+     {
+      "reference": "urn:uuid:f91e1b55-fefa-5cc3-ba38-296f715b65fb"
+     },
+     {
+      "reference": "urn:uuid:2d7c559c-497a-5c76-b40f-2fcf4aa6ceb2"
+     },
+     {
+      "reference": "urn:uuid:fa15f781-41bd-54ad-9a07-da40de23471f"
+     },
+     {
+      "reference": "urn:uuid:9c51b6d2-685a-5995-bdc2-6b1200c4fe27"
+     },
+     {
+      "reference": "urn:uuid:ccd13ebe-f688-57f6-9f85-75a211ab46c0"
+     },
+     {
+      "reference": "urn:uuid:84599962-aae7-5b10-89f8-df889b642ae0"
+     },
+     {
+      "reference": "urn:uuid:4a454eab-448b-52c9-88e2-d5cd96df8f16"
+     },
+     {
+      "reference": "urn:uuid:6f799456-e620-5b74-89e4-00165760e236"
+     },
+     {
+      "reference": "urn:uuid:bf953f8b-cee0-507a-8fa0-f41db84b92c2"
+     },
+     {
+      "reference": "urn:uuid:b4569d2e-011b-5e2f-9e65-c50510d1ae87"
+     },
+     {
+      "reference": "urn:uuid:456cad90-bb5c-53e4-880b-21b71a2db1c4"
+     },
+     {
+      "reference": "urn:uuid:926d0f6e-cfa1-5c0b-9fb7-04dfdb26ee1a"
+     },
+     {
+      "reference": "urn:uuid:6b24e333-8f47-533d-8e0d-921d4087bd39"
+     }
+    ],
+    "recorded": "2026-12-28T20:29:34Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:0f9924dc-6039-5077-8005-2b2c72da6e29"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:16e26d0e-d62f-5870-92d9-37a0d704d59f"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:bb00a5bb-c63d-5743-8196-c702f0c13fdf"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

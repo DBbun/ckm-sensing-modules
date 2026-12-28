@@ -1,0 +1,9 @@
+file	bytes	sha256	url	note
+DEMO_C.xpt	3569840	2a2fdb88263337bfa06f0516bfb419631595f0a0ee88fb96069bed13d1857c6f	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/DEMO_C.xpt	
+DEMO_D.xpt	3566560	bf9cc79cce501b2fbe5aa8d5b403b618548d02d4aefeb528335cdd9f4c40a3af	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt	
+PAXRAW_C.zip	427543657	51cddc4254fd970599ed12b019876b1106a9d981eb631c2b4cdc0e0509f4cdb7	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/PAXRAW_C.zip	read from a compact local copy made by Engine/prep_minutes.py
+PAXRAW_D.zip	470990068	becdf05e0d0ee2c4615f8e544c0e2c76fd2e8a498591eaf82777e171eb748bd9	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/PAXRAW_D.zip	read from a compact local copy made by Engine/prep_minutes.py
+BMX_C.xpt	2551120	b3d3e431b5964ea8b5807035044322fcf32f3878d814d4a844204e51c793f090	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/BMX_C.xpt	
+BMX_D.xpt	2153760	a52909be94cf825ba8a65477a9528603576fd5fbf3abadd72549a3f15c88566e	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/BMX_D.xpt	
+MCQ_C.xpt	11904960	42487737067c5dbdf533bb91b5f752d1fff1dfa9eed91c7ae54ab5e49b65b019	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/MCQ_C.xpt	
+MCQ_D.xpt	7006480	12bf5f557c97284e096a8cd8aefbc8e3ab9f12a410c2f50474c4dfddd2ebf6f4	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/MCQ_D.xpt	

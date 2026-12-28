@@ -1,0 +1,191 @@
+{
+ "title": "Differences in physical activity between weekdays and weekend days among U.S. children and adults: Cross-sectional analy",
+ "drafted_by": "the engine (claude-opus-5-5), checked by code",
+ "kind": "wrist_days",
+ "n": 6611,
+ "module_choices": {},
+ "held_out": "everything the plan does not use",
+ "day_rule": {
+  "days": 4,
+  "weekdays": 3,
+  "weekend_days": 1,
+  "nonwear_below": 72.0,
+  "sleep_below": 1020.0,
+  "minutes": 1380.0,
+  "minutes_column": "PAXVMD",
+  "inner_days": true,
+  "one_wrist": true
+ },
+ "factors": {
+  "age": {
+   "age20_39": {
+    "line": "Table 1 r4",
+    "value": 2154.0
+   },
+   "age40_59": {
+    "line": "Table 1 r5",
+    "value": 2343.0
+   },
+   "age60plus": {
+    "line": "Table 1 r6",
+    "value": 2114.0
+   }
+  },
+  "sex": {
+   "male": {
+    "line": "Table 1 r8",
+    "value": 3259.0
+   },
+   "female": {
+    "line": "Table 1 r9",
+    "value": 3352.0
+   }
+  },
+  "race": {
+   "nh_white": {
+    "line": "Table 1 r14",
+    "value": 2687.0
+   },
+   "nh_black_other": {
+    "line": "Table 1 r15",
+    "value": 1675.0
+   },
+   "nh_asian": {
+    "line": "Table 1 r16",
+    "value": 803.0
+   },
+   "hispanic": {
+    "line": "Table 1 r17",
+    "value": 1446.0
+   }
+  },
+  "partner": {
+   "not_in_relationship": {
+    "line": "Table 1 r11",
+    "value": 2653.0
+   },
+   "in_relationship": {
+    "line": "Table 1 r12",
+    "value": 3956.0
+   }
+  },
+  "schooling": {
+   "edu_hs_or_below": {
+    "line": "Table 1 r19",
+    "value": 2845.0
+   },
+   "edu_above_hs": {
+    "line": "Table 1 r20",
+    "value": 3764.0
+   }
+  },
+  "income": {
+   "pir_low": {
+    "line": "Table 1 r22",
+    "value": 2005.0
+   },
+   "pir_middle": {
+    "line": "Table 1 r23",
+    "value": 2160.0
+   },
+   "pir_high": {
+    "line": "Table 1 r24",
+    "value": 1964.0
+   }
+  },
+  "weight_group": {
+   "not_owob": {
+    "line": "Table 1 r26",
+    "value": 1997.0
+   },
+   "owob": {
+    "line": "Table 1 r27",
+    "value": 4592.0
+   }
+  }
+ },
+ "codes": {
+  "age": {
+   "age20_39": [
+    20,
+    39
+   ],
+   "age40_59": [
+    40,
+    59
+   ],
+   "age60plus": [
+    60,
+    80
+   ]
+  },
+  "sex": {
+   "male": "male",
+   "female": "female"
+  },
+  "race": {
+   "nh_white": "nhw",
+   "nh_black_other": "nhb",
+   "nh_asian": "nha",
+   "hispanic": "hispanic"
+  },
+  "partner": {
+   "not_in_relationship": "no_partner",
+   "in_relationship": "with_partner"
+  },
+  "schooling": {
+   "edu_hs_or_below": "school_to_high_school",
+   "edu_above_hs": "school_above"
+  },
+  "income": {
+   "pir_low": "income_low",
+   "pir_middle": "income_middle",
+   "pir_high": "income_high"
+  },
+  "weight_group": {
+   "not_owob": "bmi_under_25",
+   "owob": "bmi_25_or_more"
+  }
+ },
+ "alone": "{g}",
+ "pair": "{a}_{b}",
+ "overall": "total",
+ "n_col": 1,
+ "people_by": {},
+ "measures": [
+  {
+   "name": "movement",
+   "days": "weekday",
+   "id": "mims_wkday_mean_{g}",
+   "times": 1
+  },
+  {
+   "name": "movement",
+   "days": "weekend",
+   "id": "mims_wkend_mean_{g}",
+   "times": 1
+  }
+ ],
+ "else": {
+  "sleep": {
+   "assumed": 500.0,
+   "why": "NHANES 2011-2014 wrist sleep-wear classification averages about 8 to 8.5 hours a day in adults"
+  },
+  "nonwear": {
+   "assumed": 10.0,
+   "why": "valid days allow under 72 minutes of non-wear and most valid days have very little"
+  },
+  "unknown": {
+   "assumed": 5.0,
+   "why": "valid days require at least 1380 valid minutes and unclassifiable time is usually small"
+  }
+ },
+ "day_to_day": {
+  "assumed": 20.0,
+  "why": "within-person day-to-day variation of total wrist movement in adults is typically around 15 to 25 percent"
+ },
+ "design_effect": {
+  "assumed": 1.7,
+  "why": "NHANES multistage clustered sampling typically widens confidence intervals by about 1.5 to 2 times versus simple random sampling"
+ }
+}

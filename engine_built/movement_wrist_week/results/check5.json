@@ -1,0 +1,409 @@
+{
+ "paper": "Differences in physical activity between weekdays and weekend days among U.S. children and adults: Cross-sectional analysis of NHANES 2011\u20132014 data",
+ "statistics": [
+  {
+   "id": "mims_wkday_mean_total",
+   "label": "All adults, weekday daily MIMS-units",
+   "kind": "ratio",
+   "margin": 1.25,
+   "why": "fixed table: 0.80 to 1.25 of the overall value, the margin of the steps module",
+   "overall": {
+    "n": 6611,
+    "value": 13936.433,
+    "ci": [
+     13795.456,
+     14077.41
+    ]
+   },
+   "groups": [
+    {
+     "grouping": "worn days",
+     "group": "4-5 days",
+     "n": 645,
+     "value": 13703.631,
+     "ci": [
+      13418.219,
+      13989.044
+     ],
+     "label": "consistent",
+     "strata_with_one_unit": 0
+    },
+    {
+     "grouping": "worn days",
+     "group": "6-7 days",
+     "n": 5966,
+     "value": 13852.244,
+     "ci": [
+      13692.933,
+      14011.554
+     ],
+     "label": "consistent",
+     "strata_with_one_unit": 0
+    }
+   ]
+  },
+  {
+   "id": "mims_wkend_mean_total",
+   "label": "All adults, weekend daily MIMS-units",
+   "kind": "ratio",
+   "margin": 1.25,
+   "why": "fixed table: 0.80 to 1.25 of the overall value, the margin of the steps module",
+   "overall": {
+    "n": 6611,
+    "value": 13290.07,
+    "ci": [
+     13115.353,
+     13464.787
+    ]
+   },
+   "groups": [
+    {
+     "grouping": "worn days",
+     "group": "4-5 days",
+     "n": 645,
+     "value": 13244.958,
+     "ci": [
+      12787.763,
+      13702.153
+     ],
+     "label": "consistent",
+     "strata_with_one_unit": 0
+    },
+    {
+     "grouping": "worn days",
+     "group": "6-7 days",
+     "n": 5966,
+     "value": 13183.4,
+     "ci": [
+      12999.198,
+      13367.602
+     ],
+     "label": "consistent",
+     "strata_with_one_unit": 0
+    }
+   ]
+  }
+ ],
+ "left_out": {
+  "statistic": "Examined people of the paper's ages left out: fewer than 4 valid days (3 on weekdays and 1 at weekends), with less than 72 minutes of non-wear and 17 hours of sleep a day, or no usable monitor data, percent",
+  "margin": 5,
+  "why": "fixed table: 5 in every 100 people",
+  "overall": {
+   "n": 11329,
+   "value": 30.97,
+   "ci": [
+    29.645,
+    32.318
+   ]
+  },
+  "groups": [
+   {
+    "grouping": "sex",
+    "group": "Men",
+    "n": 5498,
+    "value": 31.994,
+    "ci": [
+     30.035,
+     34.002
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "sex",
+    "group": "Women",
+    "n": 5831,
+    "value": 30.024,
+    "ci": [
+     28.4,
+     31.687
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "age",
+    "group": "20-39",
+    "n": 3911,
+    "value": 39.963,
+    "ci": [
+     37.485,
+     42.479
+    ],
+    "label": "gap stated"
+   },
+   {
+    "grouping": "age",
+    "group": "40-59",
+    "n": 3786,
+    "value": 28.601,
+    "ci": [
+     26.382,
+     30.901
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "age",
+    "group": "60+",
+    "n": 3632,
+    "value": 21.959,
+    "ci": [
+     19.479,
+     24.598
+    ],
+    "label": "gap stated"
+   },
+   {
+    "grouping": "race",
+    "group": "Mexican American",
+    "n": 1307,
+    "value": 32.423,
+    "ci": [
+     28.745,
+     36.27
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "race",
+    "group": "Non-Hispanic Asian",
+    "n": 1461,
+    "value": 40.057,
+    "ci": [
+     37.206,
+     42.959
+    ],
+    "label": "gap stated"
+   },
+   {
+    "grouping": "race",
+    "group": "Non-Hispanic Black",
+    "n": 2632,
+    "value": 33.754,
+    "ci": [
+     30.613,
+     37.006
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "race",
+    "group": "Non-Hispanic White",
+    "n": 4513,
+    "value": 29.53,
+    "ci": [
+     27.93,
+     31.168
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "race",
+    "group": "Other Hispanic",
+    "n": 1086,
+    "value": 32.281,
+    "ci": [
+     28.168,
+     36.608
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "race",
+    "group": "Other or multiracial",
+    "n": 330,
+    "value": 29.075,
+    "ci": [
+     23.962,
+     34.614
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "income",
+    "group": "1.3 to below 3.5",
+    "n": 3540,
+    "value": 28.525,
+    "ci": [
+     25.817,
+     31.354
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "income",
+    "group": "3.5 or more",
+    "n": 3164,
+    "value": 30.401,
+    "ci": [
+     28.688,
+     32.156
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "income",
+    "group": "below 1.3 times poverty",
+    "n": 3675,
+    "value": 33.472,
+    "ci": [
+     31.168,
+     35.837
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "education",
+    "group": "College graduate",
+    "n": 2840,
+    "value": 30.604,
+    "ci": [
+     28.372,
+     32.906
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "education",
+    "group": "High school or less",
+    "n": 5050,
+    "value": 30.044,
+    "ci": [
+     27.764,
+     32.4
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "education",
+    "group": "Some college",
+    "n": 3427,
+    "value": 32.37,
+    "ci": [
+     29.819,
+     35.001
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "bmi",
+    "group": "25 to 29.9",
+    "n": 3452,
+    "value": 31.269,
+    "ci": [
+     28.915,
+     33.697
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "bmi",
+    "group": "30 or more",
+    "n": 3956,
+    "value": 27.192,
+    "ci": [
+     25.034,
+     29.432
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "bmi",
+    "group": "under 25",
+    "n": 3349,
+    "value": 34.552,
+    "ci": [
+     32.502,
+     36.647
+    ],
+    "label": "insufficient evidence"
+   }
+  ]
+ },
+ "enough_device_data": 7483,
+ "tally": {
+  "consistent": 4,
+  "gap stated": 0,
+  "insufficient evidence": 0
+ },
+ "tally_left_out": {
+  "consistent": 10,
+  "gap stated": 3,
+  "insufficient evidence": 7
+ },
+ "specification": {
+  "note": "Check 5: made by code from the engine's form (claims.py)",
+  "paper": "Differences in physical activity between weekdays and weekend days among U.S. children and adults: Cross-sectional analysis of NHANES 2011\u20132014 data",
+  "run": "movement_wrist_week_20261228_152449",
+  "ages": [
+   20,
+   150
+  ],
+  "age_groups": [
+   [
+    20,
+    39
+   ],
+   [
+    40,
+    59
+   ],
+   [
+    60,
+    150
+   ]
+  ],
+  "statistics": [
+   {
+    "id": "mims_wkday_mean_total",
+    "label": "All adults, weekday daily MIMS-units",
+    "kind": "ratio",
+    "margin": 1.25,
+    "why": "fixed table: 0.80 to 1.25 of the overall value, the margin of the steps module"
+   },
+   {
+    "id": "mims_wkend_mean_total",
+    "label": "All adults, weekend daily MIMS-units",
+    "kind": "ratio",
+    "margin": 1.25,
+    "why": "fixed table: 0.80 to 1.25 of the overall value, the margin of the steps module"
+   }
+  ],
+  "groupings": [
+   "worn days"
+  ],
+  "worn_days": [
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "left_out": {
+   "wrist": {
+    "days": 4,
+    "weekdays": 3,
+    "weekend_days": 1,
+    "nonwear_below": 72.0,
+    "sleep_below": 1020.0,
+    "minutes": 1380.0,
+    "minutes_column": "PAXVMD",
+    "inner_days": true,
+    "one_wrist": true
+   },
+   "days": 4,
+   "margin": 5,
+   "why": "fixed table: 5 in every 100 people",
+   "groupings": [
+    "sex",
+    "age",
+    "race",
+    "income",
+    "education",
+    "bmi"
+   ]
+  }
+ }
+}

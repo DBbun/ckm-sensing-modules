@@ -1,0 +1,189 @@
+{
+ "result": "pass",
+ "typical_size": 0.988,
+ "rule": "see check4 in Engine/claims.py; standard errors from the 95% intervals, the two sides treated as independent",
+ "claims": [
+  {
+   "id": "c1",
+   "in_words": "Children aged 6 to 11 spend more time in MVPA per day than youth aged 12 to 15.",
+   "kind": "greater",
+   "left": "mvpa_minday_allre_age6_11",
+   "right": "mvpa_minday_allre_age12_15",
+   "limit": null,
+   "locator": "Abstract p3",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 53.9281,
+   "ci": [
+    49.3975,
+    58.4587
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c2",
+   "in_words": "Children aged 6 to 11 spend more time in MVPA per day than youth aged 16 to 19.",
+   "kind": "greater",
+   "left": "mvpa_minday_allre_age6_11",
+   "right": "mvpa_minday_allre_age16_19",
+   "limit": null,
+   "locator": "Abstract p3",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 61.7471,
+   "ci": [
+    57.0436,
+    66.4506
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c3",
+   "in_words": "Males spend more time in MVPA per day than females.",
+   "kind": "greater",
+   "left": "mvpa_minday_allre_male",
+   "right": "mvpa_minday_allre_female",
+   "limit": null,
+   "locator": "Abstract p3",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 18.5161,
+   "ci": [
+    13.9182,
+    23.114
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c4",
+   "in_words": "Mexican American males spend more time in vigorous activity than non-Hispanic White males.",
+   "kind": "greater",
+   "left": "vig_minday_ma_male",
+   "right": "vig_minday_nhw_male",
+   "limit": null,
+   "locator": "Abstract p3",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 3.2484,
+   "ci": [
+    1.2873,
+    5.2096
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c5",
+   "in_words": "Non-Hispanic Black males spend more time in vigorous activity than non-Hispanic White males.",
+   "kind": "greater",
+   "left": "vig_minday_nhb_male",
+   "right": "vig_minday_nhw_male",
+   "limit": null,
+   "locator": "Abstract p3",
+   "main": true,
+   "clear_in_print": true,
+   "difference": 4.6844,
+   "ci": [
+    2.8755,
+    6.4934
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c6",
+   "in_words": "Non-Hispanic Black youth spend more time in MVPA per day than non-Hispanic White youth.",
+   "kind": "greater",
+   "left": "mvpa_minday_nhb_bothsex",
+   "right": "mvpa_minday_nhw_bothsex",
+   "limit": null,
+   "locator": "DISCUSSION p1",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 7.1843,
+   "ci": [
+    1.6981,
+    12.6706
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c7",
+   "in_words": "Non-Hispanic Black youth spend more time in vigorous activity than non-Hispanic White youth.",
+   "kind": "greater",
+   "left": "vig_minday_nhb_bothsex",
+   "right": "vig_minday_nhw_bothsex",
+   "limit": null,
+   "locator": "Mean Minutes in Activity Levels p1",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 2.3619,
+   "ci": [
+    1.0958,
+    3.628
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c8",
+   "in_words": "Non-Hispanic Black children aged 6 to 11 spend more time in MVPA than non-Hispanic White children of the same age.",
+   "kind": "greater",
+   "left": "mvpa_minday_nhb_age6_11",
+   "right": "mvpa_minday_nhw_age6_11",
+   "limit": null,
+   "locator": "By Age p1",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 10.4206,
+   "ci": [
+    2.0888,
+    18.7524
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c9",
+   "in_words": "Non-Hispanic Black children aged 6 to 11 spend more time in MVPA than Mexican American children of the same age.",
+   "kind": "greater",
+   "left": "mvpa_minday_nhb_age6_11",
+   "right": "mvpa_minday_ma_age6_11",
+   "limit": null,
+   "locator": "By Age p1",
+   "main": false,
+   "clear_in_print": true,
+   "difference": 11.3469,
+   "ci": [
+    3.1442,
+    19.5497
+   ],
+   "result": "reproduced",
+   "ok": true
+  },
+  {
+   "id": "c10",
+   "in_words": "Among 16 to 19 year olds, non-Hispanic White and non-Hispanic Black youth do not clearly differ in MVPA time.",
+   "kind": "no_clear_difference",
+   "left": "mvpa_minday_nhw_age16_19",
+   "right": "mvpa_minday_nhb_age16_19",
+   "limit": null,
+   "locator": "By Age p1",
+   "main": false,
+   "clear_in_print": false,
+   "difference": -3.4851,
+   "ci": [
+    -8.9806,
+    2.0105
+   ],
+   "result": "reproduced",
+   "ok": true
+  }
+ ],
+ "set_aside": [],
+ "faults": []
+}

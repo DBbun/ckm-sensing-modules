@@ -1,0 +1,409 @@
+{
+ "paper": "U.S. Population-referenced Percentiles for Wrist-Worn Accelerometer-derived Activity",
+ "statistics": [
+  {
+   "id": "mims_mean_female_40_49",
+   "label": "Females aged 40\u201349 (largest female adult group)",
+   "kind": "ratio",
+   "margin": 1.25,
+   "why": "fixed table: 0.80 to 1.25 of the overall value, the margin of the steps module",
+   "overall": {
+    "n": 805,
+    "value": 14540.765,
+    "ci": [
+     14206.75,
+     14874.781
+    ]
+   },
+   "groups": [
+    {
+     "grouping": "worn days",
+     "group": "1-4 days",
+     "n": 131,
+     "value": 14761.683,
+     "ci": [
+      13772.541,
+      15750.825
+     ],
+     "label": "consistent",
+     "strata_with_one_unit": 0
+    },
+    {
+     "grouping": "worn days",
+     "group": "5-7 days",
+     "n": 674,
+     "value": 14499.485,
+     "ci": [
+      14136.109,
+      14862.862
+     ],
+     "label": "consistent",
+     "strata_with_one_unit": 0
+    }
+   ]
+  },
+  {
+   "id": "mims_mean_male_60_69",
+   "label": "Males aged 60\u201369 (largest male adult group)",
+   "kind": "ratio",
+   "margin": 1.25,
+   "why": "fixed table: 0.80 to 1.25 of the overall value, the margin of the steps module",
+   "overall": {
+    "n": 721,
+    "value": 11725.169,
+    "ci": [
+     11414.397,
+     12035.942
+    ]
+   },
+   "groups": [
+    {
+     "grouping": "worn days",
+     "group": "1-4 days",
+     "n": 72,
+     "value": 11096.318,
+     "ci": [
+      10325.523,
+      11867.114
+     ],
+     "label": "consistent",
+     "strata_with_one_unit": 0
+    },
+    {
+     "grouping": "worn days",
+     "group": "5-7 days",
+     "n": 649,
+     "value": 11811.217,
+     "ci": [
+      11454.082,
+      12168.351
+     ],
+     "label": "consistent",
+     "strata_with_one_unit": 0
+    }
+   ]
+  }
+ ],
+ "left_out": {
+  "statistic": "Examined people of the paper's ages left out: fewer than 1 valid days, with less than 72 minutes of non-wear and 17 hours of sleep a day, or no usable monitor data, percent",
+  "margin": 5,
+  "why": "fixed table: 5 in every 100 people",
+  "overall": {
+   "n": 18045,
+   "value": 21.23,
+   "ci": [
+    20.074,
+    22.421
+   ]
+  },
+  "groups": [
+   {
+    "grouping": "sex",
+    "group": "Men",
+    "n": 8930,
+    "value": 22.297,
+    "ci": [
+     20.77,
+     23.882
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "sex",
+    "group": "Women",
+    "n": 9115,
+    "value": 20.214,
+    "ci": [
+     18.673,
+     21.823
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "age",
+    "group": "3-39",
+    "n": 10627,
+    "value": 25.796,
+    "ci": [
+     24.119,
+     27.529
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "age",
+    "group": "40-59",
+    "n": 3786,
+    "value": 17.733,
+    "ci": [
+     15.615,
+     20.011
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "age",
+    "group": "60+",
+    "n": 3632,
+    "value": 14.489,
+    "ci": [
+     12.632,
+     16.506
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "race",
+    "group": "Mexican American",
+    "n": 2681,
+    "value": 21.151,
+    "ci": [
+     18.969,
+     23.464
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "race",
+    "group": "Non-Hispanic Asian",
+    "n": 2211,
+    "value": 27.968,
+    "ci": [
+     25.332,
+     30.723
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "race",
+    "group": "Non-Hispanic Black",
+    "n": 4471,
+    "value": 22.231,
+    "ci": [
+     20.29,
+     24.267
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "race",
+    "group": "Non-Hispanic White",
+    "n": 6133,
+    "value": 20.354,
+    "ci": [
+     18.852,
+     21.921
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "race",
+    "group": "Other Hispanic",
+    "n": 1814,
+    "value": 23.362,
+    "ci": [
+     20.551,
+     26.359
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "race",
+    "group": "Other or multiracial",
+    "n": 735,
+    "value": 19.706,
+    "ci": [
+     14.801,
+     25.4
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "income",
+    "group": "1.3 to below 3.5",
+    "n": 5478,
+    "value": 18.385,
+    "ci": [
+     16.542,
+     20.34
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "income",
+    "group": "3.5 or more",
+    "n": 4422,
+    "value": 21.391,
+    "ci": [
+     19.808,
+     23.041
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "income",
+    "group": "below 1.3 times poverty",
+    "n": 6681,
+    "value": 22.624,
+    "ci": [
+     21.067,
+     24.239
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "education",
+    "group": "College graduate",
+    "n": 2840,
+    "value": 19.376,
+    "ci": [
+     17.196,
+     21.704
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "education",
+    "group": "High school or less",
+    "n": 5050,
+    "value": 18.987,
+    "ci": [
+     17.179,
+     20.898
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "education",
+    "group": "Some college",
+    "n": 3427,
+    "value": 19.636,
+    "ci": [
+     17.523,
+     21.886
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "bmi",
+    "group": "25 to 29.9",
+    "n": 4117,
+    "value": 19.752,
+    "ci": [
+     18.048,
+     21.544
+    ],
+    "label": "consistent"
+   },
+   {
+    "grouping": "bmi",
+    "group": "30 or more",
+    "n": 4428,
+    "value": 16.532,
+    "ci": [
+     14.69,
+     18.506
+    ],
+    "label": "insufficient evidence"
+   },
+   {
+    "grouping": "bmi",
+    "group": "under 25",
+    "n": 8588,
+    "value": 24.902,
+    "ci": [
+     23.555,
+     26.286
+    ],
+    "label": "insufficient evidence"
+   }
+  ]
+ },
+ "enough_device_data": 13393,
+ "tally": {
+  "consistent": 4,
+  "gap stated": 0,
+  "insufficient evidence": 0
+ },
+ "tally_left_out": {
+  "consistent": 12,
+  "gap stated": 0,
+  "insufficient evidence": 8
+ },
+ "specification": {
+  "note": "Check 5: made by code from the engine's form (claims.py)",
+  "paper": "U.S. Population-referenced Percentiles for Wrist-Worn Accelerometer-derived Activity",
+  "run": "movement_wrist_age_sex_20261228_151148",
+  "ages": [
+   3,
+   150
+  ],
+  "age_groups": [
+   [
+    3,
+    39
+   ],
+   [
+    40,
+    59
+   ],
+   [
+    60,
+    150
+   ]
+  ],
+  "statistics": [
+   {
+    "id": "mims_mean_female_40_49",
+    "label": "Females aged 40\u201349 (largest female adult group)",
+    "kind": "ratio",
+    "margin": 1.25,
+    "why": "fixed table: 0.80 to 1.25 of the overall value, the margin of the steps module"
+   },
+   {
+    "id": "mims_mean_male_60_69",
+    "label": "Males aged 60\u201369 (largest male adult group)",
+    "kind": "ratio",
+    "margin": 1.25,
+    "why": "fixed table: 0.80 to 1.25 of the overall value, the margin of the steps module"
+   }
+  ],
+  "groupings": [
+   "worn days"
+  ],
+  "worn_days": [
+   [
+    1,
+    4
+   ],
+   [
+    5,
+    7
+   ]
+  ],
+  "left_out": {
+   "wrist": {
+    "days": 1,
+    "weekdays": 0,
+    "weekend_days": 0,
+    "nonwear_below": 72.0,
+    "sleep_below": 1020.0,
+    "minutes": 1440.0,
+    "minutes_column": "PAXTMD",
+    "inner_days": true,
+    "one_wrist": true
+   },
+   "days": 1,
+   "margin": 5,
+   "why": "fixed table: 5 in every 100 people",
+   "groupings": [
+    "sex",
+    "age",
+    "race",
+    "income",
+    "education",
+    "bmi"
+   ]
+  }
+ }
+}

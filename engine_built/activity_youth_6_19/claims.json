@@ -1,0 +1,183 @@
+{
+ "quantities": [
+  {
+   "prefix": "mod_minday",
+   "quantity": "activity_minutes_per_day"
+  },
+  {
+   "prefix": "vig_minday",
+   "quantity": "activity_minutes_per_day"
+  },
+  {
+   "prefix": "mvpa_minday",
+   "quantity": "activity_minutes_per_day"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "in_words": "Children aged 6 to 11 spend more time in MVPA per day than youth aged 12 to 15.",
+   "locator": "Abstract p3",
+   "kind": "greater",
+   "left": "mvpa_minday_allre_age6_11",
+   "right": "mvpa_minday_allre_age12_15",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 54.7,
+   "printed_se": 2.220359752251176
+  },
+  {
+   "id": "c2",
+   "in_words": "Children aged 6 to 11 spend more time in MVPA per day than youth aged 16 to 19.",
+   "locator": "Abstract p3",
+   "kind": "greater",
+   "left": "mvpa_minday_allre_age6_11",
+   "right": "mvpa_minday_allre_age16_19",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 62.5,
+   "printed_se": 2.2803211370922916
+  },
+  {
+   "id": "c3",
+   "in_words": "Males spend more time in MVPA per day than females.",
+   "locator": "Abstract p3",
+   "kind": "greater",
+   "left": "mvpa_minday_allre_male",
+   "right": "mvpa_minday_allre_female",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 19.4,
+   "printed_se": 2.2825396615396625
+  },
+  {
+   "id": "c4",
+   "in_words": "Mexican American males spend more time in vigorous activity than non-Hispanic White males.",
+   "locator": "Abstract p3",
+   "kind": "greater",
+   "left": "vig_minday_ma_male",
+   "right": "vig_minday_nhw_male",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 2.9000000000000004,
+   "printed_se": 1.0000183676843042
+  },
+  {
+   "id": "c5",
+   "in_words": "Non-Hispanic Black males spend more time in vigorous activity than non-Hispanic White males.",
+   "locator": "Abstract p3",
+   "kind": "greater",
+   "left": "vig_minday_nhb_male",
+   "right": "vig_minday_nhw_male",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 4.300000000000001,
+   "printed_se": 0.9219713798974908
+  },
+  {
+   "id": "c6",
+   "in_words": "Non-Hispanic Black youth spend more time in MVPA per day than non-Hispanic White youth.",
+   "locator": "DISCUSSION p1",
+   "kind": "greater",
+   "left": "mvpa_minday_nhb_bothsex",
+   "right": "mvpa_minday_nhw_bothsex",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 7.900000000000006,
+   "printed_se": 2.830176016506441
+  },
+  {
+   "id": "c7",
+   "in_words": "Non-Hispanic Black youth spend more time in vigorous activity than non-Hispanic White youth.",
+   "locator": "Mean Minutes in Activity Levels p1",
+   "kind": "greater",
+   "left": "vig_minday_nhb_bothsex",
+   "right": "vig_minday_nhw_bothsex",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 2.1999999999999993,
+   "printed_se": 0.6403241847997402
+  },
+  {
+   "id": "c8",
+   "in_words": "Non-Hispanic Black children aged 6 to 11 spend more time in MVPA than non-Hispanic White children of the same age.",
+   "locator": "By Age p1",
+   "kind": "greater",
+   "left": "mvpa_minday_nhb_age6_11",
+   "right": "mvpa_minday_nhw_age6_11",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 10.100000000000009,
+   "printed_se": 4.080444828776781
+  },
+  {
+   "id": "c9",
+   "in_words": "Non-Hispanic Black children aged 6 to 11 spend more time in MVPA than Mexican American children of the same age.",
+   "locator": "By Age p1",
+   "kind": "greater",
+   "left": "mvpa_minday_nhb_age6_11",
+   "right": "mvpa_minday_ma_age6_11",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 11.600000000000009,
+   "printed_se": 4.022439923649061
+  },
+  {
+   "id": "c10",
+   "in_words": "Among 16 to 19 year olds, non-Hispanic White and non-Hispanic Black youth do not clearly differ in MVPA time.",
+   "locator": "By Age p1",
+   "kind": "no_clear_difference",
+   "left": "mvpa_minday_nhw_age16_19",
+   "right": "mvpa_minday_nhb_age16_19",
+   "limit": null,
+   "main": false,
+   "clear_in_print": false,
+   "printed_difference": -4.5,
+   "printed_se": 2.7018290853630096
+  }
+ ],
+ "group_results": [
+  {
+   "id": "mvpa_minday_allre_bothsex",
+   "label": "Mean MVPA minutes/day, all youth"
+  },
+  {
+   "id": "mvpa_minday_allre_male",
+   "label": "Mean MVPA minutes/day, males"
+  },
+  {
+   "id": "mvpa_minday_allre_female",
+   "label": "Mean MVPA minutes/day, females"
+  }
+ ],
+ "ages": {
+  "low": 6,
+  "high": 19,
+  "quote": "The present study focused on youth aged 6 to 19 years.",
+  "locator": "Sample p2"
+ },
+ "races": [
+  "Non-Hispanic White",
+  "Non-Hispanic Black",
+  "Mexican American"
+ ],
+ "wear_rule": {
+  "days": 4,
+  "hours": 10,
+  "days_quote": "participants with at least 4 valid days were included in the present study (7, 42)",
+  "days_locator": "Physical Activity p1",
+  "hours_quote": "a valid day was considered to be 10 or more hours of wear time",
+  "hours_locator": "Physical Activity p1"
+ },
+ "set_aside": [],
+ "errors": []
+}

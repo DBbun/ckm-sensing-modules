@@ -1,0 +1,131 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "movement-wrist-age-sex-codes",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Codes of this module, used where LOINC has none that fits</div>"
+ },
+ "url": "urn:uuid:9fe6ed1e-1ee3-5f22-b88f-7c54c90eb783",
+ "version": "0.1.0",
+ "name": "EngineModuleCodes",
+ "title": "Codes of module movement_wrist_age_sex",
+ "status": "draft",
+ "experimental": false,
+ "date": "2026-12-28",
+ "publisher": "DBbun LLC",
+ "description": "Codes of this module, used where LOINC has none that fits.",
+ "caseSensitive": true,
+ "content": "complete",
+ "concept": [
+  {
+   "code": "movement-mims-units-that-day",
+   "display": "Movement (MIMS units) that day",
+   "definition": "Movement (MIMS units) that day"
+  },
+  {
+   "code": "minutes-awake-with-the-monitor-on",
+   "display": "Minutes awake with the monitor on",
+   "definition": "Minutes awake with the monitor on"
+  },
+  {
+   "code": "minutes-asleep-with-the-monitor-on",
+   "display": "Minutes asleep with the monitor on",
+   "definition": "Minutes asleep with the monitor on"
+  },
+  {
+   "code": "movement-mims-units-average-of-the-full-worn-days",
+   "display": "Movement (MIMS units), average of the full worn days",
+   "definition": "Movement (MIMS units), average of the full worn days"
+  },
+  {
+   "code": "minutes-awake-with-the-monitor-on-average-of-the-full-worn-days",
+   "display": "Minutes awake with the monitor on, average of the full worn days",
+   "definition": "Minutes awake with the monitor on, average of the full worn days"
+  },
+  {
+   "code": "minutes-asleep-with-the-monitor-on-average-of-the-full-worn-days",
+   "display": "Minutes asleep with the monitor on, average of the full worn days",
+   "definition": "Minutes asleep with the monitor on, average of the full worn days"
+  },
+  {
+   "code": "females-aged-40-49-largest-female-adult-group-value",
+   "display": "Females aged 40\u201349 (largest female adult group), value",
+   "definition": "Females aged 40\u201349 (largest female adult group), value"
+  },
+  {
+   "code": "grouping-by-worn-days",
+   "display": "Grouping by worn days",
+   "definition": "Grouping by worn days"
+  },
+  {
+   "code": "females-aged-40-49-largest-female-adult-group-lower-95-limit",
+   "display": "Females aged 40\u201349 (largest female adult group), lower 95% limit",
+   "definition": "Females aged 40\u201349 (largest female adult group), lower 95% limit"
+  },
+  {
+   "code": "females-aged-40-49-largest-female-adult-group-upper-95-limit",
+   "display": "Females aged 40\u201349 (largest female adult group), upper 95% limit",
+   "definition": "Females aged 40\u201349 (largest female adult group), upper 95% limit"
+  },
+  {
+   "code": "males-aged-60-69-largest-male-adult-group-value",
+   "display": "Males aged 60\u201369 (largest male adult group), value",
+   "definition": "Males aged 60\u201369 (largest male adult group), value"
+  },
+  {
+   "code": "males-aged-60-69-largest-male-adult-group-lower-95-limit",
+   "display": "Males aged 60\u201369 (largest male adult group), lower 95% limit",
+   "definition": "Males aged 60\u201369 (largest male adult group), lower 95% limit"
+  },
+  {
+   "code": "males-aged-60-69-largest-male-adult-group-upper-95-limit",
+   "display": "Males aged 60\u201369 (largest male adult group), upper 95% limit",
+   "definition": "Males aged 60\u201369 (largest male adult group), upper 95% limit"
+  },
+  {
+   "code": "percent-of-examined-people-left-out-by-the-wear-rule-value",
+   "display": "Percent of examined people left out by the wear rule, value",
+   "definition": "Percent of examined people left out by the wear rule, value"
+  },
+  {
+   "code": "grouping-by-sex",
+   "display": "Grouping by sex",
+   "definition": "Grouping by sex"
+  },
+  {
+   "code": "grouping-by-age",
+   "display": "Grouping by age",
+   "definition": "Grouping by age"
+  },
+  {
+   "code": "grouping-by-race",
+   "display": "Grouping by race",
+   "definition": "Grouping by race"
+  },
+  {
+   "code": "grouping-by-income",
+   "display": "Grouping by income",
+   "definition": "Grouping by income"
+  },
+  {
+   "code": "grouping-by-education",
+   "display": "Grouping by education",
+   "definition": "Grouping by education"
+  },
+  {
+   "code": "grouping-by-bmi",
+   "display": "Grouping by bmi",
+   "definition": "Grouping by bmi"
+  },
+  {
+   "code": "percent-of-examined-people-left-out-by-the-wear-rule-lo-4b46b4d9",
+   "display": "Percent of examined people left out by the wear rule, lower 95% limit",
+   "definition": "Percent of examined people left out by the wear rule, lower 95% limit"
+  },
+  {
+   "code": "percent-of-examined-people-left-out-by-the-wear-rule-up-3f6cd55f",
+   "display": "Percent of examined people left out by the wear rule, upper 95% limit",
+   "definition": "Percent of examined people left out by the wear rule, upper 95% limit"
+  }
+ ]
+}

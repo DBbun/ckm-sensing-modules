@@ -1,0 +1,88 @@
+{
+ "result": "pass",
+ "results_checked": 72,
+ "results_without_limits": 0,
+ "inputs": [
+  {
+   "file": "DEMO_C",
+   "column": "RIDAGEYR",
+   "limits": [
+    0,
+    85
+   ],
+   "values": 10122,
+   "outside": 0
+  },
+  {
+   "file": "DEMO_C",
+   "column": "WTMEC2YR",
+   "limits": [
+    0,
+    10000000.0
+   ],
+   "values": 10122,
+   "outside": 0
+  },
+  {
+   "file": "DEMO_D",
+   "column": "RIDAGEYR",
+   "limits": [
+    0,
+    85
+   ],
+   "values": 10348,
+   "outside": 0
+  },
+  {
+   "file": "DEMO_D",
+   "column": "WTMEC2YR",
+   "limits": [
+    0,
+    10000000.0
+   ],
+   "values": 10348,
+   "outside": 0
+  },
+  {
+   "file": "PAXRAW_C",
+   "column": "PAXINTEN",
+   "limits": [
+    0,
+    32767
+   ],
+   "values": 72250027,
+   "outside": 0
+  },
+  {
+   "file": "PAXRAW_D",
+   "column": "PAXINTEN",
+   "limits": [
+    0,
+    32767
+   ],
+   "values": 74874095,
+   "outside": 0
+  },
+  {
+   "file": "BMX_C",
+   "column": "BMXBMI",
+   "limits": [
+    7,
+    140
+   ],
+   "values": 8687,
+   "outside": 0
+  },
+  {
+   "file": "BMX_D",
+   "column": "BMXBMI",
+   "limits": [
+    7,
+    140
+   ],
+   "values": 8949,
+   "outside": 0
+  }
+ ],
+ "faults": []
+}

@@ -1,0 +1,25 @@
+file,column,meaning,unit,origin
+SYNTHETIC_people.csv,SYNTHETIC_ID,"Synthetic number, from 9000001 up; no survey number is that high",,marker
+SYNTHETIC_people.csv,age,Age or age group,years,from the plan
+SYNTHETIC_people.csv,sex,Sex,,from the plan
+SYNTHETIC_people.csv,race,"Race and Hispanic origin, the paper's groups",,from the plan
+SYNTHETIC_people.csv,partner,"Lives with a partner, the paper's groups",,from the plan
+SYNTHETIC_people.csv,schooling,"Schooling, the paper's groups",,from the plan
+SYNTHETIC_people.csv,income,"Family income against the poverty line, the paper's groups",,from the plan
+SYNTHETIC_people.csv,weight_group,"Body mass index, the paper's groups",,from the plan
+SYNTHETIC_people.csv,age_years,Whole years inside the age group,years,assumed: even within the group
+SYNTHETIC_people.csv,mims_weekday,"Movement on a usual day, weekdays",MIMS units/d,from the plan
+SYNTHETIC_people.csv,mims_weekend,"Movement on a usual day, weekends",MIMS units/d,from the plan
+SYNTHETIC_people.csv,sleep_minutes,Sleep wear on a usual day,min/d,from the plan
+SYNTHETIC_people.csv,nonwear_minutes,Non-wear on a usual valid day,min/d,from the plan
+SYNTHETIC_people.csv,unknown_minutes,Minutes the software could not classify,min/d,from the plan
+SYNTHETIC_stream_sample.csv,SYNTHETIC_ID,"Synthetic number, from 9000001 up; no survey number is that high",,marker
+SYNTHETIC_stream_sample.csv,wear_day,"Day of wear, 1 to 9; the first and last are partial",,marker
+SYNTHETIC_stream_sample.csv,weekday,"Day of the week, 1 is Sunday",,marker
+SYNTHETIC_stream_sample.csv,full_worn_day,1 if it is a full day that was worn,,projected
+SYNTHETIC_stream_sample.csv,minutes_with_data,Average minutes a day at with counts a minute or more,min/d,from the plan
+SYNTHETIC_stream_sample.csv,mims_units,Movement that day,MIMS units/d,projected
+SYNTHETIC_stream_sample.csv,wake_minutes,Awake and worn,min/d,projected
+SYNTHETIC_stream_sample.csv,sleep_minutes_day,Asleep and worn,min/d,projected
+SYNTHETIC_stream_sample.csv,nonwear_minutes_day,Not worn,min/d,projected
+SYNTHETIC_stream_sample.csv,unknown_minutes_day,Not classified,min/d,projected

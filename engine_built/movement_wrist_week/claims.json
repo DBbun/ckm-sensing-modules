@@ -1,0 +1,192 @@
+{
+ "quantities": [
+  {
+   "prefix": "mims_wkday_mean",
+   "quantity": "mims_units_per_day"
+  },
+  {
+   "prefix": "mims_wkend_mean",
+   "quantity": "mims_units_per_day"
+  },
+  {
+   "prefix": "mims_diff_wkday_wkend",
+   "quantity": "difference_of_two_kinds_of_day_mims"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "in_words": "Adults were more active on weekdays than on weekend days.",
+   "locator": "Abstract p1",
+   "kind": "greater",
+   "left": "mims_wkday_mean_total",
+   "right": "mims_wkend_mean_total",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 652.0,
+   "printed_se": 114.55229453855122
+  },
+  {
+   "id": "c2",
+   "in_words": "The weekday-weekend difference in adults was larger for men than for women.",
+   "locator": "Abstract p1",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_male",
+   "right": "mims_diff_wkday_wkend_female",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 404.0,
+   "printed_se": 127.34144860672124
+  },
+  {
+   "id": "c3",
+   "in_words": "The weekday-weekend difference in adults was larger for Hispanic than for Non-Hispanic White adults.",
+   "locator": "Abstract p1",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_hispanic",
+   "right": "mims_diff_wkday_wkend_nh_white",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 1127.0,
+   "printed_se": 160.13104288415863
+  },
+  {
+   "id": "c4",
+   "in_words": "The weekday-weekend difference in adults was larger for those with high school or less than for those with more education.",
+   "locator": "Abstract p1",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_edu_hs_or_below",
+   "right": "mims_diff_wkday_wkend_edu_above_hs",
+   "limit": null,
+   "main": true,
+   "clear_in_print": true,
+   "printed_difference": 762.0,
+   "printed_se": 114.44856568677811
+  },
+  {
+   "id": "c5",
+   "in_words": "Younger adults were more active on weekdays than adults aged 60 and over.",
+   "locator": "Results p2",
+   "kind": "greater",
+   "left": "mims_wkday_mean_age20_39",
+   "right": "mims_wkday_mean_age60plus",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 2847.0,
+   "printed_se": 159.83367840082883
+  },
+  {
+   "id": "c6",
+   "in_words": "Women were more active than men on weekend days.",
+   "locator": "Results p2",
+   "kind": "greater",
+   "left": "mims_wkend_mean_female",
+   "right": "mims_wkend_mean_male",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 1036.0,
+   "printed_se": 166.43050217131898
+  },
+  {
+   "id": "c7",
+   "in_words": "Adults with education above high school were less active on weekdays than those with high school or less.",
+   "locator": "Results p2",
+   "kind": "greater",
+   "left": "mims_wkday_mean_edu_hs_or_below",
+   "right": "mims_wkday_mean_edu_above_hs",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 1252.0,
+   "printed_se": 154.2879070144311
+  },
+  {
+   "id": "c8",
+   "in_words": "The weekday-weekend difference was larger for overweight/obese adults than for not overweight adults.",
+   "locator": "Results p3",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_owob",
+   "right": "mims_diff_wkday_wkend_not_owob",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 365.0,
+   "printed_se": 128.66284417869383
+  },
+  {
+   "id": "c9",
+   "in_words": "The weekday-weekend difference was larger for adults with middle than with high poverty income ratio.",
+   "locator": "Results p3",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_pir_middle",
+   "right": "mims_diff_wkday_wkend_pir_high",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 680.0,
+   "printed_se": 149.12837515532897
+  },
+  {
+   "id": "c10",
+   "in_words": "The weekday-weekend difference was larger for Hispanic than for Non-Hispanic Asian adults.",
+   "locator": "Results p3",
+   "kind": "greater",
+   "left": "mims_diff_wkday_wkend_hispanic",
+   "right": "mims_diff_wkday_wkend_nh_asian",
+   "limit": null,
+   "main": false,
+   "clear_in_print": true,
+   "printed_difference": 1332.0,
+   "printed_se": 181.84815567687372
+  }
+ ],
+ "group_results": [
+  {
+   "id": "mims_wkday_mean_total",
+   "label": "All adults, weekday daily MIMS-units"
+  },
+  {
+   "id": "mims_wkend_mean_total",
+   "label": "All adults, weekend daily MIMS-units"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_total",
+   "label": "All adults, weekday minus weekend MIMS-units"
+  }
+ ],
+ "ages": {
+  "low": 20,
+  "high": null,
+  "quote": "Pregnant women (n = 62) and people who needed special equipment to walk (n = 810) were also excluded resulting in a total sample of 6611 adults aged \u2265 20 years and 3520 children aged between 6 and 19 years (data for children < 6 years were unavailable).",
+  "locator": "Study population p1"
+ },
+ "races": [],
+ "wear_rule": null,
+ "wrist_rule": {
+  "days": 0,
+  "weekdays": 3,
+  "weekend_days": 1,
+  "days_quote": "Participants without \u2265 3 valid weekdays and 1 valid WE were excluded (n = 3205) from analyses.",
+  "days_locator": "Study population p1",
+  "nonwear_below": 72,
+  "nonwear_unit": "minutes",
+  "nonwear_quote": "Days with \u2265 1380 valid minutes (23 h), <72 min of non-wear time (<5% of 24 h), and < 17 h of sleep wear were considered valid.",
+  "nonwear_locator": "Study population p1",
+  "sleep_below_hours": 17,
+  "sleep_quote": "Days with \u2265 1380 valid minutes (23 h), <72 min of non-wear time (<5% of 24 h), and < 17 h of sleep wear were considered valid.",
+  "sleep_locator": "Study population p1",
+  "minutes": 1380,
+  "minutes_are": "valid",
+  "minutes_quote": "Days with \u2265 1380 valid minutes (23 h), <72 min of non-wear time (<5% of 24 h), and < 17 h of sleep wear were considered valid.",
+  "minutes_locator": "Study population p1",
+  "first_and_last_day_dropped": true,
+  "other_wrist_left_out": true
+ },
+ "set_aside": [],
+ "errors": []
+}

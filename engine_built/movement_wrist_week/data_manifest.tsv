@@ -1,0 +1,11 @@
+file	bytes	sha256	url	note
+DEMO_G.xpt	3753760	eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d	https://wwwn.cdc.gov/Nchs/Nhanes/	
+DEMO_H.xpt	3833200	f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7	https://wwwn.cdc.gov/Nchs/Nhanes/	
+PAXHD_G.xpt	385280	3b439c38e389c41245202301a33f14dd0942803449202f9c2514d10cb27390be	https://wwwn.cdc.gov/Nchs/Nhanes/	
+PAXHD_H.xpt	438800	4a2d7b6a2f0b038ceaaf718bbb65ffeea62a31d1543b2b657458bc6b5127f7f9	https://wwwn.cdc.gov/Nchs/Nhanes/	
+PAXDAY_G.xpt	6486720	2c2ffafe0896de13658233576661eaf6addc81109aee2b28b2018b940e752079	https://wwwn.cdc.gov/Nchs/Nhanes/	
+PAXDAY_H.xpt	7318800	a2938ac350d077091207de706c848461e282984747c83c1f07070f9a04a849f6	https://wwwn.cdc.gov/Nchs/Nhanes/	
+BMX_G.xpt	1946720	4814bfc3047ed400b9d43d285f8c3ea7c940ac6489404a9b699579715d158ec3	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BMX_G.xpt	
+BMX_H.xpt	2045520	fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.xpt	
+PFQ_G.xpt	2343680	453ef39e77298921ff9d192cb03d40412e79100edd970e2bda13cf8e95937a10	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/PFQ_G.xpt	
+PFQ_H.xpt	2664000	f0f396ecc38899933d447ca7b3060cdcb6d8f88c44adfc0a4fcf303d84d2bb9a	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PFQ_H.xpt	

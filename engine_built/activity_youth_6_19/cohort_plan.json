@@ -1,0 +1,325 @@
+{
+ "title": "Physical Activity in US Youth: Impact of Race/Ethnicity, Age, Gender, & Weight Status",
+ "drafted_by": "the engine (claude-opus-5-5), checked by code",
+ "kind": "waist_counts",
+ "n": 3106,
+ "module_choices": {},
+ "held_out": "everything the plan does not use",
+ "min_worn_days": 4,
+ "factors": {
+  "age": {
+   "age6_11": {
+    "line": "Table 1 r6",
+    "value": 42.0
+   },
+   "age12_15": {
+    "line": "Table 1 r8",
+    "value": 33.3
+   },
+   "age16_19": {
+    "line": "Table 1 r10",
+    "value": 24.7
+   }
+  },
+  "sex": {
+   "male": {
+    "assumed": 50.5,
+    "why": "complement of the 49.5% female reported"
+   },
+   "female": {
+    "line": "General Results p1",
+    "value": 49.5
+   }
+  },
+  "race": {
+   "nhw": {
+    "line": "General Results p1",
+    "value": 69.9
+   },
+   "nhb": {
+    "line": "General Results p1",
+    "value": 16.6
+   },
+   "ma": {
+    "line": "General Results p1",
+    "value": 13.5
+   }
+  }
+ },
+ "codes": {
+  "age": {
+   "age6_11": [
+    6,
+    11
+   ],
+   "age12_15": [
+    12,
+    15
+   ],
+   "age16_19": [
+    16,
+    19
+   ]
+  },
+  "sex": {
+   "male": "male",
+   "female": "female"
+  },
+  "race": {
+   "nhw": "nhw",
+   "nhb": "nhb",
+   "ma": "mexican"
+  }
+ },
+ "cut_points": [
+  2220,
+  5094
+ ],
+ "cut_tokens": {
+  "2220": "mvpa",
+  "5094": "vig"
+ },
+ "minutes_id": "{cut}_minday_{g}",
+ "sedentary_id": "",
+ "overall": "allre_bothsex",
+ "n_col": 0,
+ "alone": "allre_{g}",
+ "cuts_by_age": {
+  "2220": [
+   [
+    6,
+    6,
+    {
+     "assumed": 1400.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 6"
+    }
+   ],
+   [
+    7,
+    7,
+    {
+     "assumed": 1515.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 7"
+    }
+   ],
+   [
+    8,
+    8,
+    {
+     "assumed": 1638.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 8"
+    }
+   ],
+   [
+    9,
+    9,
+    {
+     "assumed": 1770.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 9"
+    }
+   ],
+   [
+    10,
+    10,
+    {
+     "assumed": 1910.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 10"
+    }
+   ],
+   [
+    11,
+    11,
+    {
+     "assumed": 2059.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 11"
+    }
+   ],
+   [
+    12,
+    12,
+    {
+     "assumed": 2220.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 12"
+    }
+   ],
+   [
+    13,
+    13,
+    {
+     "assumed": 2393.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 13"
+    }
+   ],
+   [
+    14,
+    14,
+    {
+     "assumed": 2580.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 14"
+    }
+   ],
+   [
+    15,
+    15,
+    {
+     "assumed": 2781.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 15"
+    }
+   ],
+   [
+    16,
+    16,
+    {
+     "assumed": 3000.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 16"
+    }
+   ],
+   [
+    17,
+    17,
+    {
+     "assumed": 3239.0,
+     "why": "the Freedson equation the paper cites, 4 METs at age 17"
+    }
+   ],
+   [
+    18,
+    19,
+    {
+     "line": "Physical Activity p1",
+     "value": 2020.0
+    }
+   ]
+  ],
+  "5094": [
+   [
+    6,
+    6,
+    {
+     "assumed": 3758.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 6"
+    }
+   ],
+   [
+    7,
+    7,
+    {
+     "assumed": 3947.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 7"
+    }
+   ],
+   [
+    8,
+    8,
+    {
+     "assumed": 4147.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 8"
+    }
+   ],
+   [
+    9,
+    9,
+    {
+     "assumed": 4360.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 9"
+    }
+   ],
+   [
+    10,
+    10,
+    {
+     "assumed": 4588.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 10"
+    }
+   ],
+   [
+    11,
+    11,
+    {
+     "assumed": 4832.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 11"
+    }
+   ],
+   [
+    12,
+    12,
+    {
+     "assumed": 5094.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 12"
+    }
+   ],
+   [
+    13,
+    13,
+    {
+     "assumed": 5375.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 13"
+    }
+   ],
+   [
+    14,
+    14,
+    {
+     "assumed": 5679.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 14"
+    }
+   ],
+   [
+    15,
+    15,
+    {
+     "assumed": 6007.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 15"
+    }
+   ],
+   [
+    16,
+    16,
+    {
+     "assumed": 6363.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 16"
+    }
+   ],
+   [
+    17,
+    17,
+    {
+     "assumed": 6751.0,
+     "why": "the Freedson equation the paper cites, 7 METs at age 17"
+    }
+   ],
+   [
+    18,
+    19,
+    {
+     "line": "Physical Activity p1",
+     "value": 5999.0
+    }
+   ]
+  ]
+ },
+ "sedentary": {
+  "mean": {
+   "line": "Table 5 r5",
+   "value": 250.1
+  },
+  "sd": {
+   "assumed": 70.0,
+   "why": "sedentary minutes vary widely by age in youth NHANES"
+  }
+ },
+ "wear": {
+  "sd": {
+   "assumed": 80.0,
+   "why": "typical spread of youth accelerometer wear time"
+  },
+  "mean": {
+   "assumed": 790.0,
+   "why": "typical NHANES youth wear time on valid days"
+  }
+ },
+ "design_effect": {
+  "assumed": 2.0,
+  "why": "typical NHANES complex sample design"
+ }
+}

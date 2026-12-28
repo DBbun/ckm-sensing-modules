@@ -1,0 +1,201 @@
+{
+ "open_choices": [
+  {
+   "id": "accel_reweighting",
+   "question": "How are the combined 2003\u201306 exam weights re-weighted for the subsample with at least 4 valid accelerometer days?",
+   "locator": "Statistical Analyses p1",
+   "why_open": "Halving the 2-year MEC weights is standard for combining cycles, but the method and cells for the non-response adjustment to the accelerometer subsample are not given. This changes every weighted mean.",
+   "default": "poststrat_age_sex_race",
+   "default_reason": "The BRR step post-stratifies replicate weights 'by age, sex, and race/ethnicity based on the original analytic sample weights', so the same cells were most likely used to build the analytic weight.",
+   "options": [
+    {
+     "value": "poststrat_age_sex_race",
+     "meaning": "WTMEC2YR/2, then rescale within age group \u00d7 sex \u00d7 race/ethnicity cells so the analytic sample sums to the full MEC-examined 6\u201319 totals in each cell"
+    },
+    {
+     "value": "inverse_prob_logistic",
+     "meaning": "WTMEC2YR/2 multiplied by 1/predicted probability of inclusion from a weighted logistic model on demographics"
+    },
+    {
+     "value": "halved_mec_only",
+     "meaning": "Use WTMEC2YR/2 with no further adjustment"
+    }
+   ]
+  },
+  {
+   "id": "adjusted_mean_margin",
+   "question": "What are the PIR-adjusted means averaged over?",
+   "locator": "Statistical Analyses p1",
+   "why_open": "An adjusted mean can be a predictive margin over the observed weighted PIR distribution, an LSMEANS-style equal weighting of PIR categories, or a prediction at the mean of the PIR dummies. These give different values whenever PIR distributions differ by race.",
+   "default": "predictive_margin_pooled",
+   "default_reason": "Standard for NHANES adjusted means. Predicting each cell at the pooled weighted PIR distribution keeps the race/age comparisons on a common covariate profile.",
+   "options": [
+    {
+     "value": "predictive_margin_pooled",
+     "meaning": "Set every person to the group of interest, predict, and take the weighted mean over the whole analytic sample's PIR distribution"
+    },
+    {
+     "value": "at_mean_dummies",
+     "meaning": "Predict at the weighted sample mean of each PIR indicator (ESTIMATE statement with mean coefficients)"
+    },
+    {
+     "value": "lsmeans_equal",
+     "meaning": "Average predictions with equal weight across the PIR categories"
+    },
+    {
+     "value": "within_group_margin",
+     "meaning": "Average predictions over each group's own PIR distribution, which is close to the unadjusted weighted mean"
+    }
+   ]
+  },
+  {
+   "id": "model_structure",
+   "question": "Which regression produces the cell means: one model with group-by-group interaction cells plus PIR, or separate models fitted within each domain?",
+   "locator": "Statistical Analyses p1",
+   "why_open": "The paper does not say whether the model is a single one with race\u00d7age (or race\u00d7sex) cells and a common PIR slope, or a domain-specific fit. It is also silent on whether the 'All Ethnicities' and 'Both Genders' cells come from separate models.",
+   "default": "single_cell_model_common_pir",
+   "default_reason": "Pairwise contrasts between subpopulations imply one model with cell indicators. Marginal cells are then obtained from models with only the marginal factor plus PIR.",
+   "options": [
+    {
+     "value": "single_cell_model_common_pir",
+     "meaning": "Fit minutes ~ race\u00d7age cells (or race\u00d7sex) + PIR category on the full sample. Fit separate models with only race, age or sex for the marginal rows/columns."
+    },
+    {
+     "value": "domain_models",
+     "meaning": "Fit minutes ~ PIR category separately within each domain (DOMAIN statement) and compute the adjusted mean within each"
+    },
+    {
+     "value": "full_interaction_pir",
+     "meaning": "Fit a single model that also interacts PIR with the cell factors"
+    }
+   ]
+  },
+  {
+   "id": "youth_cutpoint_equation",
+   "question": "What exact age-specific count cut points are used for 6\u201317-year-olds?",
+   "locator": "Physical Activity p1",
+   "why_open": "The table footnotes cite Trost et al. 2002 while the text cites Freedson. The paper gives no equation or counts table, and moderate/vigorous minutes are very sensitive to the cut point.",
+   "default": "troiano_freedson_table",
+   "default_reason": "The paper cites Troiano 2008 (ref 42) for its protocol. That paper tabulated the age-specific Freedson-equation counts for 4 and 7 METs by integer year of age.",
+   "options": [
+    {
+     "value": "troiano_freedson_table",
+     "meaning": "Solve the Freedson child equation METs = 2.757 + 0.0015\u00b7cpm \u2212 0.08957\u00b7age \u2212 0.000038\u00b7cpm\u00b7age for 4 and 7 METs, by integer age, as tabulated in Troiano 2008"
+    },
+    {
+     "value": "freedson_3_6_mets",
+     "meaning": "Same equation but with the 3 and 6 MET thresholds"
+    },
+    {
+     "value": "trost_fixed",
+     "meaning": "Use fixed cut points from Trost et al. 2002 not varying by age"
+    }
+   ]
+  },
+  {
+   "id": "age_in_cutpoint",
+   "question": "Which age value enters the age-specific threshold equation?",
+   "locator": "Demographics p1",
+   "why_open": "Age at exam can be an integer (completed years) or a decimal from months (RIDAGEEX/12). Age at screening (RIDAGEYR) is also available. Each gives slightly different thresholds per child.",
+   "default": "integer_exam_age",
+   "default_reason": "The text specifies exam age, and Troiano's tabulation uses whole years.",
+   "options": [
+    {
+     "value": "integer_exam_age",
+     "meaning": "floor(RIDAGEEX/12) inserted into the equation"
+    },
+    {
+     "value": "decimal_exam_age",
+     "meaning": "RIDAGEEX/12 as a continuous value in the equation"
+    },
+    {
+     "value": "screening_age",
+     "meaning": "RIDAGEYR (age at screening interview)"
+    }
+   ]
+  },
+  {
+   "id": "wear_time_algorithm",
+   "question": "Which non-wear and data-quality rules define wear minutes and valid days?",
+   "locator": "Physical Activity p1",
+   "why_open": "The rule is given only by reference. The non-wear window, the allowed interruptions, and the handling of PAXSTAT/PAXCAL flags and implausible counts change which days are valid and the per-day minutes.",
+   "default": "troiano_2008",
+   "default_reason": "Reference 42 is Troiano 2008, the standard NHANES 2003\u201306 reduction.",
+   "options": [
+    {
+     "value": "troiano_2008",
+     "meaning": "Non-wear = 60+ consecutive zero-count minutes allowing 1\u20132 minutes of counts 1\u2013100. Exclude PAXSTAT\u22601 or PAXCAL\u22601 records. Valid day = 10+ wear hours."
+    },
+    {
+     "value": "nonwear_60_strict",
+     "meaning": "Non-wear = 60+ consecutive zeros with no interruptions allowed"
+    },
+    {
+     "value": "nonwear_20",
+     "meaning": "Non-wear = 20+ consecutive zeros"
+    }
+   ]
+  },
+  {
+   "id": "per_person_daily_average",
+   "question": "How are a person's activity minutes turned into minutes per day?",
+   "locator": "Statistical Analyses p1",
+   "why_open": "The sentence describes summing but not the divisor. It could be a mean over valid days only or over all worn days, and could be weighted toward weekday/weekend.",
+   "default": "mean_valid_days",
+   "default_reason": "Standard Troiano-style practice, consistent with the valid-day inclusion rule.",
+   "options": [
+    {
+     "value": "mean_valid_days",
+     "meaning": "Total qualifying minutes on valid (10+ h) days divided by the number of valid days"
+    },
+    {
+     "value": "mean_all_days",
+     "meaning": "Total qualifying minutes on all days divided by all days with any wear"
+    },
+    {
+     "value": "weekday_weekend_weighted",
+     "meaning": "(5\u00b7weekday mean + 2\u00b7weekend mean)/7"
+    }
+   ]
+  },
+  {
+   "id": "threshold_inequality",
+   "question": "Is a minute counted when its count equals the threshold, and how are the 'above' boundaries applied?",
+   "locator": "Statistical Analyses p1",
+   "why_open": "'Above' suggests a strict inequality, while Troiano bands are inclusive at the lower cut point (e.g., \u22652020).",
+   "default": "inclusive_lower",
+   "default_reason": "This follows the cited Troiano convention (moderate 2020\u20135998, vigorous \u22655999).",
+   "options": [
+    {
+     "value": "inclusive_lower",
+     "meaning": "count >= cut point"
+    },
+    {
+     "value": "strict_above",
+     "meaning": "count > cut point"
+    }
+   ]
+  },
+  {
+   "id": "learned_valid_day_hours",
+   "question": "How many worn hours make a day count?",
+   "locator": "",
+   "why_open": "An earlier paper on similar data needed this reading.",
+   "options": [
+    {
+     "value": "as_in_paper",
+     "meaning": "The paper's own wording if it states a rule; otherwise the default given by the other choices, or your usual reading. With this value the switch changes nothing."
+    },
+    {
+     "value": "eight_hours",
+     "meaning": "A day counts with 8 or more worn hours. Everything else about valid days stays as in the default."
+    }
+   ],
+   "default": "as_in_paper",
+   "default_reason": "A learned reading is never the default.",
+   "learned_from": [
+    "PMC3277387"
+   ]
+  }
+ ]
+}

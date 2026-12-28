@@ -1,0 +1,188 @@
+{
+ "result": "pass",
+ "results_checked": 84,
+ "results_without_limits": 0,
+ "inputs": [
+  {
+   "file": "DEMO_G",
+   "column": "RIDAGEYR",
+   "limits": [
+    0,
+    85
+   ],
+   "values": 9756,
+   "outside": 0
+  },
+  {
+   "file": "DEMO_G",
+   "column": "WTMEC2YR",
+   "limits": [
+    0,
+    10000000.0
+   ],
+   "values": 9756,
+   "outside": 0
+  },
+  {
+   "file": "DEMO_H",
+   "column": "RIDAGEYR",
+   "limits": [
+    0,
+    85
+   ],
+   "values": 10175,
+   "outside": 0
+  },
+  {
+   "file": "DEMO_H",
+   "column": "WTMEC2YR",
+   "limits": [
+    0,
+    10000000.0
+   ],
+   "values": 10175,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_G",
+   "column": "PAXMTSD",
+   "limits": [
+    0,
+    150000
+   ],
+   "values": 61168,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_G",
+   "column": "PAXTMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 61168,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_G",
+   "column": "PAXVMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 61168,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_G",
+   "column": "PAXWWMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 61168,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_G",
+   "column": "PAXSWMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 61168,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_G",
+   "column": "PAXNWMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 61168,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_G",
+   "column": "PAXUMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 61168,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_H",
+   "column": "PAXMTSD",
+   "limits": [
+    0,
+    150000
+   ],
+   "values": 69018,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_H",
+   "column": "PAXTMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 69018,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_H",
+   "column": "PAXVMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 69018,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_H",
+   "column": "PAXWWMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 69018,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_H",
+   "column": "PAXSWMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 69018,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_H",
+   "column": "PAXNWMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 69018,
+   "outside": 0
+  },
+  {
+   "file": "PAXDAY_H",
+   "column": "PAXUMD",
+   "limits": [
+    0,
+    1440
+   ],
+   "values": 69018,
+   "outside": 0
+  }
+ ],
+ "faults": []
+}

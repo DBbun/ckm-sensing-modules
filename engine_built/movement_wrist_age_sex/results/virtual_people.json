@@ -1,0 +1,3539 @@
+{
+ "note": "SYNTHETIC cohort and streams. Never evidence about real people.",
+ "plan": "movement_wrist_age_sex_20261228_151148.json",
+ "title": "U.S. Population-referenced Percentiles for Wrist-Worn Accelerometer-derived Activity",
+ "plan_drafted_by": "the engine (claude-opus-5-5), checked by code",
+ "seed": 1,
+ "people": 8675,
+ "level1": {
+  "built_from": {
+   "consistent": 56,
+   "of": 56
+  },
+  "held_out": {
+   "consistent": 14,
+   "of": 28
+  }
+ },
+ "by_table": {
+  "Table 2:, built_from": "56 of 56",
+  "Table 2:, held_out": "14 of 28"
+ },
+ "estimates": [
+  {
+   "id": "mims_mean_male_20_29",
+   "group": "Males 20\u201329",
+   "statistic": "mean",
+   "source": 14039,
+   "source_ci": [
+    13675.6227,
+    14402.3773
+   ],
+   "locator": "Table 2: r6",
+   "engine": 14039.0,
+   "engine_ci": [
+    13750.438,
+    14327.562
+   ],
+   "n": 656,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_male_30_39",
+   "group": "Males 30\u201339",
+   "statistic": "mean",
+   "source": 14168,
+   "source_ci": [
+    13904.5808,
+    14431.4192
+   ],
+   "locator": "Table 2: r6",
+   "engine": 14168.0,
+   "engine_ci": [
+    13819.565,
+    14516.435
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_male_40_49",
+   "group": "Males 40\u201349",
+   "statistic": "mean",
+   "source": 13805,
+   "source_ci": [
+    13443.7786,
+    14166.2214
+   ],
+   "locator": "Table 2: r6",
+   "engine": 13805.0,
+   "engine_ci": [
+    13394.128,
+    14215.872
+   ],
+   "n": 714,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_male_50_59",
+   "group": "Males 50\u201359",
+   "statistic": "mean",
+   "source": 12935,
+   "source_ci": [
+    12578.4825,
+    13291.5175
+   ],
+   "locator": "Table 2: r6",
+   "engine": 12935.0,
+   "engine_ci": [
+    12673.481,
+    13196.519
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_male_60_69",
+   "group": "Males 60\u201369",
+   "statistic": "mean",
+   "source": 11725,
+   "source_ci": [
+    11426.1055,
+    12023.8945
+   ],
+   "locator": "Table 2: r6",
+   "engine": 11725.0,
+   "engine_ci": [
+    11459.338,
+    11990.662
+   ],
+   "n": 710,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_male_70_79",
+   "group": "Males 70\u201379",
+   "statistic": "mean",
+   "source": 10124,
+   "source_ci": [
+    9771.7945,
+    10476.2055
+   ],
+   "locator": "Table 2: r6",
+   "engine": 10124.0,
+   "engine_ci": [
+    9913.177,
+    10334.823
+   ],
+   "n": 421,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_male_80plus",
+   "group": "Males 80+",
+   "statistic": "mean",
+   "source": 8660,
+   "source_ci": [
+    8302.6986,
+    9017.3014
+   ],
+   "locator": "Table 2: r6",
+   "engine": 8660.0,
+   "engine_ci": [
+    8398.118,
+    8921.882
+   ],
+   "n": 255,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_female_20_29",
+   "group": "Females 20\u201329",
+   "statistic": "mean",
+   "source": 14478,
+   "source_ci": [
+    14234.1805,
+    14721.8195
+   ],
+   "locator": "Table 2: r6",
+   "engine": 14478.0,
+   "engine_ci": [
+    14147.374,
+    14808.626
+   ],
+   "n": 715,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_female_30_39",
+   "group": "Females 30\u201339",
+   "statistic": "mean",
+   "source": 15082,
+   "source_ci": [
+    14755.47,
+    15408.53
+   ],
+   "locator": "Table 2: r6",
+   "engine": 15082.0,
+   "engine_ci": [
+    14882.116,
+    15281.885
+   ],
+   "n": 759,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_female_40_49",
+   "group": "Females 40\u201349",
+   "statistic": "mean",
+   "source": 14541,
+   "source_ci": [
+    14219.7619,
+    14862.2381
+   ],
+   "locator": "Table 2: r6",
+   "engine": 14541.0,
+   "engine_ci": [
+    14120.647,
+    14961.353
+   ],
+   "n": 779,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_female_50_59",
+   "group": "Females 50\u201359",
+   "statistic": "mean",
+   "source": 14161,
+   "source_ci": [
+    13750.3875,
+    14571.6125
+   ],
+   "locator": "Table 2: r6",
+   "engine": 14161.0,
+   "engine_ci": [
+    13939.421,
+    14382.579
+   ],
+   "n": 761,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_female_60_69",
+   "group": "Females 60\u201369",
+   "statistic": "mean",
+   "source": 13194,
+   "source_ci": [
+    12860.2181,
+    13527.7819
+   ],
+   "locator": "Table 2: r6",
+   "engine": 13194.0,
+   "engine_ci": [
+    12886.315,
+    13501.685
+   ],
+   "n": 775,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_female_70_79",
+   "group": "Females 70\u201379",
+   "statistic": "mean",
+   "source": 11287,
+   "source_ci": [
+    10969.4858,
+    11604.5142
+   ],
+   "locator": "Table 2: r6",
+   "engine": 11287.0,
+   "engine_ci": [
+    10938.386,
+    11635.614
+   ],
+   "n": 459,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_mean_female_80plus",
+   "group": "Females 80+",
+   "statistic": "mean",
+   "source": 9284,
+   "source_ci": [
+    8817.1366,
+    9750.8634
+   ],
+   "locator": "Table 2: r6",
+   "engine": 9284.0,
+   "engine_ci": [
+    8863.95,
+    9704.05
+   ],
+   "n": 277,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_male_20_29",
+   "group": "Males 20\u201329",
+   "statistic": "mean",
+   "source": 910.0,
+   "source_ci": [
+    898.6322,
+    921.3678
+   ],
+   "locator": "Table 2: r7",
+   "engine": 910.0,
+   "engine_ci": [
+    902.161,
+    917.839
+   ],
+   "n": 656,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_male_30_39",
+   "group": "Males 30\u201339",
+   "statistic": "mean",
+   "source": 923.6,
+   "source_ci": [
+    914.5842,
+    932.6158
+   ],
+   "locator": "Table 2: r7",
+   "engine": 923.5,
+   "engine_ci": [
+    912.552,
+    934.448
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_male_40_49",
+   "group": "Males 40\u201349",
+   "statistic": "mean",
+   "source": 919.3,
+   "source_ci": [
+    911.2641,
+    927.3359
+   ],
+   "locator": "Table 2: r7",
+   "engine": 919.3,
+   "engine_ci": [
+    909.788,
+    928.812
+   ],
+   "n": 714,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_male_50_59",
+   "group": "Males 50\u201359",
+   "statistic": "mean",
+   "source": 907.2,
+   "source_ci": [
+    894.4602,
+    919.9398
+   ],
+   "locator": "Table 2: r7",
+   "engine": 907.2,
+   "engine_ci": [
+    899.504,
+    914.895
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_male_60_69",
+   "group": "Males 60\u201369",
+   "statistic": "mean",
+   "source": 869.6,
+   "source_ci": [
+    856.6642,
+    882.5358
+   ],
+   "locator": "Table 2: r7",
+   "engine": 869.6,
+   "engine_ci": [
+    860.393,
+    878.807
+   ],
+   "n": 710,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_male_70_79",
+   "group": "Males 70\u201379",
+   "statistic": "mean",
+   "source": 835.8,
+   "source_ci": [
+    823.8442,
+    847.7558
+   ],
+   "locator": "Table 2: r7",
+   "engine": 835.8,
+   "engine_ci": [
+    828.898,
+    842.702
+   ],
+   "n": 421,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_male_80plus",
+   "group": "Males 80+",
+   "statistic": "mean",
+   "source": 797.3,
+   "source_ci": [
+    778.8763,
+    815.7237
+   ],
+   "locator": "Table 2: r7",
+   "engine": 797.3,
+   "engine_ci": [
+    782.098,
+    812.502
+   ],
+   "n": 255,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_female_20_29",
+   "group": "Females 20\u201329",
+   "statistic": "mean",
+   "source": 898.0,
+   "source_ci": [
+    889.3762,
+    906.6238
+   ],
+   "locator": "Table 2: r7",
+   "engine": 897.9,
+   "engine_ci": [
+    886.438,
+    909.362
+   ],
+   "n": 715,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_female_30_39",
+   "group": "Females 30\u201339",
+   "statistic": "mean",
+   "source": 923.0,
+   "source_ci": [
+    915.5521,
+    930.4479
+   ],
+   "locator": "Table 2: r7",
+   "engine": 923.001,
+   "engine_ci": [
+    914.033,
+    931.968
+   ],
+   "n": 759,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_female_40_49",
+   "group": "Females 40\u201349",
+   "statistic": "mean",
+   "source": 920.0,
+   "source_ci": [
+    912.1601,
+    927.8399
+   ],
+   "locator": "Table 2: r7",
+   "engine": 920.1,
+   "engine_ci": [
+    911.594,
+    928.607
+   ],
+   "n": 779,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_female_50_59",
+   "group": "Females 50\u201359",
+   "statistic": "mean",
+   "source": 915.5,
+   "source_ci": [
+    906.2882,
+    924.7118
+   ],
+   "locator": "Table 2: r7",
+   "engine": 915.5,
+   "engine_ci": [
+    907.41,
+    923.59
+   ],
+   "n": 761,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_female_60_69",
+   "group": "Females 60\u201369",
+   "statistic": "mean",
+   "source": 899.3,
+   "source_ci": [
+    889.3042,
+    909.2958
+   ],
+   "locator": "Table 2: r7",
+   "engine": 899.3,
+   "engine_ci": [
+    893.698,
+    904.902
+   ],
+   "n": 775,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_female_70_79",
+   "group": "Females 70\u201379",
+   "statistic": "mean",
+   "source": 863.8,
+   "source_ci": [
+    854.5882,
+    873.0118
+   ],
+   "locator": "Table 2: r7",
+   "engine": 863.8,
+   "engine_ci": [
+    856.339,
+    871.262
+   ],
+   "n": 459,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "wakewear_mean_female_80plus",
+   "group": "Females 80+",
+   "statistic": "mean",
+   "source": 800.3,
+   "source_ci": [
+    780.7004,
+    819.8996
+   ],
+   "locator": "Table 2: r7",
+   "engine": 800.3,
+   "engine_ci": [
+    782.809,
+    817.791
+   ],
+   "n": 277,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_male_20_29",
+   "group": "Males 20\u201329",
+   "statistic": "mean",
+   "source": 2.4,
+   "source_ci": [
+    1.42,
+    3.38
+   ],
+   "locator": "Table 2: r8",
+   "engine": 2.4,
+   "engine_ci": [
+    1.89,
+    2.91
+   ],
+   "n": 656,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_male_30_39",
+   "group": "Males 30\u201339",
+   "statistic": "mean",
+   "source": 1.0,
+   "source_ci": [
+    0.608,
+    1.392
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.0,
+   "engine_ci": [
+    0.709,
+    1.291
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_male_40_49",
+   "group": "Males 40\u201349",
+   "statistic": "mean",
+   "source": 1.2,
+   "source_ci": [
+    0.808,
+    1.592
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.2,
+   "engine_ci": [
+    0.896,
+    1.504
+   ],
+   "n": 714,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_male_50_59",
+   "group": "Males 50\u201359",
+   "statistic": "mean",
+   "source": 1.1,
+   "source_ci": [
+    0.708,
+    1.492
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.1,
+   "engine_ci": [
+    0.924,
+    1.276
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_male_60_69",
+   "group": "Males 60\u201369",
+   "statistic": "mean",
+   "source": 0.9,
+   "source_ci": [
+    0.312,
+    1.488
+   ],
+   "locator": "Table 2: r8",
+   "engine": 0.9,
+   "engine_ci": [
+    0.678,
+    1.122
+   ],
+   "n": 710,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_male_70_79",
+   "group": "Males 70\u201379",
+   "statistic": "mean",
+   "source": 0.5,
+   "source_ci": [
+    0.108,
+    0.892
+   ],
+   "locator": "Table 2: r8",
+   "engine": 0.5,
+   "engine_ci": [
+    0.37,
+    0.63
+   ],
+   "n": 421,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_male_80plus",
+   "group": "Males 80+",
+   "statistic": "mean",
+   "source": 0.5,
+   "source_ci": [
+    0.108,
+    0.892
+   ],
+   "locator": "Table 2: r8",
+   "engine": 0.5,
+   "engine_ci": [
+    0.264,
+    0.735
+   ],
+   "n": 255,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_female_20_29",
+   "group": "Females 20\u201329",
+   "statistic": "mean",
+   "source": 1.6,
+   "source_ci": [
+    1.208,
+    1.992
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.6,
+   "engine_ci": [
+    1.242,
+    1.958
+   ],
+   "n": 715,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_female_30_39",
+   "group": "Females 30\u201339",
+   "statistic": "mean",
+   "source": 1.6,
+   "source_ci": [
+    1.208,
+    1.992
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.599,
+   "engine_ci": [
+    1.195,
+    2.003
+   ],
+   "n": 759,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_female_40_49",
+   "group": "Females 40\u201349",
+   "statistic": "mean",
+   "source": 1.5,
+   "source_ci": [
+    1.108,
+    1.892
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.5,
+   "engine_ci": [
+    1.226,
+    1.773
+   ],
+   "n": 779,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_female_50_59",
+   "group": "Females 50\u201359",
+   "statistic": "mean",
+   "source": 1.0,
+   "source_ci": [
+    0.608,
+    1.392
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.0,
+   "engine_ci": [
+    0.762,
+    1.238
+   ],
+   "n": 761,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_female_60_69",
+   "group": "Females 60\u201369",
+   "statistic": "mean",
+   "source": 1.3,
+   "source_ci": [
+    0.908,
+    1.692
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.3,
+   "engine_ci": [
+    1.028,
+    1.572
+   ],
+   "n": 775,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_female_70_79",
+   "group": "Females 70\u201379",
+   "statistic": "mean",
+   "source": 0.5,
+   "source_ci": [
+    0.304,
+    0.696
+   ],
+   "locator": "Table 2: r8",
+   "engine": 0.5,
+   "engine_ci": [
+    0.248,
+    0.752
+   ],
+   "n": 459,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "nonwear_mean_female_80plus",
+   "group": "Females 80+",
+   "statistic": "mean",
+   "source": 1.0,
+   "source_ci": [
+    0.412,
+    1.588
+   ],
+   "locator": "Table 2: r8",
+   "engine": 1.0,
+   "engine_ci": [
+    0.714,
+    1.286
+   ],
+   "n": 277,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_male_20_29",
+   "group": "Males 20\u201329",
+   "statistic": "mean",
+   "source": 465.0,
+   "source_ci": [
+    455.0042,
+    474.9958
+   ],
+   "locator": "Table 2: r9",
+   "engine": 465.0,
+   "engine_ci": [
+    457.063,
+    472.937
+   ],
+   "n": 656,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_male_30_39",
+   "group": "Males 30\u201339",
+   "statistic": "mean",
+   "source": 452.4,
+   "source_ci": [
+    443.7762,
+    461.0238
+   ],
+   "locator": "Table 2: r9",
+   "engine": 452.4,
+   "engine_ci": [
+    442.128,
+    462.672
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_male_40_49",
+   "group": "Males 40\u201349",
+   "statistic": "mean",
+   "source": 454.9,
+   "source_ci": [
+    448.0401,
+    461.7599
+   ],
+   "locator": "Table 2: r9",
+   "engine": 454.9,
+   "engine_ci": [
+    445.947,
+    463.853
+   ],
+   "n": 714,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_male_50_59",
+   "group": "Males 50\u201359",
+   "statistic": "mean",
+   "source": 465.6,
+   "source_ci": [
+    453.8402,
+    477.3598
+   ],
+   "locator": "Table 2: r9",
+   "engine": 465.6,
+   "engine_ci": [
+    458.576,
+    472.624
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_male_60_69",
+   "group": "Males 60\u201369",
+   "statistic": "mean",
+   "source": 499.2,
+   "source_ci": [
+    486.4602,
+    511.9398
+   ],
+   "locator": "Table 2: r9",
+   "engine": 499.2,
+   "engine_ci": [
+    489.393,
+    509.007
+   ],
+   "n": 710,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_male_70_79",
+   "group": "Males 70\u201379",
+   "statistic": "mean",
+   "source": 529.4,
+   "source_ci": [
+    518.4242,
+    540.3758
+   ],
+   "locator": "Table 2: r9",
+   "engine": 529.4,
+   "engine_ci": [
+    522.988,
+    535.812
+   ],
+   "n": 421,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_male_80plus",
+   "group": "Males 80+",
+   "statistic": "mean",
+   "source": 566.9,
+   "source_ci": [
+    549.8483,
+    583.9517
+   ],
+   "locator": "Table 2: r9",
+   "engine": 566.9,
+   "engine_ci": [
+    553.362,
+    580.438
+   ],
+   "n": 255,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_female_20_29",
+   "group": "Females 20\u201329",
+   "statistic": "mean",
+   "source": 488.3,
+   "source_ci": [
+    479.6762,
+    496.9238
+   ],
+   "locator": "Table 2: r9",
+   "engine": 488.3,
+   "engine_ci": [
+    476.687,
+    499.913
+   ],
+   "n": 715,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_female_30_39",
+   "group": "Females 30\u201339",
+   "statistic": "mean",
+   "source": 464.8,
+   "source_ci": [
+    457.9401,
+    471.6599
+   ],
+   "locator": "Table 2: r9",
+   "engine": 464.8,
+   "engine_ci": [
+    455.825,
+    473.775
+   ],
+   "n": 759,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_female_40_49",
+   "group": "Females 40\u201349",
+   "statistic": "mean",
+   "source": 465.8,
+   "source_ci": [
+    459.1361,
+    472.4639
+   ],
+   "locator": "Table 2: r9",
+   "engine": 465.8,
+   "engine_ci": [
+    458.103,
+    473.497
+   ],
+   "n": 779,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_female_50_59",
+   "group": "Females 50\u201359",
+   "statistic": "mean",
+   "source": 469.7,
+   "source_ci": [
+    461.2722,
+    478.1278
+   ],
+   "locator": "Table 2: r9",
+   "engine": 469.7,
+   "engine_ci": [
+    462.454,
+    476.946
+   ],
+   "n": 761,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_female_60_69",
+   "group": "Females 60\u201369",
+   "statistic": "mean",
+   "source": 482.3,
+   "source_ci": [
+    473.6762,
+    490.9238
+   ],
+   "locator": "Table 2: r9",
+   "engine": 482.3,
+   "engine_ci": [
+    476.32,
+    488.28
+   ],
+   "n": 775,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_female_70_79",
+   "group": "Females 70\u201379",
+   "statistic": "mean",
+   "source": 513.2,
+   "source_ci": [
+    505.5561,
+    520.8439
+   ],
+   "locator": "Table 2: r9",
+   "engine": 513.2,
+   "engine_ci": [
+    505.299,
+    521.101
+   ],
+   "n": 459,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "sleepwear_mean_female_80plus",
+   "group": "Females 80+",
+   "statistic": "mean",
+   "source": 571.9,
+   "source_ci": [
+    553.2803,
+    590.5197
+   ],
+   "locator": "Table 2: r9",
+   "engine": 571.9,
+   "engine_ci": [
+    554.72,
+    589.08
+   ],
+   "n": 277,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_male_20_29",
+   "group": "Males 20\u201329",
+   "statistic": "mean",
+   "source": 62.6,
+   "source_ci": [
+    60.836,
+    64.364
+   ],
+   "locator": "Table 2: r10",
+   "engine": 62.6,
+   "engine_ci": [
+    60.936,
+    64.264
+   ],
+   "n": 656,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_male_30_39",
+   "group": "Males 30\u201339",
+   "statistic": "mean",
+   "source": 63.1,
+   "source_ci": [
+    61.532,
+    64.668
+   ],
+   "locator": "Table 2: r10",
+   "engine": 63.1,
+   "engine_ci": [
+    61.337,
+    64.863
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_male_40_49",
+   "group": "Males 40\u201349",
+   "statistic": "mean",
+   "source": 64.6,
+   "source_ci": [
+    62.64,
+    66.56
+   ],
+   "locator": "Table 2: r10",
+   "engine": 64.6,
+   "engine_ci": [
+    62.392,
+    66.808
+   ],
+   "n": 714,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_male_50_59",
+   "group": "Males 50\u201359",
+   "statistic": "mean",
+   "source": 66.1,
+   "source_ci": [
+    64.336,
+    67.864
+   ],
+   "locator": "Table 2: r10",
+   "engine": 66.1,
+   "engine_ci": [
+    63.857,
+    68.343
+   ],
+   "n": 697,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_male_60_69",
+   "group": "Males 60\u201369",
+   "statistic": "mean",
+   "source": 70.3,
+   "source_ci": [
+    68.144,
+    72.456
+   ],
+   "locator": "Table 2: r10",
+   "engine": 70.3,
+   "engine_ci": [
+    67.631,
+    72.969
+   ],
+   "n": 710,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_male_70_79",
+   "group": "Males 70\u201379",
+   "statistic": "mean",
+   "source": 74.3,
+   "source_ci": [
+    72.144,
+    76.456
+   ],
+   "locator": "Table 2: r10",
+   "engine": 74.3,
+   "engine_ci": [
+    72.147,
+    76.453
+   ],
+   "n": 421,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_male_80plus",
+   "group": "Males 80+",
+   "statistic": "mean",
+   "source": 75.3,
+   "source_ci": [
+    72.3601,
+    78.2399
+   ],
+   "locator": "Table 2: r10",
+   "engine": 75.3,
+   "engine_ci": [
+    72.123,
+    78.477
+   ],
+   "n": 255,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_female_20_29",
+   "group": "Females 20\u201329",
+   "statistic": "mean",
+   "source": 52.2,
+   "source_ci": [
+    51.024,
+    53.376
+   ],
+   "locator": "Table 2: r10",
+   "engine": 52.2,
+   "engine_ci": [
+    50.923,
+    53.477
+   ],
+   "n": 715,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_female_30_39",
+   "group": "Females 30\u201339",
+   "statistic": "mean",
+   "source": 50.6,
+   "source_ci": [
+    49.228,
+    51.972
+   ],
+   "locator": "Table 2: r10",
+   "engine": 50.6,
+   "engine_ci": [
+    48.657,
+    52.543
+   ],
+   "n": 759,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_female_40_49",
+   "group": "Females 40\u201349",
+   "statistic": "mean",
+   "source": 52.6,
+   "source_ci": [
+    50.836,
+    54.364
+   ],
+   "locator": "Table 2: r10",
+   "engine": 52.6,
+   "engine_ci": [
+    51.134,
+    54.066
+   ],
+   "n": 779,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_female_50_59",
+   "group": "Females 50\u201359",
+   "statistic": "mean",
+   "source": 53.8,
+   "source_ci": [
+    51.644,
+    55.956
+   ],
+   "locator": "Table 2: r10",
+   "engine": 53.8,
+   "engine_ci": [
+    52.013,
+    55.587
+   ],
+   "n": 761,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_female_60_69",
+   "group": "Females 60\u201369",
+   "statistic": "mean",
+   "source": 57.1,
+   "source_ci": [
+    55.14,
+    59.06
+   ],
+   "locator": "Table 2: r10",
+   "engine": 57.1,
+   "engine_ci": [
+    55.786,
+    58.414
+   ],
+   "n": 775,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_female_70_79",
+   "group": "Females 70\u201379",
+   "statistic": "mean",
+   "source": 62.5,
+   "source_ci": [
+    59.5601,
+    65.4399
+   ],
+   "locator": "Table 2: r10",
+   "engine": 62.5,
+   "engine_ci": [
+    59.642,
+    65.358
+   ],
+   "n": 459,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "unknown_mean_female_80plus",
+   "group": "Females 80+",
+   "statistic": "mean",
+   "source": 66.8,
+   "source_ci": [
+    64.0561,
+    69.5439
+   ],
+   "locator": "Table 2: r10",
+   "engine": 66.8,
+   "engine_ci": [
+    64.123,
+    69.477
+   ],
+   "n": 277,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_male_20_29",
+   "group": "Males 20\u201329",
+   "statistic": "mean",
+   "source": 4.7,
+   "source_ci": [
+    4.504,
+    4.896
+   ],
+   "locator": "Table 2: r11",
+   "engine": 5.965,
+   "engine_ci": [
+    5.857,
+    6.073
+   ],
+   "n": 656,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_male_30_39",
+   "group": "Males 30\u201339",
+   "statistic": "mean",
+   "source": 5.0,
+   "source_ci": [
+    4.804,
+    5.196
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.138,
+   "engine_ci": [
+    6.013,
+    6.263
+   ],
+   "n": 697,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_male_40_49",
+   "group": "Males 40\u201349",
+   "statistic": "mean",
+   "source": 5.2,
+   "source_ci": [
+    5.004,
+    5.396
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.44,
+   "engine_ci": [
+    6.349,
+    6.53
+   ],
+   "n": 714,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_male_50_59",
+   "group": "Males 50\u201359",
+   "statistic": "mean",
+   "source": 5.5,
+   "source_ci": [
+    5.304,
+    5.696
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.34,
+   "engine_ci": [
+    6.244,
+    6.436
+   ],
+   "n": 697,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_male_60_69",
+   "group": "Males 60\u201369",
+   "statistic": "mean",
+   "source": 5.7,
+   "source_ci": [
+    5.504,
+    5.896
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.579,
+   "engine_ci": [
+    6.478,
+    6.68
+   ],
+   "n": 710,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_male_70_79",
+   "group": "Males 70\u201379",
+   "statistic": "mean",
+   "source": 6.1,
+   "source_ci": [
+    5.904,
+    6.296
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.665,
+   "engine_ci": [
+    6.556,
+    6.774
+   ],
+   "n": 421,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_male_80plus",
+   "group": "Males 80+",
+   "statistic": "mean",
+   "source": 6.3,
+   "source_ci": [
+    6.104,
+    6.496
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.663,
+   "engine_ci": [
+    6.524,
+    6.801
+   ],
+   "n": 255,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_female_20_29",
+   "group": "Females 20\u201329",
+   "statistic": "mean",
+   "source": 5.1,
+   "source_ci": [
+    4.904,
+    5.296
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.12,
+   "engine_ci": [
+    6.03,
+    6.211
+   ],
+   "n": 715,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_female_30_39",
+   "group": "Females 30\u201339",
+   "statistic": "mean",
+   "source": 5.2,
+   "source_ci": [
+    5.004,
+    5.396
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.171,
+   "engine_ci": [
+    6.067,
+    6.276
+   ],
+   "n": 759,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_female_40_49",
+   "group": "Females 40\u201349",
+   "statistic": "mean",
+   "source": 5.5,
+   "source_ci": [
+    5.304,
+    5.696
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.331,
+   "engine_ci": [
+    6.239,
+    6.424
+   ],
+   "n": 779,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_female_50_59",
+   "group": "Females 50\u201359",
+   "statistic": "mean",
+   "source": 5.8,
+   "source_ci": [
+    5.604,
+    5.996
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.48,
+   "engine_ci": [
+    6.351,
+    6.609
+   ],
+   "n": 761,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_female_60_69",
+   "group": "Females 60\u201369",
+   "statistic": "mean",
+   "source": 5.9,
+   "source_ci": [
+    5.704,
+    6.096
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.657,
+   "engine_ci": [
+    6.568,
+    6.746
+   ],
+   "n": 775,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_female_70_79",
+   "group": "Females 70\u201379",
+   "statistic": "mean",
+   "source": 5.9,
+   "source_ci": [
+    5.704,
+    6.096
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.597,
+   "engine_ci": [
+    6.488,
+    6.706
+   ],
+   "n": 459,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "validdays_mean_female_80plus",
+   "group": "Females 80+",
+   "statistic": "mean",
+   "source": 6.0,
+   "source_ci": [
+    5.804,
+    6.196
+   ],
+   "locator": "Table 2: r11",
+   "engine": 6.783,
+   "engine_ci": [
+    6.638,
+    6.929
+   ],
+   "n": 277,
+   "label": "differs",
+   "part": "held_out",
+   "real_data": "consistent"
+  }
+ ],
+ "provenance_counts": {
+  "observed": 70,
+  "derived": 4,
+  "assumed": 19
+ },
+ "provenance": [
+  {
+   "kind": "assumed",
+   "what": "share age=20_29",
+   "value": 1371.0,
+   "basis": "sum of males 680 and females 691 aged 20\u201329 in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "share age=30_39",
+   "value": 1456.0,
+   "basis": "sum of males 702 and females 754 aged 30\u201339 in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "share age=40_49",
+   "value": 1493.0,
+   "basis": "sum of males 688 and females 805 aged 40\u201349 in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "share age=50_59",
+   "value": 1458.0,
+   "basis": "sum of males 679 and females 779 aged 50\u201359 in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "share age=60_69",
+   "value": 1485.0,
+   "basis": "sum of males 721 and females 764 aged 60\u201369 in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "share age=70_79",
+   "value": 880.0,
+   "basis": "sum of males 426 and females 454 aged 70\u201379 in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "share age=80plus",
+   "value": 532.0,
+   "basis": "sum of males 254 and females 278 aged 80+ in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "share sex=male",
+   "value": 4150.0,
+   "basis": "sum of male age-group counts in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "share sex=female",
+   "value": 4525.0,
+   "basis": "sum of female age-group counts in Table 2: r3"
+  },
+  {
+   "kind": "assumed",
+   "what": "joint distribution of age, sex",
+   "value": "independent",
+   "basis": "the paper gives each one alone"
+  },
+  {
+   "kind": "assumed",
+   "what": "survey design effect",
+   "value": 1.3,
+   "basis": "NHANES complex multistage design typically widens standard errors by about 1.2\u20131.4 times"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_male_20_29",
+   "value": 14039,
+   "basis": "Table 2: r6 (mims_mean_male_20_29)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_male_30_39",
+   "value": 14168,
+   "basis": "Table 2: r6 (mims_mean_male_30_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_male_40_49",
+   "value": 13805,
+   "basis": "Table 2: r6 (mims_mean_male_40_49)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_male_50_59",
+   "value": 12935,
+   "basis": "Table 2: r6 (mims_mean_male_50_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_male_60_69",
+   "value": 11725,
+   "basis": "Table 2: r6 (mims_mean_male_60_69)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_male_70_79",
+   "value": 10124,
+   "basis": "Table 2: r6 (mims_mean_male_70_79)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_male_80plus",
+   "value": 8660,
+   "basis": "Table 2: r6 (mims_mean_male_80plus)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_female_20_29",
+   "value": 14478,
+   "basis": "Table 2: r6 (mims_mean_female_20_29)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_female_30_39",
+   "value": 15082,
+   "basis": "Table 2: r6 (mims_mean_female_30_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_female_40_49",
+   "value": 14541,
+   "basis": "Table 2: r6 (mims_mean_female_40_49)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_female_50_59",
+   "value": 14161,
+   "basis": "Table 2: r6 (mims_mean_female_50_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_female_60_69",
+   "value": 13194,
+   "basis": "Table 2: r6 (mims_mean_female_60_69)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_female_70_79",
+   "value": 11287,
+   "basis": "Table 2: r6 (mims_mean_female_70_79)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_mean_female_80plus",
+   "value": 9284,
+   "basis": "Table 2: r6 (mims_mean_female_80plus)"
+  },
+  {
+   "kind": "observed",
+   "what": "people in male_20_29",
+   "value": 680.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in male_30_39",
+   "value": 702.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in male_40_49",
+   "value": 688.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in male_50_59",
+   "value": 679.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in male_60_69",
+   "value": 721.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in male_70_79",
+   "value": 426.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in male_80plus",
+   "value": 254.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in female_20_29",
+   "value": 691.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in female_30_39",
+   "value": 754.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in female_40_49",
+   "value": 805.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in female_50_59",
+   "value": 779.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in female_60_69",
+   "value": 764.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in female_70_79",
+   "value": 454.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "observed",
+   "what": "people in female_80plus",
+   "value": 278.0,
+   "basis": "Table 2: r3"
+  },
+  {
+   "kind": "derived",
+   "what": "person-to-person SD, movement, all",
+   "value": 3884.34,
+   "basis": "reported interval, n and design effect, less the spread between groups"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_male_20_29",
+   "value": 465.0,
+   "basis": "Table 2: r9 (sleepwear_mean_male_20_29)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_male_30_39",
+   "value": 452.4,
+   "basis": "Table 2: r9 (sleepwear_mean_male_30_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_male_40_49",
+   "value": 454.9,
+   "basis": "Table 2: r9 (sleepwear_mean_male_40_49)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_male_50_59",
+   "value": 465.6,
+   "basis": "Table 2: r9 (sleepwear_mean_male_50_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_male_60_69",
+   "value": 499.2,
+   "basis": "Table 2: r9 (sleepwear_mean_male_60_69)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_male_70_79",
+   "value": 529.4,
+   "basis": "Table 2: r9 (sleepwear_mean_male_70_79)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_male_80plus",
+   "value": 566.9,
+   "basis": "Table 2: r9 (sleepwear_mean_male_80plus)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_female_20_29",
+   "value": 488.3,
+   "basis": "Table 2: r9 (sleepwear_mean_female_20_29)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_female_30_39",
+   "value": 464.8,
+   "basis": "Table 2: r9 (sleepwear_mean_female_30_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_female_40_49",
+   "value": 465.8,
+   "basis": "Table 2: r9 (sleepwear_mean_female_40_49)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_female_50_59",
+   "value": 469.7,
+   "basis": "Table 2: r9 (sleepwear_mean_female_50_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_female_60_69",
+   "value": 482.3,
+   "basis": "Table 2: r9 (sleepwear_mean_female_60_69)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_female_70_79",
+   "value": 513.2,
+   "basis": "Table 2: r9 (sleepwear_mean_female_70_79)"
+  },
+  {
+   "kind": "observed",
+   "what": "sleepwear_mean_female_80plus",
+   "value": 571.9,
+   "basis": "Table 2: r9 (sleepwear_mean_female_80plus)"
+  },
+  {
+   "kind": "derived",
+   "what": "person-to-person SD, sleep, all",
+   "value": 108.53,
+   "basis": "reported interval, n and design effect, less the spread between groups"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_male_20_29",
+   "value": 2.4,
+   "basis": "Table 2: r8 (nonwear_mean_male_20_29)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_male_30_39",
+   "value": 1.0,
+   "basis": "Table 2: r8 (nonwear_mean_male_30_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_male_40_49",
+   "value": 1.2,
+   "basis": "Table 2: r8 (nonwear_mean_male_40_49)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_male_50_59",
+   "value": 1.1,
+   "basis": "Table 2: r8 (nonwear_mean_male_50_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_male_60_69",
+   "value": 0.9,
+   "basis": "Table 2: r8 (nonwear_mean_male_60_69)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_male_70_79",
+   "value": 0.5,
+   "basis": "Table 2: r8 (nonwear_mean_male_70_79)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_male_80plus",
+   "value": 0.5,
+   "basis": "Table 2: r8 (nonwear_mean_male_80plus)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_female_20_29",
+   "value": 1.6,
+   "basis": "Table 2: r8 (nonwear_mean_female_20_29)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_female_30_39",
+   "value": 1.6,
+   "basis": "Table 2: r8 (nonwear_mean_female_30_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_female_40_49",
+   "value": 1.5,
+   "basis": "Table 2: r8 (nonwear_mean_female_40_49)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_female_50_59",
+   "value": 1.0,
+   "basis": "Table 2: r8 (nonwear_mean_female_50_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_female_60_69",
+   "value": 1.3,
+   "basis": "Table 2: r8 (nonwear_mean_female_60_69)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_female_70_79",
+   "value": 0.5,
+   "basis": "Table 2: r8 (nonwear_mean_female_70_79)"
+  },
+  {
+   "kind": "observed",
+   "what": "nonwear_mean_female_80plus",
+   "value": 1.0,
+   "basis": "Table 2: r8 (nonwear_mean_female_80plus)"
+  },
+  {
+   "kind": "derived",
+   "what": "person-to-person SD, nonwear, all",
+   "value": 5.6,
+   "basis": "reported interval, n and design effect, less the spread between groups"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_male_20_29",
+   "value": 62.6,
+   "basis": "Table 2: r10 (unknown_mean_male_20_29)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_male_30_39",
+   "value": 63.1,
+   "basis": "Table 2: r10 (unknown_mean_male_30_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_male_40_49",
+   "value": 64.6,
+   "basis": "Table 2: r10 (unknown_mean_male_40_49)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_male_50_59",
+   "value": 66.1,
+   "basis": "Table 2: r10 (unknown_mean_male_50_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_male_60_69",
+   "value": 70.3,
+   "basis": "Table 2: r10 (unknown_mean_male_60_69)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_male_70_79",
+   "value": 74.3,
+   "basis": "Table 2: r10 (unknown_mean_male_70_79)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_male_80plus",
+   "value": 75.3,
+   "basis": "Table 2: r10 (unknown_mean_male_80plus)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_female_20_29",
+   "value": 52.2,
+   "basis": "Table 2: r10 (unknown_mean_female_20_29)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_female_30_39",
+   "value": 50.6,
+   "basis": "Table 2: r10 (unknown_mean_female_30_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_female_40_49",
+   "value": 52.6,
+   "basis": "Table 2: r10 (unknown_mean_female_40_49)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_female_50_59",
+   "value": 53.8,
+   "basis": "Table 2: r10 (unknown_mean_female_50_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_female_60_69",
+   "value": 57.1,
+   "basis": "Table 2: r10 (unknown_mean_female_60_69)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_female_70_79",
+   "value": 62.5,
+   "basis": "Table 2: r10 (unknown_mean_female_70_79)"
+  },
+  {
+   "kind": "observed",
+   "what": "unknown_mean_female_80plus",
+   "value": 66.8,
+   "basis": "Table 2: r10 (unknown_mean_female_80plus)"
+  },
+  {
+   "kind": "derived",
+   "what": "person-to-person SD, unknown, all",
+   "value": 21.96,
+   "basis": "reported interval, n and design effect, less the spread between groups"
+  },
+  {
+   "kind": "assumed",
+   "what": "sleep with movement",
+   "value": -0.3,
+   "basis": "correlation between people; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "race",
+   "value": "not used",
+   "basis": "the study does not report by race; the column holds one code so that a module that reads it can run"
+  },
+  {
+   "kind": "assumed",
+   "what": "stream: sleep and unknown minutes from day to day",
+   "value": "50 and 8",
+   "basis": "SD in minutes; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "day-to-day spread of movement, percent",
+   "value": 25.0,
+   "basis": "typical within-person day-to-day variation of daily wrist accelerometer volume in adults"
+  },
+  {
+   "kind": "assumed",
+   "what": "income",
+   "value": "even shares",
+   "basis": "not taken from the study and not linked to movement"
+  },
+  {
+   "kind": "assumed",
+   "what": "schooling",
+   "value": "even shares",
+   "basis": "not taken from the study and not linked to movement"
+  },
+  {
+   "kind": "assumed",
+   "what": "partner",
+   "value": "even shares",
+   "basis": "not taken from the study and not linked to movement"
+  },
+  {
+   "kind": "assumed",
+   "what": "weight group",
+   "value": "even shares",
+   "basis": "not taken from the study and not linked to movement"
+  }
+ ],
+ "level2_stress": {
+  "half of the worn days lost at random": {
+   "mims_mean_male_20_29": {
+    "base": 14039.0,
+    "stressed": 14068.245,
+    "n": 627
+   },
+   "wakewear_mean_male_20_29": {
+    "base": 910.0,
+    "stressed": 910.222,
+    "n": 627
+   },
+   "nonwear_mean_male_20_29": {
+    "base": 2.4,
+    "stressed": 2.242,
+    "n": 627
+   },
+   "sleepwear_mean_male_20_29": {
+    "base": 465.0,
+    "stressed": 464.922,
+    "n": 627
+   },
+   "unknown_mean_male_20_29": {
+    "base": 62.6,
+    "stressed": 62.614,
+    "n": 627
+   },
+   "validdays_mean_male_20_29": {
+    "base": 5.965,
+    "stressed": 3.107,
+    "n": 627
+   },
+   "mims_mean_male_30_39": {
+    "base": 14168.0,
+    "stressed": 14233.438,
+    "n": 666
+   },
+   "wakewear_mean_male_30_39": {
+    "base": 923.5,
+    "stressed": 923.522,
+    "n": 666
+   },
+   "nonwear_mean_male_30_39": {
+    "base": 1.0,
+    "stressed": 0.99,
+    "n": 666
+   },
+   "sleepwear_mean_male_30_39": {
+    "base": 452.4,
+    "stressed": 452.425,
+    "n": 666
+   },
+   "unknown_mean_male_30_39": {
+    "base": 63.1,
+    "stressed": 63.063,
+    "n": 666
+   },
+   "validdays_mean_male_30_39": {
+    "base": 6.138,
+    "stressed": 3.218,
+    "n": 666
+   },
+   "mims_mean_male_40_49": {
+    "base": 13805.0,
+    "stressed": 13715.015,
+    "n": 698
+   },
+   "wakewear_mean_male_40_49": {
+    "base": 919.3,
+    "stressed": 920.32,
+    "n": 698
+   },
+   "nonwear_mean_male_40_49": {
+    "base": 1.2,
+    "stressed": 1.263,
+    "n": 698
+   },
+   "sleepwear_mean_male_40_49": {
+    "base": 454.9,
+    "stressed": 453.998,
+    "n": 698
+   },
+   "unknown_mean_male_40_49": {
+    "base": 64.6,
+    "stressed": 64.419,
+    "n": 698
+   },
+   "validdays_mean_male_40_49": {
+    "base": 6.44,
+    "stressed": 3.33,
+    "n": 698
+   },
+   "mims_mean_male_50_59": {
+    "base": 12935.0,
+    "stressed": 12911.719,
+    "n": 670
+   },
+   "wakewear_mean_male_50_59": {
+    "base": 907.2,
+    "stressed": 907.106,
+    "n": 670
+   },
+   "nonwear_mean_male_50_59": {
+    "base": 1.1,
+    "stressed": 1.133,
+    "n": 670
+   },
+   "sleepwear_mean_male_50_59": {
+    "base": 465.6,
+    "stressed": 465.908,
+    "n": 670
+   },
+   "unknown_mean_male_50_59": {
+    "base": 66.1,
+    "stressed": 65.852,
+    "n": 670
+   },
+   "validdays_mean_male_50_59": {
+    "base": 6.34,
+    "stressed": 3.312,
+    "n": 670
+   },
+   "mims_mean_male_60_69": {
+    "base": 11725.0,
+    "stressed": 11745.345,
+    "n": 690
+   },
+   "wakewear_mean_male_60_69": {
+    "base": 869.6,
+    "stressed": 870.606,
+    "n": 690
+   },
+   "nonwear_mean_male_60_69": {
+    "base": 0.9,
+    "stressed": 0.889,
+    "n": 690
+   },
+   "sleepwear_mean_male_60_69": {
+    "base": 499.2,
+    "stressed": 498.308,
+    "n": 690
+   },
+   "unknown_mean_male_60_69": {
+    "base": 70.3,
+    "stressed": 70.196,
+    "n": 690
+   },
+   "validdays_mean_male_60_69": {
+    "base": 6.579,
+    "stressed": 3.41,
+    "n": 690
+   },
+   "mims_mean_male_70_79": {
+    "base": 10124.0,
+    "stressed": 10245.813,
+    "n": 412
+   },
+   "wakewear_mean_male_70_79": {
+    "base": 835.8,
+    "stressed": 834.093,
+    "n": 412
+   },
+   "nonwear_mean_male_70_79": {
+    "base": 0.5,
+    "stressed": 0.473,
+    "n": 412
+   },
+   "sleepwear_mean_male_70_79": {
+    "base": 529.4,
+    "stressed": 530.836,
+    "n": 412
+   },
+   "unknown_mean_male_70_79": {
+    "base": 74.3,
+    "stressed": 74.599,
+    "n": 412
+   },
+   "validdays_mean_male_70_79": {
+    "base": 6.665,
+    "stressed": 3.352,
+    "n": 412
+   },
+   "mims_mean_male_80plus": {
+    "base": 8660.0,
+    "stressed": 8548.669,
+    "n": 251
+   },
+   "wakewear_mean_male_80plus": {
+    "base": 797.3,
+    "stressed": 800.594,
+    "n": 251
+   },
+   "nonwear_mean_male_80plus": {
+    "base": 0.5,
+    "stressed": 0.442,
+    "n": 251
+   },
+   "sleepwear_mean_male_80plus": {
+    "base": 566.9,
+    "stressed": 563.621,
+    "n": 251
+   },
+   "unknown_mean_male_80plus": {
+    "base": 75.3,
+    "stressed": 75.344,
+    "n": 251
+   },
+   "validdays_mean_male_80plus": {
+    "base": 6.663,
+    "stressed": 3.351,
+    "n": 251
+   },
+   "mims_mean_female_20_29": {
+    "base": 14478.0,
+    "stressed": 14474.009,
+    "n": 679
+   },
+   "wakewear_mean_female_20_29": {
+    "base": 897.9,
+    "stressed": 899.906,
+    "n": 679
+   },
+   "nonwear_mean_female_20_29": {
+    "base": 1.6,
+    "stressed": 1.684,
+    "n": 679
+   },
+   "sleepwear_mean_female_20_29": {
+    "base": 488.3,
+    "stressed": 486.012,
+    "n": 679
+   },
+   "unknown_mean_female_20_29": {
+    "base": 52.2,
+    "stressed": 52.398,
+    "n": 679
+   },
+   "validdays_mean_female_20_29": {
+    "base": 6.12,
+    "stressed": 3.271,
+    "n": 679
+   },
+   "mims_mean_female_30_39": {
+    "base": 15082.0,
+    "stressed": 15005.577,
+    "n": 725
+   },
+   "wakewear_mean_female_30_39": {
+    "base": 923.001,
+    "stressed": 922.942,
+    "n": 725
+   },
+   "nonwear_mean_female_30_39": {
+    "base": 1.599,
+    "stressed": 1.554,
+    "n": 725
+   },
+   "sleepwear_mean_female_30_39": {
+    "base": 464.8,
+    "stressed": 464.709,
+    "n": 725
+   },
+   "unknown_mean_female_30_39": {
+    "base": 50.6,
+    "stressed": 50.795,
+    "n": 725
+   },
+   "validdays_mean_female_30_39": {
+    "base": 6.171,
+    "stressed": 3.251,
+    "n": 725
+   },
+   "mims_mean_female_40_49": {
+    "base": 14541.0,
+    "stressed": 14550.614,
+    "n": 751
+   },
+   "wakewear_mean_female_40_49": {
+    "base": 920.1,
+    "stressed": 920.638,
+    "n": 751
+   },
+   "nonwear_mean_female_40_49": {
+    "base": 1.5,
+    "stressed": 1.556,
+    "n": 751
+   },
+   "sleepwear_mean_female_40_49": {
+    "base": 465.8,
+    "stressed": 464.944,
+    "n": 751
+   },
+   "unknown_mean_female_40_49": {
+    "base": 52.6,
+    "stressed": 52.862,
+    "n": 751
+   },
+   "validdays_mean_female_40_49": {
+    "base": 6.331,
+    "stressed": 3.205,
+    "n": 751
+   },
+   "mims_mean_female_50_59": {
+    "base": 14161.0,
+    "stressed": 14239.519,
+    "n": 735
+   },
+   "wakewear_mean_female_50_59": {
+    "base": 915.5,
+    "stressed": 915.425,
+    "n": 735
+   },
+   "nonwear_mean_female_50_59": {
+    "base": 1.0,
+    "stressed": 0.968,
+    "n": 735
+   },
+   "sleepwear_mean_female_50_59": {
+    "base": 469.7,
+    "stressed": 470.066,
+    "n": 735
+   },
+   "unknown_mean_female_50_59": {
+    "base": 53.8,
+    "stressed": 53.541,
+    "n": 735
+   },
+   "validdays_mean_female_50_59": {
+    "base": 6.48,
+    "stressed": 3.324,
+    "n": 735
+   },
+   "mims_mean_female_60_69": {
+    "base": 13194.0,
+    "stressed": 13089.119,
+    "n": 762
+   },
+   "wakewear_mean_female_60_69": {
+    "base": 899.3,
+    "stressed": 900.923,
+    "n": 762
+   },
+   "nonwear_mean_female_60_69": {
+    "base": 1.3,
+    "stressed": 1.286,
+    "n": 762
+   },
+   "sleepwear_mean_female_60_69": {
+    "base": 482.3,
+    "stressed": 480.952,
+    "n": 762
+   },
+   "unknown_mean_female_60_69": {
+    "base": 57.1,
+    "stressed": 56.838,
+    "n": 762
+   },
+   "validdays_mean_female_60_69": {
+    "base": 6.657,
+    "stressed": 3.392,
+    "n": 762
+   },
+   "mims_mean_female_70_79": {
+    "base": 11287.0,
+    "stressed": 11285.276,
+    "n": 447
+   },
+   "wakewear_mean_female_70_79": {
+    "base": 863.8,
+    "stressed": 864.665,
+    "n": 447
+   },
+   "nonwear_mean_female_70_79": {
+    "base": 0.5,
+    "stressed": 0.542,
+    "n": 447
+   },
+   "sleepwear_mean_female_70_79": {
+    "base": 513.2,
+    "stressed": 512.112,
+    "n": 447
+   },
+   "unknown_mean_female_70_79": {
+    "base": 62.5,
+    "stressed": 62.681,
+    "n": 447
+   },
+   "validdays_mean_female_70_79": {
+    "base": 6.597,
+    "stressed": 3.365,
+    "n": 447
+   },
+   "mims_mean_female_80plus": {
+    "base": 9284.0,
+    "stressed": 9272.359,
+    "n": 272
+   },
+   "wakewear_mean_female_80plus": {
+    "base": 800.3,
+    "stressed": 800.662,
+    "n": 272
+   },
+   "nonwear_mean_female_80plus": {
+    "base": 1.0,
+    "stressed": 1.072,
+    "n": 272
+   },
+   "sleepwear_mean_female_80plus": {
+    "base": 571.9,
+    "stressed": 571.497,
+    "n": 272
+   },
+   "unknown_mean_female_80plus": {
+    "base": 66.8,
+    "stressed": 66.769,
+    "n": 272
+   },
+   "validdays_mean_female_80plus": {
+    "base": 6.783,
+    "stressed": 3.335,
+    "n": 272
+   }
+  },
+  "device left off on quieter days": {
+   "mims_mean_male_20_29": {
+    "base": 14039.0,
+    "stressed": 15270.966,
+    "n": 656
+   },
+   "wakewear_mean_male_20_29": {
+    "base": 910.0,
+    "stressed": 909.963,
+    "n": 656
+   },
+   "nonwear_mean_male_20_29": {
+    "base": 2.4,
+    "stressed": 2.437,
+    "n": 656
+   },
+   "sleepwear_mean_male_20_29": {
+    "base": 465.0,
+    "stressed": 465.068,
+    "n": 656
+   },
+   "unknown_mean_male_20_29": {
+    "base": 62.6,
+    "stressed": 62.532,
+    "n": 656
+   },
+   "validdays_mean_male_20_29": {
+    "base": 5.965,
+    "stressed": 4.125,
+    "n": 656
+   },
+   "mims_mean_male_30_39": {
+    "base": 14168.0,
+    "stressed": 15466.0,
+    "n": 697
+   },
+   "wakewear_mean_male_30_39": {
+    "base": 923.5,
+    "stressed": 923.135,
+    "n": 697
+   },
+   "nonwear_mean_male_30_39": {
+    "base": 1.0,
+    "stressed": 1.034,
+    "n": 697
+   },
+   "sleepwear_mean_male_30_39": {
+    "base": 452.4,
+    "stressed": 452.589,
+    "n": 697
+   },
+   "unknown_mean_male_30_39": {
+    "base": 63.1,
+    "stressed": 63.242,
+    "n": 697
+   },
+   "validdays_mean_male_30_39": {
+    "base": 6.138,
+    "stressed": 4.254,
+    "n": 697
+   },
+   "mims_mean_male_40_49": {
+    "base": 13805.0,
+    "stressed": 15030.075,
+    "n": 714
+   },
+   "wakewear_mean_male_40_49": {
+    "base": 919.3,
+    "stressed": 919.519,
+    "n": 714
+   },
+   "nonwear_mean_male_40_49": {
+    "base": 1.2,
+    "stressed": 1.19,
+    "n": 714
+   },
+   "sleepwear_mean_male_40_49": {
+    "base": 454.9,
+    "stressed": 454.672,
+    "n": 714
+   },
+   "unknown_mean_male_40_49": {
+    "base": 64.6,
+    "stressed": 64.619,
+    "n": 714
+   },
+   "validdays_mean_male_40_49": {
+    "base": 6.44,
+    "stressed": 4.538,
+    "n": 714
+   },
+   "mims_mean_male_50_59": {
+    "base": 12935.0,
+    "stressed": 14096.878,
+    "n": 697
+   },
+   "wakewear_mean_male_50_59": {
+    "base": 907.2,
+    "stressed": 907.02,
+    "n": 697
+   },
+   "nonwear_mean_male_50_59": {
+    "base": 1.1,
+    "stressed": 1.08,
+    "n": 697
+   },
+   "sleepwear_mean_male_50_59": {
+    "base": 465.6,
+    "stressed": 465.862,
+    "n": 697
+   },
+   "unknown_mean_male_50_59": {
+    "base": 66.1,
+    "stressed": 66.039,
+    "n": 697
+   },
+   "validdays_mean_male_50_59": {
+    "base": 6.34,
+    "stressed": 4.461,
+    "n": 697
+   },
+   "mims_mean_male_60_69": {
+    "base": 11725.0,
+    "stressed": 12771.479,
+    "n": 710
+   },
+   "wakewear_mean_male_60_69": {
+    "base": 869.6,
+    "stressed": 869.859,
+    "n": 710
+   },
+   "nonwear_mean_male_60_69": {
+    "base": 0.9,
+    "stressed": 0.902,
+    "n": 710
+   },
+   "sleepwear_mean_male_60_69": {
+    "base": 499.2,
+    "stressed": 498.93,
+    "n": 710
+   },
+   "unknown_mean_male_60_69": {
+    "base": 70.3,
+    "stressed": 70.309,
+    "n": 710
+   },
+   "validdays_mean_male_60_69": {
+    "base": 6.579,
+    "stressed": 4.582,
+    "n": 710
+   },
+   "mims_mean_male_70_79": {
+    "base": 10124.0,
+    "stressed": 11021.319,
+    "n": 421
+   },
+   "wakewear_mean_male_70_79": {
+    "base": 835.8,
+    "stressed": 835.323,
+    "n": 421
+   },
+   "nonwear_mean_male_70_79": {
+    "base": 0.5,
+    "stressed": 0.495,
+    "n": 421
+   },
+   "sleepwear_mean_male_70_79": {
+    "base": 529.4,
+    "stressed": 529.925,
+    "n": 421
+   },
+   "unknown_mean_male_70_79": {
+    "base": 74.3,
+    "stressed": 74.256,
+    "n": 421
+   },
+   "validdays_mean_male_70_79": {
+    "base": 6.665,
+    "stressed": 4.663,
+    "n": 421
+   },
+   "mims_mean_male_80plus": {
+    "base": 8660.0,
+    "stressed": 9469.934,
+    "n": 255
+   },
+   "wakewear_mean_male_80plus": {
+    "base": 797.3,
+    "stressed": 798.217,
+    "n": 255
+   },
+   "nonwear_mean_male_80plus": {
+    "base": 0.5,
+    "stressed": 0.532,
+    "n": 255
+   },
+   "sleepwear_mean_male_80plus": {
+    "base": 566.9,
+    "stressed": 565.942,
+    "n": 255
+   },
+   "unknown_mean_male_80plus": {
+    "base": 75.3,
+    "stressed": 75.309,
+    "n": 255
+   },
+   "validdays_mean_male_80plus": {
+    "base": 6.663,
+    "stressed": 4.635,
+    "n": 255
+   },
+   "mims_mean_female_20_29": {
+    "base": 14478.0,
+    "stressed": 15718.057,
+    "n": 715
+   },
+   "wakewear_mean_female_20_29": {
+    "base": 897.9,
+    "stressed": 898.029,
+    "n": 715
+   },
+   "nonwear_mean_female_20_29": {
+    "base": 1.6,
+    "stressed": 1.595,
+    "n": 715
+   },
+   "sleepwear_mean_female_20_29": {
+    "base": 488.3,
+    "stressed": 488.314,
+    "n": 715
+   },
+   "unknown_mean_female_20_29": {
+    "base": 52.2,
+    "stressed": 52.062,
+    "n": 715
+   },
+   "validdays_mean_female_20_29": {
+    "base": 6.12,
+    "stressed": 4.284,
+    "n": 715
+   },
+   "mims_mean_female_30_39": {
+    "base": 15082.0,
+    "stressed": 16479.601,
+    "n": 759
+   },
+   "wakewear_mean_female_30_39": {
+    "base": 923.001,
+    "stressed": 922.82,
+    "n": 759
+   },
+   "nonwear_mean_female_30_39": {
+    "base": 1.599,
+    "stressed": 1.594,
+    "n": 759
+   },
+   "sleepwear_mean_female_30_39": {
+    "base": 464.8,
+    "stressed": 464.86,
+    "n": 759
+   },
+   "unknown_mean_female_30_39": {
+    "base": 50.6,
+    "stressed": 50.725,
+    "n": 759
+   },
+   "validdays_mean_female_30_39": {
+    "base": 6.171,
+    "stressed": 4.302,
+    "n": 759
+   },
+   "mims_mean_female_40_49": {
+    "base": 14541.0,
+    "stressed": 15880.994,
+    "n": 779
+   },
+   "wakewear_mean_female_40_49": {
+    "base": 920.1,
+    "stressed": 920.062,
+    "n": 779
+   },
+   "nonwear_mean_female_40_49": {
+    "base": 1.5,
+    "stressed": 1.526,
+    "n": 779
+   },
+   "sleepwear_mean_female_40_49": {
+    "base": 465.8,
+    "stressed": 465.846,
+    "n": 779
+   },
+   "unknown_mean_female_40_49": {
+    "base": 52.6,
+    "stressed": 52.566,
+    "n": 779
+   },
+   "validdays_mean_female_40_49": {
+    "base": 6.331,
+    "stressed": 4.394,
+    "n": 779
+   },
+   "mims_mean_female_50_59": {
+    "base": 14161.0,
+    "stressed": 15457.062,
+    "n": 761
+   },
+   "wakewear_mean_female_50_59": {
+    "base": 915.5,
+    "stressed": 916.269,
+    "n": 761
+   },
+   "nonwear_mean_female_50_59": {
+    "base": 1.0,
+    "stressed": 0.972,
+    "n": 761
+   },
+   "sleepwear_mean_female_50_59": {
+    "base": 469.7,
+    "stressed": 468.967,
+    "n": 761
+   },
+   "unknown_mean_female_50_59": {
+    "base": 53.8,
+    "stressed": 53.792,
+    "n": 761
+   },
+   "validdays_mean_female_50_59": {
+    "base": 6.48,
+    "stressed": 4.52,
+    "n": 761
+   },
+   "mims_mean_female_60_69": {
+    "base": 13194.0,
+    "stressed": 14337.312,
+    "n": 775
+   },
+   "wakewear_mean_female_60_69": {
+    "base": 899.3,
+    "stressed": 899.965,
+    "n": 775
+   },
+   "nonwear_mean_female_60_69": {
+    "base": 1.3,
+    "stressed": 1.314,
+    "n": 775
+   },
+   "sleepwear_mean_female_60_69": {
+    "base": 482.3,
+    "stressed": 481.71,
+    "n": 775
+   },
+   "unknown_mean_female_60_69": {
+    "base": 57.1,
+    "stressed": 57.011,
+    "n": 775
+   },
+   "validdays_mean_female_60_69": {
+    "base": 6.657,
+    "stressed": 4.685,
+    "n": 775
+   },
+   "mims_mean_female_70_79": {
+    "base": 11287.0,
+    "stressed": 12346.243,
+    "n": 459
+   },
+   "wakewear_mean_female_70_79": {
+    "base": 863.8,
+    "stressed": 864.067,
+    "n": 459
+   },
+   "nonwear_mean_female_70_79": {
+    "base": 0.5,
+    "stressed": 0.455,
+    "n": 459
+   },
+   "sleepwear_mean_female_70_79": {
+    "base": 513.2,
+    "stressed": 512.945,
+    "n": 459
+   },
+   "unknown_mean_female_70_79": {
+    "base": 62.5,
+    "stressed": 62.533,
+    "n": 459
+   },
+   "validdays_mean_female_70_79": {
+    "base": 6.597,
+    "stressed": 4.547,
+    "n": 459
+   },
+   "mims_mean_female_80plus": {
+    "base": 9284.0,
+    "stressed": 10101.909,
+    "n": 277
+   },
+   "wakewear_mean_female_80plus": {
+    "base": 800.3,
+    "stressed": 799.795,
+    "n": 277
+   },
+   "nonwear_mean_female_80plus": {
+    "base": 1.0,
+    "stressed": 0.985,
+    "n": 277
+   },
+   "sleepwear_mean_female_80plus": {
+    "base": 571.9,
+    "stressed": 572.46,
+    "n": 277
+   },
+   "unknown_mean_female_80plus": {
+    "base": 66.8,
+    "stressed": 66.761,
+    "n": 277
+   },
+   "validdays_mean_female_80plus": {
+    "base": 6.783,
+    "stressed": 4.747,
+    "n": 277
+   }
+  },
+  "movement read 10% low": {
+   "mims_mean_male_20_29": {
+    "base": 14039.0,
+    "stressed": 12635.1,
+    "n": 656
+   },
+   "wakewear_mean_male_20_29": {
+    "base": 910.0,
+    "stressed": 910.0,
+    "n": 656
+   },
+   "nonwear_mean_male_20_29": {
+    "base": 2.4,
+    "stressed": 2.4,
+    "n": 656
+   },
+   "sleepwear_mean_male_20_29": {
+    "base": 465.0,
+    "stressed": 465.0,
+    "n": 656
+   },
+   "unknown_mean_male_20_29": {
+    "base": 62.6,
+    "stressed": 62.6,
+    "n": 656
+   },
+   "validdays_mean_male_20_29": {
+    "base": 5.965,
+    "stressed": 5.965,
+    "n": 656
+   },
+   "mims_mean_male_30_39": {
+    "base": 14168.0,
+    "stressed": 12751.2,
+    "n": 697
+   },
+   "wakewear_mean_male_30_39": {
+    "base": 923.5,
+    "stressed": 923.5,
+    "n": 697
+   },
+   "nonwear_mean_male_30_39": {
+    "base": 1.0,
+    "stressed": 1.0,
+    "n": 697
+   },
+   "sleepwear_mean_male_30_39": {
+    "base": 452.4,
+    "stressed": 452.4,
+    "n": 697
+   },
+   "unknown_mean_male_30_39": {
+    "base": 63.1,
+    "stressed": 63.1,
+    "n": 697
+   },
+   "validdays_mean_male_30_39": {
+    "base": 6.138,
+    "stressed": 6.138,
+    "n": 697
+   },
+   "mims_mean_male_40_49": {
+    "base": 13805.0,
+    "stressed": 12424.5,
+    "n": 714
+   },
+   "wakewear_mean_male_40_49": {
+    "base": 919.3,
+    "stressed": 919.3,
+    "n": 714
+   },
+   "nonwear_mean_male_40_49": {
+    "base": 1.2,
+    "stressed": 1.2,
+    "n": 714
+   },
+   "sleepwear_mean_male_40_49": {
+    "base": 454.9,
+    "stressed": 454.9,
+    "n": 714
+   },
+   "unknown_mean_male_40_49": {
+    "base": 64.6,
+    "stressed": 64.6,
+    "n": 714
+   },
+   "validdays_mean_male_40_49": {
+    "base": 6.44,
+    "stressed": 6.44,
+    "n": 714
+   },
+   "mims_mean_male_50_59": {
+    "base": 12935.0,
+    "stressed": 11641.5,
+    "n": 697
+   },
+   "wakewear_mean_male_50_59": {
+    "base": 907.2,
+    "stressed": 907.2,
+    "n": 697
+   },
+   "nonwear_mean_male_50_59": {
+    "base": 1.1,
+    "stressed": 1.1,
+    "n": 697
+   },
+   "sleepwear_mean_male_50_59": {
+    "base": 465.6,
+    "stressed": 465.6,
+    "n": 697
+   },
+   "unknown_mean_male_50_59": {
+    "base": 66.1,
+    "stressed": 66.1,
+    "n": 697
+   },
+   "validdays_mean_male_50_59": {
+    "base": 6.34,
+    "stressed": 6.34,
+    "n": 697
+   },
+   "mims_mean_male_60_69": {
+    "base": 11725.0,
+    "stressed": 10552.5,
+    "n": 710
+   },
+   "wakewear_mean_male_60_69": {
+    "base": 869.6,
+    "stressed": 869.6,
+    "n": 710
+   },
+   "nonwear_mean_male_60_69": {
+    "base": 0.9,
+    "stressed": 0.9,
+    "n": 710
+   },
+   "sleepwear_mean_male_60_69": {
+    "base": 499.2,
+    "stressed": 499.2,
+    "n": 710
+   },
+   "unknown_mean_male_60_69": {
+    "base": 70.3,
+    "stressed": 70.3,
+    "n": 710
+   },
+   "validdays_mean_male_60_69": {
+    "base": 6.579,
+    "stressed": 6.579,
+    "n": 710
+   },
+   "mims_mean_male_70_79": {
+    "base": 10124.0,
+    "stressed": 9111.6,
+    "n": 421
+   },
+   "wakewear_mean_male_70_79": {
+    "base": 835.8,
+    "stressed": 835.8,
+    "n": 421
+   },
+   "nonwear_mean_male_70_79": {
+    "base": 0.5,
+    "stressed": 0.5,
+    "n": 421
+   },
+   "sleepwear_mean_male_70_79": {
+    "base": 529.4,
+    "stressed": 529.4,
+    "n": 421
+   },
+   "unknown_mean_male_70_79": {
+    "base": 74.3,
+    "stressed": 74.3,
+    "n": 421
+   },
+   "validdays_mean_male_70_79": {
+    "base": 6.665,
+    "stressed": 6.665,
+    "n": 421
+   },
+   "mims_mean_male_80plus": {
+    "base": 8660.0,
+    "stressed": 7794.0,
+    "n": 255
+   },
+   "wakewear_mean_male_80plus": {
+    "base": 797.3,
+    "stressed": 797.3,
+    "n": 255
+   },
+   "nonwear_mean_male_80plus": {
+    "base": 0.5,
+    "stressed": 0.5,
+    "n": 255
+   },
+   "sleepwear_mean_male_80plus": {
+    "base": 566.9,
+    "stressed": 566.9,
+    "n": 255
+   },
+   "unknown_mean_male_80plus": {
+    "base": 75.3,
+    "stressed": 75.3,
+    "n": 255
+   },
+   "validdays_mean_male_80plus": {
+    "base": 6.663,
+    "stressed": 6.663,
+    "n": 255
+   },
+   "mims_mean_female_20_29": {
+    "base": 14478.0,
+    "stressed": 13030.2,
+    "n": 715
+   },
+   "wakewear_mean_female_20_29": {
+    "base": 897.9,
+    "stressed": 897.9,
+    "n": 715
+   },
+   "nonwear_mean_female_20_29": {
+    "base": 1.6,
+    "stressed": 1.6,
+    "n": 715
+   },
+   "sleepwear_mean_female_20_29": {
+    "base": 488.3,
+    "stressed": 488.3,
+    "n": 715
+   },
+   "unknown_mean_female_20_29": {
+    "base": 52.2,
+    "stressed": 52.2,
+    "n": 715
+   },
+   "validdays_mean_female_20_29": {
+    "base": 6.12,
+    "stressed": 6.12,
+    "n": 715
+   },
+   "mims_mean_female_30_39": {
+    "base": 15082.0,
+    "stressed": 13573.8,
+    "n": 759
+   },
+   "wakewear_mean_female_30_39": {
+    "base": 923.001,
+    "stressed": 923.001,
+    "n": 759
+   },
+   "nonwear_mean_female_30_39": {
+    "base": 1.599,
+    "stressed": 1.599,
+    "n": 759
+   },
+   "sleepwear_mean_female_30_39": {
+    "base": 464.8,
+    "stressed": 464.8,
+    "n": 759
+   },
+   "unknown_mean_female_30_39": {
+    "base": 50.6,
+    "stressed": 50.6,
+    "n": 759
+   },
+   "validdays_mean_female_30_39": {
+    "base": 6.171,
+    "stressed": 6.171,
+    "n": 759
+   },
+   "mims_mean_female_40_49": {
+    "base": 14541.0,
+    "stressed": 13086.9,
+    "n": 779
+   },
+   "wakewear_mean_female_40_49": {
+    "base": 920.1,
+    "stressed": 920.1,
+    "n": 779
+   },
+   "nonwear_mean_female_40_49": {
+    "base": 1.5,
+    "stressed": 1.5,
+    "n": 779
+   },
+   "sleepwear_mean_female_40_49": {
+    "base": 465.8,
+    "stressed": 465.8,
+    "n": 779
+   },
+   "unknown_mean_female_40_49": {
+    "base": 52.6,
+    "stressed": 52.6,
+    "n": 779
+   },
+   "validdays_mean_female_40_49": {
+    "base": 6.331,
+    "stressed": 6.331,
+    "n": 779
+   },
+   "mims_mean_female_50_59": {
+    "base": 14161.0,
+    "stressed": 12744.9,
+    "n": 761
+   },
+   "wakewear_mean_female_50_59": {
+    "base": 915.5,
+    "stressed": 915.5,
+    "n": 761
+   },
+   "nonwear_mean_female_50_59": {
+    "base": 1.0,
+    "stressed": 1.0,
+    "n": 761
+   },
+   "sleepwear_mean_female_50_59": {
+    "base": 469.7,
+    "stressed": 469.7,
+    "n": 761
+   },
+   "unknown_mean_female_50_59": {
+    "base": 53.8,
+    "stressed": 53.8,
+    "n": 761
+   },
+   "validdays_mean_female_50_59": {
+    "base": 6.48,
+    "stressed": 6.48,
+    "n": 761
+   },
+   "mims_mean_female_60_69": {
+    "base": 13194.0,
+    "stressed": 11874.6,
+    "n": 775
+   },
+   "wakewear_mean_female_60_69": {
+    "base": 899.3,
+    "stressed": 899.3,
+    "n": 775
+   },
+   "nonwear_mean_female_60_69": {
+    "base": 1.3,
+    "stressed": 1.3,
+    "n": 775
+   },
+   "sleepwear_mean_female_60_69": {
+    "base": 482.3,
+    "stressed": 482.3,
+    "n": 775
+   },
+   "unknown_mean_female_60_69": {
+    "base": 57.1,
+    "stressed": 57.1,
+    "n": 775
+   },
+   "validdays_mean_female_60_69": {
+    "base": 6.657,
+    "stressed": 6.657,
+    "n": 775
+   },
+   "mims_mean_female_70_79": {
+    "base": 11287.0,
+    "stressed": 10158.3,
+    "n": 459
+   },
+   "wakewear_mean_female_70_79": {
+    "base": 863.8,
+    "stressed": 863.8,
+    "n": 459
+   },
+   "nonwear_mean_female_70_79": {
+    "base": 0.5,
+    "stressed": 0.5,
+    "n": 459
+   },
+   "sleepwear_mean_female_70_79": {
+    "base": 513.2,
+    "stressed": 513.2,
+    "n": 459
+   },
+   "unknown_mean_female_70_79": {
+    "base": 62.5,
+    "stressed": 62.5,
+    "n": 459
+   },
+   "validdays_mean_female_70_79": {
+    "base": 6.597,
+    "stressed": 6.597,
+    "n": 459
+   },
+   "mims_mean_female_80plus": {
+    "base": 9284.0,
+    "stressed": 8355.6,
+    "n": 277
+   },
+   "wakewear_mean_female_80plus": {
+    "base": 800.3,
+    "stressed": 800.3,
+    "n": 277
+   },
+   "nonwear_mean_female_80plus": {
+    "base": 1.0,
+    "stressed": 1.0,
+    "n": 277
+   },
+   "sleepwear_mean_female_80plus": {
+    "base": 571.9,
+    "stressed": 571.9,
+    "n": 277
+   },
+   "unknown_mean_female_80plus": {
+    "base": 66.8,
+    "stressed": 66.8,
+    "n": 277
+   },
+   "validdays_mean_female_80plus": {
+    "base": 6.783,
+    "stressed": 6.783,
+    "n": 277
+   }
+  }
+ },
+ "direction": null,
+ "seconds": 2.8
+}

@@ -1,0 +1,102 @@
+{
+ "open_choices": [
+  {
+   "id": "sleep_rule_level",
+   "question": "Is the under-17-hours sleep-wear rule applied to each day, or to each participant's average sleep per day? Is the cutoff strict?",
+   "locator": "[Participants p2]",
+   "why_open": "The Participants section makes it part of the valid-day definition. The Discussion instead says 'exclusion of participants with sleep duration of more than 17 hours per day', which reads as a participant-level rule on average sleep. The two readings drop different days and people, and those removed are mostly long sleepers, which affects sleep-wear, wake-wear and MIMS means in older groups.",
+   "default": "day_level_strict",
+   "default_reason": "The formal definition in the Participants section places the rule in the valid-day criteria and uses 'less than'.",
+   "options": [
+    {
+     "value": "day_level_strict",
+     "meaning": "A day is valid only if sleep-wear minutes < 1020; then keep participants with at least one valid day."
+    },
+    {
+     "value": "participant_level_mean",
+     "meaning": "Apply the 1440-minute and non-wear rules per day; then drop participants whose mean sleep-wear across valid days exceeds 1020 minutes."
+    },
+    {
+     "value": "day_level_inclusive",
+     "meaning": "A day is valid if sleep-wear minutes <= 1020."
+    }
+   ]
+  },
+  {
+   "id": "weight_variable",
+   "question": "Which survey weight is used for the descriptive means of adults?",
+   "locator": "[Statistical Analysis p2]",
+   "why_open": "The text does not name the weight variable. It also does not say whether the weights were adjusted for the roughly 21% of eligible participants without usable accelerometer data. NHANES 2011\u20132014 has no PAM-specific weight, so the choice is between the MEC exam weight and a re-adjusted weight.",
+   "default": "mec_weight",
+   "default_reason": "NHANES guidelines use the MEC exam weight for examination components such as PAM. Halving it for the 4-year combination is a constant scale factor and leaves means unchanged. No non-response adjustment is described.",
+   "options": [
+    {
+     "value": "mec_weight",
+     "meaning": "Use WTMEC2YR (divided by 2 for the 2011\u20132014 combination) as given, with no further adjustment."
+    },
+    {
+     "value": "nonresponse_adjusted",
+     "meaning": "Re-weight WTMEC2YR within age/sex/race cells so the analytic sample matches all PAM-eligible examinees."
+    },
+    {
+     "value": "unweighted",
+     "meaning": "Use simple unweighted means."
+    }
+   ]
+  },
+  {
+   "id": "weartime_averaging",
+   "question": "How are wake-, sleep-, non-wear and unknown minutes per day aggregated before the group mean?",
+   "locator": "[Physical Activity p3]",
+   "why_open": "Person-level averaging over valid days is stated only for MIMS. For the wear-time categories the text does not say whether daily minutes are first averaged within person or pooled across person-days. Pooling gives more weight to participants with more valid days, and the number of valid days varies with age.",
+   "default": "person_mean_then_weighted",
+   "default_reason": "This mirrors the stated MIMS procedure and keeps the person as the unit that carries the survey weight.",
+   "options": [
+    {
+     "value": "person_mean_then_weighted",
+     "meaning": "Average each category over a person's valid days, then take the survey-weighted mean of the person means."
+    },
+    {
+     "value": "pooled_person_days",
+     "meaning": "Take the weighted mean over all valid person-days, with each day carrying the person's weight."
+    }
+   ]
+  },
+  {
+   "id": "wrist_exclusion_rule",
+   "question": "Which participants count as wearing the device on the dominant wrist or with unknown placement, and how are ambidextrous or left-default cases treated?",
+   "locator": "[Participants p2]",
+   "why_open": "In the public files, dominant hand and wear wrist are recorded separately. The text does not say whether ambidextrous people, or those defaulted to the left wrist (n = 12), are kept, nor exactly how 'dominant wrist' is derived from the two fields.",
+   "default": "exclude_wrist_equals_dominant_or_missing",
+   "default_reason": "This follows the literal wording. The left-default cases are described as a placement rule, not as an exclusion, so they are retained.",
+   "options": [
+    {
+     "value": "exclude_wrist_equals_dominant_or_missing",
+     "meaning": "Drop records where the wear wrist equals the reported dominant hand or the wrist is missing. Keep ambidextrous and left-default cases."
+    },
+    {
+     "value": "also_exclude_ambidextrous",
+     "meaning": "Additionally drop participants whose handedness is ambidextrous or unknown."
+    }
+   ]
+  },
+  {
+   "id": "age_variable",
+   "question": "Which age defines the 10-year groups?",
+   "locator": "",
+   "why_open": "The text does not say whether age is taken at screening (RIDAGEYR) or at the MEC exam. A few participants near a decade boundary can switch groups.",
+   "default": "ridageyr",
+   "default_reason": "RIDAGEYR is the only age in years available in the public adult files. It is top-coded at 80, which matches the table footnote.",
+   "options": [
+    {
+     "value": "ridageyr",
+     "meaning": "Use age in years at screening, top-coded at 80."
+    },
+    {
+     "value": "age_at_exam",
+     "meaning": "Use age at MEC exam, if available."
+    }
+   ]
+  }
+ ]
+}

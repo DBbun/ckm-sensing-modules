@@ -1,0 +1,124 @@
+{
+ "open_choices": [
+  {
+   "id": "poststratification_of_weights",
+   "question": "How were the 4-year weights post-stratified to the U.S. population: which control totals, and which age, gender and ethnicity cells?",
+   "locator": "[Data analysis p1]",
+   "why_open": "The paper names the margins but gives neither the target totals (full MEC-weighted sample or Census/CPS counts) nor the cell boundaries. This reweights every subgroup mean.",
+   "default": "poststratify_to_mec_totals",
+   "default_reason": "Standard NHANES practice for wear-compliance subsamples (e.g., Belcher et al.) is to scale the analytic-sample weights so that age-group\u00d7gender\u00d7ethnicity cell sums equal those of the full MEC-examined sample. The paper's own age groups and ethnicity categories are the natural cells.",
+   "options": [
+    {
+     "value": "poststratify_to_mec_totals",
+     "meaning": "Within age-group\u00d7gender\u00d7RIDRETH3-based ethnicity cells, multiply WTMEC2YR/2 by (sum of weights in all MEC-examined persons in the cell) / (sum of weights in the analytic sample in the cell)."
+    },
+    {
+     "value": "poststratify_to_census_totals",
+     "meaning": "Rescale weights so cell sums match external Census/ACS population counts for 2011\u20132014."
+    },
+    {
+     "value": "no_poststratification",
+     "meaning": "Use WTMEC2YR/2 unchanged for the analytic sample."
+    }
+   ]
+  },
+  {
+   "id": "daily_mims_variable",
+   "question": "Which minutes make up the daily MIMS total that is averaged?",
+   "locator": "[Data analysis p2]",
+   "why_open": "The paper says 'daily MIMS-units' without naming the variable. It could be the NHANES day-level total over all minutes, a sum over valid (unflagged) minutes only, or a sum over wake-wear minutes only. Excluding sleep would shift every mean substantially.",
+   "default": "paxmtsd_day_total",
+   "default_reason": "The paper describes MIMS as the total amount of movement and never mentions restricting to wake time. The day-level summary file gives this total directly.",
+   "options": [
+    {
+     "value": "paxmtsd_day_total",
+     "meaning": "Use the PAXDAY daily MIMS total (PAXMTSD) for each valid day."
+    },
+    {
+     "value": "sum_valid_minutes",
+     "meaning": "Sum minute-level MIMS (PAXMTSM) over minutes without data-quality flags, excluding -0.01 codes."
+    },
+    {
+     "value": "sum_wake_wear_minutes",
+     "meaning": "Sum minute-level MIMS only over minutes predicted as wake wear."
+    }
+   ]
+  },
+  {
+   "id": "valid_day_variables",
+   "question": "Which NHANES day-level counts implement the valid-day rule, and does 'non-wear' include unknown-status minutes?",
+   "locator": "[Study population p1]",
+   "why_open": "'Valid minutes' could be PAXVMD (minutes without quality flags) or total recorded minutes. 'Non-wear' could be PAXNWMD alone or non-wear plus unknown minutes. The choice changes which days and participants qualify.",
+   "default": "paxvmd_nonwear_only",
+   "default_reason": "These are the variables in the Belcher et al. definition that the paper modifies.",
+   "options": [
+    {
+     "value": "paxvmd_nonwear_only",
+     "meaning": "Keep a day if PAXVMD\u22651380, PAXNWMD<72 and PAXSWMD<1020."
+    },
+    {
+     "value": "paxvmd_nonwear_plus_unknown",
+     "meaning": "Same as above, but require PAXNWMD+PAXUMD<72."
+    },
+    {
+     "value": "total_minutes",
+     "meaning": "Use PAXTMD\u22651380 instead of PAXVMD, with the same non-wear and sleep limits."
+    }
+   ]
+  },
+  {
+   "id": "walking_equipment_exclusion",
+   "question": "Which variable identifies 'people who needed special equipment to walk', and how are missing, refused or don't-know answers treated?",
+   "locator": "[Study population p1]",
+   "why_open": "The NHANES item is not named and its handling of nonresponse is not stated. This exclusion mainly affects the \u226560 group.",
+   "default": "pfq054_yes_only",
+   "default_reason": "PFQ054 is the NHANES physical-functioning item 'need special equipment to walk'. Excluding only explicit 'yes' answers is the minimal reading of the sentence.",
+   "options": [
+    {
+     "value": "pfq054_yes_only",
+     "meaning": "Exclude PFQ054==1; keep 2, 7, 9 and missing."
+    },
+    {
+     "value": "pfq054_yes_or_unknown",
+     "meaning": "Exclude PFQ054 in {1,7,9}; keep 2 and missing."
+    }
+   ]
+  },
+  {
+   "id": "weekend_day_definition",
+   "question": "Which days count as weekend days?",
+   "locator": "[Study population p1]",
+   "why_open": "The weekend is not defined. It could be calendar Saturday and Sunday, or Friday could be grouped with the weekend.",
+   "default": "sat_sun_calendar",
+   "default_reason": "Saturday/Sunday calendar days (PAXDAYWD 7 and 1) is the conventional definition and matches the 3+1 day requirement.",
+   "options": [
+    {
+     "value": "sat_sun_calendar",
+     "meaning": "Weekend = PAXDAYWD in {1 (Sunday), 7 (Saturday)}; weekdays = 2\u20136."
+    },
+    {
+     "value": "fri_sat_sun",
+     "meaning": "Weekend includes Friday; weekdays = Monday\u2013Thursday."
+    }
+   ]
+  },
+  {
+   "id": "pregnancy_exclusion_rule",
+   "question": "Are women with undetermined pregnancy status excluded?",
+   "locator": "[Study population p1]",
+   "why_open": "RIDEXPRG has a 'cannot ascertain' level, and the paper does not say how it is handled.",
+   "default": "exclude_positive_only",
+   "default_reason": "The sentence refers only to pregnant women.",
+   "options": [
+    {
+     "value": "exclude_positive_only",
+     "meaning": "Exclude RIDEXPRG==1 only."
+    },
+    {
+     "value": "exclude_positive_and_unknown",
+     "meaning": "Exclude RIDEXPRG in {1,3}."
+    }
+   ]
+  }
+ ]
+}

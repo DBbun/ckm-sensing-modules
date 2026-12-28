@@ -1,0 +1,51 @@
+# Datasheet: simulated people of module activity_youth_6_19
+
+**SYNTHETIC. No row is a real person.** Made by DBbun's engine from its own plan (`../cohort_plan.json`). Columns: `data_dictionary.csv`.
+
+- **Why it was made.** To show that the module's code does what the study describes, and to see how the measure reacts when something changes. Not to learn anything about people.
+- **What is in it.** `SYNTHETIC_people.csv`: 3,106 simulated people. `SYNTHETIC_stream_sample.csv`: a sample of their readings. The code makes the full week for everyone when it runs.
+- **How it was made.** 52 inputs are numbers printed in the study, 11 are derived from them or measured in public files, 39 are assumed. Each one with its origin: `../results/virtual_people.json`.
+- **How close it is.** Of the published values it was built from, 42 of 42 come out right. Of those held out, 30 of 30. With a second random start: 42 of 42 and 28 of 30.
+- **Known limits.** Links between traits that the study does not report are missing, not invented. Use it for the direction of a change, not its size.
+- **Do not use it** to estimate how common anything is, to compare groups of people, to train a clinical model, or as evidence.
+- **Privacy.** Nothing was copied from a survey record; the inputs are group averages.
+- **Assumed inputs:**
+  - share sex=male: 50.5. complement of the 49.5% female reported
+  - joint distribution of age, sex, race: independent. the paper gives each one alone
+  - survey design effect: 2.0. typical NHANES complex sample design
+  - a person active at one cut point is active at all: 1.0. correlation; not reported
+  - SD of sedentary minutes: 70.0. sedentary minutes vary widely by age in youth NHANES
+  - wear minutes a day: 790.0. typical NHANES youth wear time on valid days
+  - SD of wear minutes: 80.0. typical spread of youth accelerometer wear time
+  - sedentary time with wear time and with activity: 0.6, -0.3. correlations; not reported
+  - income: three levels, a third of people each. not taken from the study and not linked to activity, so an adjustment for income changes little
+  - worn days under age 20: as at 20-39. the wear model was fitted on adults
+  - cut point mvpa, ages 6-6: 1400.0. the Freedson equation the paper cites, 4 METs at age 6
+  - cut point mvpa, ages 7-7: 1515.0. the Freedson equation the paper cites, 4 METs at age 7
+  - cut point mvpa, ages 8-8: 1638.0. the Freedson equation the paper cites, 4 METs at age 8
+  - cut point mvpa, ages 9-9: 1770.0. the Freedson equation the paper cites, 4 METs at age 9
+  - cut point mvpa, ages 10-10: 1910.0. the Freedson equation the paper cites, 4 METs at age 10
+  - cut point mvpa, ages 11-11: 2059.0. the Freedson equation the paper cites, 4 METs at age 11
+  - cut point mvpa, ages 12-12: 2220.0. the Freedson equation the paper cites, 4 METs at age 12
+  - cut point mvpa, ages 13-13: 2393.0. the Freedson equation the paper cites, 4 METs at age 13
+  - cut point mvpa, ages 14-14: 2580.0. the Freedson equation the paper cites, 4 METs at age 14
+  - cut point mvpa, ages 15-15: 2781.0. the Freedson equation the paper cites, 4 METs at age 15
+  - cut point mvpa, ages 16-16: 3000.0. the Freedson equation the paper cites, 4 METs at age 16
+  - cut point mvpa, ages 17-17: 3239.0. the Freedson equation the paper cites, 4 METs at age 17
+  - cut point vig, ages 6-6: 3758.0. the Freedson equation the paper cites, 7 METs at age 6
+  - cut point vig, ages 7-7: 3947.0. the Freedson equation the paper cites, 7 METs at age 7
+  - cut point vig, ages 8-8: 4147.0. the Freedson equation the paper cites, 7 METs at age 8
+  - cut point vig, ages 9-9: 4360.0. the Freedson equation the paper cites, 7 METs at age 9
+  - cut point vig, ages 10-10: 4588.0. the Freedson equation the paper cites, 7 METs at age 10
+  - cut point vig, ages 11-11: 4832.0. the Freedson equation the paper cites, 7 METs at age 11
+  - cut point vig, ages 12-12: 5094.0. the Freedson equation the paper cites, 7 METs at age 12
+  - cut point vig, ages 13-13: 5375.0. the Freedson equation the paper cites, 7 METs at age 13
+  - cut point vig, ages 14-14: 5679.0. the Freedson equation the paper cites, 7 METs at age 14
+  - cut point vig, ages 15-15: 6007.0. the Freedson equation the paper cites, 7 METs at age 15
+  - cut point vig, ages 16-16: 6363.0. the Freedson equation the paper cites, 7 METs at age 16
+  - cut point vig, ages 17-17: 6751.0. the Freedson equation the paper cites, 7 METs at age 17
+  - stream: day_sd: 0.3. day-to-day variation of a person's steps, on the log scale
+  - stream: wake_hour: 7.0. device put on; 1 h later at weekends
+  - stream: vehicle_share: 0.5. share of worn days with a 40-minute car or bus ride: low counts, false steps
+  - stream: still_share: 0.4. share of sedentary minutes with no movement at all
+  - stream: counts_per_step: 28.0. activity counts for each step beyond the fourth in a minute, on top of 500

@@ -1,0 +1,59 @@
+{
+ "resourceType": "StructureDefinition",
+ "id": "engine-group-label",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Check 5 label of a group</div>"
+ },
+ "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+ "version": "0.1.0",
+ "name": "EngineGroupLabel",
+ "title": "Fairness and consistency label of a group",
+ "status": "draft",
+ "date": "2026-12-28",
+ "publisher": "DBbun LLC",
+ "description": "The label a group gets in check 5: consistent, gap stated or insufficient evidence.",
+ "fhirVersion": "4.0.1",
+ "kind": "complex-type",
+ "abstract": false,
+ "context": [
+  {
+   "type": "element",
+   "expression": "MeasureReport.group.stratifier.stratum"
+  }
+ ],
+ "type": "Extension",
+ "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+ "derivation": "constraint",
+ "differential": {
+  "element": [
+   {
+    "id": "Extension",
+    "path": "Extension",
+    "short": "Label of a group",
+    "definition": "The label a group gets in the fairness and consistency check, in words.",
+    "max": "1"
+   },
+   {
+    "id": "Extension.extension",
+    "path": "Extension.extension",
+    "max": "0"
+   },
+   {
+    "id": "Extension.url",
+    "path": "Extension.url",
+    "fixedUri": "https://dbbun.com/fhir/StructureDefinition/engine-group-label"
+   },
+   {
+    "id": "Extension.value[x]",
+    "path": "Extension.value[x]",
+    "min": 1,
+    "type": [
+     {
+      "code": "string"
+     }
+    ]
+   }
+  ]
+ }
+}

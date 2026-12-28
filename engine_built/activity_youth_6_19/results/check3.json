@@ -1,0 +1,1378 @@
+{
+ "tally": {
+  "consistent": 72,
+  "differs": 0,
+  "not computed": 0
+ },
+ "rule": "each value inside the other's 95% interval; without intervals, within 5% (correlations 0.02)",
+ "estimates": [
+  {
+   "id": "mod_minday_nhw_age6_11",
+   "group": "Non-Hispanic White, 6\u201311 y",
+   "statistic": "mean",
+   "source": 74.1,
+   "source_ci": [
+    70.1801,
+    78.0199
+   ],
+   "locator": "Table 4 r6",
+   "engine": 73.809,
+   "engine_ci": [
+    69.471,
+    78.147
+   ],
+   "n": 329,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhw_age12_15",
+   "group": "Non-Hispanic White, 12\u201315 y",
+   "statistic": "mean",
+   "source": 27.4,
+   "source_ci": [
+    25.048,
+    29.752
+   ],
+   "locator": "Table 4 r6",
+   "engine": 27.531,
+   "engine_ci": [
+    24.87,
+    30.192
+   ],
+   "n": 276,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhw_age16_19",
+   "group": "Non-Hispanic White, 16\u201319 y",
+   "statistic": "mean",
+   "source": 22.0,
+   "source_ci": [
+    18.8641,
+    25.1359
+   ],
+   "locator": "Table 4 r6",
+   "engine": 22.499,
+   "engine_ci": [
+    19.089,
+    25.909
+   ],
+   "n": 239,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhb_age6_11",
+   "group": "Non-Hispanic Black, 6\u201311 y",
+   "statistic": "mean",
+   "source": 79.7,
+   "source_ci": [
+    74.4081,
+    84.9919
+   ],
+   "locator": "Table 4 r7",
+   "engine": 79.204,
+   "engine_ci": [
+    73.704,
+    84.703
+   ],
+   "n": 360,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhb_age12_15",
+   "group": "Non-Hispanic Black, 12\u201315 y",
+   "statistic": "mean",
+   "source": 33.5,
+   "source_ci": [
+    29.9721,
+    37.0279
+   ],
+   "locator": "Table 4 r7",
+   "engine": 33.205,
+   "engine_ci": [
+    29.471,
+    36.94
+   ],
+   "n": 407,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhb_age16_19",
+   "group": "Non-Hispanic Black, 16\u201319 y",
+   "statistic": "mean",
+   "source": 26.7,
+   "source_ci": [
+    22.5841,
+    30.8159
+   ],
+   "locator": "Table 4 r7",
+   "engine": 26.087,
+   "engine_ci": [
+    22.052,
+    30.123
+   ],
+   "n": 364,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_ma_age6_11",
+   "group": "Mexican American, 6\u201311 y",
+   "statistic": "mean",
+   "source": 71.4,
+   "source_ci": [
+    68.2641,
+    74.5359
+   ],
+   "locator": "Table 4 r8",
+   "engine": 71.094,
+   "engine_ci": [
+    67.671,
+    74.517
+   ],
+   "n": 412,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_ma_age12_15",
+   "group": "Mexican American, 12\u201315 y",
+   "statistic": "mean",
+   "source": 32.3,
+   "source_ci": [
+    28.9681,
+    35.6319
+   ],
+   "locator": "Table 4 r8",
+   "engine": 32.912,
+   "engine_ci": [
+    29.401,
+    36.422
+   ],
+   "n": 414,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_ma_age16_19",
+   "group": "Mexican American, 16\u201319 y",
+   "statistic": "mean",
+   "source": 26.2,
+   "source_ci": [
+    23.0641,
+    29.3359
+   ],
+   "locator": "Table 4 r8",
+   "engine": 25.839,
+   "engine_ci": [
+    22.711,
+    28.967
+   ],
+   "n": 303,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_allre_age6_11",
+   "group": "All ethnicities, 6\u201311 y",
+   "statistic": "mean",
+   "source": 74.7,
+   "source_ci": [
+    71.9561,
+    77.4439
+   ],
+   "locator": "Table 4 r9",
+   "engine": 74.268,
+   "engine_ci": [
+    71.268,
+    77.268
+   ],
+   "n": 1101,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_allre_age12_15",
+   "group": "All ethnicities, 12\u201315 y",
+   "statistic": "mean",
+   "source": 29.0,
+   "source_ci": [
+    27.04,
+    30.96
+   ],
+   "locator": "Table 4 r9",
+   "engine": 29.246,
+   "engine_ci": [
+    27.054,
+    31.438
+   ],
+   "n": 1097,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_allre_age16_19",
+   "group": "All ethnicities, 16\u201319 y",
+   "statistic": "mean",
+   "source": 23.3,
+   "source_ci": [
+    20.752,
+    25.848
+   ],
+   "locator": "Table 4 r9",
+   "engine": 23.506,
+   "engine_ci": [
+    20.825,
+    26.188
+   ],
+   "n": 906,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhw_age6_11",
+   "group": "Non-Hispanic White, 6\u201311 y",
+   "statistic": "mean",
+   "source": 12.4,
+   "source_ci": [
+    11.028,
+    13.772
+   ],
+   "locator": "Table 4 r10",
+   "engine": 12.101,
+   "engine_ci": [
+    10.781,
+    13.421
+   ],
+   "n": 329,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhw_age12_15",
+   "group": "Non-Hispanic White, 12\u201315 y",
+   "statistic": "mean",
+   "source": 4.0,
+   "source_ci": [
+    3.216,
+    4.784
+   ],
+   "locator": "Table 4 r10",
+   "engine": 3.926,
+   "engine_ci": [
+    3.175,
+    4.676
+   ],
+   "n": 276,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhw_age16_19",
+   "group": "Non-Hispanic White, 16\u201319 y",
+   "statistic": "mean",
+   "source": 2.3,
+   "source_ci": [
+    1.516,
+    3.084
+   ],
+   "locator": "Table 4 r10",
+   "engine": 2.227,
+   "engine_ci": [
+    1.387,
+    3.068
+   ],
+   "n": 239,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhb_age6_11",
+   "group": "Non-Hispanic Black, 6\u201311 y",
+   "statistic": "mean",
+   "source": 17.0,
+   "source_ci": [
+    15.432,
+    18.568
+   ],
+   "locator": "Table 4 r11",
+   "engine": 17.127,
+   "engine_ci": [
+    15.592,
+    18.661
+   ],
+   "n": 360,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhb_age12_15",
+   "group": "Non-Hispanic Black, 12\u201315 y",
+   "statistic": "mean",
+   "source": 5.0,
+   "source_ci": [
+    4.216,
+    5.784
+   ],
+   "locator": "Table 4 r11",
+   "engine": 5.084,
+   "engine_ci": [
+    4.355,
+    5.813
+   ],
+   "n": 407,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhb_age16_19",
+   "group": "Non-Hispanic Black, 16\u201319 y",
+   "statistic": "mean",
+   "source": 2.1,
+   "source_ci": [
+    1.512,
+    2.688
+   ],
+   "locator": "Table 4 r11",
+   "engine": 2.124,
+   "engine_ci": [
+    1.577,
+    2.671
+   ],
+   "n": 364,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_ma_age6_11",
+   "group": "Mexican American, 6\u201311 y",
+   "statistic": "mean",
+   "source": 13.6,
+   "source_ci": [
+    11.836,
+    15.364
+   ],
+   "locator": "Table 4 r12",
+   "engine": 13.889,
+   "engine_ci": [
+    12.104,
+    15.675
+   ],
+   "n": 412,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_ma_age12_15",
+   "group": "Mexican American, 12\u201315 y",
+   "statistic": "mean",
+   "source": 5.0,
+   "source_ci": [
+    4.216,
+    5.784
+   ],
+   "locator": "Table 4 r12",
+   "engine": 5.155,
+   "engine_ci": [
+    4.241,
+    6.069
+   ],
+   "n": 414,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_ma_age16_19",
+   "group": "Mexican American, 16\u201319 y",
+   "statistic": "mean",
+   "source": 2.0,
+   "source_ci": [
+    1.608,
+    2.392
+   ],
+   "locator": "Table 4 r12",
+   "engine": 2.24,
+   "engine_ci": [
+    1.786,
+    2.693
+   ],
+   "n": 303,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_allre_age6_11",
+   "group": "All ethnicities, 6\u201311 y",
+   "statistic": "mean",
+   "source": 13.3,
+   "source_ci": [
+    12.124,
+    14.476
+   ],
+   "locator": "Table 4 r13",
+   "engine": 13.209,
+   "engine_ci": [
+    12.109,
+    14.309
+   ],
+   "n": 1101,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_allre_age12_15",
+   "group": "All ethnicities, 12\u201315 y",
+   "statistic": "mean",
+   "source": 4.3,
+   "source_ci": [
+    3.712,
+    4.888
+   ],
+   "locator": "Table 4 r13",
+   "engine": 4.303,
+   "engine_ci": [
+    3.715,
+    4.891
+   ],
+   "n": 1097,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_allre_age16_19",
+   "group": "All ethnicities, 16\u201319 y",
+   "statistic": "mean",
+   "source": 2.2,
+   "source_ci": [
+    1.612,
+    2.788
+   ],
+   "locator": "Table 4 r13",
+   "engine": 2.223,
+   "engine_ci": [
+    1.603,
+    2.844
+   ],
+   "n": 906,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhw_age6_11",
+   "group": "Non-Hispanic White, 6\u201311 y",
+   "statistic": "mean",
+   "source": 86.6,
+   "source_ci": [
+    81.8961,
+    91.3039
+   ],
+   "locator": "Table 4 r14",
+   "engine": 85.91,
+   "engine_ci": [
+    80.958,
+    90.861
+   ],
+   "n": 329,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhw_age12_15",
+   "group": "Non-Hispanic White, 12\u201315 y",
+   "statistic": "mean",
+   "source": 31.4,
+   "source_ci": [
+    28.4601,
+    34.3399
+   ],
+   "locator": "Table 4 r14",
+   "engine": 31.457,
+   "engine_ci": [
+    28.245,
+    34.668
+   ],
+   "n": 276,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhw_age16_19",
+   "group": "Non-Hispanic White, 16\u201319 y",
+   "statistic": "mean",
+   "source": 24.3,
+   "source_ci": [
+    20.9681,
+    27.6319
+   ],
+   "locator": "Table 4 r14",
+   "engine": 24.726,
+   "engine_ci": [
+    20.936,
+    28.517
+   ],
+   "n": 239,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhb_age6_11",
+   "group": "Non-Hispanic Black, 6\u201311 y",
+   "statistic": "mean",
+   "source": 96.7,
+   "source_ci": [
+    90.2321,
+    103.1679
+   ],
+   "locator": "Table 4 r15",
+   "engine": 96.33,
+   "engine_ci": [
+    89.629,
+    103.031
+   ],
+   "n": 360,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhb_age12_15",
+   "group": "Non-Hispanic Black, 12\u201315 y",
+   "statistic": "mean",
+   "source": 38.5,
+   "source_ci": [
+    34.3841,
+    42.6159
+   ],
+   "locator": "Table 4 r15",
+   "engine": 38.289,
+   "engine_ci": [
+    34.083,
+    42.495
+   ],
+   "n": 407,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhb_age16_19",
+   "group": "Non-Hispanic Black, 16\u201319 y",
+   "statistic": "mean",
+   "source": 28.8,
+   "source_ci": [
+    24.6841,
+    32.9159
+   ],
+   "locator": "Table 4 r15",
+   "engine": 28.211,
+   "engine_ci": [
+    24.232,
+    32.19
+   ],
+   "n": 364,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_ma_age6_11",
+   "group": "Mexican American, 6\u201311 y",
+   "statistic": "mean",
+   "source": 85.1,
+   "source_ci": [
+    80.5921,
+    89.6079
+   ],
+   "locator": "Table 4 r16",
+   "engine": 84.983,
+   "engine_ci": [
+    80.252,
+    89.714
+   ],
+   "n": 412,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_ma_age12_15",
+   "group": "Mexican American, 12\u201315 y",
+   "statistic": "mean",
+   "source": 37.3,
+   "source_ci": [
+    33.3801,
+    41.2199
+   ],
+   "locator": "Table 4 r16",
+   "engine": 38.067,
+   "engine_ci": [
+    33.786,
+    42.347
+   ],
+   "n": 414,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_ma_age16_19",
+   "group": "Mexican American, 16\u201319 y",
+   "statistic": "mean",
+   "source": 28.2,
+   "source_ci": [
+    25.0641,
+    31.3359
+   ],
+   "locator": "Table 4 r16",
+   "engine": 28.078,
+   "engine_ci": [
+    24.738,
+    31.418
+   ],
+   "n": 303,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_allre_age6_11",
+   "group": "All ethnicities, 6\u201311 y",
+   "statistic": "mean",
+   "source": 88.0,
+   "source_ci": [
+    84.4721,
+    91.5279
+   ],
+   "locator": "Table 4 r17",
+   "engine": 87.477,
+   "engine_ci": [
+    83.805,
+    91.148
+   ],
+   "n": 1101,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_allre_age12_15",
+   "group": "All ethnicities, 12\u201315 y",
+   "statistic": "mean",
+   "source": 33.3,
+   "source_ci": [
+    30.752,
+    35.848
+   ],
+   "locator": "Table 4 r17",
+   "engine": 33.549,
+   "engine_ci": [
+    30.894,
+    36.203
+   ],
+   "n": 1097,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_allre_age16_19",
+   "group": "All ethnicities, 16\u201319 y",
+   "statistic": "mean",
+   "source": 25.5,
+   "source_ci": [
+    22.7561,
+    28.2439
+   ],
+   "locator": "Table 4 r17",
+   "engine": 25.73,
+   "engine_ci": [
+    22.79,
+    28.67
+   ],
+   "n": 906,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhw_male",
+   "group": "Non-Hispanic White, male",
+   "statistic": "mean",
+   "source": 52.4,
+   "source_ci": [
+    48.4801,
+    56.3199
+   ],
+   "locator": "Table 5 r6",
+   "engine": 51.552,
+   "engine_ci": [
+    47.515,
+    55.589
+   ],
+   "n": 412,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhw_female",
+   "group": "Non-Hispanic White, female",
+   "statistic": "mean",
+   "source": 37.8,
+   "source_ci": [
+    34.8601,
+    40.7399
+   ],
+   "locator": "Table 5 r6",
+   "engine": 37.87,
+   "engine_ci": [
+    34.736,
+    41.004
+   ],
+   "n": 432,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhw_bothsex",
+   "group": "Non-Hispanic White, both genders",
+   "statistic": "mean",
+   "source": 45.3,
+   "source_ci": [
+    42.948,
+    47.652
+   ],
+   "locator": "Table 5 r6",
+   "engine": 44.878,
+   "engine_ci": [
+    42.437,
+    47.318
+   ],
+   "n": 844,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhb_male",
+   "group": "Non-Hispanic Black, male",
+   "statistic": "mean",
+   "source": 61.1,
+   "source_ci": [
+    56.7881,
+    65.4119
+   ],
+   "locator": "Table 5 r7",
+   "engine": 59.886,
+   "engine_ci": [
+    55.231,
+    64.541
+   ],
+   "n": 606,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhb_female",
+   "group": "Non-Hispanic Black, female",
+   "statistic": "mean",
+   "source": 40.6,
+   "source_ci": [
+    36.2881,
+    44.9119
+   ],
+   "locator": "Table 5 r7",
+   "engine": 39.092,
+   "engine_ci": [
+    34.939,
+    43.245
+   ],
+   "n": 525,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_nhb_bothsex",
+   "group": "Non-Hispanic Black, both genders",
+   "statistic": "mean",
+   "source": 51.0,
+   "source_ci": [
+    47.2761,
+    54.7239
+   ],
+   "locator": "Table 5 r7",
+   "engine": 49.7,
+   "engine_ci": [
+    45.904,
+    53.496
+   ],
+   "n": 1131,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_ma_male",
+   "group": "Mexican American, male",
+   "statistic": "mean",
+   "source": 57.9,
+   "source_ci": [
+    54.1761,
+    61.6239
+   ],
+   "locator": "Table 5 r8",
+   "engine": 56.099,
+   "engine_ci": [
+    52.014,
+    60.184
+   ],
+   "n": 545,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_ma_female",
+   "group": "Mexican American, female",
+   "statistic": "mean",
+   "source": 40.5,
+   "source_ci": [
+    37.1681,
+    43.8319
+   ],
+   "locator": "Table 5 r8",
+   "engine": 39.275,
+   "engine_ci": [
+    35.46,
+    43.091
+   ],
+   "n": 584,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_ma_bothsex",
+   "group": "Mexican American, both genders",
+   "statistic": "mean",
+   "source": 49.3,
+   "source_ci": [
+    46.752,
+    51.848
+   ],
+   "locator": "Table 5 r8",
+   "engine": 48.021,
+   "engine_ci": [
+    44.935,
+    51.108
+   ],
+   "n": 1129,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_allre_male",
+   "group": "All ethnicities, male",
+   "statistic": "mean",
+   "source": 54.6,
+   "source_ci": [
+    51.2681,
+    57.9319
+   ],
+   "locator": "Table 5 r9",
+   "engine": 53.575,
+   "engine_ci": [
+    50.314,
+    56.835
+   ],
+   "n": 1563,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_allre_female",
+   "group": "All ethnicities, female",
+   "statistic": "mean",
+   "source": 38.6,
+   "source_ci": [
+    36.836,
+    40.364
+   ],
+   "locator": "Table 5 r9",
+   "engine": 38.257,
+   "engine_ci": [
+    36.248,
+    40.265
+   ],
+   "n": 1541,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mod_minday_allre_bothsex",
+   "group": "All ethnicities, both genders",
+   "statistic": "mean",
+   "source": 46.8,
+   "source_ci": [
+    44.84,
+    48.76
+   ],
+   "locator": "Table 5 r9",
+   "engine": 46.122,
+   "engine_ci": [
+    44.18,
+    48.063
+   ],
+   "n": 3104,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhw_male",
+   "group": "Non-Hispanic White, male",
+   "statistic": "mean",
+   "source": 8.2,
+   "source_ci": [
+    7.024,
+    9.376
+   ],
+   "locator": "Table 5 r10",
+   "engine": 7.69,
+   "engine_ci": [
+    6.639,
+    8.74
+   ],
+   "n": 412,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhw_female",
+   "group": "Non-Hispanic White, female",
+   "statistic": "mean",
+   "source": 5.8,
+   "source_ci": [
+    5.016,
+    6.584
+   ],
+   "locator": "Table 5 r10",
+   "engine": 5.776,
+   "engine_ci": [
+    5.046,
+    6.506
+   ],
+   "n": 432,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhw_bothsex",
+   "group": "Non-Hispanic White, both genders",
+   "statistic": "mean",
+   "source": 7.0,
+   "source_ci": [
+    6.216,
+    7.784
+   ],
+   "locator": "Table 5 r10",
+   "engine": 6.755,
+   "engine_ci": [
+    6.079,
+    7.431
+   ],
+   "n": 844,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhb_male",
+   "group": "Non-Hispanic Black, male",
+   "statistic": "mean",
+   "source": 12.5,
+   "source_ci": [
+    11.128,
+    13.872
+   ],
+   "locator": "Table 5 r11",
+   "engine": 12.374,
+   "engine_ci": [
+    10.902,
+    13.847
+   ],
+   "n": 606,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhb_female",
+   "group": "Non-Hispanic Black, female",
+   "statistic": "mean",
+   "source": 6.0,
+   "source_ci": [
+    4.824,
+    7.176
+   ],
+   "locator": "Table 5 r11",
+   "engine": 5.751,
+   "engine_ci": [
+    4.583,
+    6.919
+   ],
+   "n": 525,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_nhb_bothsex",
+   "group": "Non-Hispanic Black, both genders",
+   "statistic": "mean",
+   "source": 9.2,
+   "source_ci": [
+    8.22,
+    10.18
+   ],
+   "locator": "Table 5 r11",
+   "engine": 9.117,
+   "engine_ci": [
+    8.046,
+    10.187
+   ],
+   "n": 1131,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_ma_male",
+   "group": "Mexican American, male",
+   "statistic": "mean",
+   "source": 11.1,
+   "source_ci": [
+    9.532,
+    12.668
+   ],
+   "locator": "Table 5 r12",
+   "engine": 10.938,
+   "engine_ci": [
+    9.282,
+    12.594
+   ],
+   "n": 545,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_ma_female",
+   "group": "Mexican American, female",
+   "statistic": "mean",
+   "source": 5.9,
+   "source_ci": [
+    4.724,
+    7.076
+   ],
+   "locator": "Table 5 r12",
+   "engine": 5.484,
+   "engine_ci": [
+    4.501,
+    6.467
+   ],
+   "n": 584,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_ma_bothsex",
+   "group": "Mexican American, both genders",
+   "statistic": "mean",
+   "source": 8.4,
+   "source_ci": [
+    7.42,
+    9.38
+   ],
+   "locator": "Table 5 r12",
+   "engine": 8.305,
+   "engine_ci": [
+    7.14,
+    9.469
+   ],
+   "n": 1129,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_allre_male",
+   "group": "All ethnicities, male",
+   "statistic": "mean",
+   "source": 9.3,
+   "source_ci": [
+    8.32,
+    10.28
+   ],
+   "locator": "Table 5 r13",
+   "engine": 8.922,
+   "engine_ci": [
+    7.99,
+    9.854
+   ],
+   "n": 1563,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_allre_female",
+   "group": "All ethnicities, female",
+   "statistic": "mean",
+   "source": 5.8,
+   "source_ci": [
+    5.408,
+    6.192
+   ],
+   "locator": "Table 5 r13",
+   "engine": 5.724,
+   "engine_ci": [
+    5.2,
+    6.247
+   ],
+   "n": 1541,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "vig_minday_allre_bothsex",
+   "group": "All ethnicities, both genders",
+   "statistic": "mean",
+   "source": 7.6,
+   "source_ci": [
+    7.012,
+    8.188
+   ],
+   "locator": "Table 5 r13",
+   "engine": 7.366,
+   "engine_ci": [
+    6.828,
+    7.903
+   ],
+   "n": 3104,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhw_male",
+   "group": "Non-Hispanic White, male",
+   "statistic": "mean",
+   "source": 60.5,
+   "source_ci": [
+    55.7961,
+    65.2039
+   ],
+   "locator": "Table 5 r14",
+   "engine": 59.242,
+   "engine_ci": [
+    54.59,
+    63.893
+   ],
+   "n": 412,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhw_female",
+   "group": "Non-Hispanic White, female",
+   "statistic": "mean",
+   "source": 43.6,
+   "source_ci": [
+    40.0721,
+    47.1279
+   ],
+   "locator": "Table 5 r14",
+   "engine": 43.646,
+   "engine_ci": [
+    39.979,
+    47.313
+   ],
+   "n": 432,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhw_bothsex",
+   "group": "Non-Hispanic White, both genders",
+   "statistic": "mean",
+   "source": 52.3,
+   "source_ci": [
+    49.3601,
+    55.2399
+   ],
+   "locator": "Table 5 r14",
+   "engine": 51.633,
+   "engine_ci": [
+    48.772,
+    54.493
+   ],
+   "n": 844,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhb_male",
+   "group": "Non-Hispanic Black, male",
+   "statistic": "mean",
+   "source": 73.7,
+   "source_ci": [
+    68.2121,
+    79.1879
+   ],
+   "locator": "Table 5 r15",
+   "engine": 72.26,
+   "engine_ci": [
+    66.377,
+    78.143
+   ],
+   "n": 606,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhb_female",
+   "group": "Non-Hispanic Black, female",
+   "statistic": "mean",
+   "source": 46.9,
+   "source_ci": [
+    41.6081,
+    52.1919
+   ],
+   "locator": "Table 5 r15",
+   "engine": 44.843,
+   "engine_ci": [
+    39.801,
+    49.884
+   ],
+   "n": 525,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_nhb_bothsex",
+   "group": "Non-Hispanic Black, both genders",
+   "statistic": "mean",
+   "source": 60.2,
+   "source_ci": [
+    55.4961,
+    64.9039
+   ],
+   "locator": "Table 5 r15",
+   "engine": 58.817,
+   "engine_ci": [
+    54.136,
+    63.498
+   ],
+   "n": 1131,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_ma_male",
+   "group": "Mexican American, male",
+   "statistic": "mean",
+   "source": 69.0,
+   "source_ci": [
+    64.1001,
+    73.8999
+   ],
+   "locator": "Table 5 r16",
+   "engine": 67.037,
+   "engine_ci": [
+    61.556,
+    72.518
+   ],
+   "n": 545,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_ma_female",
+   "group": "Mexican American, female",
+   "statistic": "mean",
+   "source": 46.5,
+   "source_ci": [
+    41.2081,
+    51.7919
+   ],
+   "locator": "Table 5 r16",
+   "engine": 44.759,
+   "engine_ci": [
+    40.236,
+    49.282
+   ],
+   "n": 584,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_ma_bothsex",
+   "group": "Mexican American, both genders",
+   "statistic": "mean",
+   "source": 57.7,
+   "source_ci": [
+    54.1721,
+    61.2279
+   ],
+   "locator": "Table 5 r16",
+   "engine": 56.326,
+   "engine_ci": [
+    52.255,
+    60.397
+   ],
+   "n": 1129,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_allre_male",
+   "group": "All ethnicities, male",
+   "statistic": "mean",
+   "source": 63.8,
+   "source_ci": [
+    59.8801,
+    67.7199
+   ],
+   "locator": "Table 5 r17",
+   "engine": 62.496,
+   "engine_ci": [
+    58.552,
+    66.441
+   ],
+   "n": 1563,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_allre_female",
+   "group": "All ethnicities, female",
+   "statistic": "mean",
+   "source": 44.4,
+   "source_ci": [
+    42.244,
+    46.556
+   ],
+   "locator": "Table 5 r17",
+   "engine": 43.98,
+   "engine_ci": [
+    41.617,
+    46.344
+   ],
+   "n": 1541,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mvpa_minday_allre_bothsex",
+   "group": "All ethnicities, both genders",
+   "statistic": "mean",
+   "source": 54.4,
+   "source_ci": [
+    52.048,
+    56.752
+   ],
+   "locator": "Table 5 r17",
+   "engine": 53.487,
+   "engine_ci": [
+    51.161,
+    55.814
+   ],
+   "n": 3104,
+   "label": "consistent",
+   "cause": []
+  }
+ ]
+}

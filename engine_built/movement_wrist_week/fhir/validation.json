@@ -1,0 +1,39 @@
+{
+ "tool": "official HL7 FHIR validator 7.0.10",
+ "fhir": "R4 (4.0.1)",
+ "terminology_checking": "on",
+ "errors": 0,
+ "warnings": 36,
+ "files": {
+  "fhir/SYNTHETIC_people_bundle.json": {
+   "errors": 0,
+   "warnings": 9,
+   "notes": 30
+  },
+  "fhir/population_result_bundle.json": {
+   "errors": 0,
+   "warnings": 18,
+   "notes": 33
+  },
+  "fhir/definitions/Measure.json": {
+   "errors": 0,
+   "warnings": 9,
+   "notes": 33
+  },
+  "fhir/definitions/StructureDefinition-group-label.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  },
+  "fhir/definitions/CodeSystem.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  }
+ },
+ "error_texts": [],
+ "warning_texts": [
+  "The expression language text/plain is not supported, so can't be validated",
+  "UCUM Codes that contain human readable annotations like {MIMS} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this u"
+ ]
+}

@@ -1,0 +1,2675 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-28T20:29:34Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e5810aef-93c3-5294-a592-2760b2cc2a9b",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a97320fb-6086-555b-aebc-5736976b41fa",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates from public files. 3 results for everyone and by group (24 rows). Evidence level: reproduction only, not an independent check.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/movement-wrist-week|0.1.0",
+    "date": "2026-12-28T20:29:34Z",
+    "reporter": {
+     "reference": "urn:uuid:e5810aef-93c3-5294-a592-2760b2cc2a9b"
+    },
+    "period": {
+     "start": "2011",
+     "end": "2014"
+    },
+    "group": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "all-adults-weekday-daily-mims-units-value",
+         "display": "All adults, weekday daily MIMS-units, value"
+        }
+       ],
+       "text": "All adults, weekday daily MIMS-units, value"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6611
+       }
+      ],
+      "measureScore": {
+       "value": 13936.433,
+       "unit": "{MIMS}/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "{MIMS}/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 645
+           }
+          ],
+          "measureScore": {
+           "value": 13703.631,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5966
+           }
+          ],
+          "measureScore": {
+           "value": 13852.244,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "all-adults-weekday-daily-mims-units-lower-95-limit",
+         "display": "All adults, weekday daily MIMS-units, lower 95% limit"
+        }
+       ],
+       "text": "All adults, weekday daily MIMS-units, lower 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6611
+       }
+      ],
+      "measureScore": {
+       "value": 13795.456,
+       "unit": "{MIMS}/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "{MIMS}/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 645
+           }
+          ],
+          "measureScore": {
+           "value": 13418.219,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5966
+           }
+          ],
+          "measureScore": {
+           "value": 13692.933,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "all-adults-weekday-daily-mims-units-upper-95-limit",
+         "display": "All adults, weekday daily MIMS-units, upper 95% limit"
+        }
+       ],
+       "text": "All adults, weekday daily MIMS-units, upper 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6611
+       }
+      ],
+      "measureScore": {
+       "value": 14077.41,
+       "unit": "{MIMS}/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "{MIMS}/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 645
+           }
+          ],
+          "measureScore": {
+           "value": 13989.044,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5966
+           }
+          ],
+          "measureScore": {
+           "value": 14011.554,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "all-adults-weekend-daily-mims-units-value",
+         "display": "All adults, weekend daily MIMS-units, value"
+        }
+       ],
+       "text": "All adults, weekend daily MIMS-units, value"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6611
+       }
+      ],
+      "measureScore": {
+       "value": 13290.07,
+       "unit": "{MIMS}/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "{MIMS}/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 645
+           }
+          ],
+          "measureScore": {
+           "value": 13244.958,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5966
+           }
+          ],
+          "measureScore": {
+           "value": 13183.4,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "all-adults-weekend-daily-mims-units-lower-95-limit",
+         "display": "All adults, weekend daily MIMS-units, lower 95% limit"
+        }
+       ],
+       "text": "All adults, weekend daily MIMS-units, lower 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6611
+       }
+      ],
+      "measureScore": {
+       "value": 13115.353,
+       "unit": "{MIMS}/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "{MIMS}/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 645
+           }
+          ],
+          "measureScore": {
+           "value": 12787.763,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5966
+           }
+          ],
+          "measureScore": {
+           "value": 12999.198,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "all-adults-weekend-daily-mims-units-upper-95-limit",
+         "display": "All adults, weekend daily MIMS-units, upper 95% limit"
+        }
+       ],
+       "text": "All adults, weekend daily MIMS-units, upper 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6611
+       }
+      ],
+      "measureScore": {
+       "value": 13464.787,
+       "unit": "{MIMS}/d",
+       "system": "http://unitsofmeasure.org",
+       "code": "{MIMS}/d"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-worn-days",
+            "display": "Grouping by worn days"
+           }
+          ],
+          "text": "Grouping by worn days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "4-5 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 645
+           }
+          ],
+          "measureScore": {
+           "value": 13702.153,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         },
+         {
+          "value": {
+           "text": "6-7 days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5966
+           }
+          ],
+          "measureScore": {
+           "value": 13367.602,
+           "unit": "{MIMS}/d",
+           "system": "http://unitsofmeasure.org",
+           "code": "{MIMS}/d"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "percent-of-examined-people-left-out-by-the-wear-rule-value",
+         "display": "Percent of examined people left out by the wear rule, value"
+        }
+       ],
+       "text": "Percent of examined people left out by the wear rule, value"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 11329
+       }
+      ],
+      "measureScore": {
+       "value": 30.97,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-sex",
+            "display": "Grouping by sex"
+           }
+          ],
+          "text": "Grouping by sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5498
+           }
+          ],
+          "measureScore": {
+           "value": 31.994,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5831
+           }
+          ],
+          "measureScore": {
+           "value": 30.024,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-age",
+            "display": "Grouping by age"
+           }
+          ],
+          "text": "Grouping by age"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "gap stated"
+           }
+          ],
+          "value": {
+           "text": "20-39"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3911
+           }
+          ],
+          "measureScore": {
+           "value": 39.963,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3786
+           }
+          ],
+          "measureScore": {
+           "value": 28.601,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "gap stated"
+           }
+          ],
+          "value": {
+           "text": "60+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3632
+           }
+          ],
+          "measureScore": {
+           "value": 21.959,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-race",
+            "display": "Grouping by race"
+           }
+          ],
+          "text": "Grouping by race"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1307
+           }
+          ],
+          "measureScore": {
+           "value": 32.423,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "gap stated"
+           }
+          ],
+          "value": {
+           "text": "Non-Hispanic Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1461
+           }
+          ],
+          "measureScore": {
+           "value": 40.057,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2632
+           }
+          ],
+          "measureScore": {
+           "value": 33.754,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 4513
+           }
+          ],
+          "measureScore": {
+           "value": 29.53,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Other Hispanic"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1086
+           }
+          ],
+          "measureScore": {
+           "value": 32.281,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Other or multiracial"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 330
+           }
+          ],
+          "measureScore": {
+           "value": 29.075,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-income",
+            "display": "Grouping by income"
+           }
+          ],
+          "text": "Grouping by income"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "1.3 to below 3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3540
+           }
+          ],
+          "measureScore": {
+           "value": 28.525,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "3.5 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3164
+           }
+          ],
+          "measureScore": {
+           "value": 30.401,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "below 1.3 times poverty"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3675
+           }
+          ],
+          "measureScore": {
+           "value": 33.472,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-education",
+            "display": "Grouping by education"
+           }
+          ],
+          "text": "Grouping by education"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "College graduate"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2840
+           }
+          ],
+          "measureScore": {
+           "value": 30.604,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "High school or less"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5050
+           }
+          ],
+          "measureScore": {
+           "value": 30.044,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "Some college"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3427
+           }
+          ],
+          "measureScore": {
+           "value": 32.37,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-bmi",
+            "display": "Grouping by bmi"
+           }
+          ],
+          "text": "Grouping by bmi"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "consistent"
+           }
+          ],
+          "value": {
+           "text": "25 to 29.9"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3452
+           }
+          ],
+          "measureScore": {
+           "value": 31.269,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "30 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3956
+           }
+          ],
+          "measureScore": {
+           "value": 27.192,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/engine-group-label",
+            "valueString": "insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "under 25"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3349
+           }
+          ],
+          "measureScore": {
+           "value": 34.552,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "percent-of-examined-people-left-out-by-the-wear-rule-lo-4b46b4d9",
+         "display": "Percent of examined people left out by the wear rule, lower 95% limit"
+        }
+       ],
+       "text": "Percent of examined people left out by the wear rule, lower 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 11329
+       }
+      ],
+      "measureScore": {
+       "value": 29.645,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-sex",
+            "display": "Grouping by sex"
+           }
+          ],
+          "text": "Grouping by sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5498
+           }
+          ],
+          "measureScore": {
+           "value": 30.035,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5831
+           }
+          ],
+          "measureScore": {
+           "value": 28.4,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-age",
+            "display": "Grouping by age"
+           }
+          ],
+          "text": "Grouping by age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "20-39"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3911
+           }
+          ],
+          "measureScore": {
+           "value": 37.485,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3786
+           }
+          ],
+          "measureScore": {
+           "value": 26.382,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "60+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3632
+           }
+          ],
+          "measureScore": {
+           "value": 19.479,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-race",
+            "display": "Grouping by race"
+           }
+          ],
+          "text": "Grouping by race"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1307
+           }
+          ],
+          "measureScore": {
+           "value": 28.745,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1461
+           }
+          ],
+          "measureScore": {
+           "value": 37.206,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2632
+           }
+          ],
+          "measureScore": {
+           "value": 30.613,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 4513
+           }
+          ],
+          "measureScore": {
+           "value": 27.93,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Other Hispanic"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1086
+           }
+          ],
+          "measureScore": {
+           "value": 28.168,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Other or multiracial"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 330
+           }
+          ],
+          "measureScore": {
+           "value": 23.962,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-income",
+            "display": "Grouping by income"
+           }
+          ],
+          "text": "Grouping by income"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "1.3 to below 3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3540
+           }
+          ],
+          "measureScore": {
+           "value": 25.817,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "3.5 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3164
+           }
+          ],
+          "measureScore": {
+           "value": 28.688,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "below 1.3 times poverty"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3675
+           }
+          ],
+          "measureScore": {
+           "value": 31.168,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-education",
+            "display": "Grouping by education"
+           }
+          ],
+          "text": "Grouping by education"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "College graduate"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2840
+           }
+          ],
+          "measureScore": {
+           "value": 28.372,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "High school or less"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5050
+           }
+          ],
+          "measureScore": {
+           "value": 27.764,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Some college"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3427
+           }
+          ],
+          "measureScore": {
+           "value": 29.819,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-bmi",
+            "display": "Grouping by bmi"
+           }
+          ],
+          "text": "Grouping by bmi"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "25 to 29.9"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3452
+           }
+          ],
+          "measureScore": {
+           "value": 28.915,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "30 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3956
+           }
+          ],
+          "measureScore": {
+           "value": 25.034,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "under 25"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3349
+           }
+          ],
+          "measureScore": {
+           "value": 32.502,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+         "code": "percent-of-examined-people-left-out-by-the-wear-rule-up-3f6cd55f",
+         "display": "Percent of examined people left out by the wear rule, upper 95% limit"
+        }
+       ],
+       "text": "Percent of examined people left out by the wear rule, upper 95% limit"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 11329
+       }
+      ],
+      "measureScore": {
+       "value": 32.318,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-sex",
+            "display": "Grouping by sex"
+           }
+          ],
+          "text": "Grouping by sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5498
+           }
+          ],
+          "measureScore": {
+           "value": 34.002,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5831
+           }
+          ],
+          "measureScore": {
+           "value": 31.687,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-age",
+            "display": "Grouping by age"
+           }
+          ],
+          "text": "Grouping by age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "20-39"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3911
+           }
+          ],
+          "measureScore": {
+           "value": 42.479,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3786
+           }
+          ],
+          "measureScore": {
+           "value": 30.901,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "60+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3632
+           }
+          ],
+          "measureScore": {
+           "value": 24.598,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-race",
+            "display": "Grouping by race"
+           }
+          ],
+          "text": "Grouping by race"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1307
+           }
+          ],
+          "measureScore": {
+           "value": 36.27,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1461
+           }
+          ],
+          "measureScore": {
+           "value": 42.959,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic Black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2632
+           }
+          ],
+          "measureScore": {
+           "value": 37.006,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Non-Hispanic White"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 4513
+           }
+          ],
+          "measureScore": {
+           "value": 31.168,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Other Hispanic"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1086
+           }
+          ],
+          "measureScore": {
+           "value": 36.608,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Other or multiracial"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 330
+           }
+          ],
+          "measureScore": {
+           "value": 34.614,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-income",
+            "display": "Grouping by income"
+           }
+          ],
+          "text": "Grouping by income"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "1.3 to below 3.5"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3540
+           }
+          ],
+          "measureScore": {
+           "value": 31.354,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "3.5 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3164
+           }
+          ],
+          "measureScore": {
+           "value": 32.156,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "below 1.3 times poverty"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3675
+           }
+          ],
+          "measureScore": {
+           "value": 35.837,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-education",
+            "display": "Grouping by education"
+           }
+          ],
+          "text": "Grouping by education"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "College graduate"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2840
+           }
+          ],
+          "measureScore": {
+           "value": 32.906,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "High school or less"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5050
+           }
+          ],
+          "measureScore": {
+           "value": 32.4,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "Some college"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3427
+           }
+          ],
+          "measureScore": {
+           "value": 35.001,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:fcbe3225-7d95-5268-bacf-6f4f6bacc98e",
+            "code": "grouping-by-bmi",
+            "display": "Grouping by bmi"
+           }
+          ],
+          "text": "Grouping by bmi"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "25 to 29.9"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3452
+           }
+          ],
+          "measureScore": {
+           "value": 33.697,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "30 or more"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3956
+           }
+          ],
+          "measureScore": {
+           "value": 29.432,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "under 25"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3349
+           }
+          ],
+          "measureScore": {
+           "value": 36.647,
+           "unit": "%",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

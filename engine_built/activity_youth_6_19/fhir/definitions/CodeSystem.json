@@ -1,0 +1,126 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "activity-youth-6-19-codes",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Codes of this module, used where LOINC has none that fits</div>"
+ },
+ "url": "urn:uuid:d22825bd-e89c-565b-a30b-474056f37534",
+ "version": "0.1.0",
+ "name": "EngineModuleCodes",
+ "title": "Codes of module activity_youth_6_19",
+ "status": "draft",
+ "experimental": false,
+ "date": "2026-12-28",
+ "publisher": "DBbun LLC",
+ "description": "Codes of this module, used where LOINC has none that fits.",
+ "caseSensitive": true,
+ "content": "complete",
+ "concept": [
+  {
+   "code": "average-minutes-a-day-at-or-above-the-cut-point-for-the-564e3071",
+   "display": "Average minutes a day at or above the cut point for the person's age (typical: 2220 counts a minute)",
+   "definition": "Average minutes a day at or above the cut point for the person's age (typical: 2220 counts a minute)"
+  },
+  {
+   "code": "average-minutes-a-day-at-or-above-the-cut-point-for-the-2c7d7291",
+   "display": "Average minutes a day at or above the cut point for the person's age (typical: 5094 counts a minute)",
+   "definition": "Average minutes a day at or above the cut point for the person's age (typical: 5094 counts a minute)"
+  },
+  {
+   "code": "average-sedentary-minutes-a-day",
+   "display": "Average sedentary minutes a day",
+   "definition": "Average sedentary minutes a day"
+  },
+  {
+   "code": "average-worn-minutes-a-day",
+   "display": "Average worn minutes a day",
+   "definition": "Average worn minutes a day"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-all-youth-value",
+   "display": "Mean MVPA minutes/day, all youth, value",
+   "definition": "Mean MVPA minutes/day, all youth, value"
+  },
+  {
+   "code": "grouping-by-worn-days",
+   "display": "Grouping by worn days",
+   "definition": "Grouping by worn days"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-all-youth-lower-95-limit",
+   "display": "Mean MVPA minutes/day, all youth, lower 95% limit",
+   "definition": "Mean MVPA minutes/day, all youth, lower 95% limit"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-all-youth-upper-95-limit",
+   "display": "Mean MVPA minutes/day, all youth, upper 95% limit",
+   "definition": "Mean MVPA minutes/day, all youth, upper 95% limit"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-males-value",
+   "display": "Mean MVPA minutes/day, males, value",
+   "definition": "Mean MVPA minutes/day, males, value"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-males-lower-95-limit",
+   "display": "Mean MVPA minutes/day, males, lower 95% limit",
+   "definition": "Mean MVPA minutes/day, males, lower 95% limit"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-males-upper-95-limit",
+   "display": "Mean MVPA minutes/day, males, upper 95% limit",
+   "definition": "Mean MVPA minutes/day, males, upper 95% limit"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-females-value",
+   "display": "Mean MVPA minutes/day, females, value",
+   "definition": "Mean MVPA minutes/day, females, value"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-females-lower-95-limit",
+   "display": "Mean MVPA minutes/day, females, lower 95% limit",
+   "definition": "Mean MVPA minutes/day, females, lower 95% limit"
+  },
+  {
+   "code": "mean-mvpa-minutes-day-females-upper-95-limit",
+   "display": "Mean MVPA minutes/day, females, upper 95% limit",
+   "definition": "Mean MVPA minutes/day, females, upper 95% limit"
+  },
+  {
+   "code": "percent-of-examined-people-left-out-by-the-wear-rule-value",
+   "display": "Percent of examined people left out by the wear rule, value",
+   "definition": "Percent of examined people left out by the wear rule, value"
+  },
+  {
+   "code": "grouping-by-sex",
+   "display": "Grouping by sex",
+   "definition": "Grouping by sex"
+  },
+  {
+   "code": "grouping-by-age",
+   "display": "Grouping by age",
+   "definition": "Grouping by age"
+  },
+  {
+   "code": "grouping-by-race",
+   "display": "Grouping by race",
+   "definition": "Grouping by race"
+  },
+  {
+   "code": "grouping-by-income",
+   "display": "Grouping by income",
+   "definition": "Grouping by income"
+  },
+  {
+   "code": "percent-of-examined-people-left-out-by-the-wear-rule-lo-4b46b4d9",
+   "display": "Percent of examined people left out by the wear rule, lower 95% limit",
+   "definition": "Percent of examined people left out by the wear rule, lower 95% limit"
+  },
+  {
+   "code": "percent-of-examined-people-left-out-by-the-wear-rule-up-3f6cd55f",
+   "display": "Percent of examined people left out by the wear rule, upper 95% limit",
+   "definition": "Percent of examined people left out by the wear rule, upper 95% limit"
+  }
+ ]
+}

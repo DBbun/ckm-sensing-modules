@@ -1,0 +1,252 @@
+{
+ "module": "movement_wrist_week",
+ "version": "0.1.0",
+ "status": "released, reproduction only",
+ "reasons": [],
+ "evidence_level": "reproduction on the study's own public data; no independent check",
+ "replay": false,
+ "source": {
+  "pmcid": "PMC9260628",
+  "title": "Differences in physical activity between weekdays and weekend days among U.S. children and adults: Cross-sectional analysis of NHANES 2011\u20132014 data",
+  "scope": "Table 1 only (adults aged 20 and over), columns Weekday, Weekend and Difference, 19 rows from Total to Overweight or obese: 57 means with 95% intervals; not the % column"
+ },
+ "produced": "2026-12-28T20:29:34Z",
+ "command": "python -I Engine/build.py PMC9260628 --module movement_wrist_week --scope \"Table 1 only (adults aged 20 and over), columns Weekday, Weekend and Difference, 19 rows from Total to Overweight or obese: 57 means with 95% intervals; not the % column\" --budget 4.0",
+ "checks": {
+  "1": "pass",
+  "2": "pass",
+  "3": {
+   "consistent": 57,
+   "differs": 0,
+   "not computed": 0
+  },
+  "4": "pass",
+  "5": {
+   "consistent": 4,
+   "gap stated": 0,
+   "insufficient evidence": 0
+  },
+  "5 left out": {
+   "consistent": 10,
+   "gap stated": 3,
+   "insufficient evidence": 7
+  },
+  "5 not done": null
+ },
+ "fhir": "0 errors, 36 warnings from the official validator",
+ "cost_usd": 1.314,
+ "minutes": 5.8,
+ "model_calls": [
+  {
+   "purpose": "extract",
+   "requested_model": "claude-opus-5-5",
+   "answered_model": "claude-opus-5-5",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "input_tokens": 20576,
+   "output_tokens": 12558,
+   "cost_usd": 0.3335,
+   "seconds": 88.3,
+   "prompt_sha256": "866990e9636b9782cbac398ff7bcd84cfc21e2da90bc82fa4e415bde9e4eded9",
+   "answer_sha256": "202081534817c38e5b2ab019f509ad2eb28c424da487a700deec4b99ab35cc0b"
+  },
+  {
+   "purpose": "choices",
+   "requested_model": "claude-opus-5-5",
+   "answered_model": "claude-opus-5-5",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "input_tokens": 24645,
+   "output_tokens": 7482,
+   "cost_usd": 0.2482,
+   "seconds": 65.6,
+   "prompt_sha256": "4a79f90e6b40f92b0097556ce5ef98af4939bee7f72e952adc88ca62971a2819",
+   "answer_sha256": "81cbfe32870ca2b4ce26d37189c2386954b93c4a8a0f37927604036f1642e770"
+  },
+  {
+   "purpose": "claims",
+   "requested_model": "claude-opus-5-5",
+   "answered_model": "claude-opus-5-5",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "input_tokens": 26375,
+   "output_tokens": 3669,
+   "cost_usd": 0.1789,
+   "seconds": 26.2,
+   "prompt_sha256": "1a456cf5ae1f4e9a7b24bbd010587a3816d1cf10e1058d6310e677abe796a372",
+   "answer_sha256": "e6c3cf893b03048db49da40c3d3917c1130661aee5933d86d868d06104ef8a91"
+  },
+  {
+   "purpose": "draft",
+   "requested_model": "claude-opus-5-5",
+   "answered_model": "claude-opus-5-5",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "input_tokens": 32971,
+   "output_tokens": 9812,
+   "cost_usd": 0.3281,
+   "seconds": 79.3,
+   "prompt_sha256": "a7922d6cc81fed6913804cef9c1de64eb02aebab21771f2947ca697e3614f80e",
+   "answer_sha256": "c755994041cf3f052c8192ed73666a7b2360c8405f91495fddc1820c2d7384c7"
+  },
+  {
+   "purpose": "text",
+   "requested_model": "claude-opus-5-5",
+   "answered_model": "claude-opus-5-5",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "input_tokens": 1880,
+   "output_tokens": 2024,
+   "cost_usd": 0.048,
+   "seconds": 17.3,
+   "prompt_sha256": "cee917e113e44661e57b952d4a4abee8be4a3cc0422b8d4b673a1cca8d60d3a6",
+   "answer_sha256": "52c2844e6dfd13d8ffa1a0cc4a0108e07a4ad7f2febe93054ffe4caa50330302"
+  },
+  {
+   "purpose": "text_repair",
+   "requested_model": "claude-opus-5-5",
+   "answered_model": "claude-opus-5-5",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "input_tokens": 2428,
+   "output_tokens": 863,
+   "cost_usd": 0.027,
+   "seconds": 7.1,
+   "prompt_sha256": "ff8a6f5c3be9a8edb4465deaa65ab9608a0ff4cd609f0c613de5bb233c0731bf",
+   "answer_sha256": "efe3c60901f60e369a5efd49323f26587e3641951dfd19f1e0ed510c983dcfd8"
+  },
+  {
+   "purpose": "plan_kind",
+   "requested_model": "claude-opus-5-5",
+   "answered_model": "claude-opus-5-5",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "input_tokens": 1455,
+   "output_tokens": 229,
+   "cost_usd": 0.0104,
+   "seconds": 2.9,
+   "prompt_sha256": "b4d318d9a89706097eed7abdaa716631281c92930844121db4d3333a68995e6c",
+   "answer_sha256": "37fb89ff5d7e12a7558d57f260eb0b72ab4af6254b7ec073209638ee398b2283"
+  },
+  {
+   "purpose": "plan",
+   "requested_model": "claude-opus-5-5",
+   "answered_model": "claude-opus-5-5",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "input_tokens": 24318,
+   "output_tokens": 2133,
+   "cost_usd": 0.1399,
+   "seconds": 17.6,
+   "prompt_sha256": "6f418c7470e9eddb461bd45d5b92f23e0f437e386fee33257b0eca6e13989433",
+   "answer_sha256": "e4de7fcbf95010eab13b2e6ecc76dba7b58f8178420fa8c041163dbfea28592e"
+  }
+ ],
+ "repairs": [
+  "text_repair"
+ ],
+ "engine_frozen": true,
+ "engine_files": {
+  "build.py": "afbeb4428f8c91ee0312f51f68441b301d1b6079f04ca3443d4670477d5d4592",
+  "engine.py": "fd81c0607b121cf6916ac2008d84e9b6d368d14a499ff59f822dd8b708f95009",
+  "source.py": "29c36c91d32a9d772a2297aae635ecec8b92cd850aa5c3d20422b71cd0caa7a4",
+  "supplement.py": "61a4d3c79d9b69cbe0b895f73caba489abd32cef519d3f8c29e68daad097c9d2",
+  "classify.py": "a724ae21da62ec06cf7b883fcaafea7200ea227ab8c5177bcb05bd91739b6fe7",
+  "datacard.py": "5de00224d69b1480f909aa01c8cf77e7e546f92de631002d53a0f4857b4c10d2",
+  "extract.py": "3b86f489862d84ad0f2a43f2c110bbe6c634c563ecfc4d5335f6c86d4b4182bd",
+  "choices.py": "a12ceabfbbf1bc6163a9ca61ebe509698fd0ca9f8bb2d8a8aeab2fb456691c9d",
+  "lessons.py": "d5c0309a22505c2b165979bc883541e7762af4be2acedbef8bf17287f6e36810",
+  "claims.py": "9639504297c35ba3884646dd699f0ac1b051bb12e051fd541863a79f59634d8b",
+  "generate.py": "bac605a907b9d6f143027f1e3ef5973a9412ca59775221db0ce25b2e277eb652",
+  "toolkit.py": "6dbd0c93b3647a9dc9594ecf1a4ba668de63ef0eca990e9328d58e0ff0b320cc",
+  "sandbox.py": "83232cba67302c0a4aba6e684c37ecd24e51241471f8c46e7cdea9686a81d951",
+  "check5.py": "00d4d7df2189d61358b2055211d036ad8ee3186be4cf7cb63c61cb207e38339e",
+  "plan.py": "662a80185af3d0de826d8e0319d2fe50cfb43cd13cf0a0c492a5060a91986151",
+  "cohort.py": "a8aba0eaa35b0a3352e99983b35056330a6269e39fa245b7ab6691868f6b4325",
+  "streams.py": "470365b1316981cf48a89e6058862225d5b19d1fa16641d0e2d2c395aecf2a52",
+  "virtual.py": "14617ffbe453b02a083b7b7a5b1148f6e11d0403abab6a5370d2c83bfb8337d4",
+  "whatif.py": "777ea3e2aa53bb8ef42bf1f544a7a299b8d4818e5cb280bdb8c9444ee0db84e7",
+  "wrist.py": "afaac0f888611709be2682cf5356e985a4d49f18ff5ce100aa3116c2ecdec89b",
+  "export.py": "f69c015a008ada0cf726da21d3b440ec8fdbdacade126f239bce9cb1e2892049",
+  "package.py": "69b08a3779865fd91642d6af5c957da8243c3c163f96108a45b9c9e0ef9e881b",
+  "llm.py": "3399eb0fdb92a801b36eb3f126d9202bd19e9e9397d04bc2c6b371dfd7ea103e",
+  "config.json": "a867f7b0b0f49de5dd1290e414a63214b3816147b82a4201746316b0791e6468",
+  "lessons.json": "33b16295defbb6c158c483f5b282404dcd07faf33d858e98d405fac454c4466d",
+  "container/Dockerfile": "3d0a61ee68f9300a09767582519c2ab33a05d88cef24da36a444a8c2d8676440"
+ },
+ "steps": {
+  "fhir": {
+   "groups": 24,
+   "people": 4,
+   "observations": 30,
+   "absent": 3
+  },
+  "text": {
+   "call": {
+    "purpose": "text",
+    "requested_model": "claude-opus-5-5",
+    "answered_model": "claude-opus-5-5",
+    "effort": "high",
+    "stop_reason": "end_turn",
+    "input_tokens": 1880,
+    "output_tokens": 2024,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.048,
+    "seconds": 17.3,
+    "request_id": "msg_011CiUksdDPFDoyR6g7mto1j",
+    "prompt_sha256": "cee917e113e44661e57b952d4a4abee8be4a3cc0422b8d4b673a1cca8d60d3a6",
+    "answer_sha256": "52c2844e6dfd13d8ffa1a0cc4a0108e07a4ad7f2febe93054ffe4caa50330302"
+   },
+   "first_faults": [
+    "what_it_measures: the number 2014 is not in the facts"
+   ],
+   "repair_call": {
+    "purpose": "text_repair",
+    "requested_model": "claude-opus-5-5",
+    "answered_model": "claude-opus-5-5",
+    "effort": "high",
+    "stop_reason": "end_turn",
+    "input_tokens": 2428,
+    "output_tokens": 863,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.027,
+    "seconds": 7.1,
+    "request_id": "msg_011CiUktut1rkY2jap5yF55J",
+    "prompt_sha256": "ff8a6f5c3be9a8edb4465deaa65ab9608a0ff4cd609f0c613de5bb233c0731bf",
+    "answer_sha256": "efe3c60901f60e369a5efd49323f26587e3641951dfd19f1e0ed510c983dcfd8"
+   },
+   "faults_after_repair": []
+  }
+ },
+ "missing_parts": [],
+ "parts": {
+  "analyze.py": "bf3caa04de059e4132aba47bbd701f2357aaa0216a4accef7ed0b99b136082bf",
+  "claims.json": "a3b29ec219298d4ec43a9ece66b4b40c7f4b6bb048c5a44c75aacedd74b1a162",
+  "cohort_plan.json": "ee6ffa43dae86efb2dc4860753b723bd9ea1f83ca3d80cc3512607e0b10ddb6f",
+  "cohort_source.json": "30be6e7f8a74bdbc3285924bca67d99af7cae723cadb871e3f6000ac5a1d3d35",
+  "data_manifest.tsv": "8cbfcca43d9136dfc06dc6b1301ed3f5bfa18cca36d18d1c2e4b77426e36df4b",
+  "fhir/definitions/CodeSystem.json": "74d21d07f38e9bffa8b8bd9ecfb8af68de0f027914c7d8e7dfd914f4c7003c86",
+  "fhir/definitions/Measure.json": "0d6255c863236afe94efe333891ca70f2f5a5b8d13a55a268d92ef592d9ee106",
+  "fhir/definitions/StructureDefinition-group-label.json": "cf020305952e7cbc9f8ac71d167b86565b53eefd34c622b169cbc8d699053113",
+  "fhir/population_result_bundle.json": "a4906221a5c10ce5913648d89c10340ff562796c46555ff8a6f78c146e104cf9",
+  "fhir/SYNTHETIC_people_bundle.json": "00cbcb4d7a59daeaffe6d1fe92ea29d24d2141b6392d331163e81dbf8c74b224",
+  "fhir/validation.json": "568769fabc6374c5b27642d939342669823366f6e76034ac13676469771d8322",
+  "open_choices.json": "0b4d544684d158220e64e66fcecabb945ae4bc28c2bceb26cd85251b126fe193",
+  "README.md": "cc828fa3cf3d67183a9c1d6c9793c91d175ddc9a185f04a212be4a6ec0382f9f",
+  "report/figure.png": "3991592a2283e79ec1cc6d1e804348ceb1fabf7109836ad3260cbe1bc21681bd",
+  "report/report.html": "10d86bf45be16915ef00445a6df4ee10c017c690e471b780187e0c20ee239d80",
+  "report/report.pdf": "8d039f39e426cde7cdaaaa3236db192f4733934bfd884d2eb1f313c78b1f64f4",
+  "results/check2.json": "fd5c30ec307398c6d1f862e115031993fd38b66577760a52b0cf8c51bc5bafe2",
+  "results/check3.json": "7a891f70b20a7a0c7d3684088593abf32625cff61a9c5e8de8a1c0aa743cdd7b",
+  "results/check4.json": "a6f71ab90e11a5370e46c57bda56131e551b4aee88cbad03c95684ad0146c6c6",
+  "results/check5.json": "47371ea4176127cacb18a560e623e926d094e4c2ea530c75b7221a7ca49e2c2a",
+  "results/reproduction.json": "9760019e60303c21e5020dee58b5fccd28d0a41d949ef3a77aa54ae951939e52",
+  "results/virtual_people.json": "e5e9b85f4cedf0228e384b855e862f3b6f50aea80fadb77bcc3d101dc7ff59d1",
+  "results/virtual_people_seed2.json": "0f04823e231ea224c2403cb6d658ba4f272b22c9e3f9a96bf8830eaec3772185",
+  "source_values.json": "37171ed23fc5767efe0ad724878422f206d550ddf324cdf68f48694397dd8548",
+  "synthetic/data_dictionary.csv": "0bdaee86555597f2acc4985061ef58802de4c75fbe06ca291182c1b3a272c684",
+  "synthetic/DATASHEET.md": "46d7d0284cc73e1640548b171d94d3f8b63bcfac138409fd791afb63f7aaf3f8",
+  "synthetic/SYNTHETIC_people.csv": "e7f3fe3cafe3855de2840872fb894d8b618555400f82cbc2db3552febe55bc00",
+  "synthetic/SYNTHETIC_stream_sample.csv": "ba33ad4aa499ad2192d4d4097748b3248367e0785ef85e1af88c7d40f4b7dcee"
+ }
+}

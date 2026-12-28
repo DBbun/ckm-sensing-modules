@@ -1,0 +1,2456 @@
+{
+ "note": "SYNTHETIC cohort and streams. Never evidence about real people.",
+ "plan": "movement_wrist_week_20261228_152449.json",
+ "title": "Differences in physical activity between weekdays and weekend days among U.S. children and adults: Cross-sectional analy",
+ "plan_drafted_by": "the engine (claude-opus-5-5), checked by code",
+ "seed": 1,
+ "people": 6611,
+ "level1": {
+  "built_from": {
+   "consistent": 30,
+   "of": 38
+  },
+  "held_out": {
+   "consistent": 19,
+   "of": 19
+  }
+ },
+ "by_table": {
+  "Table 1, built_from": "30 of 38",
+  "Table 1, held_out": "19 of 19"
+ },
+ "estimates": [
+  {
+   "id": "mims_wkday_mean_total",
+   "group": "Total",
+   "statistic": "mean",
+   "source": 13991,
+   "source_ci": [
+    13849,
+    14134
+   ],
+   "locator": "Table 1 r2",
+   "engine": 13991.887,
+   "engine_ci": [
+    13858.365,
+    14125.409
+   ],
+   "n": 6611,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_total",
+   "group": "Total",
+   "statistic": "mean",
+   "source": 13339,
+   "source_ci": [
+    13166,
+    13513
+   ],
+   "locator": "Table 1 r2",
+   "engine": 13343.085,
+   "engine_ci": [
+    13176.562,
+    13509.607
+   ],
+   "n": 6611,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_total",
+   "group": "Total",
+   "statistic": "mean_difference",
+   "source": 652,
+   "source_ci": [
+    533,
+    770
+   ],
+   "locator": "Table 1 r2",
+   "engine": 648.802,
+   "engine_ci": [
+    548.084,
+    749.52
+   ],
+   "n": 6611,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_age20_39",
+   "group": "20\u201339 years",
+   "statistic": "mean",
+   "source": 14882,
+   "source_ci": [
+    14658,
+    15106
+   ],
+   "locator": "Table 1 r4",
+   "engine": 15110.418,
+   "engine_ci": [
+    14950.97,
+    15269.866
+   ],
+   "n": 2152,
+   "label": "differs",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_age20_39",
+   "group": "20\u201339 years",
+   "statistic": "mean",
+   "source": 14268,
+   "source_ci": [
+    13977,
+    14558
+   ],
+   "locator": "Table 1 r4",
+   "engine": 14489.398,
+   "engine_ci": [
+    14185.33,
+    14793.466
+   ],
+   "n": 2152,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_age20_39",
+   "group": "20\u201339 years",
+   "statistic": "mean_difference",
+   "source": 614,
+   "source_ci": [
+    367,
+    862
+   ],
+   "locator": "Table 1 r4",
+   "engine": 621.02,
+   "engine_ci": [
+    376.86,
+    865.179
+   ],
+   "n": 2152,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_age40_59",
+   "group": "40\u201359 years",
+   "statistic": "mean",
+   "source": 14334,
+   "source_ci": [
+    14120,
+    14548
+   ],
+   "locator": "Table 1 r5",
+   "engine": 14558.28,
+   "engine_ci": [
+    14344.792,
+    14771.768
+   ],
+   "n": 2346,
+   "label": "differs",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_age40_59",
+   "group": "40\u201359 years",
+   "statistic": "mean",
+   "source": 13567,
+   "source_ci": [
+    13399,
+    13736
+   ],
+   "locator": "Table 1 r5",
+   "engine": 13781.692,
+   "engine_ci": [
+    13584.362,
+    13979.022
+   ],
+   "n": 2346,
+   "label": "differs",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_age40_59",
+   "group": "40\u201359 years",
+   "statistic": "mean_difference",
+   "source": 767,
+   "source_ci": [
+    598,
+    935
+   ],
+   "locator": "Table 1 r5",
+   "engine": 776.588,
+   "engine_ci": [
+    639.017,
+    914.159
+   ],
+   "n": 2346,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_age60plus",
+   "group": "\u226560 years",
+   "statistic": "mean",
+   "source": 12035,
+   "source_ci": [
+    11816,
+    12254
+   ],
+   "locator": "Table 1 r6",
+   "engine": 12223.861,
+   "engine_ci": [
+    12052.368,
+    12395.354
+   ],
+   "n": 2113,
+   "label": "differs",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_age60plus",
+   "group": "\u226560 years",
+   "statistic": "mean",
+   "source": 11507,
+   "source_ci": [
+    11221,
+    11792
+   ],
+   "locator": "Table 1 r6",
+   "engine": 11688.641,
+   "engine_ci": [
+    11482.998,
+    11894.285
+   ],
+   "n": 2113,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_age60plus",
+   "group": "\u226560 years",
+   "statistic": "mean_difference",
+   "source": 528,
+   "source_ci": [
+    381,
+    675
+   ],
+   "locator": "Table 1 r6",
+   "engine": 535.22,
+   "engine_ci": [
+    407.059,
+    663.38
+   ],
+   "n": 2113,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_male",
+   "group": "Male",
+   "statistic": "mean",
+   "source": 13671,
+   "source_ci": [
+    13446,
+    13897
+   ],
+   "locator": "Table 1 r8",
+   "engine": 13673.214,
+   "engine_ci": [
+    13508.9,
+    13837.528
+   ],
+   "n": 3262,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_male",
+   "group": "Male",
+   "statistic": "mean",
+   "source": 12815,
+   "source_ci": [
+    12541,
+    13089
+   ],
+   "locator": "Table 1 r8",
+   "engine": 12820.101,
+   "engine_ci": [
+    12601.71,
+    13038.491
+   ],
+   "n": 3262,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_male",
+   "group": "Male",
+   "statistic": "mean_difference",
+   "source": 857,
+   "source_ci": [
+    653,
+    1060
+   ],
+   "locator": "Table 1 r8",
+   "engine": 853.113,
+   "engine_ci": [
+    721.835,
+    984.392
+   ],
+   "n": 3262,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_female",
+   "group": "Female",
+   "statistic": "mean",
+   "source": 14304,
+   "source_ci": [
+    14199,
+    14409
+   ],
+   "locator": "Table 1 r9",
+   "engine": 14302.281,
+   "engine_ci": [
+    14170.669,
+    14433.893
+   ],
+   "n": 3349,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_female",
+   "group": "Female",
+   "statistic": "mean",
+   "source": 13851,
+   "source_ci": [
+    13674,
+    14028
+   ],
+   "locator": "Table 1 r9",
+   "engine": 13852.483,
+   "engine_ci": [
+    13658.886,
+    14046.079
+   ],
+   "n": 3349,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_female",
+   "group": "Female",
+   "statistic": "mean_difference",
+   "source": 453,
+   "source_ci": [
+    308,
+    597
+   ],
+   "locator": "Table 1 r9",
+   "engine": 449.798,
+   "engine_ci": [
+    294.67,
+    604.926
+   ],
+   "n": 3349,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_not_in_relationship",
+   "group": "Not in a relationship",
+   "statistic": "mean",
+   "source": 13857,
+   "source_ci": [
+    13692,
+    14022
+   ],
+   "locator": "Table 1 r11",
+   "engine": 13861.708,
+   "engine_ci": [
+    13602.38,
+    14121.035
+   ],
+   "n": 2649,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_not_in_relationship",
+   "group": "Not in a relationship",
+   "statistic": "mean",
+   "source": 13055,
+   "source_ci": [
+    12858,
+    13253
+   ],
+   "locator": "Table 1 r11",
+   "engine": 13071.058,
+   "engine_ci": [
+    12771.685,
+    13370.43
+   ],
+   "n": 2649,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_not_in_relationship",
+   "group": "Not in a relationship",
+   "statistic": "mean_difference",
+   "source": 802,
+   "source_ci": [
+    615,
+    989
+   ],
+   "locator": "Table 1 r11",
+   "engine": 790.65,
+   "engine_ci": [
+    641.544,
+    939.756
+   ],
+   "n": 2649,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_in_relationship",
+   "group": "In a relationship",
+   "statistic": "mean",
+   "source": 14070,
+   "source_ci": [
+    13878,
+    14262
+   ],
+   "locator": "Table 1 r12",
+   "engine": 14078.924,
+   "engine_ci": [
+    13967.265,
+    14190.584
+   ],
+   "n": 3962,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_in_relationship",
+   "group": "In a relationship",
+   "statistic": "mean",
+   "source": 13505,
+   "source_ci": [
+    13309,
+    13700
+   ],
+   "locator": "Table 1 r12",
+   "engine": 13524.962,
+   "engine_ci": [
+    13336.244,
+    13713.681
+   ],
+   "n": 3962,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_in_relationship",
+   "group": "In a relationship",
+   "statistic": "mean_difference",
+   "source": 565,
+   "source_ci": [
+    397,
+    733
+   ],
+   "locator": "Table 1 r12",
+   "engine": 553.962,
+   "engine_ci": [
+    429.559,
+    678.365
+   ],
+   "n": 3962,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_nh_white",
+   "group": "Non-Hispanic White",
+   "statistic": "mean",
+   "source": 13494,
+   "source_ci": [
+    13342,
+    13646
+   ],
+   "locator": "Table 1 r14",
+   "engine": 13218.962,
+   "engine_ci": [
+    13055.525,
+    13382.398
+   ],
+   "n": 2688,
+   "label": "differs",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_nh_white",
+   "group": "Non-Hispanic White",
+   "statistic": "mean",
+   "source": 13020,
+   "source_ci": [
+    12829,
+    13211
+   ],
+   "locator": "Table 1 r14",
+   "engine": 12827.624,
+   "engine_ci": [
+    12566.008,
+    13089.24
+   ],
+   "n": 2688,
+   "label": "differs",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_nh_white",
+   "group": "Non-Hispanic White",
+   "statistic": "mean_difference",
+   "source": 473,
+   "source_ci": [
+    303,
+    644
+   ],
+   "locator": "Table 1 r14",
+   "engine": 391.338,
+   "engine_ci": [
+    229.906,
+    552.77
+   ],
+   "n": 2688,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_nh_black_other",
+   "group": "Non-Hispanic Black/Others",
+   "statistic": "mean",
+   "source": 14141,
+   "source_ci": [
+    13873,
+    14409
+   ],
+   "locator": "Table 1 r15",
+   "engine": 13854.414,
+   "engine_ci": [
+    13625.286,
+    14083.543
+   ],
+   "n": 1681,
+   "label": "differs",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_nh_black_other",
+   "group": "Non-Hispanic Black/Others",
+   "statistic": "mean",
+   "source": 13492,
+   "source_ci": [
+    13227,
+    13757
+   ],
+   "locator": "Table 1 r15",
+   "engine": 13293.314,
+   "engine_ci": [
+    13039.933,
+    13546.694
+   ],
+   "n": 1681,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_nh_black_other",
+   "group": "Non-Hispanic Black/Others",
+   "statistic": "mean_difference",
+   "source": 649,
+   "source_ci": [
+    444,
+    854
+   ],
+   "locator": "Table 1 r15",
+   "engine": 561.101,
+   "engine_ci": [
+    397.813,
+    724.389
+   ],
+   "n": 1681,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_nh_asian",
+   "group": "Non-Hispanic Asian",
+   "statistic": "mean",
+   "source": 13979,
+   "source_ci": [
+    13602,
+    14356
+   ],
+   "locator": "Table 1 r16",
+   "engine": 13687.577,
+   "engine_ci": [
+    13384.168,
+    13990.986
+   ],
+   "n": 797,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_nh_asian",
+   "group": "Non-Hispanic Asian",
+   "statistic": "mean",
+   "source": 13711,
+   "source_ci": [
+    13399,
+    14023
+   ],
+   "locator": "Table 1 r16",
+   "engine": 13500.886,
+   "engine_ci": [
+    13099.134,
+    13902.638
+   ],
+   "n": 797,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_nh_asian",
+   "group": "Non-Hispanic Asian",
+   "statistic": "mean_difference",
+   "source": 268,
+   "source_ci": [
+    28,
+    508
+   ],
+   "locator": "Table 1 r16",
+   "engine": 186.691,
+   "engine_ci": [
+    -12.258,
+    385.64
+   ],
+   "n": 797,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_hispanic",
+   "group": "Mexican American/Other Hispanic",
+   "statistic": "mean",
+   "source": 16092,
+   "source_ci": [
+    15852,
+    16331
+   ],
+   "locator": "Table 1 r17",
+   "engine": 15757.456,
+   "engine_ci": [
+    15509.735,
+    16005.177
+   ],
+   "n": 1445,
+   "label": "differs",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_hispanic",
+   "group": "Mexican American/Other Hispanic",
+   "statistic": "mean",
+   "source": 14492,
+   "source_ci": [
+    14214,
+    14770
+   ],
+   "locator": "Table 1 r17",
+   "engine": 14272.812,
+   "engine_ci": [
+    13958.514,
+    14587.111
+   ],
+   "n": 1445,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_hispanic",
+   "group": "Mexican American/Other Hispanic",
+   "statistic": "mean_difference",
+   "source": 1600,
+   "source_ci": [
+    1336,
+    1863
+   ],
+   "locator": "Table 1 r17",
+   "engine": 1484.643,
+   "engine_ci": [
+    1320.986,
+    1648.3
+   ],
+   "n": 1445,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_edu_hs_or_below",
+   "group": "High school or below",
+   "statistic": "mean",
+   "source": 14793,
+   "source_ci": [
+    14531,
+    15055
+   ],
+   "locator": "Table 1 r19",
+   "engine": 14701.218,
+   "engine_ci": [
+    14504.32,
+    14898.117
+   ],
+   "n": 2841,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_edu_hs_or_below",
+   "group": "High school or below",
+   "statistic": "mean",
+   "source": 13652,
+   "source_ci": [
+    13418,
+    13886
+   ],
+   "locator": "Table 1 r19",
+   "engine": 13621.402,
+   "engine_ci": [
+    13399.868,
+    13842.937
+   ],
+   "n": 2841,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_edu_hs_or_below",
+   "group": "High school or below",
+   "statistic": "mean_difference",
+   "source": 1141,
+   "source_ci": [
+    960,
+    1322
+   ],
+   "locator": "Table 1 r19",
+   "engine": 1079.816,
+   "engine_ci": [
+    965.399,
+    1194.233
+   ],
+   "n": 2841,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_edu_above_hs",
+   "group": "Above high school",
+   "statistic": "mean",
+   "source": 13541,
+   "source_ci": [
+    13390,
+    13692
+   ],
+   "locator": "Table 1 r20",
+   "engine": 13457.348,
+   "engine_ci": [
+    13301.189,
+    13613.506
+   ],
+   "n": 3770,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_edu_above_hs",
+   "group": "Above high school",
+   "statistic": "mean",
+   "source": 13162,
+   "source_ci": [
+    12984,
+    13340
+   ],
+   "locator": "Table 1 r20",
+   "engine": 13133.35,
+   "engine_ci": [
+    12924.968,
+    13341.731
+   ],
+   "n": 3770,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_edu_above_hs",
+   "group": "Above high school",
+   "statistic": "mean_difference",
+   "source": 379,
+   "source_ci": [
+    246,
+    511
+   ],
+   "locator": "Table 1 r20",
+   "engine": 323.998,
+   "engine_ci": [
+    190.113,
+    457.882
+   ],
+   "n": 3770,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_pir_low",
+   "group": "Low (0\u20131.3)",
+   "statistic": "mean",
+   "source": 14585,
+   "source_ci": [
+    14324,
+    14847
+   ],
+   "locator": "Table 1 r22",
+   "engine": 14505.271,
+   "engine_ci": [
+    14274.658,
+    14735.885
+   ],
+   "n": 2163,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_pir_low",
+   "group": "Low (0\u20131.3)",
+   "statistic": "mean",
+   "source": 13714,
+   "source_ci": [
+    13445,
+    13983
+   ],
+   "locator": "Table 1 r22",
+   "engine": 13683.271,
+   "engine_ci": [
+    13465.19,
+    13901.351
+   ],
+   "n": 2163,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_pir_low",
+   "group": "Low (0\u20131.3)",
+   "statistic": "mean_difference",
+   "source": 872,
+   "source_ci": [
+    636,
+    1107
+   ],
+   "locator": "Table 1 r22",
+   "engine": 822.001,
+   "engine_ci": [
+    664.865,
+    979.137
+   ],
+   "n": 2163,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_pir_middle",
+   "group": "Middle (>1.3 \u2013 3.5)",
+   "statistic": "mean",
+   "source": 14114,
+   "source_ci": [
+    13864,
+    14364
+   ],
+   "locator": "Table 1 r23",
+   "engine": 14042.974,
+   "engine_ci": [
+    13910.244,
+    14175.704
+   ],
+   "n": 2327,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_pir_middle",
+   "group": "Middle (>1.3 \u2013 3.5)",
+   "statistic": "mean",
+   "source": 13178,
+   "source_ci": [
+    12895,
+    13461
+   ],
+   "locator": "Table 1 r23",
+   "engine": 13156.052,
+   "engine_ci": [
+    12932.82,
+    13379.284
+   ],
+   "n": 2327,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_pir_middle",
+   "group": "Middle (>1.3 \u2013 3.5)",
+   "statistic": "mean_difference",
+   "source": 936,
+   "source_ci": [
+    755,
+    1117
+   ],
+   "locator": "Table 1 r23",
+   "engine": 886.922,
+   "engine_ci": [
+    719.108,
+    1054.736
+   ],
+   "n": 2327,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_pir_high",
+   "group": "High (>3.5 \u2013 5.0)",
+   "statistic": "mean",
+   "source": 13477,
+   "source_ci": [
+    13308,
+    13646
+   ],
+   "locator": "Table 1 r24",
+   "engine": 13412.287,
+   "engine_ci": [
+    13212.362,
+    13612.211
+   ],
+   "n": 2121,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_pir_high",
+   "group": "High (>3.5 \u2013 5.0)",
+   "statistic": "mean",
+   "source": 13221,
+   "source_ci": [
+    12984,
+    13458
+   ],
+   "locator": "Table 1 r24",
+   "engine": 13201.361,
+   "engine_ci": [
+    12940.797,
+    13461.925
+   ],
+   "n": 2121,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_pir_high",
+   "group": "High (>3.5 \u2013 5.0)",
+   "statistic": "mean_difference",
+   "source": 256,
+   "source_ci": [
+    26,
+    485
+   ],
+   "locator": "Table 1 r24",
+   "engine": 210.926,
+   "engine_ci": [
+    76.598,
+    345.254
+   ],
+   "n": 2121,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_not_owob",
+   "group": "Not overweight or obese",
+   "statistic": "mean",
+   "source": 14404,
+   "source_ci": [
+    14156,
+    14653
+   ],
+   "locator": "Table 1 r26",
+   "engine": 14398.809,
+   "engine_ci": [
+    14117.997,
+    14679.621
+   ],
+   "n": 2003,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_not_owob",
+   "group": "Not overweight or obese",
+   "statistic": "mean",
+   "source": 14009,
+   "source_ci": [
+    13698,
+    14320
+   ],
+   "locator": "Table 1 r26",
+   "engine": 14005.278,
+   "engine_ci": [
+    13699.945,
+    14310.61
+   ],
+   "n": 2003,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_not_owob",
+   "group": "Not overweight or obese",
+   "statistic": "mean_difference",
+   "source": 395,
+   "source_ci": [
+    161,
+    629
+   ],
+   "locator": "Table 1 r26",
+   "engine": 393.531,
+   "engine_ci": [
+    187.95,
+    599.113
+   ],
+   "n": 2003,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkday_mean_owob",
+   "group": "Overweight or obese",
+   "statistic": "mean",
+   "source": 13815,
+   "source_ci": [
+    13637,
+    13992
+   ],
+   "locator": "Table 1 r27",
+   "engine": 13815.006,
+   "engine_ci": [
+    13693.562,
+    13936.45
+   ],
+   "n": 4608,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_wkend_mean_owob",
+   "group": "Overweight or obese",
+   "statistic": "mean",
+   "source": 13055,
+   "source_ci": [
+    12874,
+    13235
+   ],
+   "locator": "Table 1 r27",
+   "engine": 13055.243,
+   "engine_ci": [
+    12906.455,
+    13204.032
+   ],
+   "n": 4608,
+   "label": "consistent",
+   "part": "built_from",
+   "real_data": "consistent"
+  },
+  {
+   "id": "mims_diff_wkday_wkend_owob",
+   "group": "Overweight or obese",
+   "statistic": "mean_difference",
+   "source": 760,
+   "source_ci": [
+    666,
+    854
+   ],
+   "locator": "Table 1 r27",
+   "engine": 759.763,
+   "engine_ci": [
+    650.971,
+    868.554
+   ],
+   "n": 4608,
+   "label": "consistent",
+   "part": "held_out",
+   "real_data": "consistent"
+  }
+ ],
+ "provenance_counts": {
+  "observed": 56,
+  "derived": 2,
+  "assumed": 12
+ },
+ "provenance": [
+  {
+   "kind": "observed",
+   "what": "share age=age20_39",
+   "value": 2154.0,
+   "basis": "Table 1 r4"
+  },
+  {
+   "kind": "observed",
+   "what": "share age=age40_59",
+   "value": 2343.0,
+   "basis": "Table 1 r5"
+  },
+  {
+   "kind": "observed",
+   "what": "share age=age60plus",
+   "value": 2114.0,
+   "basis": "Table 1 r6"
+  },
+  {
+   "kind": "observed",
+   "what": "share sex=male",
+   "value": 3259.0,
+   "basis": "Table 1 r8"
+  },
+  {
+   "kind": "observed",
+   "what": "share sex=female",
+   "value": 3352.0,
+   "basis": "Table 1 r9"
+  },
+  {
+   "kind": "observed",
+   "what": "share race=nh_white",
+   "value": 2687.0,
+   "basis": "Table 1 r14"
+  },
+  {
+   "kind": "observed",
+   "what": "share race=nh_black_other",
+   "value": 1675.0,
+   "basis": "Table 1 r15"
+  },
+  {
+   "kind": "observed",
+   "what": "share race=nh_asian",
+   "value": 803.0,
+   "basis": "Table 1 r16"
+  },
+  {
+   "kind": "observed",
+   "what": "share race=hispanic",
+   "value": 1446.0,
+   "basis": "Table 1 r17"
+  },
+  {
+   "kind": "observed",
+   "what": "share partner=not_in_relationship",
+   "value": 2653.0,
+   "basis": "Table 1 r11"
+  },
+  {
+   "kind": "observed",
+   "what": "share partner=in_relationship",
+   "value": 3956.0,
+   "basis": "Table 1 r12"
+  },
+  {
+   "kind": "observed",
+   "what": "share schooling=edu_hs_or_below",
+   "value": 2845.0,
+   "basis": "Table 1 r19"
+  },
+  {
+   "kind": "observed",
+   "what": "share schooling=edu_above_hs",
+   "value": 3764.0,
+   "basis": "Table 1 r20"
+  },
+  {
+   "kind": "observed",
+   "what": "share income=pir_low",
+   "value": 2005.0,
+   "basis": "Table 1 r22"
+  },
+  {
+   "kind": "observed",
+   "what": "share income=pir_middle",
+   "value": 2160.0,
+   "basis": "Table 1 r23"
+  },
+  {
+   "kind": "observed",
+   "what": "share income=pir_high",
+   "value": 1964.0,
+   "basis": "Table 1 r24"
+  },
+  {
+   "kind": "observed",
+   "what": "share weight_group=not_owob",
+   "value": 1997.0,
+   "basis": "Table 1 r26"
+  },
+  {
+   "kind": "observed",
+   "what": "share weight_group=owob",
+   "value": 4592.0,
+   "basis": "Table 1 r27"
+  },
+  {
+   "kind": "assumed",
+   "what": "joint distribution of age, sex, race, partner, schooling, income, weight_group",
+   "value": "independent",
+   "basis": "the paper gives each one alone"
+  },
+  {
+   "kind": "assumed",
+   "what": "survey design effect",
+   "value": 1.7,
+   "basis": "NHANES multistage clustered sampling typically widens confidence intervals by about 1.5 to 2 times versus simple random sampling"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_total",
+   "value": 13991,
+   "basis": "Table 1 r2 (mims_wkday_mean_total)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_age20_39",
+   "value": 14882,
+   "basis": "Table 1 r4 (mims_wkday_mean_age20_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_age40_59",
+   "value": 14334,
+   "basis": "Table 1 r5 (mims_wkday_mean_age40_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_age60plus",
+   "value": 12035,
+   "basis": "Table 1 r6 (mims_wkday_mean_age60plus)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_male",
+   "value": 13671,
+   "basis": "Table 1 r8 (mims_wkday_mean_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_female",
+   "value": 14304,
+   "basis": "Table 1 r9 (mims_wkday_mean_female)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_nh_white",
+   "value": 13494,
+   "basis": "Table 1 r14 (mims_wkday_mean_nh_white)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_nh_black_other",
+   "value": 14141,
+   "basis": "Table 1 r15 (mims_wkday_mean_nh_black_other)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_nh_asian",
+   "value": 13979,
+   "basis": "Table 1 r16 (mims_wkday_mean_nh_asian)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_hispanic",
+   "value": 16092,
+   "basis": "Table 1 r17 (mims_wkday_mean_hispanic)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_not_in_relationship",
+   "value": 13857,
+   "basis": "Table 1 r11 (mims_wkday_mean_not_in_relationship)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_in_relationship",
+   "value": 14070,
+   "basis": "Table 1 r12 (mims_wkday_mean_in_relationship)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_edu_hs_or_below",
+   "value": 14793,
+   "basis": "Table 1 r19 (mims_wkday_mean_edu_hs_or_below)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_edu_above_hs",
+   "value": 13541,
+   "basis": "Table 1 r20 (mims_wkday_mean_edu_above_hs)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_pir_low",
+   "value": 14585,
+   "basis": "Table 1 r22 (mims_wkday_mean_pir_low)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_pir_middle",
+   "value": 14114,
+   "basis": "Table 1 r23 (mims_wkday_mean_pir_middle)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_pir_high",
+   "value": 13477,
+   "basis": "Table 1 r24 (mims_wkday_mean_pir_high)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_not_owob",
+   "value": 14404,
+   "basis": "Table 1 r26 (mims_wkday_mean_not_owob)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkday_mean_owob",
+   "value": 13815,
+   "basis": "Table 1 r27 (mims_wkday_mean_owob)"
+  },
+  {
+   "kind": "derived",
+   "what": "person-to-person SD, movement, weekday",
+   "value": 4160.09,
+   "basis": "reported interval, n and design effect, less the spread between groups"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_total",
+   "value": 13339,
+   "basis": "Table 1 r2 (mims_wkend_mean_total)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_age20_39",
+   "value": 14268,
+   "basis": "Table 1 r4 (mims_wkend_mean_age20_39)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_age40_59",
+   "value": 13567,
+   "basis": "Table 1 r5 (mims_wkend_mean_age40_59)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_age60plus",
+   "value": 11507,
+   "basis": "Table 1 r6 (mims_wkend_mean_age60plus)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_male",
+   "value": 12815,
+   "basis": "Table 1 r8 (mims_wkend_mean_male)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_female",
+   "value": 13851,
+   "basis": "Table 1 r9 (mims_wkend_mean_female)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_nh_white",
+   "value": 13020,
+   "basis": "Table 1 r14 (mims_wkend_mean_nh_white)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_nh_black_other",
+   "value": 13492,
+   "basis": "Table 1 r15 (mims_wkend_mean_nh_black_other)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_nh_asian",
+   "value": 13711,
+   "basis": "Table 1 r16 (mims_wkend_mean_nh_asian)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_hispanic",
+   "value": 14492,
+   "basis": "Table 1 r17 (mims_wkend_mean_hispanic)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_not_in_relationship",
+   "value": 13055,
+   "basis": "Table 1 r11 (mims_wkend_mean_not_in_relationship)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_in_relationship",
+   "value": 13505,
+   "basis": "Table 1 r12 (mims_wkend_mean_in_relationship)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_edu_hs_or_below",
+   "value": 13652,
+   "basis": "Table 1 r19 (mims_wkend_mean_edu_hs_or_below)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_edu_above_hs",
+   "value": 13162,
+   "basis": "Table 1 r20 (mims_wkend_mean_edu_above_hs)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_pir_low",
+   "value": 13714,
+   "basis": "Table 1 r22 (mims_wkend_mean_pir_low)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_pir_middle",
+   "value": 13178,
+   "basis": "Table 1 r23 (mims_wkend_mean_pir_middle)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_pir_high",
+   "value": 13221,
+   "basis": "Table 1 r24 (mims_wkend_mean_pir_high)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_not_owob",
+   "value": 14009,
+   "basis": "Table 1 r26 (mims_wkend_mean_not_owob)"
+  },
+  {
+   "kind": "observed",
+   "what": "mims_wkend_mean_owob",
+   "value": 13055,
+   "basis": "Table 1 r27 (mims_wkend_mean_owob)"
+  },
+  {
+   "kind": "derived",
+   "what": "person-to-person SD, movement, weekend",
+   "value": 5306.63,
+   "basis": "reported interval, n and design effect, less the spread between groups"
+  },
+  {
+   "kind": "assumed",
+   "what": "sleep, minutes a day",
+   "value": 500.0,
+   "basis": "NHANES 2011-2014 wrist sleep-wear classification averages about 8 to 8.5 hours a day in adults"
+  },
+  {
+   "kind": "assumed",
+   "what": "person-to-person SD, sleep",
+   "value": 80.0,
+   "basis": "minutes; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "nonwear, minutes a day",
+   "value": 10.0,
+   "basis": "valid days allow under 72 minutes of non-wear and most valid days have very little"
+  },
+  {
+   "kind": "assumed",
+   "what": "person-to-person SD, nonwear",
+   "value": 3.0,
+   "basis": "minutes; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "unknown, minutes a day",
+   "value": 5.0,
+   "basis": "valid days require at least 1380 valid minutes and unclassifiable time is usually small"
+  },
+  {
+   "kind": "assumed",
+   "what": "person-to-person SD, unknown",
+   "value": 18.0,
+   "basis": "minutes; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "sleep with movement",
+   "value": -0.3,
+   "basis": "correlation between people; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "a person's weekdays with the same person's weekend days",
+   "value": 0.8,
+   "basis": "correlation; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "stream: sleep and unknown minutes from day to day",
+   "value": "50 and 8",
+   "basis": "SD in minutes; not reported"
+  },
+  {
+   "kind": "assumed",
+   "what": "day-to-day spread of movement, percent",
+   "value": 20.0,
+   "basis": "within-person day-to-day variation of total wrist movement in adults is typically around 15 to 25 percent"
+  }
+ ],
+ "level2_stress": {
+  "half of the worn days lost at random": {
+   "mims_wkday_mean_total": {
+    "base": 13991.887,
+    "stressed": 14049.775,
+    "n": 2272
+   },
+   "mims_wkend_mean_total": {
+    "base": 13343.085,
+    "stressed": 13391.518,
+    "n": 2272
+   },
+   "mims_diff_wkday_wkend_total": {
+    "base": 648.802,
+    "stressed": 658.257,
+    "n": 2272
+   },
+   "mims_wkday_mean_age20_39": {
+    "base": 15110.418,
+    "stressed": 15266.237,
+    "n": 718
+   },
+   "mims_wkend_mean_age20_39": {
+    "base": 14489.398,
+    "stressed": 14508.154,
+    "n": 718
+   },
+   "mims_diff_wkday_wkend_age20_39": {
+    "base": 621.02,
+    "stressed": 758.083,
+    "n": 718
+   },
+   "mims_wkday_mean_age40_59": {
+    "base": 14558.28,
+    "stressed": 14666.108,
+    "n": 815
+   },
+   "mims_wkend_mean_age40_59": {
+    "base": 13781.692,
+    "stressed": 13953.066,
+    "n": 815
+   },
+   "mims_diff_wkday_wkend_age40_59": {
+    "base": 776.588,
+    "stressed": 713.042,
+    "n": 815
+   },
+   "mims_wkday_mean_age60plus": {
+    "base": 12223.861,
+    "stressed": 12126.566,
+    "n": 739
+   },
+   "mims_wkend_mean_age60plus": {
+    "base": 11688.641,
+    "stressed": 11630.802,
+    "n": 739
+   },
+   "mims_diff_wkday_wkend_age60plus": {
+    "base": 535.22,
+    "stressed": 495.763,
+    "n": 739
+   },
+   "mims_wkday_mean_male": {
+    "base": 13673.214,
+    "stressed": 13754.33,
+    "n": 1128
+   },
+   "mims_wkend_mean_male": {
+    "base": 12820.101,
+    "stressed": 12874.184,
+    "n": 1128
+   },
+   "mims_diff_wkday_wkend_male": {
+    "base": 853.113,
+    "stressed": 880.146,
+    "n": 1128
+   },
+   "mims_wkday_mean_female": {
+    "base": 14302.281,
+    "stressed": 14337.546,
+    "n": 1144
+   },
+   "mims_wkend_mean_female": {
+    "base": 13852.483,
+    "stressed": 13895.413,
+    "n": 1144
+   },
+   "mims_diff_wkday_wkend_female": {
+    "base": 449.798,
+    "stressed": 442.133,
+    "n": 1144
+   },
+   "mims_wkday_mean_not_in_relationship": {
+    "base": 13861.708,
+    "stressed": 14005.003,
+    "n": 928
+   },
+   "mims_wkend_mean_not_in_relationship": {
+    "base": 13071.058,
+    "stressed": 13022.793,
+    "n": 928
+   },
+   "mims_diff_wkday_wkend_not_in_relationship": {
+    "base": 790.65,
+    "stressed": 982.21,
+    "n": 928
+   },
+   "mims_wkday_mean_in_relationship": {
+    "base": 14078.924,
+    "stressed": 14080.717,
+    "n": 1344
+   },
+   "mims_wkend_mean_in_relationship": {
+    "base": 13524.962,
+    "stressed": 13646.338,
+    "n": 1344
+   },
+   "mims_diff_wkday_wkend_in_relationship": {
+    "base": 553.962,
+    "stressed": 434.379,
+    "n": 1344
+   },
+   "mims_wkday_mean_nh_white": {
+    "base": 13218.962,
+    "stressed": 13365.419,
+    "n": 908
+   },
+   "mims_wkend_mean_nh_white": {
+    "base": 12827.624,
+    "stressed": 12880.254,
+    "n": 908
+   },
+   "mims_diff_wkday_wkend_nh_white": {
+    "base": 391.338,
+    "stressed": 485.164,
+    "n": 908
+   },
+   "mims_wkday_mean_nh_black_other": {
+    "base": 13854.414,
+    "stressed": 13735.581,
+    "n": 574
+   },
+   "mims_wkend_mean_nh_black_other": {
+    "base": 13293.314,
+    "stressed": 13278.626,
+    "n": 574
+   },
+   "mims_diff_wkday_wkend_nh_black_other": {
+    "base": 561.101,
+    "stressed": 456.955,
+    "n": 574
+   },
+   "mims_wkday_mean_nh_asian": {
+    "base": 13687.577,
+    "stressed": 13803.275,
+    "n": 279
+   },
+   "mims_wkend_mean_nh_asian": {
+    "base": 13500.886,
+    "stressed": 13565.726,
+    "n": 279
+   },
+   "mims_diff_wkday_wkend_nh_asian": {
+    "base": 186.691,
+    "stressed": 237.549,
+    "n": 279
+   },
+   "mims_wkday_mean_hispanic": {
+    "base": 15757.456,
+    "stressed": 15824.289,
+    "n": 511
+   },
+   "mims_wkend_mean_hispanic": {
+    "base": 14272.812,
+    "stressed": 14377.819,
+    "n": 511
+   },
+   "mims_diff_wkday_wkend_hispanic": {
+    "base": 1484.643,
+    "stressed": 1446.47,
+    "n": 511
+   },
+   "mims_wkday_mean_edu_hs_or_below": {
+    "base": 14701.218,
+    "stressed": 14844.453,
+    "n": 963
+   },
+   "mims_wkend_mean_edu_hs_or_below": {
+    "base": 13621.402,
+    "stressed": 13783.562,
+    "n": 963
+   },
+   "mims_diff_wkday_wkend_edu_hs_or_below": {
+    "base": 1079.816,
+    "stressed": 1060.891,
+    "n": 963
+   },
+   "mims_wkday_mean_edu_above_hs": {
+    "base": 13457.348,
+    "stressed": 13467.276,
+    "n": 1309
+   },
+   "mims_wkend_mean_edu_above_hs": {
+    "base": 13133.35,
+    "stressed": 13104.149,
+    "n": 1309
+   },
+   "mims_diff_wkday_wkend_edu_above_hs": {
+    "base": 323.998,
+    "stressed": 363.126,
+    "n": 1309
+   },
+   "mims_wkday_mean_pir_low": {
+    "base": 14505.271,
+    "stressed": 14612.327,
+    "n": 752
+   },
+   "mims_wkend_mean_pir_low": {
+    "base": 13683.271,
+    "stressed": 13891.793,
+    "n": 752
+   },
+   "mims_diff_wkday_wkend_pir_low": {
+    "base": 822.001,
+    "stressed": 720.534,
+    "n": 752
+   },
+   "mims_wkday_mean_pir_middle": {
+    "base": 14042.974,
+    "stressed": 14085.52,
+    "n": 797
+   },
+   "mims_wkend_mean_pir_middle": {
+    "base": 13156.052,
+    "stressed": 13219.244,
+    "n": 797
+   },
+   "mims_diff_wkday_wkend_pir_middle": {
+    "base": 886.922,
+    "stressed": 866.276,
+    "n": 797
+   },
+   "mims_wkday_mean_pir_high": {
+    "base": 13412.287,
+    "stressed": 13425.511,
+    "n": 723
+   },
+   "mims_wkend_mean_pir_high": {
+    "base": 13201.361,
+    "stressed": 13062.891,
+    "n": 723
+   },
+   "mims_diff_wkday_wkend_pir_high": {
+    "base": 210.926,
+    "stressed": 362.62,
+    "n": 723
+   },
+   "mims_wkday_mean_not_owob": {
+    "base": 14398.809,
+    "stressed": 14504.318,
+    "n": 699
+   },
+   "mims_wkend_mean_not_owob": {
+    "base": 14005.278,
+    "stressed": 14040.17,
+    "n": 699
+   },
+   "mims_diff_wkday_wkend_not_owob": {
+    "base": 393.531,
+    "stressed": 464.148,
+    "n": 699
+   },
+   "mims_wkday_mean_owob": {
+    "base": 13815.006,
+    "stressed": 13848.173,
+    "n": 1573
+   },
+   "mims_wkend_mean_owob": {
+    "base": 13055.243,
+    "stressed": 13103.823,
+    "n": 1573
+   },
+   "mims_diff_wkday_wkend_owob": {
+    "base": 759.763,
+    "stressed": 744.35,
+    "n": 1573
+   }
+  },
+  "device left off on quieter days": {
+   "mims_wkday_mean_total": {
+    "base": 13991.887,
+    "stressed": 14907.074,
+    "n": 4662
+   },
+   "mims_wkend_mean_total": {
+    "base": 13343.085,
+    "stressed": 14283.243,
+    "n": 4662
+   },
+   "mims_diff_wkday_wkend_total": {
+    "base": 648.802,
+    "stressed": 623.832,
+    "n": 4662
+   },
+   "mims_wkday_mean_age20_39": {
+    "base": 15110.418,
+    "stressed": 16103.958,
+    "n": 1464
+   },
+   "mims_wkend_mean_age20_39": {
+    "base": 14489.398,
+    "stressed": 15406.627,
+    "n": 1464
+   },
+   "mims_diff_wkday_wkend_age20_39": {
+    "base": 621.02,
+    "stressed": 697.331,
+    "n": 1464
+   },
+   "mims_wkday_mean_age40_59": {
+    "base": 14558.28,
+    "stressed": 15606.804,
+    "n": 1643
+   },
+   "mims_wkend_mean_age40_59": {
+    "base": 13781.692,
+    "stressed": 14839.554,
+    "n": 1643
+   },
+   "mims_diff_wkday_wkend_age40_59": {
+    "base": 776.588,
+    "stressed": 767.25,
+    "n": 1643
+   },
+   "mims_wkday_mean_age60plus": {
+    "base": 12223.861,
+    "stressed": 12911.212,
+    "n": 1555
+   },
+   "mims_wkend_mean_age60plus": {
+    "base": 11688.641,
+    "stressed": 12521.468,
+    "n": 1555
+   },
+   "mims_diff_wkday_wkend_age60plus": {
+    "base": 535.22,
+    "stressed": 389.744,
+    "n": 1555
+   },
+   "mims_wkday_mean_male": {
+    "base": 13673.214,
+    "stressed": 14612.755,
+    "n": 2246
+   },
+   "mims_wkend_mean_male": {
+    "base": 12820.101,
+    "stressed": 13830.046,
+    "n": 2246
+   },
+   "mims_diff_wkday_wkend_male": {
+    "base": 853.113,
+    "stressed": 782.709,
+    "n": 2246
+   },
+   "mims_wkday_mean_female": {
+    "base": 14302.281,
+    "stressed": 15193.748,
+    "n": 2416
+   },
+   "mims_wkend_mean_female": {
+    "base": 13852.483,
+    "stressed": 14724.666,
+    "n": 2416
+   },
+   "mims_diff_wkday_wkend_female": {
+    "base": 449.798,
+    "stressed": 469.082,
+    "n": 2416
+   },
+   "mims_wkday_mean_not_in_relationship": {
+    "base": 13861.708,
+    "stressed": 14771.0,
+    "n": 1850
+   },
+   "mims_wkend_mean_not_in_relationship": {
+    "base": 13071.058,
+    "stressed": 14113.318,
+    "n": 1850
+   },
+   "mims_diff_wkday_wkend_not_in_relationship": {
+    "base": 790.65,
+    "stressed": 657.682,
+    "n": 1850
+   },
+   "mims_wkday_mean_in_relationship": {
+    "base": 14078.924,
+    "stressed": 14996.757,
+    "n": 2812
+   },
+   "mims_wkend_mean_in_relationship": {
+    "base": 13524.962,
+    "stressed": 14395.234,
+    "n": 2812
+   },
+   "mims_diff_wkday_wkend_in_relationship": {
+    "base": 553.962,
+    "stressed": 601.522,
+    "n": 2812
+   },
+   "mims_wkday_mean_nh_white": {
+    "base": 13218.962,
+    "stressed": 14142.731,
+    "n": 1876
+   },
+   "mims_wkend_mean_nh_white": {
+    "base": 12827.624,
+    "stressed": 13750.185,
+    "n": 1876
+   },
+   "mims_diff_wkday_wkend_nh_white": {
+    "base": 391.338,
+    "stressed": 392.547,
+    "n": 1876
+   },
+   "mims_wkday_mean_nh_black_other": {
+    "base": 13854.414,
+    "stressed": 14647.173,
+    "n": 1178
+   },
+   "mims_wkend_mean_nh_black_other": {
+    "base": 13293.314,
+    "stressed": 14116.167,
+    "n": 1178
+   },
+   "mims_diff_wkday_wkend_nh_black_other": {
+    "base": 561.101,
+    "stressed": 531.006,
+    "n": 1178
+   },
+   "mims_wkday_mean_nh_asian": {
+    "base": 13687.577,
+    "stressed": 14607.373,
+    "n": 561
+   },
+   "mims_wkend_mean_nh_asian": {
+    "base": 13500.886,
+    "stressed": 14295.799,
+    "n": 561
+   },
+   "mims_diff_wkday_wkend_nh_asian": {
+    "base": 186.691,
+    "stressed": 311.574,
+    "n": 561
+   },
+   "mims_wkday_mean_hispanic": {
+    "base": 15757.456,
+    "stressed": 16796.562,
+    "n": 1047
+   },
+   "mims_wkend_mean_hispanic": {
+    "base": 14272.812,
+    "stressed": 15462.278,
+    "n": 1047
+   },
+   "mims_diff_wkday_wkend_hispanic": {
+    "base": 1484.643,
+    "stressed": 1334.285,
+    "n": 1047
+   },
+   "mims_wkday_mean_edu_hs_or_below": {
+    "base": 14701.218,
+    "stressed": 15699.948,
+    "n": 1997
+   },
+   "mims_wkend_mean_edu_hs_or_below": {
+    "base": 13621.402,
+    "stressed": 14685.508,
+    "n": 1997
+   },
+   "mims_diff_wkday_wkend_edu_hs_or_below": {
+    "base": 1079.816,
+    "stressed": 1014.44,
+    "n": 1997
+   },
+   "mims_wkday_mean_edu_above_hs": {
+    "base": 13457.348,
+    "stressed": 14312.698,
+    "n": 2665
+   },
+   "mims_wkend_mean_edu_above_hs": {
+    "base": 13133.35,
+    "stressed": 13981.685,
+    "n": 2665
+   },
+   "mims_diff_wkday_wkend_edu_above_hs": {
+    "base": 323.998,
+    "stressed": 331.013,
+    "n": 2665
+   },
+   "mims_wkday_mean_pir_low": {
+    "base": 14505.271,
+    "stressed": 15432.577,
+    "n": 1499
+   },
+   "mims_wkend_mean_pir_low": {
+    "base": 13683.271,
+    "stressed": 14718.833,
+    "n": 1499
+   },
+   "mims_diff_wkday_wkend_pir_low": {
+    "base": 822.001,
+    "stressed": 713.744,
+    "n": 1499
+   },
+   "mims_wkday_mean_pir_middle": {
+    "base": 14042.974,
+    "stressed": 14996.986,
+    "n": 1654
+   },
+   "mims_wkend_mean_pir_middle": {
+    "base": 13156.052,
+    "stressed": 14165.398,
+    "n": 1654
+   },
+   "mims_diff_wkday_wkend_pir_middle": {
+    "base": 886.922,
+    "stressed": 831.588,
+    "n": 1654
+   },
+   "mims_wkday_mean_pir_high": {
+    "base": 13412.287,
+    "stressed": 14286.92,
+    "n": 1509
+   },
+   "mims_wkend_mean_pir_high": {
+    "base": 13201.361,
+    "stressed": 13980.05,
+    "n": 1509
+   },
+   "mims_diff_wkday_wkend_pir_high": {
+    "base": 210.926,
+    "stressed": 306.87,
+    "n": 1509
+   },
+   "mims_wkday_mean_not_owob": {
+    "base": 14398.809,
+    "stressed": 15452.664,
+    "n": 1427
+   },
+   "mims_wkend_mean_not_owob": {
+    "base": 14005.278,
+    "stressed": 14980.006,
+    "n": 1427
+   },
+   "mims_diff_wkday_wkend_not_owob": {
+    "base": 393.531,
+    "stressed": 472.657,
+    "n": 1427
+   },
+   "mims_wkday_mean_owob": {
+    "base": 13815.006,
+    "stressed": 14666.525,
+    "n": 3235
+   },
+   "mims_wkend_mean_owob": {
+    "base": 13055.243,
+    "stressed": 13976.04,
+    "n": 3235
+   },
+   "mims_diff_wkday_wkend_owob": {
+    "base": 759.763,
+    "stressed": 690.485,
+    "n": 3235
+   }
+  },
+  "movement read 10% low": {
+   "mims_wkday_mean_total": {
+    "base": 13991.887,
+    "stressed": 12592.698,
+    "n": 6611
+   },
+   "mims_wkend_mean_total": {
+    "base": 13343.085,
+    "stressed": 12008.776,
+    "n": 6611
+   },
+   "mims_diff_wkday_wkend_total": {
+    "base": 648.802,
+    "stressed": 583.922,
+    "n": 6611
+   },
+   "mims_wkday_mean_age20_39": {
+    "base": 15110.418,
+    "stressed": 13599.376,
+    "n": 2152
+   },
+   "mims_wkend_mean_age20_39": {
+    "base": 14489.398,
+    "stressed": 13040.458,
+    "n": 2152
+   },
+   "mims_diff_wkday_wkend_age20_39": {
+    "base": 621.02,
+    "stressed": 558.918,
+    "n": 2152
+   },
+   "mims_wkday_mean_age40_59": {
+    "base": 14558.28,
+    "stressed": 13102.452,
+    "n": 2346
+   },
+   "mims_wkend_mean_age40_59": {
+    "base": 13781.692,
+    "stressed": 12403.523,
+    "n": 2346
+   },
+   "mims_diff_wkday_wkend_age40_59": {
+    "base": 776.588,
+    "stressed": 698.929,
+    "n": 2346
+   },
+   "mims_wkday_mean_age60plus": {
+    "base": 12223.861,
+    "stressed": 11001.475,
+    "n": 2113
+   },
+   "mims_wkend_mean_age60plus": {
+    "base": 11688.641,
+    "stressed": 10519.777,
+    "n": 2113
+   },
+   "mims_diff_wkday_wkend_age60plus": {
+    "base": 535.22,
+    "stressed": 481.698,
+    "n": 2113
+   },
+   "mims_wkday_mean_male": {
+    "base": 13673.214,
+    "stressed": 12305.893,
+    "n": 3262
+   },
+   "mims_wkend_mean_male": {
+    "base": 12820.101,
+    "stressed": 11538.091,
+    "n": 3262
+   },
+   "mims_diff_wkday_wkend_male": {
+    "base": 853.113,
+    "stressed": 767.802,
+    "n": 3262
+   },
+   "mims_wkday_mean_female": {
+    "base": 14302.281,
+    "stressed": 12872.053,
+    "n": 3349
+   },
+   "mims_wkend_mean_female": {
+    "base": 13852.483,
+    "stressed": 12467.234,
+    "n": 3349
+   },
+   "mims_diff_wkday_wkend_female": {
+    "base": 449.798,
+    "stressed": 404.818,
+    "n": 3349
+   },
+   "mims_wkday_mean_not_in_relationship": {
+    "base": 13861.708,
+    "stressed": 12475.537,
+    "n": 2649
+   },
+   "mims_wkend_mean_not_in_relationship": {
+    "base": 13071.058,
+    "stressed": 11763.952,
+    "n": 2649
+   },
+   "mims_diff_wkday_wkend_not_in_relationship": {
+    "base": 790.65,
+    "stressed": 711.585,
+    "n": 2649
+   },
+   "mims_wkday_mean_in_relationship": {
+    "base": 14078.924,
+    "stressed": 12671.032,
+    "n": 3962
+   },
+   "mims_wkend_mean_in_relationship": {
+    "base": 13524.962,
+    "stressed": 12172.466,
+    "n": 3962
+   },
+   "mims_diff_wkday_wkend_in_relationship": {
+    "base": 553.962,
+    "stressed": 498.566,
+    "n": 3962
+   },
+   "mims_wkday_mean_nh_white": {
+    "base": 13218.962,
+    "stressed": 11897.066,
+    "n": 2688
+   },
+   "mims_wkend_mean_nh_white": {
+    "base": 12827.624,
+    "stressed": 11544.861,
+    "n": 2688
+   },
+   "mims_diff_wkday_wkend_nh_white": {
+    "base": 391.338,
+    "stressed": 352.204,
+    "n": 2688
+   },
+   "mims_wkday_mean_nh_black_other": {
+    "base": 13854.414,
+    "stressed": 12468.973,
+    "n": 1681
+   },
+   "mims_wkend_mean_nh_black_other": {
+    "base": 13293.314,
+    "stressed": 11963.982,
+    "n": 1681
+   },
+   "mims_diff_wkday_wkend_nh_black_other": {
+    "base": 561.101,
+    "stressed": 504.991,
+    "n": 1681
+   },
+   "mims_wkday_mean_nh_asian": {
+    "base": 13687.577,
+    "stressed": 12318.819,
+    "n": 797
+   },
+   "mims_wkend_mean_nh_asian": {
+    "base": 13500.886,
+    "stressed": 12150.797,
+    "n": 797
+   },
+   "mims_diff_wkday_wkend_nh_asian": {
+    "base": 186.691,
+    "stressed": 168.022,
+    "n": 797
+   },
+   "mims_wkday_mean_hispanic": {
+    "base": 15757.456,
+    "stressed": 14181.71,
+    "n": 1445
+   },
+   "mims_wkend_mean_hispanic": {
+    "base": 14272.812,
+    "stressed": 12845.531,
+    "n": 1445
+   },
+   "mims_diff_wkday_wkend_hispanic": {
+    "base": 1484.643,
+    "stressed": 1336.179,
+    "n": 1445
+   },
+   "mims_wkday_mean_edu_hs_or_below": {
+    "base": 14701.218,
+    "stressed": 13231.097,
+    "n": 2841
+   },
+   "mims_wkend_mean_edu_hs_or_below": {
+    "base": 13621.402,
+    "stressed": 12259.262,
+    "n": 2841
+   },
+   "mims_diff_wkday_wkend_edu_hs_or_below": {
+    "base": 1079.816,
+    "stressed": 971.834,
+    "n": 2841
+   },
+   "mims_wkday_mean_edu_above_hs": {
+    "base": 13457.348,
+    "stressed": 12111.613,
+    "n": 3770
+   },
+   "mims_wkend_mean_edu_above_hs": {
+    "base": 13133.35,
+    "stressed": 11820.015,
+    "n": 3770
+   },
+   "mims_diff_wkday_wkend_edu_above_hs": {
+    "base": 323.998,
+    "stressed": 291.598,
+    "n": 3770
+   },
+   "mims_wkday_mean_pir_low": {
+    "base": 14505.271,
+    "stressed": 13054.744,
+    "n": 2163
+   },
+   "mims_wkend_mean_pir_low": {
+    "base": 13683.271,
+    "stressed": 12314.943,
+    "n": 2163
+   },
+   "mims_diff_wkday_wkend_pir_low": {
+    "base": 822.001,
+    "stressed": 739.801,
+    "n": 2163
+   },
+   "mims_wkday_mean_pir_middle": {
+    "base": 14042.974,
+    "stressed": 12638.676,
+    "n": 2327
+   },
+   "mims_wkend_mean_pir_middle": {
+    "base": 13156.052,
+    "stressed": 11840.447,
+    "n": 2327
+   },
+   "mims_diff_wkday_wkend_pir_middle": {
+    "base": 886.922,
+    "stressed": 798.23,
+    "n": 2327
+   },
+   "mims_wkday_mean_pir_high": {
+    "base": 13412.287,
+    "stressed": 12071.058,
+    "n": 2121
+   },
+   "mims_wkend_mean_pir_high": {
+    "base": 13201.361,
+    "stressed": 11881.225,
+    "n": 2121
+   },
+   "mims_diff_wkday_wkend_pir_high": {
+    "base": 210.926,
+    "stressed": 189.833,
+    "n": 2121
+   },
+   "mims_wkday_mean_not_owob": {
+    "base": 14398.809,
+    "stressed": 12958.928,
+    "n": 2003
+   },
+   "mims_wkend_mean_not_owob": {
+    "base": 14005.278,
+    "stressed": 12604.75,
+    "n": 2003
+   },
+   "mims_diff_wkday_wkend_not_owob": {
+    "base": 393.531,
+    "stressed": 354.178,
+    "n": 2003
+   },
+   "mims_wkday_mean_owob": {
+    "base": 13815.006,
+    "stressed": 12433.505,
+    "n": 4608
+   },
+   "mims_wkend_mean_owob": {
+    "base": 13055.243,
+    "stressed": 11749.719,
+    "n": 4608
+   },
+   "mims_diff_wkday_wkend_owob": {
+    "base": 759.763,
+    "stressed": 683.786,
+    "n": 4608
+   }
+  }
+ },
+ "direction": null,
+ "seconds": 2.7
+}

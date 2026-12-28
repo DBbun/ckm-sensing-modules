@@ -1,0 +1,1093 @@
+{
+ "tally": {
+  "consistent": 57,
+  "differs": 0,
+  "not computed": 0
+ },
+ "rule": "each value inside the other's 95% interval; without intervals, within 5% (correlations 0.02)",
+ "estimates": [
+  {
+   "id": "mims_wkday_mean_total",
+   "group": "Total",
+   "statistic": "mean",
+   "source": 13991,
+   "source_ci": [
+    13849,
+    14134
+   ],
+   "locator": "Table 1 r2",
+   "engine": 13936.433,
+   "engine_ci": [
+    13795.456,
+    14077.41
+   ],
+   "n": 6611,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_total",
+   "group": "Total",
+   "statistic": "mean",
+   "source": 13339,
+   "source_ci": [
+    13166,
+    13513
+   ],
+   "locator": "Table 1 r2",
+   "engine": 13290.07,
+   "engine_ci": [
+    13115.353,
+    13464.787
+   ],
+   "n": 6611,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_total",
+   "group": "Total",
+   "statistic": "mean_difference",
+   "source": 652,
+   "source_ci": [
+    533,
+    770
+   ],
+   "locator": "Table 1 r2",
+   "engine": 646.363,
+   "engine_ci": [
+    531.253,
+    761.474
+   ],
+   "n": 6611,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_age20_39",
+   "group": "20\u201339 years",
+   "statistic": "mean",
+   "source": 14882,
+   "source_ci": [
+    14658,
+    15106
+   ],
+   "locator": "Table 1 r4",
+   "engine": 14881.306,
+   "engine_ci": [
+    14660.957,
+    15101.656
+   ],
+   "n": 2154,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_age20_39",
+   "group": "20\u201339 years",
+   "statistic": "mean",
+   "source": 14268,
+   "source_ci": [
+    13977,
+    14558
+   ],
+   "locator": "Table 1 r4",
+   "engine": 14282.056,
+   "engine_ci": [
+    13995.953,
+    14568.16
+   ],
+   "n": 2154,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_age20_39",
+   "group": "20\u201339 years",
+   "statistic": "mean_difference",
+   "source": 614,
+   "source_ci": [
+    367,
+    862
+   ],
+   "locator": "Table 1 r4",
+   "engine": 599.25,
+   "engine_ci": [
+    353.912,
+    844.588
+   ],
+   "n": 2154,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_age40_59",
+   "group": "40\u201359 years",
+   "statistic": "mean",
+   "source": 14334,
+   "source_ci": [
+    14120,
+    14548
+   ],
+   "locator": "Table 1 r5",
+   "engine": 14345.375,
+   "engine_ci": [
+    14131.577,
+    14559.173
+   ],
+   "n": 2343,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_age40_59",
+   "group": "40\u201359 years",
+   "statistic": "mean",
+   "source": 13567,
+   "source_ci": [
+    13399,
+    13736
+   ],
+   "locator": "Table 1 r5",
+   "engine": 13571.877,
+   "engine_ci": [
+    13400.17,
+    13743.583
+   ],
+   "n": 2343,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_age40_59",
+   "group": "40\u201359 years",
+   "statistic": "mean_difference",
+   "source": 767,
+   "source_ci": [
+    598,
+    935
+   ],
+   "locator": "Table 1 r5",
+   "engine": 773.498,
+   "engine_ci": [
+    604.604,
+    942.393
+   ],
+   "n": 2343,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_age60plus",
+   "group": "\u226560 years",
+   "statistic": "mean",
+   "source": 12035,
+   "source_ci": [
+    11816,
+    12254
+   ],
+   "locator": "Table 1 r6",
+   "engine": 12054.786,
+   "engine_ci": [
+    11841.989,
+    12267.584
+   ],
+   "n": 2114,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_age60plus",
+   "group": "\u226560 years",
+   "statistic": "mean",
+   "source": 11507,
+   "source_ci": [
+    11221,
+    11792
+   ],
+   "locator": "Table 1 r6",
+   "engine": 11524.265,
+   "engine_ci": [
+    11242.027,
+    11806.503
+   ],
+   "n": 2114,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_age60plus",
+   "group": "\u226560 years",
+   "statistic": "mean_difference",
+   "source": 528,
+   "source_ci": [
+    381,
+    675
+   ],
+   "locator": "Table 1 r6",
+   "engine": 530.521,
+   "engine_ci": [
+    385.143,
+    675.899
+   ],
+   "n": 2114,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_male",
+   "group": "Male",
+   "statistic": "mean",
+   "source": 13671,
+   "source_ci": [
+    13446,
+    13897
+   ],
+   "locator": "Table 1 r8",
+   "engine": 13589.385,
+   "engine_ci": [
+    13366.461,
+    13812.309
+   ],
+   "n": 3259,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_male",
+   "group": "Male",
+   "statistic": "mean",
+   "source": 12815,
+   "source_ci": [
+    12541,
+    13089
+   ],
+   "locator": "Table 1 r8",
+   "engine": 12736.33,
+   "engine_ci": [
+    12459.976,
+    13012.684
+   ],
+   "n": 3259,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_male",
+   "group": "Male",
+   "statistic": "mean_difference",
+   "source": 857,
+   "source_ci": [
+    653,
+    1060
+   ],
+   "locator": "Table 1 r8",
+   "engine": 853.055,
+   "engine_ci": [
+    651.94,
+    1054.17
+   ],
+   "n": 3259,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_female",
+   "group": "Female",
+   "statistic": "mean",
+   "source": 14304,
+   "source_ci": [
+    14199,
+    14409
+   ],
+   "locator": "Table 1 r9",
+   "engine": 14256.877,
+   "engine_ci": [
+    14150.759,
+    14362.995
+   ],
+   "n": 3352,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_female",
+   "group": "Female",
+   "statistic": "mean",
+   "source": 13851,
+   "source_ci": [
+    13674,
+    14028
+   ],
+   "locator": "Table 1 r9",
+   "engine": 13801.361,
+   "engine_ci": [
+    13623.374,
+    13979.348
+   ],
+   "n": 3352,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_female",
+   "group": "Female",
+   "statistic": "mean_difference",
+   "source": 453,
+   "source_ci": [
+    308,
+    597
+   ],
+   "locator": "Table 1 r9",
+   "engine": 455.516,
+   "engine_ci": [
+    312.993,
+    598.039
+   ],
+   "n": 3352,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_not_in_relationship",
+   "group": "Not in a relationship",
+   "statistic": "mean",
+   "source": 13857,
+   "source_ci": [
+    13692,
+    14022
+   ],
+   "locator": "Table 1 r11",
+   "engine": 13795.09,
+   "engine_ci": [
+    13624.939,
+    13965.242
+   ],
+   "n": 2653,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_not_in_relationship",
+   "group": "Not in a relationship",
+   "statistic": "mean",
+   "source": 13055,
+   "source_ci": [
+    12858,
+    13253
+   ],
+   "locator": "Table 1 r11",
+   "engine": 13005.165,
+   "engine_ci": [
+    12815.122,
+    13195.207
+   ],
+   "n": 2653,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_not_in_relationship",
+   "group": "Not in a relationship",
+   "statistic": "mean_difference",
+   "source": 802,
+   "source_ci": [
+    615,
+    989
+   ],
+   "locator": "Table 1 r11",
+   "engine": 789.926,
+   "engine_ci": [
+    614.15,
+    965.701
+   ],
+   "n": 2653,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_in_relationship",
+   "group": "In a relationship",
+   "statistic": "mean",
+   "source": 14070,
+   "source_ci": [
+    13878,
+    14262
+   ],
+   "locator": "Table 1 r12",
+   "engine": 14017.954,
+   "engine_ci": [
+    13828.387,
+    14207.522
+   ],
+   "n": 3956,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_in_relationship",
+   "group": "In a relationship",
+   "statistic": "mean",
+   "source": 13505,
+   "source_ci": [
+    13309,
+    13700
+   ],
+   "locator": "Table 1 r12",
+   "engine": 13453.856,
+   "engine_ci": [
+    13255.697,
+    13652.014
+   ],
+   "n": 3956,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_in_relationship",
+   "group": "In a relationship",
+   "statistic": "mean_difference",
+   "source": 565,
+   "source_ci": [
+    397,
+    733
+   ],
+   "locator": "Table 1 r12",
+   "engine": 564.098,
+   "engine_ci": [
+    398.948,
+    729.248
+   ],
+   "n": 3956,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_nh_white",
+   "group": "Non-Hispanic White",
+   "statistic": "mean",
+   "source": 13494,
+   "source_ci": [
+    13342,
+    13646
+   ],
+   "locator": "Table 1 r14",
+   "engine": 13446.237,
+   "engine_ci": [
+    13295.108,
+    13597.366
+   ],
+   "n": 2687,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_nh_white",
+   "group": "Non-Hispanic White",
+   "statistic": "mean",
+   "source": 13020,
+   "source_ci": [
+    12829,
+    13211
+   ],
+   "locator": "Table 1 r14",
+   "engine": 12982.918,
+   "engine_ci": [
+    12787.196,
+    13178.64
+   ],
+   "n": 2687,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_nh_white",
+   "group": "Non-Hispanic White",
+   "statistic": "mean_difference",
+   "source": 473,
+   "source_ci": [
+    303,
+    644
+   ],
+   "locator": "Table 1 r14",
+   "engine": 463.319,
+   "engine_ci": [
+    296.426,
+    630.213
+   ],
+   "n": 2687,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_nh_black_other",
+   "group": "Non-Hispanic Black/Others",
+   "statistic": "mean",
+   "source": 14141,
+   "source_ci": [
+    13873,
+    14409
+   ],
+   "locator": "Table 1 r15",
+   "engine": 14066.551,
+   "engine_ci": [
+    13791.595,
+    14341.508
+   ],
+   "n": 1675,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_nh_black_other",
+   "group": "Non-Hispanic Black/Others",
+   "statistic": "mean",
+   "source": 13492,
+   "source_ci": [
+    13227,
+    13757
+   ],
+   "locator": "Table 1 r15",
+   "engine": 13390.502,
+   "engine_ci": [
+    13128.909,
+    13652.095
+   ],
+   "n": 1675,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_nh_black_other",
+   "group": "Non-Hispanic Black/Others",
+   "statistic": "mean_difference",
+   "source": 649,
+   "source_ci": [
+    444,
+    854
+   ],
+   "locator": "Table 1 r15",
+   "engine": 676.049,
+   "engine_ci": [
+    481.481,
+    870.618
+   ],
+   "n": 1675,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_nh_asian",
+   "group": "Non-Hispanic Asian",
+   "statistic": "mean",
+   "source": 13979,
+   "source_ci": [
+    13602,
+    14356
+   ],
+   "locator": "Table 1 r16",
+   "engine": 13978.496,
+   "engine_ci": [
+    13596.226,
+    14360.767
+   ],
+   "n": 803,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_nh_asian",
+   "group": "Non-Hispanic Asian",
+   "statistic": "mean",
+   "source": 13711,
+   "source_ci": [
+    13399,
+    14023
+   ],
+   "locator": "Table 1 r16",
+   "engine": 13692.443,
+   "engine_ci": [
+    13382.374,
+    14002.511
+   ],
+   "n": 803,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_nh_asian",
+   "group": "Non-Hispanic Asian",
+   "statistic": "mean_difference",
+   "source": 268,
+   "source_ci": [
+    28,
+    508
+   ],
+   "locator": "Table 1 r16",
+   "engine": 286.054,
+   "engine_ci": [
+    48.014,
+    524.094
+   ],
+   "n": 803,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_hispanic",
+   "group": "Mexican American/Other Hispanic",
+   "statistic": "mean",
+   "source": 16092,
+   "source_ci": [
+    15852,
+    16331
+   ],
+   "locator": "Table 1 r17",
+   "engine": 16030.13,
+   "engine_ci": [
+    15786.627,
+    16273.633
+   ],
+   "n": 1446,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_hispanic",
+   "group": "Mexican American/Other Hispanic",
+   "statistic": "mean",
+   "source": 14492,
+   "source_ci": [
+    14214,
+    14770
+   ],
+   "locator": "Table 1 r17",
+   "engine": 14446.461,
+   "engine_ci": [
+    14167.381,
+    14725.541
+   ],
+   "n": 1446,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_hispanic",
+   "group": "Mexican American/Other Hispanic",
+   "statistic": "mean_difference",
+   "source": 1600,
+   "source_ci": [
+    1336,
+    1863
+   ],
+   "locator": "Table 1 r17",
+   "engine": 1583.669,
+   "engine_ci": [
+    1329.42,
+    1837.918
+   ],
+   "n": 1446,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_edu_hs_or_below",
+   "group": "High school or below",
+   "statistic": "mean",
+   "source": 14793,
+   "source_ci": [
+    14531,
+    15055
+   ],
+   "locator": "Table 1 r19",
+   "engine": 14690.276,
+   "engine_ci": [
+    14435.023,
+    14945.528
+   ],
+   "n": 2845,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_edu_hs_or_below",
+   "group": "High school or below",
+   "statistic": "mean",
+   "source": 13652,
+   "source_ci": [
+    13418,
+    13886
+   ],
+   "locator": "Table 1 r19",
+   "engine": 13564.017,
+   "engine_ci": [
+    13325.862,
+    13802.171
+   ],
+   "n": 2845,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_edu_hs_or_below",
+   "group": "High school or below",
+   "statistic": "mean_difference",
+   "source": 1141,
+   "source_ci": [
+    960,
+    1322
+   ],
+   "locator": "Table 1 r19",
+   "engine": 1126.259,
+   "engine_ci": [
+    954.815,
+    1297.702
+   ],
+   "n": 2845,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_edu_above_hs",
+   "group": "Above high school",
+   "statistic": "mean",
+   "source": 13541,
+   "source_ci": [
+    13390,
+    13692
+   ],
+   "locator": "Table 1 r20",
+   "engine": 13509.566,
+   "engine_ci": [
+    13361.883,
+    13657.248
+   ],
+   "n": 3764,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_edu_above_hs",
+   "group": "Above high school",
+   "statistic": "mean",
+   "source": 13162,
+   "source_ci": [
+    12984,
+    13340
+   ],
+   "locator": "Table 1 r20",
+   "engine": 13133.86,
+   "engine_ci": [
+    12955.129,
+    13312.592
+   ],
+   "n": 3764,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_edu_above_hs",
+   "group": "Above high school",
+   "statistic": "mean_difference",
+   "source": 379,
+   "source_ci": [
+    246,
+    511
+   ],
+   "locator": "Table 1 r20",
+   "engine": 375.705,
+   "engine_ci": [
+    244.368,
+    507.042
+   ],
+   "n": 3764,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_pir_low",
+   "group": "Low (0\u20131.3)",
+   "statistic": "mean",
+   "source": 14585,
+   "source_ci": [
+    14324,
+    14847
+   ],
+   "locator": "Table 1 r22",
+   "engine": 14516.053,
+   "engine_ci": [
+    14256.224,
+    14775.883
+   ],
+   "n": 2005,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_pir_low",
+   "group": "Low (0\u20131.3)",
+   "statistic": "mean",
+   "source": 13714,
+   "source_ci": [
+    13445,
+    13983
+   ],
+   "locator": "Table 1 r22",
+   "engine": 13647.358,
+   "engine_ci": [
+    13388.27,
+    13906.447
+   ],
+   "n": 2005,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_pir_low",
+   "group": "Low (0\u20131.3)",
+   "statistic": "mean_difference",
+   "source": 872,
+   "source_ci": [
+    636,
+    1107
+   ],
+   "locator": "Table 1 r22",
+   "engine": 868.695,
+   "engine_ci": [
+    646.525,
+    1090.865
+   ],
+   "n": 2005,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_pir_middle",
+   "group": "Middle (>1.3 \u2013 3.5)",
+   "statistic": "mean",
+   "source": 14114,
+   "source_ci": [
+    13864,
+    14364
+   ],
+   "locator": "Table 1 r23",
+   "engine": 14044.904,
+   "engine_ci": [
+    13801.659,
+    14288.15
+   ],
+   "n": 2160,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_pir_middle",
+   "group": "Middle (>1.3 \u2013 3.5)",
+   "statistic": "mean",
+   "source": 13178,
+   "source_ci": [
+    12895,
+    13461
+   ],
+   "locator": "Table 1 r23",
+   "engine": 13124.065,
+   "engine_ci": [
+    12847.368,
+    13400.763
+   ],
+   "n": 2160,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_pir_middle",
+   "group": "Middle (>1.3 \u2013 3.5)",
+   "statistic": "mean_difference",
+   "source": 936,
+   "source_ci": [
+    755,
+    1117
+   ],
+   "locator": "Table 1 r23",
+   "engine": 920.839,
+   "engine_ci": [
+    747.982,
+    1093.697
+   ],
+   "n": 2160,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_pir_high",
+   "group": "High (>3.5 \u2013 5.0)",
+   "statistic": "mean",
+   "source": 13477,
+   "source_ci": [
+    13308,
+    13646
+   ],
+   "locator": "Table 1 r24",
+   "engine": 13441.576,
+   "engine_ci": [
+    13273.461,
+    13609.691
+   ],
+   "n": 1964,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_pir_high",
+   "group": "High (>3.5 \u2013 5.0)",
+   "statistic": "mean",
+   "source": 13221,
+   "source_ci": [
+    12984,
+    13458
+   ],
+   "locator": "Table 1 r24",
+   "engine": 13188.392,
+   "engine_ci": [
+    12942.342,
+    13434.443
+   ],
+   "n": 1964,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_pir_high",
+   "group": "High (>3.5 \u2013 5.0)",
+   "statistic": "mean_difference",
+   "source": 256,
+   "source_ci": [
+    26,
+    485
+   ],
+   "locator": "Table 1 r24",
+   "engine": 253.184,
+   "engine_ci": [
+    23.365,
+    483.002
+   ],
+   "n": 1964,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_not_owob",
+   "group": "Not overweight or obese",
+   "statistic": "mean",
+   "source": 14404,
+   "source_ci": [
+    14156,
+    14653
+   ],
+   "locator": "Table 1 r26",
+   "engine": 14367.469,
+   "engine_ci": [
+    14117.692,
+    14617.245
+   ],
+   "n": 1997,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_not_owob",
+   "group": "Not overweight or obese",
+   "statistic": "mean",
+   "source": 14009,
+   "source_ci": [
+    13698,
+    14320
+   ],
+   "locator": "Table 1 r26",
+   "engine": 13971.234,
+   "engine_ci": [
+    13643.264,
+    14299.204
+   ],
+   "n": 1997,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_not_owob",
+   "group": "Not overweight or obese",
+   "statistic": "mean_difference",
+   "source": 395,
+   "source_ci": [
+    161,
+    629
+   ],
+   "locator": "Table 1 r26",
+   "engine": 396.235,
+   "engine_ci": [
+    163.743,
+    628.727
+   ],
+   "n": 1997,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkday_mean_owob",
+   "group": "Overweight or obese",
+   "statistic": "mean",
+   "source": 13815,
+   "source_ci": [
+    13637,
+    13992
+   ],
+   "locator": "Table 1 r27",
+   "engine": 13754.441,
+   "engine_ci": [
+    13579.961,
+    13928.921
+   ],
+   "n": 4592,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_wkend_mean_owob",
+   "group": "Overweight or obese",
+   "statistic": "mean",
+   "source": 13055,
+   "source_ci": [
+    12874,
+    13235
+   ],
+   "locator": "Table 1 r27",
+   "engine": 13004.874,
+   "engine_ci": [
+    12827.472,
+    13182.275
+   ],
+   "n": 4592,
+   "label": "consistent",
+   "cause": []
+  },
+  {
+   "id": "mims_diff_wkday_wkend_owob",
+   "group": "Overweight or obese",
+   "statistic": "mean_difference",
+   "source": 760,
+   "source_ci": [
+    666,
+    854
+   ],
+   "locator": "Table 1 r27",
+   "engine": 749.567,
+   "engine_ci": [
+    659.445,
+    839.69
+   ],
+   "n": 4592,
+   "label": "consistent",
+   "cause": []
+  }
+ ]
+}
