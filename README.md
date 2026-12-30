@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.8, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.9, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -28,6 +28,9 @@ the end result equals the calculation on the whole file, also when messages come
 never arrive change it a little. Delays, absences and wrong messages are simulated; it is not live data from a person, a test of a real phone, or an alarm.
 
 Each module folder has its own README with the results, the known differences from the source, and how to run it.
+
+[`module_cards`](module_cards/) (new in version 0.9) has a one-page card for each module: what it is for and not for, its data, results by group and limits.
+It also shows, value by value, which fields of the simulated people match the NIH-endorsed SCHARE/PhenX Core Common Data Elements, and which cannot.
 
 [`label_audit`](label_audit/) holds the correction of version 0.8 (below): the rules, the code, and every label before and after.
 

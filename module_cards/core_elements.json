@@ -1,0 +1,564 @@
+{
+ "source": "NIH CDE Repository, SCHARE/PhenX Core Common Data Elements, steward NIMHD",
+ "api": "https://cde.nlm.nih.gov/api/de/<tinyId>",
+ "read": "2026-12-30",
+ "elements": {
+  "Age": {
+   "name": "Age",
+   "question": "What is the person's age (in years if more than 24 months old or months if 24 months or younger)?",
+   "tinyId": "PDjBiGXjO",
+   "status": "Qualified",
+   "type": "Number",
+   "values": []
+  },
+  "Age Units": {
+   "name": "Age Units",
+   "question": "Age Unit",
+   "tinyId": "GNVoEdFQR0",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "Years",
+     "nci": "C29848"
+    },
+    {
+     "value": "Months",
+     "nci": "C29848"
+    }
+   ]
+  },
+  "Sex": {
+   "name": "Sex at Birth",
+   "question": "What was your biological sex assigned at birth (on your original birth certificate)?",
+   "tinyId": "rGEh0ckdmr",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "Female",
+     "nci": "C16576"
+    },
+    {
+     "value": "Male",
+     "nci": "C20197"
+    }
+   ]
+  },
+  "Race": {
+   "name": "Race/Ethnicity Self-Identification",
+   "question": "Please select the racial/ethnic category or categories with which you most closely identify. Select all that apply. ",
+   "tinyId": "LakF0YkywC",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "American Indian or Alaska Native",
+     "nci": "C41259"
+    },
+    {
+     "value": "Asian or Asian American",
+     "nci": "C41260"
+    },
+    {
+     "value": "Black or African American",
+     "nci": "C16352"
+    },
+    {
+     "value": "Hispanic, Latino, or Spanish",
+     "nci": "C17459"
+    },
+    {
+     "value": "Native Hawaiian or Other Pacific Islander",
+     "nci": "C41219"
+    },
+    {
+     "value": "Middle Eastern or North African",
+     "nci": "C43866"
+    },
+    {
+     "value": "White",
+     "nci": "C41261"
+    }
+   ]
+  },
+  "Income": {
+   "name": "Annual Household Income Range",
+   "question": "What is your annual household income from all sources within family, not including roommates?",
+   "tinyId": "_N_myh18QM",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "Less than $10,000",
+     "nci": null
+    },
+    {
+     "value": "$10,000-$24,999",
+     "nci": null
+    },
+    {
+     "value": "$25,000-$34,999",
+     "nci": null
+    },
+    {
+     "value": "$35,000-$49,999",
+     "nci": null
+    },
+    {
+     "value": "$50,000-$74,999",
+     "nci": null
+    },
+    {
+     "value": "$75,000-$99,999",
+     "nci": null
+    },
+    {
+     "value": "$100,000-$149,999",
+     "nci": null
+    },
+    {
+     "value": "$150,000-$199,999",
+     "nci": null
+    },
+    {
+     "value": "$200,000 or more",
+     "nci": null
+    }
+   ]
+  },
+  "Household": {
+   "name": "Household Member Size",
+   "question": "Approximately how many individuals (adult and children) does your household income support?",
+   "tinyId": "lZGFdiacDE",
+   "status": "Qualified",
+   "type": "Number",
+   "values": []
+  },
+  "Education": {
+   "name": "Education",
+   "question": "What is the highest level of education you have completed?",
+   "tinyId": "E8BIucWzGm",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "No formal schooling",
+     "nci": "C67122"
+    },
+    {
+     "value": "Primary/Grade/Elementary School (approximately grades 1st through 5th)",
+     "nci": "C67127"
+    },
+    {
+     "value": "Middle School/Lower Secondary Education (approximately grades 6th through 8th)",
+     "nci": "C67130"
+    },
+    {
+     "value": "Secondary/High School/Upper Secondary Education (grades 9th through 11th) without a High School diploma",
+     "nci": "C198650"
+    },
+    {
+     "value": "General Educational Diploma (GED)",
+     "nci": "C67135"
+    },
+    {
+     "value": "Secondary/High School/Upper Secondary Education (grades 9th through 12th) with a High School diploma",
+     "nci": "C67136"
+    },
+    {
+     "value": "Occupational/Technical/Vocational Programs/Short Cycle Tertiary Education",
+     "nci": "C67141"
+    },
+    {
+     "value": "Associate’s Degree (approximately 2 years)",
+     "nci": "C71340"
+    },
+    {
+     "value": "College/University/Bachelor’s Degree/Equivalent Tertiary Education (approximately 3-5 years)",
+     "nci": "C39327"
+    },
+    {
+     "value": "Graduate/Post-graduate/Professional Degree (JD, PhD, MD, EdD, Eng, Master’s Degree, etc.)",
+     "nci": "C39387 : C39383 : C71361 : C39453"
+    }
+   ]
+  },
+  "Marital": {
+   "name": "Marital Status",
+   "question": "What is your current marital status?",
+   "tinyId": "C6SezX_mKG",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "Married",
+     "nci": "C51773"
+    },
+    {
+     "value": "Living as married or living with a romantic partner",
+     "nci": "C168314"
+    },
+    {
+     "value": "Married or partnered, but not living together",
+     "nci": "C51773:C53262:C49487:C25273"
+    },
+    {
+     "value": "Divorced",
+     "nci": "C51776"
+    },
+    {
+     "value": "Widowed",
+     "nci": "C51775"
+    },
+    {
+     "value": "Separated",
+     "nci": "C156541"
+    },
+    {
+     "value": "Single, never been married-not living with romantic partner",
+     "nci": "C48440"
+    },
+    {
+     "value": "Prefer not to answer",
+     "nci": "C132222"
+    }
+   ]
+  },
+  "Conditions": {
+   "name": "Health Conditions - Disease Disorders",
+   "question": "Has a health care provider told you that you have any one or more of the following conditions?   Select all that apply currently.  Check the second box if you are taking medications or receiving some other treatment for the condition.",
+   "tinyId": "hbgYw7HPpXW",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "Alzheimer’s Disease",
+     "nci": "C2866"
+    },
+    {
+     "value": "Asthma",
+     "nci": "C28397"
+    },
+    {
+     "value": "Autoimmune condition (e.g., rheumatoid arthritis, systemic lupus erythematosus, vasculitis)",
+     "nci": "C2889 : C37998 : C14139"
+    },
+    {
+     "value": "Cancer",
+     "nci": "C9305"
+    },
+    {
+     "value": "Chronic fatigue",
+     "nci": "C3037"
+    },
+    {
+     "value": "Chronic kidney disease",
+     "nci": "C80078"
+    },
+    {
+     "value": "Chronic musculoskeletal condition (e.g., back pain, osteoarthritis, osteoporosis)",
+     "nci": "C107377 : C14141"
+    },
+    {
+     "value": "Coronary heart disease",
+     "nci": "C26732"
+    },
+    {
+     "value": "Dementia",
+     "nci": "C4786"
+    },
+    {
+     "value": "Dental diseases and conditions (e.g., caries, periodontal disease, oral and pharyngeal cancer)",
+     "nci": "C35077"
+    },
+    {
+     "value": "Diabetes (Type I)",
+     "nci": "C2986"
+    },
+    {
+     "value": "Diabetes (Type II)",
+     "nci": "C26747"
+    },
+    {
+     "value": "Epilepsy",
+     "nci": "C3020"
+    },
+    {
+     "value": "Eye disorders and/or diabetic eye diseases (e.g., cataract, glaucoma, amblyopia, myopia and other refractive errors, age-related macular degeneration, diabetic retinopathy, ocular trauma, uveitis, keratoconus)",
+     "nci": "C26767: C84420"
+    },
+    {
+     "value": "Heart failure",
+     "nci": "C50577"
+    },
+    {
+     "value": "Hepatitis",
+     "nci": "C3095"
+    },
+    {
+     "value": "High blood pressure/hypertension",
+     "nci": "C3117"
+    },
+    {
+     "value": "High cholesterol",
+     "nci": "C369 : C25227"
+    },
+    {
+     "value": "HIV/AIDS",
+     "nci": "C14219 : C37998 : C2851"
+    },
+    {
+     "value": "Immunodeficiency",
+     "nci": "C3131"
+    },
+    {
+     "value": "Multiple Sclerosis",
+     "nci": "C3243"
+    },
+    {
+     "value": "Obesity",
+     "nci": "C3283"
+    },
+    {
+     "value": "Other chronic liver disease",
+     "nci": "C17649 : C113609"
+    },
+    {
+     "value": "Other chronic neurological condition (e.g., Parkinson’s disease, migraine)",
+     "nci": "C17649 : C14141 : C26835"
+    },
+    {
+     "value": "Other chronic respiratory disease (e.g., COPD, emphysema)",
+     "nci": "C17649 : C14141 : C12779 : C2991"
+    },
+    {
+     "value": "Other substance use disorder (e.g., drugs and/or alcohol dependence)",
+     "nci": "C17649 : C18272 : C2991"
+    },
+    {
+     "value": "Psychological and/or psychiatric disease or disorder (e.g., anxiety, depression, bipolar disorder)",
+     "nci": "C94316 : C37998 : C2893"
+    },
+    {
+     "value": "Sickle Cell Disease",
+     "nci": "C34383"
+    },
+    {
+     "value": "Sleep disorder (e.g., insomnia, sleep apnea, narcolepsy)",
+     "nci": "C3376"
+    },
+    {
+     "value": "Smoking",
+     "nci": "C17934"
+    },
+    {
+     "value": "Solid Organ Transplant",
+     "nci": "C130200"
+    },
+    {
+     "value": "Stroke",
+     "nci": "C3390"
+    },
+    {
+     "value": "Thrombotic disorders",
+     "nci": "C180553"
+    },
+    {
+     "value": "Other chronic diseases/specify",
+     "nci": "C17649 : C165593"
+    },
+    {
+     "value": "None of the above",
+     "nci": "C133298"
+    }
+   ]
+  },
+  "Meds": {
+   "name": "Health Conditions - Medication or Other Treatments",
+   "question": "I take a medication and/or other treatments for this/these condition(s) (select all that apply)",
+   "tinyId": "mJEKBtpuQDH",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "Alzheimer’s disease",
+     "nci": "C28180 : C2866"
+    },
+    {
+     "value": "Asthma",
+     "nci": "C28180 : C28397"
+    },
+    {
+     "value": "Autoimmune condition (e.g., rheumatoid arthritis, systemic lupus erythematosus, vasculitis)",
+     "nci": "C28180 : C2889 : C37998 : C14139"
+    },
+    {
+     "value": "Cancer",
+     "nci": "C28180 : C9305"
+    },
+    {
+     "value": "Chronic fatigue",
+     "nci": null
+    },
+    {
+     "value": "Chronic kidney disease",
+     "nci": "C28180 : C80078"
+    },
+    {
+     "value": "Chronic musculoskeletal condition (e.g., back pain, osteoarthritis, osteoporosis)",
+     "nci": "C28180 : C107377 : C14141"
+    },
+    {
+     "value": "Coronary heart disease",
+     "nci": "C28180 : C26732"
+    },
+    {
+     "value": "Dementia",
+     "nci": "C28180 : C4786"
+    },
+    {
+     "value": "Dental diseases and conditions (e.g., caries, periodontal disease, oral and pharyngeal cancer)",
+     "nci": null
+    },
+    {
+     "value": "Diabetes (Type I)",
+     "nci": "C28180 : C2986"
+    },
+    {
+     "value": "Diabetes (Type II)",
+     "nci": "C28180 : C26747"
+    },
+    {
+     "value": "Epilepsy",
+     "nci": "C28180 : C3020"
+    },
+    {
+     "value": "Eye disorders and/or diabetic eye diseases (e.g., cataract, glaucoma, amblyopia, myopia and other refractive errors, age-related macular degeneration, diabetic retinopathy, ocular trauma, uveitis, keratoconus)",
+     "nci": "C28180: C26767: C84420"
+    },
+    {
+     "value": "Heart failure",
+     "nci": null
+    },
+    {
+     "value": "Hepatitis",
+     "nci": "C28180 : C3095"
+    },
+    {
+     "value": "High blood pressure/hypertension",
+     "nci": "C28180 : C3117"
+    },
+    {
+     "value": "High cholesterol",
+     "nci": "C28180 : C369 : C25227"
+    },
+    {
+     "value": "HIV/AIDS",
+     "nci": "C28180 : C3131 : C37998 : C14219 : C37998 : C28180 : C2851"
+    },
+    {
+     "value": "Immunodeficiency",
+     "nci": null
+    },
+    {
+     "value": "Multiple Sclerosis",
+     "nci": "C28180 : C3243"
+    },
+    {
+     "value": "Obesity",
+     "nci": "C28180 : C3283"
+    },
+    {
+     "value": "Other chronic liver disease",
+     "nci": null
+    },
+    {
+     "value": "Other chronic neurological condition (e.g., Parkinson’s disease, migraine)",
+     "nci": "C28180 : C17649 : C14141 : C26835"
+    },
+    {
+     "value": "Other chronic respiratory disease (e.g., COPD, emphysema)",
+     "nci": "C28180 : C17649 : C14141 : C12779 : C2991"
+    },
+    {
+     "value": "Other substance use disorder (e.g., drugs and/or alcohol dependence)",
+     "nci": "C28180 : C18272 : C2991"
+    },
+    {
+     "value": "Psychological and/or psychiatric disease or disorder (e.g., anxiety, depression, bipolar disorder)",
+     "nci": "C28180 : C94316 : C37998 : C2893"
+    },
+    {
+     "value": "Sickle Cell Disease",
+     "nci": "C28180 : C34383"
+    },
+    {
+     "value": "Sleep disorder (e.g., insomnia, sleep apnea, narcolepsy)",
+     "nci": "C28180 : C3376"
+    },
+    {
+     "value": "Smoking",
+     "nci": null
+    },
+    {
+     "value": "Solid Organ Transplant",
+     "nci": "C28180 : C130200"
+    },
+    {
+     "value": "Stroke",
+     "nci": "C28180 : C3390"
+    },
+    {
+     "value": "Thrombotic Disorders",
+     "nci": "C28180 : C180553"
+    },
+    {
+     "value": "Other chronic diseases/specify",
+     "nci": "C28180 : C17649 : C165593"
+    },
+    {
+     "value": "None of the above",
+     "nci": "C28180 : C133298"
+    }
+   ]
+  },
+  "CareP": {
+   "name": "Usual Place of Care",
+   "question": "Is there a place that you USUALLY go to when you are sick or need advice about your health?  Select all that apply.",
+   "tinyId": "SJJj11APDaz",
+   "status": "Qualified",
+   "type": "Value List",
+   "values": [
+    {
+     "value": "A doctor's office or community health center or hospital-based clinics",
+     "nci": "C16988 : C37998 : C177654"
+    },
+    {
+     "value": "Walk-in clinic, urgent care center, or retail clinic in a pharmacy or grocery store",
+     "nci": "C177655 : C37998 : C53528 : C37998 : C177656"
+    },
+    {
+     "value": "Emergency room",
+     "nci": "C53513"
+    },
+    {
+     "value": "A VA Medical Center or VA outpatient clinic",
+     "nci": "C177659 : C177657"
+    },
+    {
+     "value": "Some other place",
+     "nci": "C17649 : C25319"
+    },
+    {
+     "value": "Does not go to one place most often",
+     "nci": "C25594 : C25319"
+    },
+    {
+     "value": "Don't know",
+     "nci": "C67142"
+    }
+   ]
+  }
+ }
+}

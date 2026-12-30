@@ -6,5 +6,6 @@ __pycache__/
 *.csv
 !bp_cuff/synthetic/*.csv
 !engine_built/*/synthetic/*.csv
+!module_cards/cde_map.csv
 *.pkl
 data/

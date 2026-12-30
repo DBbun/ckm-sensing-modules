@@ -1,0 +1,42 @@
+module,column,own_value,element,tinyId,element_value,nci_code,match,note
+bp_cuff,race,Hispanic,Race/Ethnicity Self-Identification,LakF0YkywC,"Hispanic, Latino, or Spanish",C17459,partial,The survey's groups: one group for each person. The element lets a person choose several.
+bp_cuff,race,Non-Hispanic Asian,Race/Ethnicity Self-Identification,LakF0YkywC,Asian or Asian American,C41260,partial,The survey's groups: one group for each person. The element lets a person choose several.
+bp_cuff,race,Non-Hispanic Black,Race/Ethnicity Self-Identification,LakF0YkywC,Black or African American,C16352,partial,The survey's groups: one group for each person. The element lets a person choose several.
+bp_cuff,race,Non-Hispanic White,Race/Ethnicity Self-Identification,LakF0YkywC,White,C41261,partial,The survey's groups: one group for each person. The element lets a person choose several.
+bp_cuff,race,Other or multiracial,Race/Ethnicity Self-Identification,LakF0YkywC,,,none,"Several groups together, among them American Indian and Alaska Native people."
+bp_cuff,sex,Men,Sex at Birth,rGEh0ckdmr,Male,C20197,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+bp_cuff,sex,Women,Sex at Birth,rGEh0ckdmr,Female,C16576,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+bp_cuff,age,any,Age,PDjBiGXjO,a number,,partial,"Whole years. 80 means 80 or over, as in the survey."
+bp_cuff,cuff,any,,,,,no element,Arm size and cuff size: no element.
+bp_cuff,bmi,any,,,,,no element,"No element for body mass index. Obesity is a value of the health conditions element, but as a diagnosis told by a health care provider."
+bp_cuff,treated,False,Health Conditions - Medication or Other Treatments,mJEKBtpuQDH,,,none,"The element has no value for ""does not take it""."
+bp_cuff,treated,True,Health Conditions - Medication or Other Treatments,mJEKBtpuQDH,High blood pressure/hypertension,C28180 : C3117,partial,The survey asked about prescribed medicine only.
+bp_cuff,diabetes,False,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
+bp_cuff,diabetes,True,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,The type of diabetes is not recorded; the element has one value for each type.
+bp_cuff,income_ratio,any,Annual Household Income Range,_N_myh18QM,,,none,"Income against the poverty line. Dollars and household size are not in this file, so no dollar range can be given."
+bp_cuff,education,3,Education,E8BIucWzGm,,,none,High school or less covers six values of the element.
+bp_cuff,education,4,Education,E8BIucWzGm,,,none,Some college covers two values of the element.
+bp_cuff,education,5,Education,E8BIucWzGm,,,none,College graduate covers two values of the element.
+bp_cuff,visits,any,,,,,no element,"How often care was used. The nearest element asks where care is usually sought, which is another question."
+activity_youth_6_19,sex,female,Sex at Birth,rGEh0ckdmr,Female,C16576,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+activity_youth_6_19,sex,male,Sex at Birth,rGEh0ckdmr,Male,C20197,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+activity_youth_6_19,race,ma,Race/Ethnicity Self-Identification,LakF0YkywC,"Hispanic, Latino, or Spanish",C17459,partial,The survey's groups: one group for each person. The element lets a person choose several. Mexican American only.
+activity_youth_6_19,race,nhb,Race/Ethnicity Self-Identification,LakF0YkywC,Black or African American,C16352,partial,The survey's groups: one group for each person. The element lets a person choose several.
+activity_youth_6_19,race,nhw,Race/Ethnicity Self-Identification,LakF0YkywC,White,C41261,partial,The survey's groups: one group for each person. The element lets a person choose several.
+activity_youth_6_19,age_years,any,Age,PDjBiGXjO,a number,,exact,"Whole years, 6 to 19."
+movement_wrist_age_sex,sex,female,Sex at Birth,rGEh0ckdmr,Female,C16576,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+movement_wrist_age_sex,sex,male,Sex at Birth,rGEh0ckdmr,Male,C20197,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+movement_wrist_age_sex,age_years,any,Age,PDjBiGXjO,a number,,partial,"Whole years. 80 means 80 or over, as in the survey."
+movement_wrist_week,sex,female,Sex at Birth,rGEh0ckdmr,Female,C16576,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+movement_wrist_week,sex,male,Sex at Birth,rGEh0ckdmr,Male,C20197,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+movement_wrist_week,race,hispanic,Race/Ethnicity Self-Identification,LakF0YkywC,"Hispanic, Latino, or Spanish",C17459,partial,The survey's groups: one group for each person. The element lets a person choose several.
+movement_wrist_week,race,nh_asian,Race/Ethnicity Self-Identification,LakF0YkywC,Asian or Asian American,C41260,partial,The survey's groups: one group for each person. The element lets a person choose several.
+movement_wrist_week,race,nh_black_other,Race/Ethnicity Self-Identification,LakF0YkywC,,,none,The paper puts Black adults and all others in one group.
+movement_wrist_week,race,nh_white,Race/Ethnicity Self-Identification,LakF0YkywC,White,C41261,partial,The survey's groups: one group for each person. The element lets a person choose several.
+movement_wrist_week,partner,in_relationship,Marital Status,C6SezX_mKG,,,none,"Covers at least two values: married, and living as married."
+movement_wrist_week,partner,not_in_relationship,Marital Status,C6SezX_mKG,,,none,"Covers at least four values: widowed, divorced, separated, never married."
+movement_wrist_week,schooling,edu_above_hs,Education,E8BIucWzGm,,,none,Above high school covers four values of the element.
+movement_wrist_week,schooling,edu_hs_or_below,Education,E8BIucWzGm,,,none,High school or less covers six values of the element.
+movement_wrist_week,income,any,Annual Household Income Range,_N_myh18QM,,,none,"Income against the poverty line. Dollars and household size are not in this file, so no dollar range can be given."
+movement_wrist_week,weight_group,any,,,,,no element,As for body mass index.
+movement_wrist_week,age_years,any,Age,PDjBiGXjO,a number,,partial,"Whole years. 80 means 80 or over, as in the survey."
