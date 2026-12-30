@@ -1,0 +1,83 @@
+table,name,data type,description,allowed values,minimum,maximum,personal data,required,SCHARE core element,made from
+people,person_id,whole number,Survey participant number,,93703,102956,no,yes,no,"SEQN; public, not a name or address"
+people,dataset_version,text,Version of this dataset,1.0.0,,,no,yes,no,set by the code
+people,survey_weight,decimal,Number of US adults this person stands for (people),,0,1000000,no,yes,no,WTMEC2YR
+people,survey_stratum,whole number,Sampling stratum,,134,148,no,yes,no,SDMVSTRA
+people,survey_unit,whole number,Sampling unit in the stratum,,1,2,no,yes,no,SDMVPSU
+people,in_primary_sample,whole number,At least one reading by each method,0; 1,0,1,no,yes,no,readings_used of both methods
+people,in_main_sample,whole number,"Three complete readings by each method, not known to be pregnant",0; 1,0,1,no,yes,no,"readings, pregnant"
+people,split,text,"Part for training, validation or test",train; validation; test,,,no,yes,no,"whole sampling units, fixed random order"
+people,age,whole number,Age. SCHARE core element Age (years),,18,80,no,yes,yes,RIDAGEYR; 80 means 80 or over
+people,ageunit,text,SCHARE core element Age Units,Years,,,no,yes,yes,always Years
+people,age_topcoded_flag,whole number,Age is 80 or over,0; 1,0,1,no,yes,no,RIDAGEYR
+people,sex,text,"Sex, as asked in the survey",male; female,,,no,yes,no,RIAGENDR
+people,sexatbirth,text,SCHARE core element Sex at Birth. Partial match: the survey did not ask about birth,Male; Female,,,no,yes,yes,RIAGENDR
+people,race_hispanic_origin,text,"Race and Hispanic origin, the survey's six groups",Mexican American; Other Hispanic; Non-Hispanic White; Non-Hispanic Black; Non-Hispanic Asian; Other or multiracial,,,no,yes,no,RIDRETH3
+people,raceeth,text,SCHARE core element Race/Ethnicity. Partial match: one answer only,"Asian or Asian American; Black or African American; Hispanic, Latino, or Spanish; White",,,no,no,yes,RIDRETH3
+people,raceeth_missing_reason,text,Why raceeth is empty,no_single_core_answer,,,no,no,no,answers and status codes of the survey
+people,education_survey,text,"Highest education, the survey's five answers","Less than 9th grade; 9th to 11th grade, or 12th without a diploma; High school graduate or GED; Some college or associate degree; College graduate or above",,,no,no,no,DMDEDUC2
+people,education_survey_missing_reason,text,Why education_survey is empty,do_not_know; not_asked_under_20; refused,,,no,no,no,answers and status codes of the survey
+people,education,text,"SCHARE core element Education, only where one answer fits",Secondary/High School/Upper Secondary Education (grades 9th through 11th) without a High School diploma,,,no,no,yes,DMDEDUC2
+people,education_missing_reason,text,Why education is empty,do_not_know; no_single_core_answer; not_asked_under_20; refused,,,no,no,no,answers and status codes of the survey
+people,income_to_poverty_ratio,decimal,Family income divided by the poverty line,,0,5,no,no,no,INDFMPIR; 5 means 5 or more
+people,income_to_poverty_ratio_missing_reason,text,Why income_to_poverty_ratio is empty,not_reported,,,no,no,no,answers and status codes of the survey
+people,income_topcoded_flag,whole number,Ratio is 5 or more,0; 1,0,1,no,yes,no,INDFMPIR
+people,care_visits_past_year,text,Health care visits in the past year,0; 1; 2-3; 4-5; 6-7; 8-9; 10-12; 13-15; 16 or more,,,no,no,no,HUQ051
+people,care_visits_past_year_missing_reason,text,Why care_visits_past_year is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,pregnant,text,Pregnant at the exam,yes; no,,,no,no,no,RIDEXPRG
+people,pregnant_missing_reason,text,Why pregnant is empty,cannot_tell; does_not_apply_men; not_released_outside_20_44,,,no,no,no,answers and status codes of the survey
+people,bmi_kg_m2,decimal,Body mass index (kg/m2),,10,100,no,no,no,BMXBMI
+people,bmi_kg_m2_missing_reason,text,Why bmi_kg_m2 is empty,no_body_measures_exam; partial_body_measures_exam,,,no,no,no,answers and status codes of the survey
+people,arm_circumference_cm,decimal,Upper arm circumference (cm),,10,70,no,no,no,BMXARMC
+people,arm_circumference_cm_missing_reason,text,Why arm_circumference_cm is empty,could_not_obtain; no_body_measures_exam; partial_body_measures_exam,,,no,no,no,answers and status codes of the survey
+people,told_high_bp,text,Ever told of high blood pressure,yes; no,,,no,no,no,BPQ020
+people,told_high_bp_missing_reason,text,Why told_high_bp is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,takes_bp_medicine,text,Now takes prescribed medicine for high blood pressure,yes; no,,,no,no,no,BPQ050A
+people,takes_bp_medicine_missing_reason,text,Why takes_bp_medicine is empty,not_asked_earlier_answer_unknown; not_asked_never_told_high_bp; not_asked_never_told_to_take_medicine,,,no,no,no,answers and status codes of the survey
+people,told_diabetes,text,Ever told of diabetes,yes; no; borderline,,,no,no,no,DIQ010
+people,told_diabetes_missing_reason,text,Why told_diabetes is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,hba1c_percent,decimal,HbA1c (%),,3,20,no,no,no,LBXGH
+people,hba1c_percent_missing_reason,text,Why hba1c_percent is empty,not_reported,,,no,no,no,answers and status codes of the survey
+people,mercury_device,text,Mercury: device and who used it,"Mercury sphygmomanometer, read by a physician",,,no,yes,no,NHANES documentation
+people,mercury_cuff_size,text,Mercury: cuff size,child; adult; large; thigh,,,no,no,no,BPACSZ
+people,mercury_cuff_size_missing_reason,text,Why mercury_cuff_size is empty,exam_no_time; exam_other_reason; exam_refused,,,no,no,no,answers and status codes of the survey
+people,mercury_readings_used,whole number,Mercury: readings in the mean,,0,3,no,yes,no,"BPXSY1-4, BPXDI1-4"
+people,mercury_systolic_mean_mm_hg,decimal,Mercury: mean systolic (mm Hg),,50,270,no,no,no,"BPXSY1-4, BPXDI1-4; first three available"
+people,mercury_systolic_mean_mm_hg_missing_reason,text,Why mercury_systolic_mean_mm_hg is empty,exam_no_time; exam_other_reason; exam_refused; not_reported,,,no,no,no,answers and status codes of the survey
+people,mercury_diastolic_mean_mm_hg,decimal,Mercury: mean diastolic (mm Hg),,2,160,no,no,no,"BPXSY1-4, BPXDI1-4; first three available, 0 left out"
+people,mercury_diastolic_mean_mm_hg_missing_reason,text,Why mercury_diastolic_mean_mm_hg is empty,exam_no_time; exam_other_reason; exam_refused; no_fifth_sound; not_reported,,,no,no,no,answers and status codes of the survey
+people,automated_device,text,Automated: device and who used it,"Omron HEM-907XL, run by a health technician",,,no,yes,no,NHANES documentation
+people,automated_cuff_size,text,Automated: cuff size,small; regular; large; extra-large,,,no,no,no,BPAOCSZ
+people,automated_cuff_size_missing_reason,text,Why automated_cuff_size is empty,not_reported,,,no,no,no,answers and status codes of the survey
+people,automated_readings_used,whole number,Automated: readings in the mean,,0,3,no,yes,no,"BPXOSY1-3, BPXODI1-3"
+people,automated_systolic_mean_mm_hg,decimal,Automated: mean systolic (mm Hg),,50,270,no,no,no,"BPXOSY1-3, BPXODI1-3; first three available"
+people,automated_systolic_mean_mm_hg_missing_reason,text,Why automated_systolic_mean_mm_hg is empty,not_reported,,,no,no,no,answers and status codes of the survey
+people,automated_diastolic_mean_mm_hg,decimal,Automated: mean diastolic (mm Hg),,2,160,no,no,no,"BPXOSY1-3, BPXODI1-3; first three available, 0 left out"
+people,automated_diastolic_mean_mm_hg_missing_reason,text,Why automated_diastolic_mean_mm_hg is empty,not_reported,,,no,no,no,answers and status codes of the survey
+people,systolic_difference_mm_hg,decimal,"Systolic, mercury minus automated (mm Hg)",,-150,150,no,no,no,the two means
+people,systolic_difference_mm_hg_missing_reason,text,Why systolic_difference_mm_hg is empty,one_method_missing,,,no,no,no,answers and status codes of the survey
+people,diastolic_difference_mm_hg,decimal,"Diastolic, mercury minus automated (mm Hg)",,-150,150,no,no,no,the two means
+people,diastolic_difference_mm_hg_missing_reason,text,Why diastolic_difference_mm_hg is empty,one_method_missing,,,no,no,no,answers and status codes of the survey
+people,minutes_between_methods,decimal,Minutes between the two methods (minutes),,-60000,60000,no,no,no,BPAOMNTS
+people,minutes_between_methods_missing_reason,text,Why minutes_between_methods is empty,one_method_missing,,,no,no,no,answers and status codes of the survey
+people,over_a_day_apart_flag,whole number,Methods more than 24 hours apart,0; 1,0,1,no,yes,no,minutes_between_methods
+people,arm_beyond_mercury_cuff_flag,whole number,"Arm of 48 cm or more, beyond the largest mercury cuff",0; 1,0,1,no,yes,no,arm_circumference_cm
+people,mean_out_of_range_flag,whole number,A mean outside 60-270 (systolic) or 10-160 (diastolic); kept,0; 1,0,1,no,yes,no,the four means
+people,any_value_filled_in_flag,whole number,A value was filled in; always 0,0; 1,0,1,no,yes,no,set by the code
+people,survey_weight_for_missing,decimal,Survey weight that also makes up for adults without complete readings (people),,0,5000000,no,no,no,"survey_weight times (all / complete) in the same sex, age group and race and ethnicity"
+people,survey_weight_for_missing_missing_reason,text,Why survey_weight_for_missing is empty,not_in_main_sample,,,no,no,no,answers and status codes of the survey
+people,log_bmi_kg_m2,decimal,Natural logarithm of bmi_kg_m2,,2.302585093,4.605170186,no,no,no,ln(bmi_kg_m2); made because its skewness is above 1
+people,log_bmi_kg_m2_missing_reason,text,Why log_bmi_kg_m2 is empty,no_body_measures_exam; partial_body_measures_exam,,,no,no,no,answers and status codes of the survey
+people,log_hba1c_percent,decimal,Natural logarithm of hba1c_percent,,1.098612289,2.995732274,no,no,no,ln(hba1c_percent); made because its skewness is above 1
+people,log_hba1c_percent_missing_reason,text,Why log_hba1c_percent is empty,not_reported,,,no,no,no,answers and status codes of the survey
+people,log_mercury_systolic_mean_mm_hg,decimal,Natural logarithm of mercury_systolic_mean_mm_hg,,3.912023005,5.598421959,no,no,no,ln(mercury_systolic_mean_mm_hg); made because its skewness is above 1
+people,log_mercury_systolic_mean_mm_hg_missing_reason,text,Why log_mercury_systolic_mean_mm_hg is empty,exam_no_time; exam_other_reason; exam_refused; not_reported,,,no,no,no,answers and status codes of the survey
+readings,person_id,whole number,Survey participant number,,93703,102956,no,yes,no,"SEQN; public, not a name or address"
+readings,dataset_version,text,Version of this dataset,1.0.0,,,no,yes,no,set by the code
+readings,method,text,Which method,mercury; automated,,,no,yes,no,file BPX_J or BPXO_J
+readings,device,text,Device and who used it,"Mercury sphygmomanometer, read by a physician; Omron HEM-907XL, run by a health technician",,,no,yes,no,NHANES documentation
+readings,reading_number,whole number,Order of the reading,,1,4,no,yes,no,variable name
+readings,systolic_mm_hg,decimal,Systolic pressure (mm Hg),,50,270,no,no,no,"BPXSY1-4, BPXOSY1-3"
+readings,systolic_mm_hg_missing_reason,text,Why systolic_mm_hg is empty,exam_no_time; exam_other_reason; exam_refused; extra_reading_not_needed; not_reported; reading_not_obtained,,,no,no,no,answers and status codes of the survey
+readings,diastolic_mm_hg,decimal,Diastolic pressure (mm Hg),,2,160,no,no,no,"BPXDI1-4, BPXODI1-3; 0 becomes empty"
+readings,diastolic_mm_hg_missing_reason,text,Why diastolic_mm_hg is empty,exam_no_time; exam_other_reason; exam_refused; extra_reading_not_needed; no_fifth_sound; not_reported; reading_not_obtained,,,no,no,no,answers and status codes of the survey

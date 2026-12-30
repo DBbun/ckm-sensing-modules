@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.11, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.12, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -35,10 +35,15 @@ It also shows, value by value, which fields of the simulated people match the NI
 [`open_cuffs`](open_cuffs/) holds two checks on open data. **Part B (version 0.10)** asks whether the findings of `bp_cuff` hold with another automated device in other people: 247 patients
 of one cardiology clinic, with a cardiologist listening during the same deflation (open data, doi:10.5281/zenodo.20627164). None of the five held: three were
 contradicted and two undecided. People, reference and method differ too, so the cause is not known. The error of one cuff should not be moved to another.
-**Part A (new in version 0.11)** reruns a study of a cuff used at home against a daytime monitor in rural Kenya and The Gambia (Lucinde et al., 2026, PMID 42994443; 1,279
+**Part A (version 0.11)** reruns a study of a cuff used at home against a daytime monitor in rural Kenya and The Gambia (Lucinde et al., 2026, PMID 42994443; 1,279
 adults): 114 of 118 printed values are matched or close. The home cuff read 3.6 mm Hg above the monitor in Kenya and level with it in The Gambia, a gap between the two;
 six of eight group labels are insufficient evidence. It says nothing about US homes, and not all of a difference is device error.
 Up to version 0.9, `bp_cuff` said that no other open dataset had both kinds of reading. That was wrong and is corrected.
+
+[`ai_ready`](ai_ready/) (new in version 0.12) turns the public files behind `bp_cuff` into one dataset prepared for machine learning, measured against the seven
+AI-ready criteria on SCHARE's slides (July 2026): 5,533 adults, a reason for every empty value, nothing filled in, a data dictionary, and 12 known biases, each with
+what was done about it (1 corrected, 2 in part, 9 not). The tables are not in this repository; one script makes them from the CDC files, byte for byte (tested on one computer), and the main results of `bp_cuff`
+come out of them alone. SCHARE has not reviewed it, and no model was trained on it.
 
 [`label_audit`](label_audit/) holds the correction of version 0.8 (below): the rules, the code, and every label before and after.
 
@@ -102,7 +107,7 @@ Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/` and the `synt
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
 (non-commercial use only); OSC-AUS-BPM v2 (Kauzlaričová et al., Zenodo, 2026) is under CC BY 4.0; the home cuff data (Lucinde et al., Harvard Dataverse, 2026,
-doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only). `open_cuffs` has no `fetch.py`: download its files from those records.
+doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only). `open_cuffs` has no `fetch.py`: download its files from those records. `ai_ready` uses the files of `bp_cuff/fetch.py`.
 
 ## Requirements
 

@@ -1,0 +1,55 @@
+{
+ "note": "mean and SD of the training part only; not applied to the tables",
+ "income_to_poverty_ratio": {
+  "mean": 2.4225,
+  "sd": 1.5789
+ },
+ "bmi_kg_m2": {
+  "mean": 29.6982,
+  "sd": 7.5517
+ },
+ "arm_circumference_cm": {
+  "mean": 33.329,
+  "sd": 5.4085
+ },
+ "hba1c_percent": {
+  "mean": 5.8039,
+  "sd": 1.0627
+ },
+ "mercury_systolic_mean_mm_hg": {
+  "mean": 126.626,
+  "sd": 20.3533
+ },
+ "mercury_diastolic_mean_mm_hg": {
+  "mean": 72.973,
+  "sd": 12.0029
+ },
+ "automated_systolic_mean_mm_hg": {
+  "mean": 125.0992,
+  "sd": 19.8236
+ },
+ "automated_diastolic_mean_mm_hg": {
+  "mean": 74.5855,
+  "sd": 11.5344
+ },
+ "systolic_difference_mm_hg": {
+  "mean": 1.6017,
+  "sd": 10.3036
+ },
+ "diastolic_difference_mm_hg": {
+  "mean": -1.4526,
+  "sd": 8.2789
+ },
+ "log_bmi_kg_m2": {
+  "mean": 3.3617,
+  "sd": 0.2387
+ },
+ "log_hba1c_percent": {
+  "mean": 1.7457,
+  "sd": 0.1515
+ },
+ "log_mercury_systolic_mean_mm_hg": {
+  "mean": 4.8291,
+  "sd": 0.1536
+ }
+}
