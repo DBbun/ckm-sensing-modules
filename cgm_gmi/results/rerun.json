@@ -408,7 +408,9 @@
       "pct_diff_ge05": 26.7,
       "pct_lo": 10.9,
       "pct_hi": 52.0,
+      "difference_from_others": null,
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence"
     },
     {
@@ -421,7 +423,9 @@
       "pct_diff_ge05": 60.0,
       "pct_lo": 45.5,
       "pct_hi": 73.0,
-      "label": "consistent",
+      "difference_from_others": null,
+      "label": "insufficient evidence",
+      "label_before_correction": "consistent",
       "reference_label": "insufficient evidence"
     },
     {
@@ -434,7 +438,9 @@
       "pct_diff_ge05": 47.4,
       "pct_lo": 32.5,
       "pct_hi": 62.7,
-      "label": "consistent",
+      "difference_from_others": null,
+      "label": "insufficient evidence",
+      "label_before_correction": "consistent",
       "reference_label": "insufficient evidence"
     },
     {
@@ -447,7 +453,9 @@
       "pct_diff_ge05": 59.1,
       "pct_lo": 38.7,
       "pct_hi": 76.7,
+      "difference_from_others": null,
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence"
     },
     {
@@ -460,7 +468,9 @@
       "pct_diff_ge05": 47.8,
       "pct_lo": 29.2,
       "pct_hi": 67.0,
+      "difference_from_others": null,
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence"
     },
     {
@@ -473,7 +483,9 @@
       "pct_diff_ge05": 78.3,
       "pct_lo": 58.1,
       "pct_hi": 90.3,
+      "difference_from_others": null,
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence"
     },
     {
@@ -486,7 +498,9 @@
       "pct_diff_ge05": 14.3,
       "pct_lo": 4.0,
       "pct_hi": 39.9,
+      "difference_from_others": null,
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence"
     },
     {
@@ -494,6 +508,7 @@
       "group": "Black",
       "n": "<11",
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence",
       "note": "fewer than 11 people; estimates suppressed"
     },
@@ -507,7 +522,9 @@
       "pct_diff_ge05": 50.0,
       "pct_lo": 34.1,
       "pct_hi": 65.9,
-      "label": "consistent",
+      "difference_from_others": null,
+      "label": "insufficient evidence",
+      "label_before_correction": "consistent",
       "reference_label": "insufficient evidence"
     },
     {
@@ -515,6 +532,7 @@
       "group": "White",
       "n": "<11",
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence",
       "note": "fewer than 11 people; estimates suppressed"
     },
@@ -528,7 +546,9 @@
       "pct_diff_ge05": 44.0,
       "pct_lo": 26.7,
       "pct_hi": 62.9,
+      "difference_from_others": null,
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence"
     },
     {
@@ -536,6 +556,7 @@
       "group": "60+",
       "n": "<11",
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence",
       "note": "fewer than 11 people; estimates suppressed"
     },
@@ -549,7 +570,9 @@
       "pct_diff_ge05": 100.0,
       "pct_lo": 75.8,
       "pct_hi": 100.0,
+      "difference_from_others": null,
       "label": "insufficient evidence",
+      "label_before_correction": "insufficient evidence",
       "reference_label": "insufficient evidence"
     },
     {
@@ -559,7 +582,13 @@
       "bias": 0.55,
       "bias_lo": 0.39,
       "bias_hi": 0.71,
-      "label": "consistent",
+      "difference_from_others": {
+        "est": 0.77,
+        "lo": 0.65,
+        "hi": 0.89
+      },
+      "label": "gap stated",
+      "label_before_correction": "consistent",
       "reference_label": "insufficient evidence"
     },
     {
@@ -569,7 +598,13 @@
       "bias": -0.22,
       "bias_lo": -0.38,
       "bias_hi": -0.06,
+      "difference_from_others": {
+        "est": -0.77,
+        "lo": -0.89,
+        "hi": -0.65
+      },
       "label": "gap stated",
+      "label_before_correction": "gap stated",
       "reference_label": "close to the reference"
     }
   ],
@@ -583,5 +618,5 @@
     "HbA1c was measured once, at enrolment, not at the end of a 2-3 month CGM period as in the source."
   ],
   "note": "Aggregates only; groups with fewer than 11 people suppressed. Level 1 evidence (rerun on open data the module was not tuned on).",
-  "seconds": 0.7
+  "seconds": 1.5
 }

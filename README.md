@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.7, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.8, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -29,11 +29,26 @@ never arrive change it a little. Delays, absences and wrong messages are simulat
 
 Each module folder has its own README with the results, the known differences from the source, and how to run it.
 
+[`label_audit`](label_audit/) holds the correction of version 0.8 (below): the rules, the code, and every label before and after.
+
 [`reference_app`](reference_app/) holds one **synthetic** person (not a real patient) for the reference application,
 and its FHIR R4 export: daily steps (LOINC 41950-7, days without phone data recorded as absent, not zero) and typed
 home blood pressure readings (LOINC 85354-9 on the FHIR core blood pressure profile), with devices and provenance. The
 official HL7 FHIR validator (7.0.10, terminology checking on) reports 0 errors and 0 warnings
 (`reference_app/output/validation_summary.txt`).
+
+**Correction in version 0.8 (group labels and claims).** An outside review by an AI model found two faults, and both were corrected
+after the results were known. No estimate changed.
+
+- **Group labels.** Up to version 0.7 each group was compared with the overall average as if that average were exact. The labels now
+  use the interval of the difference between the group and everybody else. Of the 58 labels of the three modules built by hand (automated
+  cuff, GMI, and steps in NHANES 2011-2014 with the main step algorithm), 14 are consistent, 6 are gaps and 38 are insufficient evidence; before,
+  24, 2 and 32. When all labels are looked at together, which is stricter, 4, 3 and 51. The 6 gaps are women against men (2 labels), BMI 30 or more
+  and the extra-large mercury cuff on the automated cuff, and the two glucose sensors against each other (2 labels). No group can be called consistent any more for steps and mortality.
+- **Claims.** Nine of the 29 claims that the engine-built modules tested were tested more narrowly than they are worded. Tested as widely as
+  worded, 23 hold, 4 hold in part and 2 are contradicted in part, all six in `movement_wrist_age_sex`.
+- **Not changed:** the files in `engine_built/` still show the old labels and claim results, because they are never edited by hand. The corrected ones are in
+  [`label_audit`](label_audit/).
 
 **Correction in version 0.5 (`bp_cuff`).** Up to version 0.4, texts about "the extra-large cuff" went by the size of the
 mercury cuff (4.8 mm Hg), not the automated device's own. With its own extra-large cuff, the automated device read 11.1 mm Hg
@@ -50,15 +65,15 @@ the earlier test is withdrawn. The reproduction of the source did not change. Se
 - **Check 5, fairness and consistency:** one statistic is computed in each population group (for example sex, age,
   race and Hispanic origin, income, device or wear level) and labeled with the labeling rule below.
 
-**Labeling rule (check 5).** Each module uses a margin around the overall value that matters in
+**Labeling rule (check 5).** Each group is compared with everybody else in the same grouping. Each module uses a margin for that difference that matters in
 practice: 2 mm Hg for blood pressure (about 7% in vascular death rates; Lewington et al., Lancet 2002, PMID 12493255),
-0.5 points for GMI against HbA1c (the source's own threshold) and, for hazard ratios, x0.80 to x1.25 of the overall
-(DBbun's choice). The modules in `engine_built/` use x0.80 to x1.25 for activity and movement, and 5 in every 100 people for the share left out. A group is **consistent** if its 95% confidence interval lies inside the margin, **gap stated** if it
-lies entirely outside, and **insufficient evidence** if the interval crosses a margin limit or the group has fewer than
-30 people (an equivalence test; Schuirmann, J Pharmacokinet Biopharm 1987, PMID 3450848). Groups with fewer than 11
-people are suppressed. The rule and its margins were chosen on 2026-12-20, after the first group results of the
-three modules built by hand were known; they replaced a rule (the interval includes the overall value) that passed wide intervals as
-consistent. **Correction:** version 0.3 said the margins were set in advance. That is true only of the independent check
+0.5 points for GMI against HbA1c (the source's own threshold) and, for hazard ratios, a ratio of 0.80 to 1.25
+(DBbun's choice). The modules in `engine_built/` use x0.80 to x1.25 for activity and movement, and 5 in every 100 people for the share left out. A group is **consistent** if the 95% confidence interval of the difference lies inside the margin, **gap stated** if it
+lies entirely outside, and **insufficient evidence** if the interval crosses a margin limit or there are fewer than
+30 people on either side (an equivalence test; Schuirmann, J Pharmacokinet Biopharm 1987, PMID 3450848). Groups with fewer than 11
+people are suppressed. "Insufficient evidence" does not mean that there is no difference. The margins were chosen on 2026-12-20, after the first group results of the
+three modules built by hand were known, and have not changed since; what is compared was corrected on 2026-12-29 (above). The modules in
+`engine_built/` still use the earlier rule. **Correction:** version 0.3 said the margins were set in advance. That is true only of the independent check
 of the steps module on NHANES 2011-2014, whose rules were written down before it was run.
 
 **Second label, modules that compare a device with a reference.** A device that is wrong by the same amount for everyone

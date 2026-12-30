@@ -21,7 +21,7 @@ import bp  # noqa: E402
 
 SUPPRESS = 11
 MIN_N_LABEL = 30          # labeling rule: fewer than 30 people -> "insufficient evidence"
-MARGIN_MMHG = 2.0         # check 5 margin around the overall difference; 2 mm Hg of usual systolic pressure is
+MARGIN_MMHG = 2.0         # check 5 margin for the difference between a group and everybody else; 2 mm Hg of usual systolic pressure is
                           # about 7% in vascular death rates (twofold per 20 mm Hg; Lewington et al., 2002)
 FILES = ["DEMO_J", "BPX_J", "BPXO_J", "BPQ_J", "BMX_J", "DIQ_J", "GHB_J", "HUQ_J"]
 
@@ -101,11 +101,9 @@ GROUPINGS = [("Sex", "sex"), ("Age", "age_grp"), ("Race and Hispanic origin", "r
 # ---------------------------------------------------------------- statistics
 
 def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
-    """Check 5 label, an equivalence test on the 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the
-    first group results were known.
-    consistent: the group's 95% CI lies inside the margin around the overall estimate;
-    gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
-    a margin limit, so the data cannot decide."""
+    """An equivalence test on a 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the first group results were known.
+    consistent: the CI lies inside the margin around ref; gap stated: it lies entirely outside; insufficient evidence: fewer
+    than min_n people, or the CI crosses a margin limit, so the data cannot decide."""
     if n is None or n < min_n or lo is None or hi is None:
         return "insufficient evidence"
     low, high = (ref / margin, ref * margin) if ratio else (ref - margin, ref + margin)
@@ -114,6 +112,29 @@ def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
     if hi < low or lo > high:
         return "gap stated"
     return "insufficient evidence"
+
+
+def difference_label(n, others, lo, hi, margin):
+    """Check 5 label since 2026-12-29: the CI of the difference between the group and everybody else,
+    against the margin around zero; at least 30 people on both sides. The earlier label (the group's own CI against the margin around the
+    overall value, as if that value were exact) is kept in the results as label_before_correction."""
+    return equivalence_label(min(n, others), lo, hi, 0.0, margin, min_n=MIN_N_LABEL)
+
+
+def against_others(D, y, g, o):
+    """The group's mean minus everybody else's (g, o: who is in each), with its 95% CI, unrounded."""
+    if min(g.sum(), o.sum()) < MIN_N_LABEL:
+        return None, None, None
+    return raw_ci(D, lambda w: float(np.sum(w * g * y) / np.sum(w * g) - np.sum(w * o * y) / np.sum(w * o)), g | o)
+
+
+def others_in(col, g):
+    """Everybody else with a known value in the same grouping."""
+    return (col.notna() & (col.astype(str) != "nan")).to_numpy() & ~g
+
+
+def rounded_difference(t):
+    return None if t[0] is None else dict(zip(("est", "lo", "hi"), (round(v, 1) for v in t)))
 
 
 def reference_label(n, lo, hi, margin, min_n=30):
@@ -225,12 +246,16 @@ def analyze(x, src, margin=MARGIN_MMHG):
             nn = int(m.sum())
             row = dict(grouping=title, group=lev, n=show_n(nn))
             if nn < SUPPRESS:
-                row.update(label="insufficient evidence", reference_label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
+                row.update(label="insufficient evidence", label_before_correction="insufficient evidence", reference_label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
             else:
                 row["sbp"] = est_ci(D3, bp.w_mean(dsbp), m)
                 row["dbp"] = est_ci(D3, bp.w_mean(np.nan_to_num(ddbp)), m & okd)
                 s = dict(zip(("est", "lo", "hi"), raw_ci(D3, bp.w_mean(dsbp), m)))
-                row["label"] = equivalence_label(nn, s["lo"], s["hi"], over, margin, min_n=MIN_N_LABEL)
+                o = others_in(three[col], m)
+                t = against_others(D3, dsbp, m, o)
+                row["difference_from_others"] = rounded_difference(t)
+                row["label"] = difference_label(nn, int(o.sum()), t[1], t[2], margin)
+                row["label_before_correction"] = equivalence_label(nn, s["lo"], s["hi"], over, margin, min_n=MIN_N_LABEL)
                 row["reference_label"] = reference_label(nn, s["lo"], s["hi"], margin, min_n=MIN_N_LABEL)
             group_md.append(row)
 
@@ -284,11 +309,16 @@ def analyze(x, src, margin=MARGIN_MMHG):
 
     return dict(module="bp_cuff", version=src["version"], data="NHANES 2017-2018 public files (CDC/NCHS)",
                 flow=flow, prevalence=prev, agreement=agr, mean_difference=md, checks=[dict(check=a, result=b, detail=c) for a, b, c in chk],
-                check5=group_md, check5_statistic="mean SBP difference, mercury minus automated cuff (mm Hg); margin: overall difference +/- 2 mm Hg; consistent = group 95% CI inside the margin, gap stated = entirely outside, insufficient evidence = fewer than 30 people or CI crosses a margin limit",
+                check5=group_md, check5_statistic="mean SBP difference, mercury minus automated cuff (mm Hg); label (corrected 2026-12-29): 95% CI of the difference between the group and everybody else, margin 2 mm Hg; consistent = inside, gap stated = entirely outside, insufficient evidence = crosses a margin limit, or fewer than 30 people on one side",
                 reference_label_statistic="second label (added 2026-12-23, after the first results): close to the reference = group 95% CI inside +/- 2 mm Hg around zero, off the reference = entirely outside, otherwise insufficient evidence",
                 known_differences=src["known_differences_in_this_rerun"],
                 note="Aggregates only; groups with fewer than 11 people suppressed. Level 0 (reproduction on the source's own public data).",
                 seconds=round(time.time() - t0, 1))
+
+
+def others_text(g):
+    t = g.get("difference_from_others")
+    return f"{t['est']:+.1f} ({t['lo']:+.1f} to {t['hi']:+.1f})" if t else "too few people"
 
 
 def report(out, src):
@@ -316,7 +346,7 @@ def report(out, src):
         if "sbp" in g:
             s, d = g["sbp"], g["dbp"]
             L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} SBP {s['est']:+.1f} ({s['lo']:+.1f} to {s['hi']:+.1f}); "
-                     f"DBP {d['est']:+.1f} -> {g['label']}; {g['reference_label']}")
+                     f"DBP {d['est']:+.1f}; against the others {others_text(g)} -> {g['label']}; {g['reference_label']}")
         else:
             L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} -> {g['label']}; {g['reference_label']}")
     L += ["", "Known differences:"] + [f"  - {k}" for k in out["known_differences"]]

@@ -47,17 +47,20 @@ The main analysis uses Dexcom G6 readings, the sensor family the source used, fr
 **Sensors (CGMacros, same people).** Libre gives a GMI 0.77 points lower than Dexcom (0.65-0.89). Against lab HbA1c, Dexcom reads +0.55 and Libre −0.22. This tests the source's caution that the formula was derived on one sensor.
 
 ## Check 5: fairness and consistency
-Statistic: mean GMI minus HbA1c, overall +0.48. Margin: the overall value plus or minus 0.5 points, the source's own discordance threshold (Bergenstal et al., 2018). Labels (an equivalence test; Schuirmann, 1987, PMID 3450848):
-- **Consistent:** the group's 95% CI lies inside the margin.
-- **Gap stated:** it lies entirely outside.
-- **Insufficient evidence:** the CI crosses a margin limit, or fewer than 30 people. Groups under 11 people are suppressed.
 
-This rule and its margin were chosen on 2026-12-20, after the first group results of this module were known, and have not changed since. They replaced a rule (95% CI includes the overall value) that passed wide intervals as consistent. The labels below did not change.
+> **Correction, 2026-12-29.** Before, each group was compared with the overall average as if that average were exact. The labels now come from the interval of the difference between the group and everybody else: 0 consistent, 2 gap stated, 13 insufficient evidence, instead of 4, 1 and 10. Found by an outside AI review and made after the results were known; margins, estimates and the second label (distance from the reference) did not change. Old and new, label by label: `../label_audit/README.md`; the earlier label is kept in the results as `label_before_correction`.
+
+Statistic: mean GMI minus HbA1c, overall +0.48. Each group is compared with everybody else in the same grouping. Margin for that difference: 0.5 points, the source's own discordance threshold (Bergenstal et al., 2018). Labels (an equivalence test; Schuirmann, 1987, PMID 3450848):
+- **Consistent:** the 95% CI of the difference lies inside the margin.
+- **Gap stated:** it lies entirely outside.
+- **Insufficient evidence:** the CI crosses a margin limit, or there are fewer than 30 people on one side. Groups under 11 people are suppressed.
+
+The margin was chosen on 2026-12-20, after the first group results of this module were known, and has not changed since; what is compared was corrected on 2026-12-29 (see above). The rule replaced a rule (95% CI includes the overall value) that passed wide intervals as consistent.
 
 Results:
-- **Consistent:** CGMacros (n = 45), women (38), Hispanic or Latino adults (34) and the Dexcom sensor (45).
-- **Gap stated:** the Libre sensor (−0.22).
-- **Insufficient evidence:** BIG IDEAs, men, every HbA1c group and every age group. Black and White adults, and ages 60+, number fewer than 11 and are suppressed.
+- **Gap stated:** the two sensors against each other, in the same 45 people: Dexcom reads 0.77 points higher than Libre (0.65 to 0.89).
+- **Consistent:** no group.
+- **Insufficient evidence:** every other group. In each of them fewer than 30 people are on one side: 60 people are too few to compare parts of them. Black and White adults, and ages 60+, number fewer than 11 and are suppressed.
 
 These datasets are too small to say whether GMI works equally well across race and ethnicity. That gap is reported rather than hidden.
 

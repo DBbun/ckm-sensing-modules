@@ -174,7 +174,7 @@ def text(o):
         for k, m in r["sensitivity"].items():
             L.append(f"  {k}: n={m['n']} deaths={m['deaths']} middle {f(m['hr']['middle'])} high {f(m['hr']['high'])}")
         for g, rows in r.get("groups", {}).items():
-            L += [f"  {g:<26} {x['group']:<18} n={x['n']} deaths={x['deaths']} " + (f(x) if x["hr"] is not None else "-") + f" [{x['label']}]" for x in rows]
+            L += [f"  {g:<26} {x['group']:<18} n={x['n']} deaths={x['deaths']} " + (f(x) if x["hr"] is not None else "-") + (f"; against the others x{f(dict(hr=t['est'], lo=t['lo'], hi=t['hi']))}" if (t := x.get("ratio_to_others")) else "") + f" [{x['label']}]" for x in rows]
     return "\n".join(L)
 
 

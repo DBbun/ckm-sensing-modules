@@ -70,6 +70,13 @@ single sentences, with their place in the paper. `movement_wrist_week` holds the
   ages 20 and over it is 19.3% (95% CI 18.0 to 20.7), calculated after the run. The 84 values are not affected.
 - **`movement_wrist_age_sex`, simulated people.** They wear the monitor on more days than real people (6.0 to 6.8 against 4.7 to 6.3), so
   none of the 14 published numbers of valid days comes back.
+- **`movement_wrist_age_sex`, claims.** All nine were tested on one comparison each, narrower than their words. Tested in every group they
+  cover (after the run): three held, four held in part, two are contradicted in part. Activity does not fall from every age group to the
+  next: women aged 30 to 39 moved more than women aged 20 to 29. Wake wear is not the same for both sexes at ages 60 to 79, where women had 28
+  to 30 more minutes a day. The paper's own tables show both.
+- **All three modules, check 5, labels.** They compare a group with the overall average as if it were exact. With the interval of the
+  difference between the groups, 12 instead of 14 of the labels by days worn are consistent; in `activity_youth_6_19`, girls with 4 to 5
+  and 6 to 7 days are not certain. Of the 51 labels of who is left out, 20 instead of 26 are consistent and 8 instead of 4 are gaps.
 - **`movement_wrist_week`, simulated people.** Only 30 of the 38 values they were built from come back: the paper prints numbers of
   people, not weighted shares, and the engine used them as shares.
 - **`movement_wrist_week`, title of the report.** It says "adults and children"; only adults were run.

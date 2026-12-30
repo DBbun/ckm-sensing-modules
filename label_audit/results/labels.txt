@@ -1,0 +1,214 @@
+Group labels, old rule and corrected rule. Public data, aggregates only.
+THE 58 LABELS IN DBBUN'S CHALLENGE ENTRY. Old: 24 consistent, 2 gap, 32 unclear. New: 14 consistent, 6 gap, 38 unclear (13 too few people). All looked at together: 4 consistent, 3 gap, 51 unclear. Changed: 13
+Own hazard ratio with one curve for all others (first method) against published, largest difference: {'new_main': 0.03299757119802904, 'new_second': 0.048189174212712294, 'standard': 0.035361517423531996, 'wear_aware': 0.0328103464630245}
+
+Automated cuff against mercury (mm Hg)  [in the 58]; margin 2.0
+  old: 18 consistent, 1 gap, 8 unclear | new: 14 consistent, 4 gap, 9 unclear (0 too few) | all together (25): 4 consistent, 1 gap, 22 unclear
+  * Sex                                        Men                          2259/2235     -2.98 (-3.78 to -2.19)     unclear    -> gap        | unclear
+  * Sex                                        Women                        2235/2259      2.98 (2.19 to 3.78)       unclear    -> gap        | unclear
+    Age                                        18-39                        1463/3031     -0.43 (-1.40 to 0.54)      consistent -> consistent | unclear
+    Age                                        40-59                        1382/3112     -0.49 (-1.33 to 0.35)      consistent -> consistent | consistent
+    Age                                        60+                          1649/2845      1.02 (0.21 to 1.83)       consistent -> consistent | unclear
+    Race and Hispanic origin                   Hispanic                      961/3533     -0.58 (-1.80 to 0.64)      consistent -> consistent | unclear
+    Race and Hispanic origin                   Non-Hispanic Asian            627/3867     -1.50 (-2.74 to -0.25)     unclear    -> unclear    | unclear
+  * Race and Hispanic origin                   Non-Hispanic Black           1040/3454      0.74 (-0.76 to 2.24)      consistent -> unclear    | unclear
+    Race and Hispanic origin                   Non-Hispanic White           1625/2869      0.48 (-0.60 to 1.56)      consistent -> consistent | unclear
+    Race and Hispanic origin                   Other or multiracial          241/4253     -0.71 (-2.66 to 1.24)      unclear    -> unclear    | unclear
+    Income-to-poverty ratio                    PIR 1.3-<3.5                 1621/2355      0.86 (0.01 to 1.70)       consistent -> consistent | unclear
+    Income-to-poverty ratio                    PIR 3.5+                     1215/2761     -0.75 (-1.70 to 0.21)      consistent -> consistent | unclear
+    Income-to-poverty ratio                    PIR <1.3                     1140/2836     -0.08 (-0.94 to 0.77)      consistent -> consistent | consistent
+    Education (20+)                            College graduate             1051/3221     -0.53 (-1.58 to 0.52)      consistent -> consistent | unclear
+    Education (20+)                            High school or less          1803/2469     -0.14 (-1.07 to 0.79)      consistent -> consistent | consistent
+    Education (20+)                            Some college                 1418/2854      0.69 (-0.35 to 1.73)      consistent -> consistent | unclear
+    Healthcare visits, past year               Visits 0-1                   1495/2990     -1.18 (-1.71 to -0.65)     consistent -> consistent | unclear
+    Healthcare visits, past year               Visits 2-3                   1365/3120     -0.13 (-0.88 to 0.62)      consistent -> consistent | consistent
+  * Healthcare visits, past year               Visits 4+                    1625/2860      1.26 (0.52 to 2.01)       consistent -> unclear    | unclear
+    Body mass index                            BMI 25-29.9                  1412/3055     -1.80 (-2.69 to -0.91)     unclear    -> unclear    | unclear
+  * Body mass index                            BMI 30+                      1840/2627      3.38 (2.20 to 4.57)       unclear    -> gap        | unclear
+    Body mass index                            BMI under 25                 1215/3252     -2.24 (-3.30 to -1.19)     unclear    -> unclear    | unclear
+  * Diabetes                                   Diabetes no                  3674/820      -1.06 (-2.04 to -0.08)     consistent -> unclear    | unclear
+    Diabetes                                   Diabetes yes                  820/3674      1.06 (0.08 to 2.04)       unclear    -> unclear    | unclear
+    Cuff size (mercury)                        Cuff adult                   1236/3258     -0.46 (-1.66 to 0.74)      consistent -> consistent | unclear
+    Cuff size (mercury)                        Cuff extra-large              839/3655      4.11 (2.98 to 5.25)       gap        -> gap        | gap
+  * Cuff size (mercury)                        Cuff large                   2419/2075     -2.27 (-2.99 to -1.55)     consistent -> unclear    | unclear
+
+GMI against HbA1c (points)  [in the 58]; margin 0.5
+  old: 4 consistent, 1 gap, 10 unclear | new: 0 consistent, 2 gap, 13 unclear (13 too few) | all together (1): 0 consistent, 2 gap, 13 unclear
+    Dataset                                    BIG IDEAs                      15/45     too few people               unclear    -> unclear    | unclear
+  * Dataset                                    CGMacros                       45/15     too few people               consistent -> unclear    | unclear
+  * Sex                                        female                         38/22     too few people               consistent -> unclear    | unclear
+    Sex                                        male                           22/38     too few people               unclear    -> unclear    | unclear
+    HbA1c group                                5.7-6.4%                       23/37     too few people               unclear    -> unclear    | unclear
+    HbA1c group                                <5.7%                          23/37     too few people               unclear    -> unclear    | unclear
+    HbA1c group                                >=6.5%                         14/46     too few people               unclear    -> unclear    | unclear
+    Race and ethnicity (CGMacros only)         Black                         <11/hidden too few people               unclear    -> unclear    | unclear
+  * Race and ethnicity (CGMacros only)         Hispanic or Latino             34/11     too few people               consistent -> unclear    | unclear
+    Race and ethnicity (CGMacros only)         White                         <11/hidden too few people               unclear    -> unclear    | unclear
+    Age (CGMacros only)                        45-59                          25/20     too few people               unclear    -> unclear    | unclear
+    Age (CGMacros only)                        60+                           <11/hidden too few people               unclear    -> unclear    | unclear
+    Age (CGMacros only)                        <45                            12/33     too few people               unclear    -> unclear    | unclear
+  * Sensor (CGMacros, same people)             Dexcom G6                      45/45        0.77 (0.65 to 0.89)       consistent -> gap        | gap
+    Sensor (CGMacros, same people)             Abbott Libre Pro               45/45       -0.77 (-0.89 to -0.65)     gap        -> gap        | gap
+
+Steps and mortality, 2011-2014, main step method (ratio of hazard ratios)  [in the 58]; margin 1.25
+  old: 2 consistent, 0 gap, 14 unclear | new: 0 consistent, 0 gap, 16 unclear (0 too few) | all together (14): 0 consistent, 0 gap, 16 unclear
+    Age                                        40-59                        3124/2964      0.75 (0.48 to 1.18)       unclear    -> unclear    | unclear
+    Age                                        60-69                        1533/4555      1.26 (0.79 to 2.00)       unclear    -> unclear    | unclear
+  * Age                                        70+                          1431/4657      1.21 (0.91 to 1.62)       consistent -> unclear    | unclear
+    Sex                                        Men                          2889/3199      1.22 (0.98 to 1.51)       unclear    -> unclear    | unclear
+    Sex                                        Women                        3199/2889      0.82 (0.66 to 1.02)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   NH white                     2565/3523      1.00 (0.77 to 1.31)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   NH black                     1501/4587      1.24 (0.96 to 1.60)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   NH Asian                      662/5426      0.66 (0.39 to 1.13)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   Mexican American              647/5441      1.21 (0.78 to 1.88)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   Other                         713/5375      0.81 (0.54 to 1.21)       unclear    -> unclear    | unclear
+    Income (PIR)                               <1.30                        1801/4287      1.17 (0.92 to 1.49)       unclear    -> unclear    | unclear
+    Income (PIR)                               1.30-3.49                    1995/4093      1.13 (0.91 to 1.40)       unclear    -> unclear    | unclear
+    Income (PIR)                               3.50+                        1814/4274      0.84 (0.65 to 1.10)       unclear    -> unclear    | unclear
+    Income (PIR)                               not reported                  478/5610      0.85 (0.49 to 1.45)       unclear    -> unclear    | unclear
+    Valid days                                 1-3 valid days                336/5752      1.15 (0.71 to 1.87)       unclear    -> unclear    | unclear
+  * Valid days                                 4-7 valid days               5752/336       0.87 (0.54 to 1.41)       consistent -> unclear    | unclear
+
+Automated cuff, by its own cuff size (mm Hg); margin 2.0
+  old: 1 consistent, 1 gap, 1 unclear | new: 1 consistent, 2 gap, 0 unclear (0 too few) | all together (3): 1 consistent, 1 gap, 1 unclear
+  * Cuff size (automated device)               Cuff regular                 1884/2610     -3.13 (-4.08 to -2.19)     unclear    -> gap        | unclear
+    Cuff size (automated device)               Cuff large                   2285/2209      0.24 (-0.48 to 0.96)      consistent -> consistent | consistent
+    Cuff size (automated device)               Cuff extra-large              299/4195     10.33 (8.07 to 12.58)      gap        -> gap        | gap
+
+Steps and mortality, 2011-2014, second step method; margin 1.25
+  old: 3 consistent, 0 gap, 13 unclear | new: 2 consistent, 0 gap, 14 unclear (0 too few) | all together (14): 0 consistent, 0 gap, 16 unclear
+    Age                                        40-59                        3124/2964      0.72 (0.45 to 1.14)       unclear    -> unclear    | unclear
+    Age                                        60-69                        1533/4555      1.22 (0.74 to 2.03)       unclear    -> unclear    | unclear
+    Age                                        70+                          1431/4657      1.35 (0.98 to 1.86)       unclear    -> unclear    | unclear
+    Sex                                        Men                          2889/3199      0.97 (0.80 to 1.17)       consistent -> consistent | unclear
+    Sex                                        Women                        3199/2889      1.03 (0.85 to 1.25)       consistent -> consistent | unclear
+    Race and Hispanic origin                   NH white                     2565/3523      1.06 (0.79 to 1.43)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   NH black                     1501/4587      0.95 (0.71 to 1.27)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   NH Asian                      662/5426      1.12 (0.64 to 1.96)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   Mexican American              647/5441      1.05 (0.61 to 1.80)       unclear    -> unclear    | unclear
+    Race and Hispanic origin                   Other                         713/5375      0.80 (0.50 to 1.29)       unclear    -> unclear    | unclear
+    Income (PIR)                               <1.30                        1801/4287      1.16 (0.93 to 1.45)       unclear    -> unclear    | unclear
+    Income (PIR)                               1.30-3.49                    1995/4093      1.07 (0.88 to 1.32)       unclear    -> unclear    | unclear
+    Income (PIR)                               3.50+                        1814/4274      0.84 (0.64 to 1.10)       unclear    -> unclear    | unclear
+    Income (PIR)                               not reported                  478/5610      1.07 (0.57 to 1.99)       unclear    -> unclear    | unclear
+    Valid days                                 1-3 valid days                336/5752      1.56 (1.00 to 2.43)       unclear    -> unclear    | unclear
+  * Valid days                                 4-7 valid days               5752/336       0.64 (0.41 to 1.00)       consistent -> unclear    | unclear
+
+Steps and mortality, 2005-2006, standard rule; margin 1.25
+  old: 1 consistent, 0 gap, 12 unclear | new: 0 consistent, 0 gap, 13 unclear (0 too few) | all together (12): 0 consistent, 0 gap, 13 unclear
+    Age                                        40-59                         983/1046      0.53 (0.26 to 1.07)       unclear    -> unclear    | unclear
+    Age                                        60-69                         490/1539      1.59 (0.76 to 3.35)       unclear    -> unclear    | unclear
+    Age                                        70+                           556/1473      1.67 (0.97 to 2.88)       unclear    -> unclear    | unclear
+  * Sex                                        Men                          1033/996       0.98 (0.66 to 1.44)       consistent -> unclear    | unclear
+    Sex                                        Women                         996/1033      1.02 (0.69 to 1.51)       unclear    -> unclear    | unclear
+    Race and ethnicity                         NH white                     1126/903       0.77 (0.41 to 1.45)       unclear    -> unclear    | unclear
+    Race and ethnicity                         NH black                      447/1582      1.49 (0.97 to 2.28)       unclear    -> unclear    | unclear
+    Race and ethnicity                         Mexican American              349/1680      0.88 (0.34 to 2.26)       unclear    -> unclear    | unclear
+    Race and ethnicity                         Other                         107/1922      1.29 (0.31 to 5.45)       unclear    -> unclear    | unclear
+    Income (PIR)                               <1.30                         437/1592      1.00 (0.63 to 1.58)       unclear    -> unclear    | unclear
+    Income (PIR)                               1.30-3.49                     755/1274      1.19 (0.67 to 2.10)       unclear    -> unclear    | unclear
+    Income (PIR)                               3.50+                         738/1291      0.94 (0.52 to 1.70)       unclear    -> unclear    | unclear
+    Income (PIR)                               not reported                   99/1930      0.56 (0.16 to 1.97)       unclear    -> unclear    | unclear
+
+Steps and mortality, 2005-2006, wear-aware rule; margin 1.25
+  old: 0 consistent, 0 gap, 15 unclear | new: 0 consistent, 0 gap, 15 unclear (0 too few) | all together (13): 0 consistent, 0 gap, 15 unclear
+    Age                                        40-59                        1180/1196      0.68 (0.43 to 1.08)       unclear    -> unclear    | unclear
+    Age                                        60-69                         559/1817      1.07 (0.55 to 2.09)       unclear    -> unclear    | unclear
+    Age                                        70+                           637/1739      1.67 (1.04 to 2.67)       unclear    -> unclear    | unclear
+    Sex                                        Men                          1186/1190      1.26 (0.84 to 1.88)       unclear    -> unclear    | unclear
+    Sex                                        Women                        1190/1186      0.80 (0.53 to 1.19)       unclear    -> unclear    | unclear
+    Race and ethnicity                         NH white                     1305/1071      0.99 (0.55 to 1.77)       unclear    -> unclear    | unclear
+    Race and ethnicity                         NH black                      544/1832      1.34 (0.92 to 1.95)       unclear    -> unclear    | unclear
+    Race and ethnicity                         Mexican American              397/1979      1.12 (0.36 to 3.49)       unclear    -> unclear    | unclear
+    Race and ethnicity                         Other                         130/2246      0.62 (0.18 to 2.13)       unclear    -> unclear    | unclear
+    Income (PIR)                               <1.30                         532/1844      1.20 (0.80 to 1.78)       unclear    -> unclear    | unclear
+    Income (PIR)                               1.30-3.49                     887/1489      1.20 (0.81 to 1.76)       unclear    -> unclear    | unclear
+    Income (PIR)                               3.50+                         842/1534      0.86 (0.56 to 1.32)       unclear    -> unclear    | unclear
+    Income (PIR)                               not reported                  115/2261      0.55 (0.22 to 1.35)       unclear    -> unclear    | unclear
+    Wear level                                 1-3 valid days                347/2029      0.90 (0.49 to 1.63)       unclear    -> unclear    | unclear
+    Wear level                                 4-7 valid days               2029/347       1.12 (0.61 to 2.03)       unclear    -> unclear    | unclear
+
+activity_youth_6_19: by days worn; margin 1.25
+  old: 6 consistent, 0 gap, 0 unclear | new: 4 consistent, 0 gap, 2 unclear (0 too few) | all together (3): 4 consistent, 0 gap, 2 unclear
+    mvpa_minday_allre_bothsex: worn days       4-5 days                     1280/1824      0.90 (0.82 to 0.98)       consistent -> consistent | consistent
+    mvpa_minday_allre_bothsex: worn days       6-7 days                     1824/1280      1.12 (1.02 to 1.22)       consistent -> consistent | consistent
+    mvpa_minday_allre_male: worn days          4-5 days                      639/924       0.95 (0.85 to 1.06)       consistent -> consistent | consistent
+    mvpa_minday_allre_male: worn days          6-7 days                      924/639       1.05 (0.94 to 1.17)       consistent -> consistent | consistent
+  * mvpa_minday_allre_female: worn days        4-5 days                      641/900       0.85 (0.75 to 0.97)       consistent -> unclear    | unclear
+  * mvpa_minday_allre_female: worn days        6-7 days                      900/641       1.18 (1.04 to 1.34)       consistent -> unclear    | unclear
+
+movement_wrist_age_sex: by days worn; margin 1.25
+  old: 4 consistent, 0 gap, 0 unclear | new: 4 consistent, 0 gap, 0 unclear (0 too few) | all together (2): 4 consistent, 0 gap, 0 unclear
+    mims_mean_female_40_49: worn days          1-4 days                      131/674       1.02 (0.95 to 1.09)       consistent -> consistent | consistent
+    mims_mean_female_40_49: worn days          5-7 days                      674/131       0.98 (0.91 to 1.06)       consistent -> consistent | consistent
+    mims_mean_male_60_69: worn days            1-4 days                       72/649       0.94 (0.87 to 1.01)       consistent -> consistent | consistent
+    mims_mean_male_60_69: worn days            5-7 days                      649/72        1.06 (0.99 to 1.15)       consistent -> consistent | consistent
+
+movement_wrist_week: by days worn; margin 1.25
+  old: 4 consistent, 0 gap, 0 unclear | new: 4 consistent, 0 gap, 0 unclear (0 too few) | all together (2): 4 consistent, 0 gap, 0 unclear
+    mims_wkday_mean_total: worn days           4-5 days                      645/5966      0.99 (0.97 to 1.01)       consistent -> consistent | consistent
+    mims_wkday_mean_total: worn days           6-7 days                     5966/645       1.01 (0.99 to 1.04)       consistent -> consistent | consistent
+    mims_wkend_mean_total: worn days           4-5 days                      645/5966      1.00 (0.97 to 1.04)       consistent -> consistent | consistent
+    mims_wkend_mean_total: worn days           6-7 days                     5966/645       1.00 (0.96 to 1.03)       consistent -> consistent | consistent
+
+activity_youth_6_19: who is left out (percentage points); margin 5.0
+  old: 4 consistent, 1 gap, 6 unclear | new: 3 consistent, 2 gap, 6 unclear (0 too few) | all together (10): 2 consistent, 2 gap, 7 unclear
+    sex                                        Female                       3025/3020     -0.10 (-2.58 to 2.37)      consistent -> consistent | consistent
+    sex                                        Male                         3020/3025      0.10 (-2.37 to 2.58)      consistent -> consistent | consistent
+  * age                                        12-15                        2035/4010     -1.52 (-5.02 to 1.99)      consistent -> unclear    | unclear
+    age                                        16-19                        2105/3940     15.85 (12.01 to 19.69)     gap        -> gap        | gap
+  * age                                        6-11                         1905/4140    -12.16 (-15.60 to -8.72)    unclear    -> gap        | gap
+    race                                       Mexican American             2073/3972     -7.62 (-11.64 to -3.60)    unclear    -> unclear    | unclear
+    race                                       Non-Hispanic Black           2240/3805     -0.28 (-4.37 to 3.81)      consistent -> consistent | unclear
+    race                                       Non-Hispanic White           1732/4313      4.44 (0.54 to 8.34)       unclear    -> unclear    | unclear
+    income                                     1.3 to below 3.5             2107/3643     -0.91 (-5.42 to 3.59)      unclear    -> unclear    | unclear
+    income                                     3.5 or more                  1225/4525     -3.23 (-8.28 to 1.81)      unclear    -> unclear    | unclear
+    income                                     below 1.3 times poverty      2418/3332      4.53 (0.46 to 8.60)       unclear    -> unclear    | unclear
+
+movement_wrist_age_sex: who is left out (percentage points); margin 5.0
+  old: 12 consistent, 0 gap, 8 unclear | new: 11 consistent, 3 gap, 6 unclear (0 too few) | all together (19): 7 consistent, 1 gap, 12 unclear
+    sex                                        Men                          8591/8757      2.08 (0.05 to 4.12)       consistent -> consistent | unclear
+    sex                                        Women                        8757/8591     -2.08 (-4.12 to -0.05)     consistent -> consistent | unclear
+  * age                                        3-39                        10199/7149      9.40 (7.49 to 11.31)      unclear    -> gap        | gap
+    age                                        40-59                        3677/13671    -4.89 (-7.34 to -2.44)     unclear    -> unclear    | unclear
+  * age                                        60+                          3472/13876    -8.43 (-10.92 to -5.95)    unclear    -> gap        | unclear
+    race                                       Mexican American             2608/14740    -0.09 (-2.69 to 2.51)      consistent -> consistent | consistent
+    race                                       Non-Hispanic Asian           2100/15248     7.11 (4.37 to 9.84)       unclear    -> unclear    | unclear
+    race                                       Non-Hispanic Black           4324/13024     1.14 (-0.80 to 3.08)      consistent -> consistent | consistent
+    race                                       Non-Hispanic White           5888/11460    -2.37 (-4.50 to -0.24)     consistent -> consistent | unclear
+    race                                       Other Hispanic               1728/15620     2.28 (-0.64 to 5.19)      unclear    -> unclear    | unclear
+    race                                       Other or multiracial          700/16648    -1.57 (-6.53 to 3.39)      unclear    -> unclear    | unclear
+  * income                                     1.3 to below 3.5             5302/10688    -3.53 (-5.47 to -1.59)     consistent -> unclear    | unclear
+    income                                     3.5 or more                  4252/11738     1.11 (-0.82 to 3.04)      consistent -> consistent | consistent
+    income                                     below 1.3 times poverty      6436/9554      2.66 (1.11 to 4.22)       consistent -> consistent | unclear
+    education                                  College graduate             2737/8161      0.09 (-2.58 to 2.75)      consistent -> consistent | consistent
+    education                                  High school or less          4837/6061     -0.52 (-2.85 to 1.80)      consistent -> consistent | consistent
+    education                                  Some college                 3324/7574      0.47 (-1.70 to 2.64)      consistent -> consistent | consistent
+    bmi                                        25 to 29.9                   4117/13016    -1.70 (-3.53 to 0.14)      consistent -> consistent | consistent
+    bmi                                        30 or more                   4428/12705    -6.32 (-8.06 to -4.58)     unclear    -> unclear    | unclear
+  * bmi                                        under 25                     8588/8545      6.81 (5.08 to 8.54)       unclear    -> gap        | unclear
+
+movement_wrist_week: who is left out (percentage points); margin 5.0
+  old: 10 consistent, 3 gap, 7 unclear | new: 6 consistent, 3 gap, 11 unclear (0 too few) | all together (19): 0 consistent, 2 gap, 18 unclear
+    sex                                        Men                          5289/5618      1.97 (-0.44 to 4.38)      consistent -> consistent | unclear
+    sex                                        Women                        5618/5289     -1.97 (-4.38 to 0.44)      consistent -> consistent | unclear
+    age                                        20-39                        3758/7149     14.10 (11.05 to 17.16)     gap        -> gap        | gap
+  * age                                        40-59                        3677/7230     -3.79 (-6.74 to -0.83)     consistent -> unclear    | unclear
+    age                                        60+                          3472/7435    -12.23 (-15.47 to -8.99)    gap        -> gap        | gap
+    race                                       Mexican American             1270/9637      1.59 (-2.32 to 5.49)      unclear    -> unclear    | unclear
+    race                                       Non-Hispanic Asian           1391/9516      9.59 (6.46 to 12.73)      gap        -> gap        | unclear
+    race                                       Non-Hispanic Black           2552/8355      3.14 (0.01 to 6.28)       unclear    -> unclear    | unclear
+  * race                                       Non-Hispanic White           4346/6561     -4.25 (-6.77 to -1.74)     consistent -> unclear    | unclear
+    race                                       Other Hispanic               1032/9875      1.40 (-3.23 to 6.02)      unclear    -> unclear    | unclear
+    race                                       Other or multiracial          316/10591    -1.95 (-6.66 to 2.77)      unclear    -> unclear    | unclear
+    income                                     1.3 to below 3.5             3425/6601     -3.04 (-6.10 to 0.02)      unclear    -> unclear    | unclear
+    income                                     3.5 or more                  3062/6964     -0.21 (-3.22 to 2.80)      consistent -> consistent | unclear
+  * income                                     below 1.3 times poverty      3539/6487      3.93 (1.79 to 6.07)       consistent -> unclear    | unclear
+    education                                  College graduate             2737/8161     -0.53 (-3.61 to 2.55)      consistent -> consistent | unclear
+    education                                  High school or less          4837/6061     -1.47 (-4.15 to 1.21)      consistent -> consistent | unclear
+  * education                                  Some college                 3324/7574      2.07 (-0.97 to 5.12)      consistent -> unclear    | unclear
+    bmi                                        25 to 29.9                   3452/7305      0.75 (-2.30 to 3.79)      consistent -> consistent | unclear
+    bmi                                        30 or more                   3956/6801     -5.64 (-7.94 to -3.34)     unclear    -> unclear    | unclear
+    bmi                                        under 25                     3349/7408      5.42 (2.71 to 8.12)       unclear    -> unclear    | unclear
+
+* changed. First number: people in the group; second: everybody else in the grouping. Ratios: 1 means no difference.

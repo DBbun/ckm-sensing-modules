@@ -1,0 +1,1936 @@
+{
+ "rules": "protocol.md, part 2",
+ "claims": 29,
+ "scope": {
+  "covers": 11,
+  "narrower": 9,
+  "paper says more": 9
+ },
+ "outcome": {
+  "held": 23,
+  "held in part": 4,
+  "not certain": 0,
+  "contradicted in part": 2
+ },
+ "rows": [
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c1",
+   "in_words": "Children aged 6 to 11 spend more time in MVPA per day than youth aged 12 to 15.",
+   "locator": "Abstract p3",
+   "tested": [
+    "mvpa_minday_allre_age6_11",
+    "mvpa_minday_allre_age12_15"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c2",
+   "in_words": "Children aged 6 to 11 spend more time in MVPA per day than youth aged 16 to 19.",
+   "locator": "Abstract p3",
+   "tested": [
+    "mvpa_minday_allre_age6_11",
+    "mvpa_minday_allre_age16_19"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c3",
+   "in_words": "Males spend more time in MVPA per day than females.",
+   "locator": "Abstract p3",
+   "tested": [
+    "mvpa_minday_allre_male",
+    "mvpa_minday_allre_female"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c4",
+   "in_words": "Mexican American males spend more time in vigorous activity than non-Hispanic White males.",
+   "locator": "Abstract p3",
+   "tested": [
+    "vig_minday_ma_male",
+    "vig_minday_nhw_male"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c5",
+   "in_words": "Non-Hispanic Black males spend more time in vigorous activity than non-Hispanic White males.",
+   "locator": "Abstract p3",
+   "tested": [
+    "vig_minday_nhb_male",
+    "vig_minday_nhw_male"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c6",
+   "in_words": "Non-Hispanic Black youth spend more time in MVPA per day than non-Hispanic White youth.",
+   "locator": "DISCUSSION p1",
+   "tested": [
+    "mvpa_minday_nhb_bothsex",
+    "mvpa_minday_nhw_bothsex"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c7",
+   "in_words": "Non-Hispanic Black youth spend more time in vigorous activity than non-Hispanic White youth.",
+   "locator": "Mean Minutes in Activity Levels p1",
+   "tested": [
+    "vig_minday_nhb_bothsex",
+    "vig_minday_nhw_bothsex"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence also names Mexican American youth",
+   "comparisons": [
+    {
+     "left": "vig_minday_nhb_bothsex",
+     "right": "vig_minday_nhw_bothsex",
+     "difference": 2.362,
+     "ci": [
+      1.096,
+      3.628
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "vig_minday_ma_bothsex",
+     "right": "vig_minday_nhw_bothsex",
+     "difference": 1.55,
+     "ci": [
+      0.203,
+      2.896
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c8",
+   "in_words": "Non-Hispanic Black children aged 6 to 11 spend more time in MVPA than non-Hispanic White children of the same age.",
+   "locator": "By Age p1",
+   "tested": [
+    "mvpa_minday_nhb_age6_11",
+    "mvpa_minday_nhw_age6_11"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence also covers ages 12 to 15",
+   "comparisons": [
+    {
+     "left": "mvpa_minday_nhb_age6_11",
+     "right": "mvpa_minday_nhw_age6_11",
+     "difference": 10.421,
+     "ci": [
+      2.089,
+      18.752
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mvpa_minday_nhb_age12_15",
+     "right": "mvpa_minday_nhw_age12_15",
+     "difference": 6.833,
+     "ci": [
+      1.541,
+      12.124
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c9",
+   "in_words": "Non-Hispanic Black children aged 6 to 11 spend more time in MVPA than Mexican American children of the same age.",
+   "locator": "By Age p1",
+   "tested": [
+    "mvpa_minday_nhb_age6_11",
+    "mvpa_minday_ma_age6_11"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "activity_youth_6_19",
+   "claim": "c10",
+   "in_words": "Among 16 to 19 year olds, non-Hispanic White and non-Hispanic Black youth do not clearly differ in MVPA time.",
+   "locator": "By Age p1",
+   "tested": [
+    "mvpa_minday_nhw_age16_19",
+    "mvpa_minday_nhb_age16_19"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence covers all groups",
+   "comparisons": [
+    {
+     "left": "mvpa_minday_nhw_age16_19",
+     "right": "mvpa_minday_nhb_age16_19",
+     "difference": -3.485,
+     "ci": [
+      -8.981,
+      2.011
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds",
+     "largest_difference_allowed_percent": 31.8
+    },
+    {
+     "left": "mvpa_minday_nhw_age16_19",
+     "right": "mvpa_minday_ma_age16_19",
+     "difference": -3.352,
+     "ci": [
+      -8.404,
+      1.7
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds",
+     "largest_difference_allowed_percent": 29.9
+    },
+    {
+     "left": "mvpa_minday_nhb_age16_19",
+     "right": "mvpa_minday_ma_age16_19",
+     "difference": 0.133,
+     "ci": [
+      -5.062,
+      5.328
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds",
+     "largest_difference_allowed_percent": 19.0
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c1",
+   "in_words": "Adult women generally move more by MIMS-units than adult men.",
+   "locator": "Abstract p3",
+   "tested": [
+    "mims_mean_female_40_49",
+    "mims_mean_male_40_49"
+   ],
+   "recorded": "reproduced",
+   "scope": "narrower",
+   "why": "only ages 40 to 49 were compared",
+   "comparisons": [
+    {
+     "left": "mims_mean_female_20_29",
+     "right": "mims_mean_male_20_29",
+     "difference": 438.913,
+     "ci": [
+      -15.894,
+      893.72
+     ],
+     "result": "not certain",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_30_39",
+     "right": "mims_mean_male_30_39",
+     "difference": 913.736,
+     "ci": [
+      477.646,
+      1349.825
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_40_49",
+     "right": "mims_mean_male_40_49",
+     "difference": 735.437,
+     "ci": [
+      232.201,
+      1238.673
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_50_59",
+     "right": "mims_mean_male_50_59",
+     "difference": 1226.383,
+     "ci": [
+      658.803,
+      1793.963
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_60_69",
+     "right": "mims_mean_male_60_69",
+     "difference": 1469.057,
+     "ci": [
+      1003.193,
+      1934.92
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_70_79",
+     "right": "mims_mean_male_70_79",
+     "difference": 1163.029,
+     "ci": [
+      670.141,
+      1655.917
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_80plus",
+     "right": "mims_mean_male_80plus",
+     "difference": 623.64,
+     "ci": [
+      12.43,
+      1234.85
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held in part",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c2",
+   "in_words": "Men aged 80 and older have the lowest activity among men.",
+   "locator": "Abstract p3",
+   "tested": [
+    "mims_mean_male_70_79",
+    "mims_mean_male_80plus"
+   ],
+   "recorded": "reproduced",
+   "scope": "narrower",
+   "why": "only ages 70 to 79 were compared with 80 and over",
+   "comparisons": [
+    {
+     "left": "mims_mean_male_20_29",
+     "right": "mims_mean_male_80plus",
+     "difference": 5378.241,
+     "ci": [
+      4848.38,
+      5908.101
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_male_30_39",
+     "right": "mims_mean_male_80plus",
+     "difference": 5507.844,
+     "ci": [
+      5046.306,
+      5969.382
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_male_40_49",
+     "right": "mims_mean_male_80plus",
+     "difference": 5144.867,
+     "ci": [
+      4615.949,
+      5673.785
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_male_50_59",
+     "right": "mims_mean_male_80plus",
+     "difference": 4274.555,
+     "ci": [
+      3749.493,
+      4799.618
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_male_60_69",
+     "right": "mims_mean_male_80plus",
+     "difference": 3064.708,
+     "ci": [
+      2580.297,
+      3549.119
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_male_70_79",
+     "right": "mims_mean_male_80plus",
+     "difference": 1464.001,
+     "ci": [
+      942.362,
+      1985.64
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c3",
+   "in_words": "Women aged 80 and older have the lowest activity among women.",
+   "locator": "Abstract p3",
+   "tested": [
+    "mims_mean_female_70_79",
+    "mims_mean_female_80plus"
+   ],
+   "recorded": "reproduced",
+   "scope": "narrower",
+   "why": "only ages 70 to 79 were compared with 80 and over",
+   "comparisons": [
+    {
+     "left": "mims_mean_female_20_29",
+     "right": "mims_mean_female_80plus",
+     "difference": 5193.514,
+     "ci": [
+      4646.089,
+      5740.939
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_30_39",
+     "right": "mims_mean_female_80plus",
+     "difference": 5797.94,
+     "ci": [
+      5205.712,
+      6390.168
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_40_49",
+     "right": "mims_mean_female_80plus",
+     "difference": 5256.664,
+     "ci": [
+      4667.538,
+      5845.79
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_50_59",
+     "right": "mims_mean_female_80plus",
+     "difference": 4877.299,
+     "ci": [
+      4229.198,
+      5525.399
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_60_69",
+     "right": "mims_mean_female_80plus",
+     "difference": 3910.124,
+     "ci": [
+      3313.507,
+      4506.742
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_70_79",
+     "right": "mims_mean_female_80plus",
+     "difference": 2003.391,
+     "ci": [
+      1416.527,
+      2590.254
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c4",
+   "in_words": "Females recorded higher mean activity than males, including in the youngest adult group.",
+   "locator": "RESULTS p2",
+   "tested": [
+    "mims_mean_female_20_29",
+    "mims_mean_male_20_29"
+   ],
+   "recorded": "borderline",
+   "scope": "narrower",
+   "why": "only ages 20 to 29 were compared",
+   "comparisons": [
+    {
+     "left": "mims_mean_female_20_29",
+     "right": "mims_mean_male_20_29",
+     "difference": 438.913,
+     "ci": [
+      -15.894,
+      893.72
+     ],
+     "result": "not certain",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_30_39",
+     "right": "mims_mean_male_30_39",
+     "difference": 913.736,
+     "ci": [
+      477.646,
+      1349.825
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_40_49",
+     "right": "mims_mean_male_40_49",
+     "difference": 735.437,
+     "ci": [
+      232.201,
+      1238.673
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_50_59",
+     "right": "mims_mean_male_50_59",
+     "difference": 1226.383,
+     "ci": [
+      658.803,
+      1793.963
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_60_69",
+     "right": "mims_mean_male_60_69",
+     "difference": 1469.057,
+     "ci": [
+      1003.193,
+      1934.92
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_70_79",
+     "right": "mims_mean_male_70_79",
+     "difference": 1163.029,
+     "ci": [
+      670.141,
+      1655.917
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_80plus",
+     "right": "mims_mean_male_80plus",
+     "difference": 623.64,
+     "ci": [
+      12.43,
+      1234.85
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held in part",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c5",
+   "in_words": "Mean activity declines with age in adult men.",
+   "locator": "RESULTS p2",
+   "tested": [
+    "mims_mean_male_20_29",
+    "mims_mean_male_60_69"
+   ],
+   "recorded": "reproduced",
+   "scope": "narrower",
+   "why": "only men, 20 to 29 against 60 to 69",
+   "comparisons": [
+    {
+     "left": "mims_mean_male_20_29",
+     "right": "mims_mean_male_30_39",
+     "difference": -129.604,
+     "ci": [
+      -596.103,
+      336.896
+     ],
+     "result": "not certain",
+     "in_the_papers_own_numbers": "not certain"
+    },
+    {
+     "left": "mims_mean_male_30_39",
+     "right": "mims_mean_male_40_49",
+     "difference": 362.977,
+     "ci": [
+      -102.451,
+      828.405
+     ],
+     "result": "not certain",
+     "in_the_papers_own_numbers": "not certain"
+    },
+    {
+     "left": "mims_mean_male_40_49",
+     "right": "mims_mean_male_50_59",
+     "difference": 870.312,
+     "ci": [
+      341.827,
+      1398.796
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_male_50_59",
+     "right": "mims_mean_male_60_69",
+     "difference": 1209.848,
+     "ci": [
+      725.91,
+      1693.785
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_male_60_69",
+     "right": "mims_mean_male_70_79",
+     "difference": 1600.706,
+     "ci": [
+      1120.485,
+      2080.927
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_male_70_79",
+     "right": "mims_mean_male_80plus",
+     "difference": 1464.001,
+     "ci": [
+      942.362,
+      1985.64
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_20_29",
+     "right": "mims_mean_female_30_39",
+     "difference": -604.426,
+     "ci": [
+      -1027.985,
+      -180.868
+     ],
+     "result": "other way",
+     "in_the_papers_own_numbers": "other way"
+    },
+    {
+     "left": "mims_mean_female_30_39",
+     "right": "mims_mean_female_40_49",
+     "difference": 541.276,
+     "ci": [
+      65.043,
+      1017.508
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_40_49",
+     "right": "mims_mean_female_50_59",
+     "difference": 379.365,
+     "ci": [
+      -164.783,
+      923.514
+     ],
+     "result": "not certain",
+     "in_the_papers_own_numbers": "not certain"
+    },
+    {
+     "left": "mims_mean_female_50_59",
+     "right": "mims_mean_female_60_69",
+     "difference": 967.174,
+     "ci": [
+      414.924,
+      1519.424
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_60_69",
+     "right": "mims_mean_female_70_79",
+     "difference": 1906.733,
+     "ci": [
+      1427.823,
+      2385.644
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_mean_female_70_79",
+     "right": "mims_mean_female_80plus",
+     "difference": 2003.391,
+     "ci": [
+      1416.527,
+      2590.254
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "contradicted in part",
+   "outcome_in_the_papers_own_numbers": "contradicted in part"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c6",
+   "in_words": "Average wake wear minutes are similar for men and women.",
+   "locator": "RESULTS p2",
+   "tested": [
+    "wakewear_mean_female_30_39",
+    "wakewear_mean_male_30_39"
+   ],
+   "recorded": "reproduced",
+   "scope": "narrower",
+   "why": "only ages 30 to 39 were compared",
+   "comparisons": [
+    {
+     "left": "wakewear_mean_female_20_29",
+     "right": "wakewear_mean_male_20_29",
+     "difference": -12.068,
+     "ci": [
+      -26.934,
+      2.798
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds",
+     "largest_difference_allowed_percent": 3.0
+    },
+    {
+     "left": "wakewear_mean_female_30_39",
+     "right": "wakewear_mean_male_30_39",
+     "difference": -0.575,
+     "ci": [
+      -12.745,
+      11.596
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds",
+     "largest_difference_allowed_percent": 1.4
+    },
+    {
+     "left": "wakewear_mean_female_40_49",
+     "right": "wakewear_mean_male_40_49",
+     "difference": 0.747,
+     "ci": [
+      -10.857,
+      12.351
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds",
+     "largest_difference_allowed_percent": 1.3
+    },
+    {
+     "left": "wakewear_mean_female_50_59",
+     "right": "wakewear_mean_male_50_59",
+     "difference": 8.328,
+     "ci": [
+      -7.948,
+      24.604
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds",
+     "largest_difference_allowed_percent": 2.7
+    },
+    {
+     "left": "wakewear_mean_female_60_69",
+     "right": "wakewear_mean_male_60_69",
+     "difference": 29.669,
+     "ci": [
+      12.715,
+      46.623
+     ],
+     "result": "other way",
+     "in_the_papers_own_numbers": "other way",
+     "largest_difference_allowed_percent": 5.4
+    },
+    {
+     "left": "wakewear_mean_female_70_79",
+     "right": "wakewear_mean_male_70_79",
+     "difference": 27.953,
+     "ci": [
+      12.176,
+      43.73
+     ],
+     "result": "other way",
+     "in_the_papers_own_numbers": "other way",
+     "largest_difference_allowed_percent": 5.2
+    },
+    {
+     "left": "wakewear_mean_female_80plus",
+     "right": "wakewear_mean_male_80plus",
+     "difference": 3.014,
+     "ci": [
+      -24.956,
+      30.985
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds",
+     "largest_difference_allowed_percent": 3.9
+    }
+   ],
+   "outcome": "contradicted in part",
+   "outcome_in_the_papers_own_numbers": "contradicted in part"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c7",
+   "in_words": "Wake wear is lowest in adults aged 80 and older, here shown for men.",
+   "locator": "RESULTS p2",
+   "tested": [
+    "wakewear_mean_male_70_79",
+    "wakewear_mean_male_80plus"
+   ],
+   "recorded": "reproduced",
+   "scope": "narrower",
+   "why": "only men, 70 to 79 against 80 and over",
+   "comparisons": [
+    {
+     "left": "wakewear_mean_male_20_29",
+     "right": "wakewear_mean_male_80plus",
+     "difference": 112.724,
+     "ci": [
+      90.206,
+      135.242
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_male_30_39",
+     "right": "wakewear_mean_male_80plus",
+     "difference": 126.323,
+     "ci": [
+      104.997,
+      147.648
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_male_40_49",
+     "right": "wakewear_mean_male_80plus",
+     "difference": 122.012,
+     "ci": [
+      101.125,
+      142.9
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_male_50_59",
+     "right": "wakewear_mean_male_80plus",
+     "difference": 109.896,
+     "ci": [
+      86.634,
+      133.159
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_male_60_69",
+     "right": "wakewear_mean_male_80plus",
+     "difference": 72.373,
+     "ci": [
+      49.017,
+      95.729
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_male_70_79",
+     "right": "wakewear_mean_male_80plus",
+     "difference": 38.554,
+     "ci": [
+      15.679,
+      61.429
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_female_20_29",
+     "right": "wakewear_mean_female_80plus",
+     "difference": 97.642,
+     "ci": [
+      75.365,
+      119.919
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_female_30_39",
+     "right": "wakewear_mean_female_80plus",
+     "difference": 122.733,
+     "ci": [
+      100.923,
+      144.543
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_female_40_49",
+     "right": "wakewear_mean_female_80plus",
+     "difference": 119.745,
+     "ci": [
+      97.82,
+      141.67
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_female_50_59",
+     "right": "wakewear_mean_female_80plus",
+     "difference": 115.21,
+     "ci": [
+      92.713,
+      137.706
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_female_60_69",
+     "right": "wakewear_mean_female_80plus",
+     "difference": 99.028,
+     "ci": [
+      76.131,
+      121.925
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "wakewear_mean_female_70_79",
+     "right": "wakewear_mean_female_80plus",
+     "difference": 63.492,
+     "ci": [
+      40.954,
+      86.031
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c8",
+   "in_words": "The average number of valid days is at most the upper end of the reported range.",
+   "locator": "RESULTS p1",
+   "tested": [
+    "validdays_mean_male_80plus",
+    6.3
+   ],
+   "recorded": "not certain",
+   "scope": "narrower",
+   "why": "only men of 80 and over, against the upper limit",
+   "comparisons": [
+    {
+     "left": "validdays_mean_male_20_29",
+     "right": 4.2,
+     "difference": 0.52,
+     "ci": [
+      0.356,
+      0.684
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_20_29",
+     "right": 6.3,
+     "difference": 1.58,
+     "ci": [
+      1.416,
+      1.744
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_30_39",
+     "right": 4.2,
+     "difference": 0.821,
+     "ci": [
+      0.658,
+      0.983
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_30_39",
+     "right": 6.3,
+     "difference": 1.279,
+     "ci": [
+      1.117,
+      1.442
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_40_49",
+     "right": 4.2,
+     "difference": 1.045,
+     "ci": [
+      0.889,
+      1.201
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_40_49",
+     "right": 6.3,
+     "difference": 1.055,
+     "ci": [
+      0.899,
+      1.211
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_50_59",
+     "right": 4.2,
+     "difference": 1.346,
+     "ci": [
+      1.168,
+      1.525
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_50_59",
+     "right": 6.3,
+     "difference": 0.754,
+     "ci": [
+      0.575,
+      0.932
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_60_69",
+     "right": 4.2,
+     "difference": 1.539,
+     "ci": [
+      1.315,
+      1.762
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_60_69",
+     "right": 6.3,
+     "difference": 0.561,
+     "ci": [
+      0.338,
+      0.785
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_70_79",
+     "right": 4.2,
+     "difference": 1.923,
+     "ci": [
+      1.773,
+      2.073
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_70_79",
+     "right": 6.3,
+     "difference": 0.177,
+     "ci": [
+      0.027,
+      0.327
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_80plus",
+     "right": 4.2,
+     "difference": 2.081,
+     "ci": [
+      1.908,
+      2.255
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_80plus",
+     "right": 6.3,
+     "difference": 0.019,
+     "ci": [
+      -0.155,
+      0.192
+     ],
+     "result": "not certain",
+     "in_the_papers_own_numbers": "not certain"
+    },
+    {
+     "left": "validdays_mean_female_20_29",
+     "right": 4.2,
+     "difference": 0.947,
+     "ci": [
+      0.801,
+      1.094
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_20_29",
+     "right": 6.3,
+     "difference": 1.153,
+     "ci": [
+      1.006,
+      1.299
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_30_39",
+     "right": 4.2,
+     "difference": 1.021,
+     "ci": [
+      0.885,
+      1.158
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_30_39",
+     "right": 6.3,
+     "difference": 1.079,
+     "ci": [
+      0.942,
+      1.215
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_40_49",
+     "right": 4.2,
+     "difference": 1.325,
+     "ci": [
+      1.205,
+      1.446
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_40_49",
+     "right": 6.3,
+     "difference": 0.775,
+     "ci": [
+      0.654,
+      0.895
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_50_59",
+     "right": 4.2,
+     "difference": 1.553,
+     "ci": [
+      1.375,
+      1.731
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_50_59",
+     "right": 6.3,
+     "difference": 0.547,
+     "ci": [
+      0.369,
+      0.725
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_60_69",
+     "right": 4.2,
+     "difference": 1.682,
+     "ci": [
+      1.553,
+      1.812
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_60_69",
+     "right": 6.3,
+     "difference": 0.418,
+     "ci": [
+      0.288,
+      0.547
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_70_79",
+     "right": 4.2,
+     "difference": 1.732,
+     "ci": [
+      1.572,
+      1.892
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_70_79",
+     "right": 6.3,
+     "difference": 0.368,
+     "ci": [
+      0.208,
+      0.528
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_80plus",
+     "right": 4.2,
+     "difference": 1.819,
+     "ci": [
+      1.659,
+      1.979
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_80plus",
+     "right": 6.3,
+     "difference": 0.281,
+     "ci": [
+      0.121,
+      0.441
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held in part",
+   "outcome_in_the_papers_own_numbers": "held in part"
+  },
+  {
+   "module": "movement_wrist_age_sex",
+   "claim": "c9",
+   "in_words": "The average number of valid days is at least the lower end of the reported range.",
+   "locator": "RESULTS p1",
+   "tested": [
+    "validdays_mean_male_20_29",
+    4.2
+   ],
+   "recorded": "reproduced",
+   "scope": "narrower",
+   "why": "only men of 20 to 29, against the lower limit",
+   "comparisons": [
+    {
+     "left": "validdays_mean_male_20_29",
+     "right": 4.2,
+     "difference": 0.52,
+     "ci": [
+      0.356,
+      0.684
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_20_29",
+     "right": 6.3,
+     "difference": 1.58,
+     "ci": [
+      1.416,
+      1.744
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_30_39",
+     "right": 4.2,
+     "difference": 0.821,
+     "ci": [
+      0.658,
+      0.983
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_30_39",
+     "right": 6.3,
+     "difference": 1.279,
+     "ci": [
+      1.117,
+      1.442
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_40_49",
+     "right": 4.2,
+     "difference": 1.045,
+     "ci": [
+      0.889,
+      1.201
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_40_49",
+     "right": 6.3,
+     "difference": 1.055,
+     "ci": [
+      0.899,
+      1.211
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_50_59",
+     "right": 4.2,
+     "difference": 1.346,
+     "ci": [
+      1.168,
+      1.525
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_50_59",
+     "right": 6.3,
+     "difference": 0.754,
+     "ci": [
+      0.575,
+      0.932
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_60_69",
+     "right": 4.2,
+     "difference": 1.539,
+     "ci": [
+      1.315,
+      1.762
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_60_69",
+     "right": 6.3,
+     "difference": 0.561,
+     "ci": [
+      0.338,
+      0.785
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_70_79",
+     "right": 4.2,
+     "difference": 1.923,
+     "ci": [
+      1.773,
+      2.073
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_70_79",
+     "right": 6.3,
+     "difference": 0.177,
+     "ci": [
+      0.027,
+      0.327
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_80plus",
+     "right": 4.2,
+     "difference": 2.081,
+     "ci": [
+      1.908,
+      2.255
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_male_80plus",
+     "right": 6.3,
+     "difference": 0.019,
+     "ci": [
+      -0.155,
+      0.192
+     ],
+     "result": "not certain",
+     "in_the_papers_own_numbers": "not certain"
+    },
+    {
+     "left": "validdays_mean_female_20_29",
+     "right": 4.2,
+     "difference": 0.947,
+     "ci": [
+      0.801,
+      1.094
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_20_29",
+     "right": 6.3,
+     "difference": 1.153,
+     "ci": [
+      1.006,
+      1.299
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_30_39",
+     "right": 4.2,
+     "difference": 1.021,
+     "ci": [
+      0.885,
+      1.158
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_30_39",
+     "right": 6.3,
+     "difference": 1.079,
+     "ci": [
+      0.942,
+      1.215
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_40_49",
+     "right": 4.2,
+     "difference": 1.325,
+     "ci": [
+      1.205,
+      1.446
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_40_49",
+     "right": 6.3,
+     "difference": 0.775,
+     "ci": [
+      0.654,
+      0.895
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_50_59",
+     "right": 4.2,
+     "difference": 1.553,
+     "ci": [
+      1.375,
+      1.731
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_50_59",
+     "right": 6.3,
+     "difference": 0.547,
+     "ci": [
+      0.369,
+      0.725
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_60_69",
+     "right": 4.2,
+     "difference": 1.682,
+     "ci": [
+      1.553,
+      1.812
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_60_69",
+     "right": 6.3,
+     "difference": 0.418,
+     "ci": [
+      0.288,
+      0.547
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_70_79",
+     "right": 4.2,
+     "difference": 1.732,
+     "ci": [
+      1.572,
+      1.892
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_70_79",
+     "right": 6.3,
+     "difference": 0.368,
+     "ci": [
+      0.208,
+      0.528
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_80plus",
+     "right": 4.2,
+     "difference": 1.819,
+     "ci": [
+      1.659,
+      1.979
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "validdays_mean_female_80plus",
+     "right": 6.3,
+     "difference": 0.281,
+     "ci": [
+      0.121,
+      0.441
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held in part",
+   "outcome_in_the_papers_own_numbers": "held in part"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c1",
+   "in_words": "Adults were more active on weekdays than on weekend days.",
+   "locator": "Abstract p1",
+   "tested": [
+    "mims_wkday_mean_total",
+    "mims_wkend_mean_total"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence also covers children, whom the module does not have: nothing more can be tested",
+   "outcome": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c2",
+   "in_words": "The weekday-weekend difference in adults was larger for men than for women.",
+   "locator": "Abstract p1",
+   "tested": [
+    "mims_diff_wkday_wkend_male",
+    "mims_diff_wkday_wkend_female"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c3",
+   "in_words": "The weekday-weekend difference in adults was larger for Hispanic than for Non-Hispanic White adults.",
+   "locator": "Abstract p1",
+   "tested": [
+    "mims_diff_wkday_wkend_hispanic",
+    "mims_diff_wkday_wkend_nh_white"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence does not limit the comparison to White adults",
+   "comparisons": [
+    {
+     "left": "mims_diff_wkday_wkend_hispanic",
+     "right": "mims_diff_wkday_wkend_nh_white",
+     "difference": 1120.35,
+     "ci": [
+      816.218,
+      1424.481
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_diff_wkday_wkend_hispanic",
+     "right": "mims_diff_wkday_wkend_nh_black_other",
+     "difference": 907.62,
+     "ci": [
+      587.464,
+      1227.775
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_diff_wkday_wkend_hispanic",
+     "right": "mims_diff_wkday_wkend_nh_asian",
+     "difference": 1297.615,
+     "ci": [
+      949.326,
+      1645.905
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c4",
+   "in_words": "The weekday-weekend difference in adults was larger for those with high school or less than for those with more education.",
+   "locator": "Abstract p1",
+   "tested": [
+    "mims_diff_wkday_wkend_edu_hs_or_below",
+    "mims_diff_wkday_wkend_edu_above_hs"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c5",
+   "in_words": "Younger adults were more active on weekdays than adults aged 60 and over.",
+   "locator": "Results p2",
+   "tested": [
+    "mims_wkday_mean_age20_39",
+    "mims_wkday_mean_age60plus"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence also covers weekend days",
+   "comparisons": [
+    {
+     "left": "mims_wkday_mean_age20_39",
+     "right": "mims_wkday_mean_age60plus",
+     "difference": 2826.52,
+     "ci": [
+      2520.192,
+      3132.848
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_wkend_mean_age20_39",
+     "right": "mims_wkend_mean_age60plus",
+     "difference": 2757.792,
+     "ci": [
+      2355.904,
+      3159.679
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c6",
+   "in_words": "Women were more active than men on weekend days.",
+   "locator": "Results p2",
+   "tested": [
+    "mims_wkend_mean_female",
+    "mims_wkend_mean_male"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence also covers weekdays",
+   "comparisons": [
+    {
+     "left": "mims_wkday_mean_female",
+     "right": "mims_wkday_mean_male",
+     "difference": 667.492,
+     "ci": [
+      420.599,
+      914.385
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_wkend_mean_female",
+     "right": "mims_wkend_mean_male",
+     "difference": 1065.031,
+     "ci": [
+      736.32,
+      1393.742
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c7",
+   "in_words": "Adults with education above high school were less active on weekdays than those with high school or less.",
+   "locator": "Results p2",
+   "tested": [
+    "mims_wkday_mean_edu_hs_or_below",
+    "mims_wkday_mean_edu_above_hs"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence also covers weekend days",
+   "comparisons": [
+    {
+     "left": "mims_wkday_mean_edu_hs_or_below",
+     "right": "mims_wkday_mean_edu_above_hs",
+     "difference": 1180.71,
+     "ci": [
+      885.813,
+      1475.607
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_wkend_mean_edu_hs_or_below",
+     "right": "mims_wkend_mean_edu_above_hs",
+     "difference": 430.156,
+     "ci": [
+      132.394,
+      727.919
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c8",
+   "in_words": "The weekday-weekend difference was larger for overweight/obese adults than for not overweight adults.",
+   "locator": "Results p3",
+   "tested": [
+    "mims_diff_wkday_wkend_owob",
+    "mims_diff_wkday_wkend_not_owob"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c9",
+   "in_words": "The weekday-weekend difference was larger for adults with middle than with high poverty income ratio.",
+   "locator": "Results p3",
+   "tested": [
+    "mims_diff_wkday_wkend_pir_middle",
+    "mims_diff_wkday_wkend_pir_high"
+   ],
+   "recorded": "reproduced",
+   "scope": "covers",
+   "why": "",
+   "outcome": "held"
+  },
+  {
+   "module": "movement_wrist_week",
+   "claim": "c10",
+   "in_words": "The weekday-weekend difference was larger for Hispanic than for Non-Hispanic Asian adults.",
+   "locator": "Results p3",
+   "tested": [
+    "mims_diff_wkday_wkend_hispanic",
+    "mims_diff_wkday_wkend_nh_asian"
+   ],
+   "recorded": "reproduced",
+   "scope": "paper says more",
+   "why": "the sentence also names the other groups",
+   "comparisons": [
+    {
+     "left": "mims_diff_wkday_wkend_hispanic",
+     "right": "mims_diff_wkday_wkend_nh_white",
+     "difference": 1120.35,
+     "ci": [
+      816.218,
+      1424.481
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_diff_wkday_wkend_hispanic",
+     "right": "mims_diff_wkday_wkend_nh_black_other",
+     "difference": 907.62,
+     "ci": [
+      587.464,
+      1227.775
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    },
+    {
+     "left": "mims_diff_wkday_wkend_hispanic",
+     "right": "mims_diff_wkday_wkend_nh_asian",
+     "difference": 1297.615,
+     "ci": [
+      949.326,
+      1645.905
+     ],
+     "result": "holds",
+     "in_the_papers_own_numbers": "holds"
+    }
+   ],
+   "outcome": "held",
+   "outcome_in_the_papers_own_numbers": "held"
+  }
+ ]
+}

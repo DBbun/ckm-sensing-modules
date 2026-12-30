@@ -1,16 +1,16 @@
 {
  "module": "7. Automated cuff against mercury",
- "version": "0.3.0",
- "date": "2026-12-24",
+ "version": "0.4.0",
+ "date": "2026-12-29",
  "status": "complete, reproduction only",
  "status_meaning": "Every part exists. Not independently validated: no other open dataset has both kinds of reading. Clinic device; home cuffs are untested.",
  "release_rule": {
   "checks 1, 2 and 4 pass": true,
   "check 3 misses, published": [],
   "check 5 labels (never block)": {
-   "consistent": 18,
-   "gap stated": 1,
-   "insufficient evidence": 8
+   "consistent": 14,
+   "gap stated": 4,
+   "insufficient evidence": 9
   },
   "labels against the reference (added after the first results)": {
    "close to the reference": 10,
@@ -28,6 +28,19 @@
   "message_decision": {
    "message_for_the_extra_large_cuff": "stays",
    "repeat_any_reading_just_under_the_limit": "stays"
+  }
+ },
+ "correction_2026_12_29": {
+  "what": "check 5 labels now use the interval of the difference between a group and everybody else; before, a group was compared with the overall average as if it were exact. Margin unchanged; made after the results were known (../label_audit/README.md)",
+  "labels_before": {
+   "consistent": 18,
+   "gap stated": 1,
+   "insufficient evidence": 8
+  },
+  "labels_now": {
+   "consistent": 14,
+   "gap stated": 4,
+   "insufficient evidence": 9
   }
  },
  "conditions_set_in_advance": {
@@ -68,21 +81,21 @@
   "by_this_code": "none: no part of the module calls a language model when it runs",
   "used_to_write_it": [
    "Claude Code, claude-opus-5-5 (version 0.1)",
-   "Claude Code, claude-opus-5-6 (versions 0.2 and 0.3)"
+   "Claude Code, claude-opus-5-6 (versions 0.2 to 0.4)"
   ],
   "reviewed_by": "Uri Kartoun"
  },
  "parts": {
   "code": {
    "bp.py": "882adaf4626fb16b9dcf0514c913c1c3ce6bf6b646c46b8a9d6c2e98846dd171",
-   "run.py": "217208dd49b1aa762120cc0ab8fd3655b76ee69e92defbfb671c4ebe6f690c43",
+   "run.py": "3621bb0615fefb437d53c5f33869a089b46ac4ff4a9027335b8d8d1747e03ef3",
    "fetch.py": "c7c1d9b9d8a4858b4df242c911bbdc5e7d0ceb2f1acaa86859b94d9843967628",
    "companion.py": "7023c862622ccf5b889480f23ec64cf8ac864f75ab99ebb373e5bac728131d29",
-   "automated_cuff.py": "f271fd917377b99c99ef2d981bb6c209de93eb856d4045d3610b12d16f683b9d",
+   "automated_cuff.py": "7ca010b960dd0170b839bbb0bc7479b11247edbbd5b45dc48b8fcc6a57fc8908",
    "message_test.py": "30293d72deff91fa1450becb72bc2a8d1c09033d4d4a8611858538c23abd72db",
-   "fhir_export.py": "8738f4609247bbe2994881a4e5ff0c32a5a323cb645f841bf41c5384df7e31f8",
-   "make_docs.py": "77505c07f38c22b87e1d71ad90686b1ee92a6a578179d48386eb509a433ef989",
-   "build_module.py": "7c75262a6f1527e38db27b3138ceb61e18f8542065e4f5d75450c1a5b67988f9"
+   "fhir_export.py": "e0a5cc708d85fd4bea53dff647717e988d8e3bd28311af8eb8496588c2446546",
+   "make_docs.py": "c9ded300bf52b683f1d506372faae11ddb4ccc82e9bebca8d352877b56a4a67a",
+   "build_module.py": "0f081534cea241a4a8e2ef0e6bb1ab9c40be713dd3d44399a78c6f3b42886c33"
   },
   "source's reported numbers, with where each was read": {
    "source_ir.json": "812ff77cfea305260b9444dc6e5b29fdaa9b1c6002f699363275e7bbfbd13308"
@@ -91,16 +104,16 @@
    "synthetic/SYNTHETIC_people.csv": "fc87862f7ba47e68bc0c51a350b1f6cc34fa6d866992ae4213fb66f7f158c6fc"
   },
   "figures": {
-   "report/figure.png": "b802ef0d5579ec8f2008dd4f6e58c65888e825efe2a7cb1ee32dd453fd702276"
+   "report/figure.png": "2d22448d41648a35ebb8e96f44f5bf6dfd45df80bf523b2445bc6b729ec87418"
   },
   "scenarios that rerun with other assumptions": {
    "companion.py": "7023c862622ccf5b889480f23ec64cf8ac864f75ab99ebb373e5bac728131d29",
-   "results/scenarios.json": "d75c0c96fd93bef5edf67f34d6666c90c26073dafa4a9ec27497fd345795545e"
+   "results/scenarios.json": "bd2611cdfab6cf7b7133b0cf15f2bfa1bae68bac6d62c0fa973692a193cc162c"
   },
   "results of every check": {
-   "results/reproduction.json": "94fbcd12ea18b5e5200f4a58aae2c2dd87bf0cc9a5e2d61274a763c309b20b71",
+   "results/reproduction.json": "3cd62589b90fe786855a1ef470ab4d476388795864cf31c03f4775986d22274f",
    "results/virtual_cohort.json": "73801f67232bf31656e834641c3656048dde0a68633879d9027d9d8d2ae72703",
-   "results/automated_cuff.json": "dc8558df6be47102a04ee1d8e5e62cd418a88cf61f77d2e98a66884246109a1a",
+   "results/automated_cuff.json": "f15fcc535d325172862c83238ba5e1dfccf0395a578f917679e77f0cd60f1b05",
    "results/message_test.json": "50074c87cd0c6033e57475a5e7a7e46836ea5b52c0099e7204af7b18e6fd3590"
   },
   "inputs labeled observed or assumed, results labeled projected": {
@@ -112,22 +125,22 @@
    "companion.py": "7023c862622ccf5b889480f23ec64cf8ac864f75ab99ebb373e5bac728131d29"
   },
   "FHIR export, people and population result": {
-   "fhir/SYNTHETIC_people_bundle.json": "98cec11f4c076240a71ca5cf12c8ce758ab3960c7c6d057a09d1ef5e1004afaf",
-   "fhir/population_result_bundle.json": "1a55d5236801396fbcc87a94386751f02b0f3acf0e9fbe27e1dcc56a4e6f58a8",
-   "fhir/definitions/Measure-automated-cuff-vs-mercury.json": "0f02399b6ecf7c606167c172c06b9db1614abeae293abaa8f3f1d324bdbab6c5",
-   "fhir/definitions/CodeSystem-cuff-module-codes.json": "87d67aa210586275d728f8be946a848d378e007359f7a79f3d9acf780d05fe64",
-   "fhir/definitions/StructureDefinition-group-label.json": "54caa24fb64c9e1130a3f3cdd31767ed6f687096c040bc2c94c012102a963d2f",
-   "fhir/validation.json": "b34b7ec1cb3a4170e1d71c959411b3329117c518b502c1ac7caae4efdeff5e5d"
+   "fhir/SYNTHETIC_people_bundle.json": "e6379945c86868b0365710d587dd617f4dec045d27a528ead464bcfa4aa2575e",
+   "fhir/population_result_bundle.json": "a61e26cea8161602658daffa59e291c7694b2347003ae335a41080de90b103c0",
+   "fhir/definitions/Measure-automated-cuff-vs-mercury.json": "c7dd34aa843c05d760bdca01241830c3bec5b3efd2b2ceff54ed314db867b0bc",
+   "fhir/definitions/CodeSystem-cuff-module-codes.json": "de2cdb17c26bb47936bf403763528fa50571e1fd65a647c39f3bfd9a8c9915c7",
+   "fhir/definitions/StructureDefinition-group-label.json": "de4292ae9841135c55b7ccf108c3dedbf39360505ee74eb65ce6982b1d19b7bb",
+   "fhir/validation.json": "c1701931b15bc3c2d5b792450438c6dd6423af36f62c2936f5a5676454cd33d8"
   },
   "data dictionary": {
    "synthetic/data_dictionary.csv": "11d0d4defb6b0e09198fb21040979556ce7d3e05444e5e50010dd89157a3113e"
   },
   "datasheet": {
-   "synthetic/DATASHEET.md": "e38c62b3548ba3bba977d3a443be184d7ff58dbcf70652a7b157053e0a19b8e5"
+   "synthetic/DATASHEET.md": "79deede07fe6a5d5aef5937d230802dfb6c0b9338f3aaa0735ab7b99db387196"
   },
   "report a person can read": {
-   "report/module7_report.html": "5726b4eac2fd4dfe0abf6894a7a5a51f4fc903561a807d1d827a982358c2dda1",
-   "report/module7_report.pdf": "552af2b017a684ea644795e784d12461b9859bde25eac575459833928bf2db4f"
+   "report/module7_report.html": "41b4e3d2f5bdec0bf95556adeaff666a18f8bc4d6e20036d42be2079d66372a1",
+   "report/module7_report.pdf": "0c118ce0005037990fc2eb7c14f9d888bab49db56f669c3271e691baed859a7b"
   },
   "real-data files with checksums": {
    "data_manifest.tsv": "7ecd898dfa41e012a3b006582942970d1b78956b29e6a59bf7e5855875c3bb67"
@@ -135,7 +148,7 @@
   "rules written in advance": {
    "complete_module_protocol.md": "16429d7e136fb83d1199b730cdcd37d3a5450a2151752e2117ce20a5129fbc91",
    "automated_cuff_protocol.md": "071159913a3d89c9bf8c4001c39ba7d752155f8debecae110d0ce916dbb30121",
-   "../reference_label_protocol.md": "a994de548fc385e117f9727cc58f083bf8ce6c784148699b6169b38dc0983d00"
+   "../reference_label_protocol.md": "6aeb2d37a1a79497cbf1f9a3002de6274f396b359a2a4814e2369f7466a08324"
   }
  },
  "not_included": [

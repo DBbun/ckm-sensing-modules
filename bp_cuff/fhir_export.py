@@ -29,12 +29,12 @@ import message_test  # noqa: E402
 OUT = os.path.join(HERE, "fhir")
 NS = uuid.UUID("0b0b7a0e-3c55-4b43-9d0c-6f5a7f2f9e07")
 BASE = "https://dbbun.com/fhir/"
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 LOINC, UCUM = "http://loinc.org", "http://unitsofmeasure.org"
 HL7 = "http://terminology.hl7.org/CodeSystem/"
 HTEST = {"system": HL7 + "v3-ActReason", "code": "HTEST", "display": "test health data"}
 DAY = dt.datetime(2027, 3, 1, 9, 0, tzinfo=dt.timezone.utc)          # synthetic calendar
-PRODUCED = "2026-12-24T12:00:00Z"
+PRODUCED = "2026-12-29T12:00:00Z"
 LOCAL = "urn:uuid:" + str(uuid.uuid5(NS, "codes"))                     # this module's own short code list; resolved from the file, not online
 EXT = BASE + "StructureDefinition/group-label"
 
@@ -144,7 +144,7 @@ def code_list(titles):
 def label_extension():
     return {"resourceType": "StructureDefinition", "id": "group-label", "text": {"status": "generated", "div": '<div xmlns="http://www.w3.org/1999/xhtml">Two labels for one population group</div>'}, "url": EXT, "version": VERSION, "name": "GroupLabel", "title": "Fairness and consistency labels of a group", "status": "draft",
             "date": PRODUCED[:10], "publisher": "DBbun LLC",
-            "description": "Two labels for one population group: check 5 (against the overall value) and distance from the reference (added after the first results).",
+            "description": "Two labels for one population group: check 5 (the difference between the group and everybody else; corrected 2026-12-29) and distance from the reference (added after the first results).",
             "fhirVersion": "4.0.1", "kind": "complex-type", "abstract": False, "context": [{"type": "element", "expression": "MeasureReport.group"}, {"type": "element", "expression": "MeasureReport.group.stratifier.stratum"}],
             "type": "Extension", "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension", "derivation": "constraint",
             "differential": {"element": [
@@ -161,7 +161,7 @@ def result_bundle(R):
     E, url = [], BASE + "Measure/automated-cuff-vs-mercury"
     org = add(E, "org", {"resourceType": "Organization", "name": "DBbun LLC"}, "DBbun LLC")
     count = {"coding": [{"system": HL7 + "measure-population", "code": "measure-population", "display": "Measure Population"}]}
-    lab = lambda a, b: [{"url": EXT, "valueString": f"check 5, against the overall value: {a}"}, {"url": EXT, "valueString": f"against the reference (added after the first results): {b}"}]
+    lab = lambda a, b: [{"url": EXT, "valueString": f"check 5, against everybody else: {a}"}, {"url": EXT, "valueString": f"against the reference (added after the first results): {b}"}]
     D = []
     add(D, "measure", {"resourceType": "Measure", "id": "automated-cuff-vs-mercury", "url": url, "version": VERSION, "name": "AutomatedCuffVersusMercury", "title": "Automated cuff against mercury, by group", "status": "draft", "date": PRODUCED[:10],
                        "publisher": "DBbun LLC", "description": "Mean systolic difference between a mercury reading and an automated upper-arm cuff in the same adults, with 95% confidence limits. After Ostchega et al., 2021 and 2022.",

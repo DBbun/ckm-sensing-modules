@@ -22,7 +22,7 @@ import cgm  # noqa: E402
 
 SUPPRESS = 11
 MIN_N_LABEL = 30          # labeling rule: fewer than 30 people -> "insufficient evidence"
-MARGIN_POINTS = 0.5       # check 5 margin around the overall GMI - A1C bias: the source's own discordance threshold
+MARGIN_POINTS = 0.5       # check 5 margin for the difference in GMI - A1C bias between a group and everybody else: the source's own discordance threshold
                           # (Bergenstal et al., 2018: share of people whose GMI and A1C differ by 0.5 points or more)
 MIN_DAYS = 7              # main analysis; the source asks for at least 10 (reported as a sensitivity)
 
@@ -105,11 +105,9 @@ def slope_ci(xv, yv):
 
 
 def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
-    """Check 5 label, an equivalence test on the 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the
-    first group results were known.
-    consistent: the group's 95% CI lies inside the margin around the overall estimate;
-    gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
-    a margin limit, so the data cannot decide."""
+    """An equivalence test on a 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the first group results were known.
+    consistent: the CI lies inside the margin around ref; gap stated: it lies entirely outside; insufficient evidence: fewer
+    than min_n people, or the CI crosses a margin limit, so the data cannot decide."""
     if n is None or n < min_n or lo is None or hi is None:
         return "insufficient evidence"
     low, high = (ref / margin, ref * margin) if ratio else (ref - margin, ref + margin)
@@ -118,6 +116,27 @@ def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
     if hi < low or lo > high:
         return "gap stated"
     return "insufficient evidence"
+
+
+def difference_label(n, others, lo, hi, margin):
+    """Check 5 label since 2026-12-29: the CI of the difference between the group and everybody else,
+    against the margin around zero; at least 30 people on both sides. The earlier label (the group's own CI against the margin around the
+    overall value, as if that value were exact) is kept in the results as label_before_correction."""
+    return equivalence_label(min(n, others), lo, hi, 0.0, margin, min_n=MIN_N_LABEL)
+
+
+def against_others(a, b):
+    """Mean of a minus mean of b with its 95% CI (Welch, two separate sets of people), unrounded."""
+    if min(len(a), len(b)) < MIN_N_LABEL:
+        return None, None, None
+    u, v = a.var(ddof=1) / len(a), b.var(ddof=1) / len(b)
+    q = stats.t.ppf(0.975, (u + v) ** 2 / (u ** 2 / (len(a) - 1) + v ** 2 / (len(b) - 1))) * (u + v) ** 0.5
+    d = float(a.mean() - b.mean())
+    return d, d - q, d + q
+
+
+def rounded_difference(t):
+    return None if t[0] is None else dict(zip(("est", "lo", "hi"), (round(v, 2) for v in t)))
 
 
 def reference_label(n, lo, hi, margin, min_n=30):
@@ -153,7 +172,7 @@ def agreement_table(df):
 
 
 def group_rows(df, overall_bias):
-    """Check 5: GMI minus A1c by group, labeled by the labeling rule."""
+    """Check 5: GMI minus A1c by group, labeled by the labeling rule against everybody else in the grouping."""
     specs = [("Dataset", "dataset"), ("Sex", "sex"), ("HbA1c group", "a1c_grp"),
              ("Race and ethnicity (CGMacros only)", "race"), ("Age (CGMacros only)", "age_grp")]
     rows = []
@@ -164,14 +183,18 @@ def group_rows(df, overall_bias):
             n = len(g)
             row = dict(grouping=title, group=str(lev), n=show_n(n))
             if n < SUPPRESS:
-                row.update(label="insufficient evidence", reference_label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
+                row.update(label="insufficient evidence", label_before_correction="insufficient evidence", reference_label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
             else:
                 b = mean_ci(g["gmi"] - g["a1c"])
                 d05 = int((np.round(np.abs(g["gmi"] - g["a1c"]), 1) >= 0.5).sum())
                 lo, hi = cgm.wilson(d05, n)
                 row.update(bias=round(b["mean"], 2), bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2),
                            pct_diff_ge05=round(100 * d05 / n, 1), pct_lo=round(lo, 1), pct_hi=round(hi, 1))
-                row["label"] = equivalence_label(n, b["lo"], b["hi"], overall_bias, MARGIN_POINTS, min_n=MIN_N_LABEL)
+                rest = df[(df[col] != lev) & (df[col] != "not reported")]
+                t = against_others(g["gmi"] - g["a1c"], rest["gmi"] - rest["a1c"])
+                row["difference_from_others"] = rounded_difference(t)
+                row["label"] = difference_label(n, len(rest), t[1], t[2], MARGIN_POINTS)
+                row["label_before_correction"] = equivalence_label(n, b["lo"], b["hi"], overall_bias, MARGIN_POINTS, min_n=MIN_N_LABEL)
                 row["reference_label"] = reference_label(n, b["lo"], b["hi"], MARGIN_POINTS, min_n=MIN_N_LABEL)
             rows.append(row)
     return rows
@@ -236,9 +259,12 @@ def main(big_dir, cgm_dir):
     # sensor as a check 5 grouping (same CGMacros people)
     for sname, b in sens_bias.items():
         n = b["n"]
-        lab = equivalence_label(n, b["lo"], b["hi"], bias["mean"], MARGIN_POINTS, min_n=MIN_N_LABEL)
+        e = -1 if sname == "Dexcom G6" else 1                       # the same people wore both: the paired difference to the other sensor
+        t = (e * sens["mean"], *sorted((e * sens["lo"], e * sens["hi"])))
         groups.append(dict(grouping="Sensor (CGMacros, same people)", group=sname, n=show_n(n), bias=round(b["mean"], 2),
-                           bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2), label=lab,
+                           bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2), difference_from_others=rounded_difference(t),
+                           label=difference_label(sens["n"], sens["n"], t[1], t[2], MARGIN_POINTS),
+                           label_before_correction=equivalence_label(n, b["lo"], b["hi"], bias["mean"], MARGIN_POINTS, min_n=MIN_N_LABEL),
                            reference_label=reference_label(n, b["lo"], b["hi"], MARGIN_POINTS, min_n=MIN_N_LABEL)))
 
     out = dict(module="cgm_gmi", version=src["version"],
@@ -282,13 +308,15 @@ def main(big_dir, cgm_dir):
     L.append(f"Sensors (CGMacros): Libre minus Dexcom GMI {sens['mean']:.2f} ({sens['lo']:.2f} to {sens['hi']:.2f}); "
              + "; ".join(f"{k} GMI-A1c {v['mean']:.2f} ({v['lo']:.2f} to {v['hi']:.2f})" for k, v in sens_bias.items()))
     L += ["", "Checks:"] + [f"  [{b}] {a}: {c}" for a, b, c in chk]
-    L += ["", "Check 5 (GMI minus HbA1c by group; overall %.2f; margin +/- %.1f points; consistent = 95%% CI inside the margin, "
-          "gap stated = entirely outside, insufficient evidence = fewer than 30 people or CI crosses a margin limit):"
+    L += ["", "Check 5 (GMI minus HbA1c by group; overall %.2f; label, corrected 2026-12-29: 95%% CI of the difference between the group and everybody else, "
+          "margin %.1f points; consistent = inside, gap stated = entirely outside, insufficient evidence = crosses a margin limit, or fewer than 30 people on one side):"
           % (bias["mean"], MARGIN_POINTS), "  " + out["reference_label_statistic"], f"  Overall: {out['overall_reference_label']}"]
     for g in groups:
         est = (f"{g['bias']:+.2f} ({g['bias_lo']:+.2f} to {g['bias_hi']:+.2f})" if "bias" in g else g.get("note", ""))
         extra = f"; |diff|>=0.5: {g['pct_diff_ge05']}%" if "pct_diff_ge05" in g else ""
-        L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} {est}{extra} -> {g['label']}; {g['reference_label']}")
+        t = g.get("difference_from_others")
+        against = f"; against the others {t['est']:+.2f} ({t['lo']:+.2f} to {t['hi']:+.2f})" if t else ""
+        L.append(f"  {g['grouping']} / {g['group']}: n={g['n']} {est}{extra}{against} -> {g['label']}; {g['reference_label']}")
     L += ["", "Known differences:"] + [f"  - {x}" for x in out["known_differences"]]
     txt = "\n".join(L)
     open(os.path.join(HERE, "results", "rerun.txt"), "w", encoding="utf-8").write(txt + "\n")

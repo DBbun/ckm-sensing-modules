@@ -1,0 +1,119 @@
+The 29 claims, tested as widely as they are worded. The modules' own numbers; the two sides treated as independent.
+Comparison against claim: {'covers': 11, 'narrower': 9, 'paper says more': 9}
+Outcome: {'held': 23, 'held in part': 4, 'not certain': 0, 'contradicted in part': 2}
+
+activity_youth_6_19 c1: Children aged 6 to 11 spend more time in MVPA per day than youth aged 12 to 15.
+  recorded: reproduced | covers | outcome: held
+
+activity_youth_6_19 c2: Children aged 6 to 11 spend more time in MVPA per day than youth aged 16 to 19.
+  recorded: reproduced | covers | outcome: held
+
+activity_youth_6_19 c3: Males spend more time in MVPA per day than females.
+  recorded: reproduced | covers | outcome: held
+
+activity_youth_6_19 c4: Mexican American males spend more time in vigorous activity than non-Hispanic White males.
+  recorded: reproduced | covers | outcome: held
+
+activity_youth_6_19 c5: Non-Hispanic Black males spend more time in vigorous activity than non-Hispanic White males.
+  recorded: reproduced | covers | outcome: held
+
+activity_youth_6_19 c6: Non-Hispanic Black youth spend more time in MVPA per day than non-Hispanic White youth.
+  recorded: reproduced | covers | outcome: held
+
+activity_youth_6_19 c7: Non-Hispanic Black youth spend more time in vigorous activity than non-Hispanic White youth.
+  recorded: reproduced | paper says more: the sentence also names Mexican American youth | outcome: held
+  2 of 2 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+activity_youth_6_19 c8: Non-Hispanic Black children aged 6 to 11 spend more time in MVPA than non-Hispanic White children of the same age.
+  recorded: reproduced | paper says more: the sentence also covers ages 12 to 15 | outcome: held
+  2 of 2 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+activity_youth_6_19 c9: Non-Hispanic Black children aged 6 to 11 spend more time in MVPA than Mexican American children of the same age.
+  recorded: reproduced | covers | outcome: held
+
+activity_youth_6_19 c10: Among 16 to 19 year olds, non-Hispanic White and non-Hispanic Black youth do not clearly differ in MVPA time.
+  recorded: reproduced | paper says more: the sentence covers all groups | outcome: held
+  3 of 3 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+  largest difference the intervals allow: 31.8%
+
+movement_wrist_age_sex c1: Adult women generally move more by MIMS-units than adult men.
+  recorded: reproduced | narrower: only ages 40 to 49 were compared | outcome: held in part
+  6 of 7 comparisons hold, 1 not certain, 0 the other way; in the paper's own numbers: held
+    mims_mean_female_20_29 vs mims_mean_male_20_29: 438.913 (-15.894 to 893.72) not certain; paper: holds
+
+movement_wrist_age_sex c2: Men aged 80 and older have the lowest activity among men.
+  recorded: reproduced | narrower: only ages 70 to 79 were compared with 80 and over | outcome: held
+  6 of 6 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+movement_wrist_age_sex c3: Women aged 80 and older have the lowest activity among women.
+  recorded: reproduced | narrower: only ages 70 to 79 were compared with 80 and over | outcome: held
+  6 of 6 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+movement_wrist_age_sex c4: Females recorded higher mean activity than males, including in the youngest adult group.
+  recorded: borderline | narrower: only ages 20 to 29 were compared | outcome: held in part
+  6 of 7 comparisons hold, 1 not certain, 0 the other way; in the paper's own numbers: held
+    mims_mean_female_20_29 vs mims_mean_male_20_29: 438.913 (-15.894 to 893.72) not certain; paper: holds
+
+movement_wrist_age_sex c5: Mean activity declines with age in adult men.
+  recorded: reproduced | narrower: only men, 20 to 29 against 60 to 69 | outcome: contradicted in part
+  8 of 12 comparisons hold, 3 not certain, 1 the other way; in the paper's own numbers: contradicted in part
+    mims_mean_male_20_29 vs mims_mean_male_30_39: -129.604 (-596.103 to 336.896) not certain; paper: not certain
+    mims_mean_male_30_39 vs mims_mean_male_40_49: 362.977 (-102.451 to 828.405) not certain; paper: not certain
+    mims_mean_female_20_29 vs mims_mean_female_30_39: -604.426 (-1027.985 to -180.868) other way; paper: other way
+    mims_mean_female_40_49 vs mims_mean_female_50_59: 379.365 (-164.783 to 923.514) not certain; paper: not certain
+
+movement_wrist_age_sex c6: Average wake wear minutes are similar for men and women.
+  recorded: reproduced | narrower: only ages 30 to 39 were compared | outcome: contradicted in part
+  5 of 7 comparisons hold, 0 not certain, 2 the other way; in the paper's own numbers: contradicted in part
+  largest difference the intervals allow: 5.4%
+    wakewear_mean_female_60_69 vs wakewear_mean_male_60_69: 29.669 (12.715 to 46.623) other way; paper: other way
+    wakewear_mean_female_70_79 vs wakewear_mean_male_70_79: 27.953 (12.176 to 43.73) other way; paper: other way
+
+movement_wrist_age_sex c7: Wake wear is lowest in adults aged 80 and older, here shown for men.
+  recorded: reproduced | narrower: only men, 70 to 79 against 80 and over | outcome: held
+  12 of 12 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+movement_wrist_age_sex c8: The average number of valid days is at most the upper end of the reported range.
+  recorded: not certain | narrower: only men of 80 and over, against the upper limit | outcome: held in part
+  27 of 28 comparisons hold, 1 not certain, 0 the other way; in the paper's own numbers: held in part
+    validdays_mean_male_80plus vs 6.3: 0.019 (-0.155 to 0.192) not certain; paper: not certain
+
+movement_wrist_age_sex c9: The average number of valid days is at least the lower end of the reported range.
+  recorded: reproduced | narrower: only men of 20 to 29, against the lower limit | outcome: held in part
+  27 of 28 comparisons hold, 1 not certain, 0 the other way; in the paper's own numbers: held in part
+    validdays_mean_male_80plus vs 6.3: 0.019 (-0.155 to 0.192) not certain; paper: not certain
+
+movement_wrist_week c1: Adults were more active on weekdays than on weekend days.
+  recorded: reproduced | paper says more: the sentence also covers children, whom the module does not have: nothing more can be tested | outcome: held
+
+movement_wrist_week c2: The weekday-weekend difference in adults was larger for men than for women.
+  recorded: reproduced | covers | outcome: held
+
+movement_wrist_week c3: The weekday-weekend difference in adults was larger for Hispanic than for Non-Hispanic White adults.
+  recorded: reproduced | paper says more: the sentence does not limit the comparison to White adults | outcome: held
+  3 of 3 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+movement_wrist_week c4: The weekday-weekend difference in adults was larger for those with high school or less than for those with more education.
+  recorded: reproduced | covers | outcome: held
+
+movement_wrist_week c5: Younger adults were more active on weekdays than adults aged 60 and over.
+  recorded: reproduced | paper says more: the sentence also covers weekend days | outcome: held
+  2 of 2 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+movement_wrist_week c6: Women were more active than men on weekend days.
+  recorded: reproduced | paper says more: the sentence also covers weekdays | outcome: held
+  2 of 2 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+movement_wrist_week c7: Adults with education above high school were less active on weekdays than those with high school or less.
+  recorded: reproduced | paper says more: the sentence also covers weekend days | outcome: held
+  2 of 2 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held
+
+movement_wrist_week c8: The weekday-weekend difference was larger for overweight/obese adults than for not overweight adults.
+  recorded: reproduced | covers | outcome: held
+
+movement_wrist_week c9: The weekday-weekend difference was larger for adults with middle than with high poverty income ratio.
+  recorded: reproduced | covers | outcome: held
+
+movement_wrist_week c10: The weekday-weekend difference was larger for Hispanic than for Non-Hispanic Asian adults.
+  recorded: reproduced | paper says more: the sentence also names the other groups | outcome: held
+  3 of 3 comparisons hold, 0 not certain, 0 the other way; in the paper's own numbers: held

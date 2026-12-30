@@ -23,7 +23,7 @@ import make_docs     # noqa: E402
 import message_test  # noqa: E402
 import run           # noqa: E402
 
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 FHIR = ["fhir/SYNTHETIC_people_bundle.json", "fhir/population_result_bundle.json", "fhir/definitions/Measure-automated-cuff-vs-mercury.json",
         "fhir/definitions/CodeSystem-cuff-module-codes.json", "fhir/definitions/StructureDefinition-group-label.json"]
 PARTS = {                                           # what a finished module contains (section 1 of the rules): files that hold it
@@ -85,15 +85,17 @@ def manifest(v):
             "same error for everyone: groups that were close are no longer close": S["same error for everyone"]["second_label_close_mean"] < S["baseline"]["second_label_close_mean"] / 10,
             "FHIR validator: 0 errors": v["errors"] == 0}
     A, M = load("results/automated_cuff.json")["by_automated_cuff"], load("results/message_test.json")
-    m = dict(module="7. Automated cuff against mercury", version=VERSION, date="2026-12-24", status="complete, reproduction only",
+    m = dict(module="7. Automated cuff against mercury", version=VERSION, date="2026-12-29", status="complete, reproduction only",
              status_meaning="Every part exists. Not independently validated: no other open dataset has both kinds of reading. Clinic device; home cuffs are untested.",
              release_rule={"checks 1, 2 and 4 pass": ok("1") and ok("2") and ok("4"), "check 3 misses, published": [c["check"] for c in R["checks"] if c["check"].startswith("3") and c["result"] != "consistent"],
                            "check 5 labels (never block)": labels("label"), "labels against the reference (added after the first results)": labels("reference_label")},
              correction_2026_12_24=dict(what="texts and the message now go by the automated device's own cuff size, not the mercury cuff's (automated_cuff_protocol.md)",
                                         systolic_difference_by_automated_cuff={k: v["sbp"]["est"] for k, v in A.items() if "sbp" in v}, message_decision=M["decision"]),
+             correction_2026_12_29=dict(what="check 5 labels now use the interval of the difference between a group and everybody else; before, a group was compared with the overall average as if it were exact. Margin unchanged; made after the results were known (../label_audit/README.md)",
+                                        labels_before=labels("label_before_correction"), labels_now=labels("label")),
              conditions_set_in_advance=must, synthetic_people=dict(first_score=V["first_score"], after_one_change=V["counts"]),
              fhir_validation={k: v[k] for k in ("tool", "terminology_checking", "errors", "warnings")},
-             model_calls=dict(by_this_code="none: no part of the module calls a language model when it runs", used_to_write_it=["Claude Code, claude-opus-5-5 (version 0.1)", "Claude Code, claude-opus-5-6 (versions 0.2 and 0.3)"],
+             model_calls=dict(by_this_code="none: no part of the module calls a language model when it runs", used_to_write_it=["Claude Code, claude-opus-5-5 (version 0.1)", "Claude Code, claude-opus-5-6 (versions 0.2 to 0.4)"],
                               reviewed_by="Uri Kartoun"),
              parts={k: {f: sha(f) for f in fs} for k, fs in PARTS.items()} if not missing else {},
              not_included=["independent check (no open data)", "home cuffs (no open data)", "a web address for the function (Phase II)", "mapping to common data elements (Phase II)"])

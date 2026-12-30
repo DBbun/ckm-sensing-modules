@@ -2,7 +2,7 @@
  "module": "steps_mortality",
  "check": "independent check on NHANES 2011-2014",
  "rules": "independent_protocol.md",
- "date": "2026-12-22",
+ "date": "2026-12-29",
  "percentiles_of_4000_8000_12000": [
   0.106,
   0.411,
@@ -276,6 +276,12 @@
       "hr": 0.395,
       "lo": 0.264,
       "hi": 0.592,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.75,
+       "lo": 0.476,
+       "hi": 1.18
+      },
       "label": "insufficient evidence"
      },
      {
@@ -285,6 +291,12 @@
       "hr": 0.533,
       "lo": 0.384,
       "hi": 0.74,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.259,
+       "lo": 0.79,
+       "hi": 2.005
+      },
       "label": "insufficient evidence"
      },
      {
@@ -294,7 +306,13 @@
       "hr": 0.521,
       "lo": 0.45,
       "hi": 0.603,
-      "label": "consistent"
+      "label_before_correction": "consistent",
+      "ratio_to_others": {
+       "est": 1.214,
+       "lo": 0.91,
+       "hi": 1.618
+      },
+      "label": "insufficient evidence"
      }
     ],
     "Sex": [
@@ -305,6 +323,12 @@
       "hr": 0.543,
       "lo": 0.432,
       "hi": 0.682,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.219,
+       "lo": 0.984,
+       "hi": 1.509
+      },
       "label": "insufficient evidence"
      },
      {
@@ -314,6 +338,12 @@
       "hr": 0.445,
       "lo": 0.367,
       "hi": 0.54,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.821,
+       "lo": 0.663,
+       "hi": 1.016
+      },
       "label": "insufficient evidence"
      }
     ],
@@ -325,6 +355,12 @@
       "hr": 0.479,
       "lo": 0.386,
       "hi": 0.595,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.001,
+       "lo": 0.766,
+       "hi": 1.307
+      },
       "label": "insufficient evidence"
      },
      {
@@ -334,6 +370,12 @@
       "hr": 0.579,
       "lo": 0.457,
       "hi": 0.734,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.236,
+       "lo": 0.956,
+       "hi": 1.597
+      },
       "label": "insufficient evidence"
      },
      {
@@ -343,6 +385,12 @@
       "hr": 0.323,
       "lo": 0.187,
       "hi": 0.556,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.662,
+       "lo": 0.387,
+       "hi": 1.131
+      },
       "label": "insufficient evidence"
      },
      {
@@ -352,6 +400,12 @@
       "hr": 0.572,
       "lo": 0.394,
       "hi": 0.83,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.207,
+       "lo": 0.776,
+       "hi": 1.877
+      },
       "label": "insufficient evidence"
      },
      {
@@ -361,6 +415,12 @@
       "hr": 0.394,
       "lo": 0.267,
       "hi": 0.58,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.809,
+       "lo": 0.543,
+       "hi": 1.207
+      },
       "label": "insufficient evidence"
      }
     ],
@@ -372,6 +432,12 @@
       "hr": 0.545,
       "lo": 0.438,
       "hi": 0.678,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.168,
+       "lo": 0.917,
+       "hi": 1.487
+      },
       "label": "insufficient evidence"
      },
      {
@@ -381,6 +447,12 @@
       "hr": 0.521,
       "lo": 0.42,
       "hi": 0.645,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.127,
+       "lo": 0.907,
+       "hi": 1.4
+      },
       "label": "insufficient evidence"
      },
      {
@@ -390,6 +462,12 @@
       "hr": 0.436,
       "lo": 0.345,
       "hi": 0.55,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.844,
+       "lo": 0.65,
+       "hi": 1.096
+      },
       "label": "insufficient evidence"
      },
      {
@@ -399,6 +477,12 @@
       "hr": 0.411,
       "lo": 0.227,
       "hi": 0.743,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.847,
+       "lo": 0.494,
+       "hi": 1.453
+      },
       "label": "insufficient evidence"
      }
     ],
@@ -410,6 +494,12 @@
       "hr": 0.567,
       "lo": 0.359,
       "hi": 0.894,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.15,
+       "lo": 0.708,
+       "hi": 1.867
+      },
       "label": "insufficient evidence"
      },
      {
@@ -419,7 +509,13 @@
       "hr": 0.493,
       "lo": 0.408,
       "hi": 0.595,
-      "label": "consistent"
+      "label_before_correction": "consistent",
+      "ratio_to_others": {
+       "est": 0.87,
+       "lo": 0.536,
+       "hi": 1.412
+      },
+      "label": "insufficient evidence"
      }
     ]
    }
@@ -685,6 +781,12 @@
       "hr": 0.47,
       "lo": 0.32,
       "hi": 0.692,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.716,
+       "lo": 0.449,
+       "hi": 1.142
+      },
       "label": "insufficient evidence"
      },
      {
@@ -694,6 +796,12 @@
       "hr": 0.632,
       "lo": 0.402,
       "hi": 0.993,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.221,
+       "lo": 0.736,
+       "hi": 2.026
+      },
       "label": "insufficient evidence"
      },
      {
@@ -703,6 +811,12 @@
       "hr": 0.688,
       "lo": 0.589,
       "hi": 0.805,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.349,
+       "lo": 0.978,
+       "hi": 1.86
+      },
       "label": "insufficient evidence"
      }
     ],
@@ -714,6 +828,12 @@
       "hr": 0.637,
       "lo": 0.516,
       "hi": 0.786,
+      "label_before_correction": "consistent",
+      "ratio_to_others": {
+       "est": 0.971,
+       "lo": 0.802,
+       "hi": 1.175
+      },
       "label": "consistent"
      },
      {
@@ -723,6 +843,12 @@
       "hr": 0.656,
       "lo": 0.543,
       "hi": 0.792,
+      "label_before_correction": "consistent",
+      "ratio_to_others": {
+       "est": 1.03,
+       "lo": 0.851,
+       "hi": 1.246
+      },
       "label": "consistent"
      }
     ],
@@ -734,6 +860,12 @@
       "hr": 0.655,
       "lo": 0.531,
       "hi": 0.807,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.062,
+       "lo": 0.79,
+       "hi": 1.429
+      },
       "label": "insufficient evidence"
      },
      {
@@ -743,6 +875,12 @@
       "hr": 0.615,
       "lo": 0.475,
       "hi": 0.796,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.95,
+       "lo": 0.711,
+       "hi": 1.27
+      },
       "label": "insufficient evidence"
      },
      {
@@ -752,6 +890,12 @@
       "hr": 0.72,
       "lo": 0.422,
       "hi": 1.229,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.124,
+       "lo": 0.645,
+       "hi": 1.961
+      },
       "label": "insufficient evidence"
      },
      {
@@ -761,6 +905,12 @@
       "hr": 0.673,
       "lo": 0.407,
       "hi": 1.112,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.049,
+       "lo": 0.611,
+       "hi": 1.8
+      },
       "label": "insufficient evidence"
      },
      {
@@ -770,6 +920,12 @@
       "hr": 0.523,
       "lo": 0.326,
       "hi": 0.838,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.8,
+       "lo": 0.497,
+       "hi": 1.287
+      },
       "label": "insufficient evidence"
      }
     ],
@@ -781,6 +937,12 @@
       "hr": 0.708,
       "lo": 0.562,
       "hi": 0.892,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.165,
+       "lo": 0.934,
+       "hi": 1.453
+      },
       "label": "insufficient evidence"
      },
      {
@@ -790,6 +952,12 @@
       "hr": 0.657,
       "lo": 0.531,
       "hi": 0.813,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.074,
+       "lo": 0.876,
+       "hi": 1.318
+      },
       "label": "insufficient evidence"
      },
      {
@@ -799,6 +967,12 @@
       "hr": 0.565,
       "lo": 0.458,
       "hi": 0.697,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 0.838,
+       "lo": 0.639,
+       "hi": 1.099
+      },
       "label": "insufficient evidence"
      },
      {
@@ -808,6 +982,12 @@
       "hr": 0.667,
       "lo": 0.348,
       "hi": 1.279,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.069,
+       "lo": 0.574,
+       "hi": 1.994
+      },
       "label": "insufficient evidence"
      }
     ],
@@ -819,6 +999,12 @@
       "hr": 0.985,
       "lo": 0.644,
       "hi": 1.508,
+      "label_before_correction": "insufficient evidence",
+      "ratio_to_others": {
+       "est": 1.557,
+       "lo": 0.996,
+       "hi": 2.433
+      },
       "label": "insufficient evidence"
      },
      {
@@ -828,7 +1014,13 @@
       "hr": 0.633,
       "lo": 0.528,
       "hi": 0.758,
-      "label": "consistent"
+      "label_before_correction": "consistent",
+      "ratio_to_others": {
+       "est": 0.642,
+       "lo": 0.411,
+       "hi": 1.004
+      },
+      "label": "insufficient evidence"
      }
     ]
    }
@@ -847,5 +1039,5 @@
   }
  },
  "note": "Real public data the source did not use. Aggregates only; counts below 11 suppressed.",
- "seconds": 51.9
+ "seconds": 95.7
 }

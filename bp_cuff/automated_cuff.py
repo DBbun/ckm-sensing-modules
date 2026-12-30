@@ -20,17 +20,19 @@ SIZES = ("Cuff small", "Cuff regular", "Cuff large", "Cuff extra-large")
 MERCURY_MAX_CM = 48.0        # the largest mercury cuff is for arms of 38.0-47.9 cm (NHANES codebook, BPX_J)
 
 
-def difference(D, x, m, over):
-    """Mean difference, mercury minus automated, with both labels; None under 30 people."""
+def difference(D, x, m, over, known):
+    """Mean difference, mercury minus automated, with both labels; None under 30 people. known: everyone the group is compared within."""
     n = int(m.sum())
     if n < run.MIN_N_LABEL:
         return dict(n=run.show_n(n), note="fewer than 30 people; not estimated")
     ds, dd = (x["ap_sbp"] - x["op_sbp"]).values, (x["ap_dbp"] - x["op_dbp"]).values
     ok = ~np.isnan(dd)
     e, lo, hi = run.raw_ci(D, bp.w_mean(ds), m)
-    arm = x["arm"].values[m]
+    arm, o = x["arm"].values[m], known & ~m
+    t = run.against_others(D, ds, m, o)
     return dict(n=n, sbp=run.est_ci(D, bp.w_mean(ds), m), dbp=run.est_ci(D, bp.w_mean(np.nan_to_num(dd)), m & ok),
-                label=run.equivalence_label(n, lo, hi, over, run.MARGIN_MMHG, min_n=run.MIN_N_LABEL),
+                difference_from_others=run.rounded_difference(t), label=run.difference_label(n, int(o.sum()), t[1], t[2], run.MARGIN_MMHG),
+                label_before_correction=run.equivalence_label(n, lo, hi, over, run.MARGIN_MMHG, min_n=run.MIN_N_LABEL),
                 reference_label=run.reference_label(n, lo, hi, run.MARGIN_MMHG, min_n=run.MIN_N_LABEL),
                 arm_cm_5_50_95=[round(float(q), 1) for q in np.nanpercentile(arm, [5, 50, 95])] if np.isfinite(arm).any() else None)
 
@@ -41,11 +43,12 @@ def analyze(x):
     over = run.raw_ci(D, bp.w_mean((c["ap_sbp"] - c["op_sbp"]).values))[0]
     auto = {k: (c["cuff_auto_grp"] == k).values for k in SIZES}
     merc = {k: (c["cuff_grp"] == k).values for k in ("Cuff adult", "Cuff large", "Cuff extra-large")}
+    size, both = c["cuff_auto_grp"].isin(SIZES).values, (c["cuff_auto_grp"].isin(SIZES) & c["cuff_grp"].isin(merc)).values
     xl, arm = auto["Cuff extra-large"], c["arm"].values
-    out = dict(n=len(c), overall=round(over, 1), by_automated_cuff={k: difference(D, c, m, over) for k, m in auto.items()},
-               by_both_cuffs={f"mercury {a[5:]}, automated {b[5:]}": difference(D, c, m & k, over) for a, m in merc.items() for b, k in auto.items() if (m & k).sum() >= run.MIN_N_LABEL},
-               extra_large_by_arm={"arm under 48 cm (mercury cuff made for it)": difference(D, c, xl & (arm < MERCURY_MAX_CM), over),
-                                   "arm 48 cm or more (beyond the mercury cuff's range)": difference(D, c, xl & (arm >= MERCURY_MAX_CM), over)})
+    out = dict(n=len(c), overall=round(over, 1), by_automated_cuff={k: difference(D, c, m, over, size) for k, m in auto.items()},
+               by_both_cuffs={f"mercury {a[5:]}, automated {b[5:]}": difference(D, c, m & k, over, both) for a, m in merc.items() for b, k in auto.items() if (m & k).sum() >= run.MIN_N_LABEL},
+               extra_large_by_arm={"arm under 48 cm (mercury cuff made for it)": difference(D, c, xl & (arm < MERCURY_MAX_CM), over, size),
+                                   "arm 48 cm or more (beyond the mercury cuff's range)": difference(D, c, xl & (arm >= MERCURY_MAX_CM), over, size)})
     a = x[x["cuff_auto_grp"].notna()].reset_index(drop=True)                       # everyone examined with a recorded size
     E = bp.Design(a["w"].values, a["strata"].values, a["psu"].values)
     share = {}
@@ -71,7 +74,7 @@ def text(o):
         L += ["", t.replace("_", " ") + ":"]
         for k, v in o[t].items():
             L.append(f"  {k}: n={v['n']} " + (f"SBP {v['sbp']['est']:+.1f} ({v['sbp']['lo']:+.1f} to {v['sbp']['hi']:+.1f}); DBP {v['dbp']['est']:+.1f} ({v['dbp']['lo']:+.1f} to {v['dbp']['hi']:+.1f}); "
-                                              f"{v['label']}; {v['reference_label']}; arm {v['arm_cm_5_50_95']}" if "sbp" in v else v["note"]))
+                                              f"against the others {run.others_text(v)}; {v['label']}; {v['reference_label']}; arm {v['arm_cm_5_50_95']}" if "sbp" in v else v["note"]))
     L += ["", "share of adults measured with the automated extra-large cuff, %:"]
     return "\n".join(L + [f"  {k}: " + (f"{v['est']} ({v['lo']}-{v['hi']})" if "est" in v else v["note"]) for k, v in o["share_with_automated_extra_large_pct"].items()])
 

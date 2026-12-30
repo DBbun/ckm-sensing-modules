@@ -33,11 +33,11 @@
    "seeds": 20,
    "labels_seed1": {
     "Men": [
-     "consistent",
+     "gap stated",
      "close to the reference"
     ],
     "Women": [
-     "consistent",
+     "gap stated",
      "off the reference"
     ],
     "18-39": [
@@ -57,7 +57,7 @@
      "insufficient evidence"
     ],
     "Non-Hispanic Asian": [
-     "consistent",
+     "insufficient evidence",
      "insufficient evidence"
     ],
     "Non-Hispanic Black": [
@@ -109,11 +109,11 @@
      "insufficient evidence"
     ],
     "BMI 25-29.9": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ],
     "BMI 30+": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "BMI under 25": [
@@ -137,7 +137,7 @@
      "off the reference"
     ],
     "Cuff large": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ]
    },
@@ -178,11 +178,11 @@
    "seeds": 20,
    "labels_seed1": {
     "Men": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ],
     "Women": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "18-39": [
@@ -254,11 +254,11 @@
      "insufficient evidence"
     ],
     "BMI 25-29.9": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ],
     "BMI 30+": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "BMI under 25": [
@@ -266,11 +266,11 @@
      "close to the reference"
     ],
     "Diabetes no": [
-     "consistent",
+     "insufficient evidence",
      "insufficient evidence"
     ],
     "Diabetes yes": [
-     "consistent",
+     "insufficient evidence",
      "insufficient evidence"
     ],
     "Cuff adult": [
@@ -282,11 +282,11 @@
      "off the reference"
     ],
     "Cuff large": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ]
    },
-   "check5_labels_changed": 23,
+   "check5_labels_changed": 34,
    "second_label_off_mean": 2.2,
    "second_label_close_mean": 12.8
   },
@@ -327,7 +327,7 @@
      "off the reference"
     ],
     "Women": [
-     "insufficient evidence",
+     "gap stated",
      "off the reference"
     ],
     "18-39": [
@@ -399,7 +399,7 @@
      "off the reference"
     ],
     "BMI 25-29.9": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "BMI 30+": [
@@ -427,11 +427,11 @@
      "off the reference"
     ],
     "Cuff large": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ]
    },
-   "check5_labels_changed": 158,
+   "check5_labels_changed": 133,
    "second_label_off_mean": 24.1,
    "second_label_close_mean": 2.0
   },
@@ -556,7 +556,7 @@
      "off the reference"
     ],
     "Diabetes no": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "Diabetes yes": [
@@ -576,7 +576,7 @@
      "off the reference"
     ]
    },
-   "check5_labels_changed": 515,
+   "check5_labels_changed": 475,
    "second_label_off_mean": 23.6,
    "second_label_close_mean": 0.0
   },
@@ -614,11 +614,11 @@
    "seeds": 20,
    "labels_seed1": {
     "Men": [
-     "consistent",
+     "gap stated",
      "close to the reference"
     ],
     "Women": [
-     "consistent",
+     "gap stated",
      "off the reference"
     ],
     "18-39": [
@@ -638,7 +638,7 @@
      "close to the reference"
     ],
     "Non-Hispanic Asian": [
-     "consistent",
+     "insufficient evidence",
      "insufficient evidence"
     ],
     "Non-Hispanic Black": [
@@ -650,7 +650,7 @@
      "insufficient evidence"
     ],
     "Other or multiracial": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ],
     "PIR 1.3-<3.5": [
@@ -690,11 +690,11 @@
      "insufficient evidence"
     ],
     "BMI 25-29.9": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ],
     "BMI 30+": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "BMI under 25": [
@@ -718,11 +718,11 @@
      "off the reference"
     ],
     "Cuff large": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ]
    },
-   "check5_labels_changed": 4,
+   "check5_labels_changed": 9,
    "second_label_off_mean": 2.4,
    "second_label_close_mean": 14.7
   },
@@ -760,11 +760,11 @@
    "seeds": 20,
    "labels_seed1": {
     "Men": [
-     "insufficient evidence",
+     "gap stated",
      "close to the reference"
     ],
     "Women": [
-     "insufficient evidence",
+     "gap stated",
      "off the reference"
     ],
     "18-39": [
@@ -796,7 +796,7 @@
      "insufficient evidence"
     ],
     "Other or multiracial": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ],
     "PIR 1.3-<3.5": [
@@ -836,11 +836,11 @@
      "insufficient evidence"
     ],
     "BMI 25-29.9": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ],
     "BMI 30+": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "BMI under 25": [
@@ -864,11 +864,11 @@
      "off the reference"
     ],
     "Cuff large": [
-     "consistent",
+     "insufficient evidence",
      "close to the reference"
     ]
    },
-   "check5_labels_changed": 20,
+   "check5_labels_changed": 14,
    "second_label_off_mean": 2.5,
    "second_label_close_mean": 10.3
   },
@@ -905,11 +905,11 @@
    "seeds": 20,
    "labels_seed1": {
     "Men": [
-     "consistent",
+     "gap stated",
      "off the reference"
     ],
     "Women": [
-     "consistent",
+     "gap stated",
      "off the reference"
     ],
     "18-39": [
@@ -929,7 +929,7 @@
      "off the reference"
     ],
     "Non-Hispanic Asian": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "Non-Hispanic Black": [
@@ -981,11 +981,11 @@
      "off the reference"
     ],
     "BMI 25-29.9": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "BMI 30+": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ],
     "BMI under 25": [
@@ -1009,7 +1009,7 @@
      "off the reference"
     ],
     "Cuff large": [
-     "consistent",
+     "insufficient evidence",
      "off the reference"
     ]
    },

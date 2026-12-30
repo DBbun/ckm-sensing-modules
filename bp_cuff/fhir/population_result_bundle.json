@@ -1,7 +1,7 @@
 {
  "resourceType": "Bundle",
  "type": "collection",
- "timestamp": "2026-12-24T12:00:00Z",
+ "timestamp": "2026-12-29T12:00:00Z",
  "entry": [
   {
    "fullUrl": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3",
@@ -24,8 +24,8 @@
     },
     "status": "complete",
     "type": "summary",
-    "measure": "https://dbbun.com/fhir/Measure/automated-cuff-vs-mercury|0.3.0",
-    "date": "2026-12-24T12:00:00Z",
+    "measure": "https://dbbun.com/fhir/Measure/automated-cuff-vs-mercury|0.4.0",
+    "date": "2026-12-29T12:00:00Z",
     "reporter": {
      "reference": "urn:uuid:d445d284-b00d-5a57-aa01-87b626a15ef3"
     },
@@ -90,7 +90,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: gap stated"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -125,7 +125,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: gap stated"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -176,7 +176,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -211,7 +211,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -246,7 +246,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -297,7 +297,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -332,7 +332,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -367,7 +367,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -402,7 +402,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -437,7 +437,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -488,7 +488,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -523,7 +523,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -558,7 +558,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -609,7 +609,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -644,7 +644,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -679,7 +679,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -730,7 +730,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -765,7 +765,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -800,7 +800,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -851,7 +851,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -886,7 +886,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: gap stated"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -921,7 +921,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -972,7 +972,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -1007,7 +1007,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -1058,7 +1058,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -1093,7 +1093,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: gap stated"
+            "valueString": "check 5, against everybody else: gap stated"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -1128,7 +1128,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: insufficient evidence"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -1179,7 +1179,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: insufficient evidence"
+            "valueString": "check 5, against everybody else: gap stated"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -1214,7 +1214,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: consistent"
+            "valueString": "check 5, against everybody else: consistent"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
@@ -1249,7 +1249,7 @@
           "extension": [
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
-            "valueString": "check 5, against the overall value: gap stated"
+            "valueString": "check 5, against everybody else: gap stated"
            },
            {
             "url": "https://dbbun.com/fhir/StructureDefinition/group-label",

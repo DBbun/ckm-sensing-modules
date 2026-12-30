@@ -70,6 +70,10 @@ check("same error for everyone: check 5 blind, second label not", [g["check5"] f
 check("a wider margin cannot add gaps", sum(g["check5"] == "gap stated" for g in c.run_companion(margin=6.0)["groups"]) == 0)
 check("labels do not depend on rounding", run.reference_label(100, 0.4, 2.006, 2.0) == "insufficient evidence" and run.reference_label(100, 0.4, 1.996, 2.0) == "close to the reference")
 
+lab = run.difference_label
+check("label against the others: inside, outside, crossing, too few on either side", [lab(100, 100, -1.9, 1.9, 2.0), lab(100, 100, 2.1, 4, 2.0), lab(100, 100, -4, -2.1, 2.0), lab(100, 100, 1, 3, 2.0), lab(29, 100, 0, 1, 2.0), lab(100, 29, 0, 1, 2.0)]
+      == ["consistent", "gap stated", "gap stated", "insufficient evidence", "insufficient evidence", "insufficient evidence"])
+
 # the message
 m = message_test.message
 XL = "Cuff extra-large"
@@ -83,6 +87,7 @@ x["cuff_auto_grp"] = np.where(np.arange(len(x)) % 3 == 0, XL, "Cuff regular")
 x["op_sbp"] = x["ap_sbp"] - np.where(x["cuff_auto_grp"] == XL, 9.0, 0.0)
 g = automated_cuff.analyze(x)["by_automated_cuff"]
 check("a planted error of 9 comes out by the automated cuff only", abs(g[XL]["sbp"]["est"] - 9) < 0.01 and abs(g["Cuff regular"]["sbp"]["est"]) < 0.01)
+check("against the others: 9 for one cuff, -9 for the other, a gap for both", abs(g[XL]["difference_from_others"]["est"] - 9) < 0.01 and abs(g["Cuff regular"]["difference_from_others"]["est"] + 9) < 0.01 and g[XL]["label"] == g["Cuff regular"]["label"] == "gap stated")
 check("no difference from fewer than 30 people", all("sbp" not in v for t in ("by_automated_cuff", "by_both_cuffs", "extra_large_by_arm") for v in auto[t].values() if not isinstance(v["n"], int) or v["n"] < 30))
 check("same people and overall value as check 5", auto["n"] == real["mean_difference"]["Overall"]["n"] and auto["overall"] == real["mean_difference"]["Overall"]["sbp"]["est"])
 check("window is the measured difference", message_test.WINDOW == round(auto["by_automated_cuff"][XL]["sbp"]["est"]))

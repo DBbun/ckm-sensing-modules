@@ -15,10 +15,12 @@ Panel b: HR for 8,000 vs 4,000 steps/day in each group under each rule, from one
   group-specific spline terms (shared covariate effects), design-based variance. Labels (the labeling rule):
   an equivalence test on the 95% CI (Schuirmann, 1987); margin chosen 2026-12-20, after the first group results
   were known, and unchanged since: a ratio margin of
-  0.80 to 1.25 around the overall HR (a group whose HR differs from the overall by more than about a quarter).
-  consistent             the group's 95% CI lies inside overall HR x 0.80 to x 1.25
+  0.80 to 1.25 (a group whose HR differs by more than about a quarter). Corrected 2026-12-29: the CI is that of the ratio
+  between the group's HR and everybody else's in the grouping (their average, by weighted number of people), from the same model;
+  before, it was the group's own CI against the margin around the overall HR.
+  consistent             the 95% CI of the ratio lies inside 0.80 to 1.25
   gap stated             it lies entirely outside
-  insufficient evidence  fewer than 30 people, or the CI crosses a margin limit, so the data cannot decide
+  insufficient evidence  fewer than 30 people on one side, or the CI crosses a margin limit, so the data cannot decide
 
 Groups: age (40-59, 60-69, 70+), sex, race and ethnicity (NHANES categories), family income-to-poverty ratio
 (<1.30, 1.30-3.49, 3.50+, not reported), and, for the wear-aware rule only, wear level (1-3 vs 4-7 valid days).
@@ -41,7 +43,7 @@ import cox  # noqa: E402
 import run  # noqa: E402
 
 MIN_N = 30
-MARGIN_RATIO = 1.25   # check 5: group HR within overall HR / 1.25 (x 0.80) to x 1.25
+MARGIN_RATIO = 1.25   # check 5: ratio of the group's HR to everybody else's within 0.80 to 1.25
 SUPPRESS = 11
 GROUPINGS = {
     "Age": ("age_grp", ["40-59", "60-69", "70+"]),
@@ -128,11 +130,9 @@ def overall_hr(a, knots):
 
 
 def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
-    """Check 5 label, an equivalence test on the 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the
-    first group results were known.
-    consistent: the group's 95% CI lies inside the margin around the overall estimate;
-    gap stated: it lies entirely outside; insufficient evidence: fewer than min_n people, or the CI crosses
-    a margin limit, so the data cannot decide."""
+    """An equivalence test on a 95% CI (Schuirmann, 1987). Margin chosen 2026-12-20, after the first group results were known.
+    consistent: the CI lies inside the margin around ref; gap stated: it lies entirely outside; insufficient evidence: fewer
+    than min_n people, or the CI crosses a margin limit, so the data cannot decide."""
     if n is None or n < min_n or lo is None or hi is None:
         return "insufficient evidence"
     low, high = (ref / margin, ref * margin) if ratio else (ref - margin, ref + margin)
@@ -141,6 +141,23 @@ def equivalence_label(n, lo, hi, ref, margin, ratio=False, min_n=30):
     if hi < low or lo > high:
         return "gap stated"
     return "insufficient evidence"
+
+
+def difference_label(n, others, lo, hi, margin):
+    """Check 5 label since 2026-12-29: the CI of the ratio of the group's hazard ratio to everybody else's,
+    against the margin around 1; at least 30 people on both sides. The earlier label (the group's own CI against the margin around the
+    overall value, as if that value were exact) is kept in the results as label_before_correction."""
+    return equivalence_label(min(n, others), lo, hi, 1.0, margin, ratio=True, min_n=MIN_N)
+
+
+def against_others(fr, i, weight, v):
+    """Ratio of group i's HR to the others' average (by weighted number of people), with its 95% CI, from the model that has a
+    step curve for every group (the first 2 x groups coefficients)."""
+    o = np.where(np.arange(len(weight)) == i, 0.0, weight)
+    c = np.concatenate([(float(k == i) - o[k] / o.sum()) * v for k in range(len(weight))])
+    d, se = float(c @ fr["beta"][:len(c)]), float(np.sqrt(c @ fr["cov"][:len(c), :len(c)] @ c))
+    q = stats.t.ppf(0.975, fr["ddf"])
+    return dict(zip(("est", "lo", "hi"), (float(np.exp(z)) for z in (d, d - q * se, d + q * se))))
 
 
 def group_hrs(a, knots, col, levels, overall):
@@ -155,9 +172,12 @@ def group_hrs(a, knots, col, levels, overall):
     fr = cox.fit_survey(a["time"].to_numpy(float), a["event"].to_numpy(float), X, a["w"].to_numpy(float),
                         a["SDMVSTRA"].to_numpy(), a["SDMVPSU"].to_numpy())
     b8, b4 = cox.rcs_basis(np.array([8.0]), kk)[0], cox.rcs_basis(np.array([4.0]), kk)[0]
+    weight = np.array([a["w"].to_numpy(float)[(a[col] == lv).to_numpy()].sum() for lv in present])
+    known, dead = a[col].isin(present).to_numpy(), a["event"].to_numpy() > 0
     out = []
     for i, lv in enumerate(levels):
         m = (a[col] == lv).to_numpy()
+        others = known & ~m
         n, d = int(m.sum()), int(a["event"].to_numpy()[m].sum())
         row = dict(group=lv, n=n if n >= SUPPRESS else None, deaths=d if d >= SUPPRESS else None,
                    hr=None, lo=None, hi=None)
@@ -165,9 +185,12 @@ def group_hrs(a, knots, col, levels, overall):
             j = present.index(lv)
             r = cox.hr_between(fr, [2 * j, 2 * j + 1], b8, b4)
             row.update(hr=round(r["hr"], 3), lo=round(r["lo"], 3), hi=round(r["hi"], 3))
-            row["label"] = equivalence_label(n, r["lo"], r["hi"], overall["hr"], MARGIN_RATIO, ratio=True, min_n=MIN_N)
+            row["label_before_correction"] = equivalence_label(n, r["lo"], r["hi"], overall["hr"], MARGIN_RATIO, ratio=True, min_n=MIN_N)
+            t = against_others(fr, j, weight, b8 - b4) if others.sum() >= MIN_N and (m & dead).any() and (others & dead).any() else None
+            row["ratio_to_others"] = t and {k: round(z, 3) for k, z in t.items()}
+            row["label"] = difference_label(n, int(others.sum()), t["lo"], t["hi"], MARGIN_RATIO) if t else "insufficient evidence"
         else:
-            row["label"] = "insufficient evidence"
+            row["label"] = row["label_before_correction"] = "insufficient evidence"
         if d < SUPPRESS and row["label"] != "insufficient evidence":
             row["note"] = "fewer than 11 deaths: estimate unstable"
         out.append(row)
@@ -241,6 +264,8 @@ def main(d, shared):
         for gname, rows in r["groups"].items():
             for g in rows:
                 est = f"{g['hr']:.2f} ({g['lo']:.2f}-{g['hi']:.2f})" if g["hr"] is not None else "-"
+                t = g.get("ratio_to_others")
+                est += f"; against the others x{t['est']:.2f} ({t['lo']:.2f}-{t['hi']:.2f})" if t else ""
                 L.append(f"  {gname:18s} {g['group']:16s} n={g['n']} deaths={g['deaths']}: {est}  [{g['label']}]"
                          + (f" {g['note']}" if g.get("note") else ""))
     txt = "\n".join(L)

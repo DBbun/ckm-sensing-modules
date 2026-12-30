@@ -6,11 +6,11 @@
  },
  "id": "automated-cuff-vs-mercury",
  "url": "https://dbbun.com/fhir/Measure/automated-cuff-vs-mercury",
- "version": "0.3.0",
+ "version": "0.4.0",
  "name": "AutomatedCuffVersusMercury",
  "title": "Automated cuff against mercury, by group",
  "status": "draft",
- "date": "2026-12-24",
+ "date": "2026-12-29",
  "publisher": "DBbun LLC",
  "description": "Mean systolic difference between a mercury reading and an automated upper-arm cuff in the same adults, with 95% confidence limits. After Ostchega et al., 2021 and 2022.",
  "scoring": {

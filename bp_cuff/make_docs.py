@@ -81,7 +81,7 @@ def datasheet(V, I, auto):
 - **Do not use it** to estimate how common high blood pressure is, to compare population groups, to train a clinical model, or as evidence that a cuff is accurate.
 - **Privacy.** Nothing was copied from a survey record. The inputs are group averages.
 - **Terms.** Free to use with the module's code under the same license. NHANES is a public-use survey of CDC/NCHS, which did not review this work.
-- **Version.** 0.3.0, 2026-12-24. The same seed gives the same file.
+- **Version.** 0.4.0, 2026-12-29. The same seed gives the same file.
 """, "synthetic", "DATASHEET.md")
 
 
@@ -122,7 +122,7 @@ def figure(R, M):
     a.set_ylim(y - 0.3, -1.9)
     a.set_xlim(-1.9, 13.8)
     a.set_xticks([0, 2, 4, 6, 8, 10, 12])
-    a.text(1.04, -1.25, "vs everyone", transform=a.get_yaxis_transform(), fontsize=6.6, color=MUTED, va="center")
+    a.text(1.04, -1.25, "vs the others", transform=a.get_yaxis_transform(), fontsize=6.6, color=MUTED, va="center")
     a.text(1.29, -1.25, "vs mercury", transform=a.get_yaxis_transform(), fontsize=6.6, color=MUTED, va="center")
     a.set_xlabel("Systolic, mercury minus automated (mm Hg), 95% CI")
     a.set_title("a  How far the automated cuff is from mercury", loc="left", fontsize=8, fontweight="bold")
@@ -153,7 +153,7 @@ def figure(R, M):
 # ------------------------------------------------------------------ report
 CSS = """@page{size:letter;margin:0.6in 0.7in}body{font:9.2pt/1.3 Arial,Helvetica,sans-serif;color:#111;max-width:7.1in;margin:0 auto}h1{font-size:15pt;margin:0 0 2pt}h2{font-size:11pt;margin:10pt 0 3pt}
 p{margin:0 0 5pt}ul{margin:0 0 5pt;padding-left:15pt}li{margin:0 0 2pt}table{border-collapse:collapse;width:100%;font-size:8.3pt;margin:2pt 0 6pt}th,td{border:0.6pt solid #888;padding:2pt 5pt;text-align:left;vertical-align:top}
-th{background:#eee}.box{border:1pt solid #444;padding:5pt 8pt;margin:5pt 0 7pt}.s{color:#555;font-size:8pt}img{width:100%}td.n{text-align:right;white-space:nowrap}h2,table{break-inside:avoid}h2{break-after:avoid}"""
+th{background:#eee}.box{border:1pt solid #444;padding:5pt 8pt;margin:5pt 0 7pt}.s{color:#555;font-size:8pt}img{width:95%}td.n{text-align:right;white-space:nowrap}h2,table{break-inside:avoid}h2{break-after:avoid}"""
 
 
 def report(R, C, V, S, M, F, png):
@@ -161,8 +161,9 @@ def report(R, C, V, S, M, F, png):
     gr = [g for g in R["check5"] if "sbp" in g]
     ci = lambda s, d=1: f"{s['est']:.{d}f} ({s['lo']:.{d}f} to {s['hi']:.{d}f})"
     n5 = {k: sum(g["label"] == k for g in gr) for k in ("consistent", "gap stated", "insufficient evidence")}
+    o5 = {k: sum(g["label_before_correction"] == k for g in gr) for k in n5}
     n2 = {k: sum(g["reference_label"] == k for g in gr) for k in ("close to the reference", "off the reference", "insufficient evidence")}
-    who = lambda key, lab: ", ".join(f"{g['group'].replace('Cuff ', '').lower() + ' mercury cuff' if g['group'].startswith('Cuff') else g['group'].lower() if g['group'] == 'Women' else g['group']} ({g['sbp']['est']:+.1f})" for g in gr if g[key] == lab)
+    who = lambda key, lab, num="sbp": ", ".join(f"{g['group'].replace('Cuff ', '').lower() + (' automated cuff' if 'automated' in g['grouping'] else ' mercury cuff') if g['group'].startswith('Cuff') else g['group'].lower() if g['group'] in ('Men', 'Women') else g['group']} ({g[num]['est']:+.1f})" for g in gr if g[key] == lab)
     by = {}
     for c in R["checks"]:
         by.setdefault(c["check"][0], []).append(c["result"])
@@ -187,11 +188,11 @@ def report(R, C, V, S, M, F, png):
     htn = next(q for q in V["values"] if q["what"] == "hypertension AP")
     img = base64.b64encode(open(png, "rb").read()).decode()
     body = f"""<h1>Module 7: does an automated cuff agree with mercury, in every group?</h1>
-<p class=s>DBbun LLC, SCHARE Smart Devices, Phase I. Version 0.3.0, 2026-12-24. Code written with AI assistance (Claude Code: claude-opus-5-5, claude-opus-5-6); Uri Kartoun reviews. After Ostchega et al., 2022 (PMID 35333925) and 2021 (PMID 34125665).</p>
+<p class=s>DBbun LLC, SCHARE Smart Devices, Phase I. Version 0.4.0, 2026-12-29. Code written with AI assistance (Claude Code: claude-opus-5-5, claude-opus-5-6); Uri Kartoun reviews. After Ostchega et al., 2022 (PMID 35333925) and 2021 (PMID 34125665).</p>
 <div class=box><b>Status: complete, reproduction only.</b> Every part of the module exists and was made by one command. It was rerun on the source's own public data. No other open dataset has both kinds of reading, so it is not independently validated. The device was a clinic model used by trained staff: <b>nothing here says how a home cuff performs.</b></div>
 <h2>What the real data say</h2>
 <p>{over['n']:,} US adults (NHANES 2017-2018) had three readings by each method. The automated cuff read systolic pressure {ci(over['sbp'])} mm Hg lower than mercury on average.</p>
-<ul><li><b>Against everyone's average</b> (margin 2 mm Hg, chosen after the first group results were known): {n5['consistent']} groups consistent, {n5['gap stated']} gap: {e(who('label', 'gap stated'))}, {n5['insufficient evidence']} insufficient evidence.</li>
+<ul><li><b>Against everybody else</b> (margin 2 mm Hg, chosen after the first group results were known): {n5['consistent']} groups consistent, {n5['gap stated']} gap: {e(who('label', 'gap stated', 'difference_from_others'))}, {n5['insufficient evidence']} insufficient evidence. In brackets: group minus others. Corrected; up to version 0.3: {o5['consistent']}, {o5['gap stated']} and {o5['insufficient evidence']}.</li>
 <li><b>Against mercury itself</b> (same margin around zero, added after the first results): {n2['close to the reference']} groups close, {n2['off the reference']} off: {e(who('reference_label', 'off the reference'))}, {n2['insufficient evidence']} insufficient evidence.</li>
 <li><b>By the automated device's own cuff,</b> systolic: regular {ci(B['Cuff regular']['sbp'])}, large {ci(B['Cuff large']['sbp'])}, <b>extra-large {ci(B['Cuff extra-large']['sbp'])}</b> ({B['Cuff extra-large']['n']} people). The two devices change size at different arms, so the "extra-large mercury cuff" group mixes two automated sizes. Arm and cuff size go together, so the data cannot say which one is the cause.</li>
 <li>Mercury's largest cuff is made for arms under 48 cm. There the difference with the automated extra-large cuff is {ci(z1['sbp'])}; in larger ones, where mercury itself may read high, {ci(z2['sbp'])}.</li></ul>
@@ -205,8 +206,8 @@ def report(R, C, V, S, M, F, png):
 <li>The window comes from the same people, so this is not an independent test. It replaces a test of version 0.2, which went by the mercury cuff.</li></ul>
 <h2>What could go wrong: synthetic people</h2>
 <p>{V['people']:,} made-up adults, 20 random draws, the same code. <b>These are projections, not evidence.</b></p>
-<table><tr><th>What was changed</th><th>Difference (mm Hg)</th><th>High people missed (%)</th><th>Called high wrongly (%)</th><th>Labels vs everyone that changed</th><th>Groups off mercury</th><th>Range check</th></tr>{rows}</table>
-<ul><li>A cuff that is wrong by the same amount for everyone changes no label against everyone's average. Only the label against mercury shows it.</li>
+<table><tr><th>What was changed</th><th>Difference (mm Hg)</th><th>High people missed (%)</th><th>Called high wrongly (%)</th><th>Labels changed</th><th>Groups off mercury</th><th>Range check</th></tr>{rows}</table>
+<ul><li>A cuff that is wrong by the same amount for everyone changes no label against everybody else. Only the label against mercury shows it.</li>
 <li>One typing error in 100 readings distorts every result unless the range check removes it.</li></ul>
 <p><b>How good are the synthetic people?</b> They match the {c1['built from']['of']} values they were built from. Of {c1['held out']['of']} values held out, they matched {f1['held out']['matched']} at first, and {c1['held out']['matched']} after one change to how the two methods disagree. They have too much high blood pressure ({htn['synthetic'][0]:.0f}% by mercury, source {htn['paper'][0]:.0f}%), because real pressure does not follow a normal curve and treatment is not random. So read the table for direction, not for size.</p>
 <h2>Use it</h2><p>From the folder that holds <code>bp_cuff</code>:</p>
