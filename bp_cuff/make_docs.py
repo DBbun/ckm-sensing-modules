@@ -81,7 +81,7 @@ def datasheet(V, I, auto):
 - **Do not use it** to estimate how common high blood pressure is, to compare population groups, to train a clinical model, or as evidence that a cuff is accurate.
 - **Privacy.** Nothing was copied from a survey record. The inputs are group averages.
 - **Terms.** Free to use with the module's code under the same license. NHANES is a public-use survey of CDC/NCHS, which did not review this work.
-- **Version.** 0.4.1, 2026-12-30. The same seed gives the same file.
+- **Version.** 0.4.2, 2026-12-30. The same seed gives the same file.
 """, "synthetic", "DATASHEET.md")
 
 
@@ -188,7 +188,7 @@ def report(R, C, V, S, M, F, png):
     htn = next(q for q in V["values"] if q["what"] == "hypertension AP")
     img = base64.b64encode(open(png, "rb").read()).decode()
     body = f"""<h1>Module 7: does an automated cuff agree with mercury, in every group?</h1>
-<p class=s>DBbun LLC, SCHARE Smart Devices, Phase I. Version 0.4.1, 2026-12-30. Code written with AI assistance (Claude Code: claude-opus-5-5, claude-opus-5-6); Uri Kartoun reviews. After Ostchega et al., 2022 (PMID 35333925) and 2021 (PMID 34125665).</p>
+<p class=s>DBbun LLC, SCHARE Smart Devices, Phase I. Version 0.4.2, 2026-12-30. Code written with AI assistance (Claude Code: claude-opus-5-5, claude-opus-5-6); Uri Kartoun reviews. After Ostchega et al., 2022 (PMID 35333925) and 2021 (PMID 34125665).</p>
 <div class=box><b>Status: complete, reproduction only.</b> Every part of the module exists and was made by one command. It was rerun on the source's own public data. In open data on another device and other people (OSC-AUS-BPM, doi:10.5281/zenodo.20627164) its main findings did not carry over, so they hold for this device and survey only. The device was a clinic model used by trained staff: <b>nothing here says how a home cuff performs.</b></div>
 <h2>What the real data say</h2>
 <p>{over['n']:,} US adults (NHANES 2017-2018) had three readings by each method. The automated cuff read systolic pressure {ci(over['sbp'])} mm Hg lower than mercury on average.</p>

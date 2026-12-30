@@ -1,0 +1,1716 @@
+{
+ "Rule for a valid monitor as in the authors' code (10 daytime and 5 night readings; main)": {
+  "records": 1377,
+  "valid": 1279,
+  "step1": {
+   "rows": [
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "people",
+     "printed": 696,
+     "ours": 696.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "men",
+     "printed": 240,
+     "ours": 240.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "hs mean",
+     "printed": 127,
+     "ours": 126.7,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "hs SD",
+     "printed": 20,
+     "ours": 20.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "ms mean",
+     "printed": 123,
+     "ours": 123.1,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "ms SD",
+     "printed": 18,
+     "ours": 18.4,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "hd mean",
+     "printed": 81,
+     "ours": 81.1,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "hd SD",
+     "printed": 10,
+     "ours": 10.5,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "md mean",
+     "printed": 76,
+     "ours": 76.3,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "md SD",
+     "printed": 10,
+     "ours": 9.8,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "high_home people",
+     "printed": 268,
+     "ours": 268.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "high_home %",
+     "printed": 38.5,
+     "ours": 38.51,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "high_home low",
+     "printed": 34.9,
+     "ours": 34.87,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "high_home high",
+     "printed": 42.2,
+     "ours": 42.24,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "high_mon people",
+     "printed": 185,
+     "ours": 185.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "high_mon %",
+     "printed": 26.6,
+     "ours": 26.58,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "high_mon low",
+     "printed": 23.3,
+     "ours": 23.33,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "high_mon high",
+     "printed": 30.0,
+     "ours": 30.03,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "neither people",
+     "printed": 402,
+     "ours": 402.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "neither %",
+     "printed": 57.8,
+     "ours": 57.76,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "neither low",
+     "printed": 54.0,
+     "ours": 53.99,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "neither high",
+     "printed": 61.4,
+     "ours": 61.46,
+     "label": "close"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "home_only people",
+     "printed": 109,
+     "ours": 109.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "home_only %",
+     "printed": 15.7,
+     "ours": 15.66,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "home_only low",
+     "printed": 13.1,
+     "ours": 13.04,
+     "label": "close"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "home_only high",
+     "printed": 18.6,
+     "ours": 18.58,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "mon_only people",
+     "printed": 26,
+     "ours": 26.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "mon_only %",
+     "printed": 3.7,
+     "ours": 3.74,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "mon_only low",
+     "printed": 2.6,
+     "ours": 2.45,
+     "label": "close"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "mon_only high",
+     "printed": 5.4,
+     "ours": 5.43,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "both people",
+     "printed": 159,
+     "ours": 159.0,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "both %",
+     "printed": 22.8,
+     "ours": 22.84,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "both low",
+     "printed": 19.9,
+     "ours": 19.77,
+     "label": "close"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "both high",
+     "printed": 26.1,
+     "ours": 26.15,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "sens %",
+     "printed": 85.9,
+     "ours": 85.95,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "sens low",
+     "printed": 80.1,
+     "ours": 80.09,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "sens high",
+     "printed": 90.6,
+     "ours": 90.61,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "spec %",
+     "printed": 78.7,
+     "ours": 78.67,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "spec low",
+     "printed": 74.9,
+     "ours": 74.86,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "spec high",
+     "printed": 82.1,
+     "ours": 82.14,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "ppv %",
+     "printed": 59.3,
+     "ours": 59.33,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "ppv low",
+     "printed": 53.2,
+     "ours": 53.18,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "ppv high",
+     "printed": 65.3,
+     "ours": 65.26,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "npv %",
+     "printed": 93.9,
+     "ours": 93.93,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "npv low",
+     "printed": 91.2,
+     "ours": 91.23,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "npv high",
+     "printed": 96.0,
+     "ours": 95.99,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "auroc %",
+     "printed": 82.3,
+     "ours": 82.31,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "auroc low",
+     "printed": 79.2,
+     "ours": 79.23,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "auroc high",
+     "printed": 85.4,
+     "ours": 85.38,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "LR+",
+     "printed": 4.03,
+     "ours": 4.029,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "LR-",
+     "printed": 0.18,
+     "ours": 0.179,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "DOR",
+     "printed": 22.6,
+     "ours": 22.55,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "systolic difference mean",
+     "printed": -3.59,
+     "ours": -3.593,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "systolic difference low",
+     "printed": -4.48,
+     "ours": -4.475,
+     "label": "close"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "systolic difference high",
+     "printed": -2.71,
+     "ours": -2.712,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "limit of agreement low",
+     "printed": -27.3,
+     "ours": -26.8,
+     "label": "missed"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "limit of agreement high",
+     "printed": 20.1,
+     "ours": 19.62,
+     "label": "missed"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "correlation, systolic",
+     "printed": -0.139,
+     "ours": -0.1387,
+     "label": "matched"
+    },
+    {
+     "site": "Kenya",
+     "kind": "crude",
+     "what": "correlation, diastolic",
+     "printed": -0.101,
+     "ours": -0.1008,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "people",
+     "printed": 583,
+     "ours": 583.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "men",
+     "printed": 234,
+     "ours": 234.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "hs mean",
+     "printed": 124,
+     "ours": 124.2,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "hs SD",
+     "printed": 18,
+     "ours": 18.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "ms mean",
+     "printed": 125,
+     "ours": 124.6,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "ms SD",
+     "printed": 17,
+     "ours": 17.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "hd mean",
+     "printed": 81,
+     "ours": 80.9,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "hd SD",
+     "printed": 9,
+     "ours": 9.4,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "md mean",
+     "printed": 78,
+     "ours": 78.2,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "md SD",
+     "printed": 9,
+     "ours": 8.8,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "high_home people",
+     "printed": 207,
+     "ours": 207.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "high_home %",
+     "printed": 35.5,
+     "ours": 35.51,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "high_home low",
+     "printed": 31.6,
+     "ours": 31.62,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "high_home high",
+     "printed": 39.5,
+     "ours": 39.54,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "high_mon people",
+     "printed": 177,
+     "ours": 177.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "high_mon %",
+     "printed": 30.4,
+     "ours": 30.36,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "high_mon low",
+     "printed": 26.6,
+     "ours": 26.65,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "high_mon high",
+     "printed": 34.3,
+     "ours": 34.27,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "neither people",
+     "printed": 329,
+     "ours": 329.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "neither %",
+     "printed": 56.4,
+     "ours": 56.43,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "neither low",
+     "printed": 52.4,
+     "ours": 52.3,
+     "label": "close"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "neither high",
+     "printed": 60.4,
+     "ours": 60.5,
+     "label": "close"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "home_only people",
+     "printed": 77,
+     "ours": 77.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "home_only %",
+     "printed": 13.2,
+     "ours": 13.21,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "home_only low",
+     "printed": 10.7,
+     "ours": 10.57,
+     "label": "close"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "home_only high",
+     "printed": 16.2,
+     "ours": 16.23,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "mon_only people",
+     "printed": 47,
+     "ours": 47.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "mon_only %",
+     "printed": 8.1,
+     "ours": 8.06,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "mon_only low",
+     "printed": 6.1,
+     "ours": 5.98,
+     "label": "close"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "mon_only high",
+     "printed": 10.6,
+     "ours": 10.58,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "both people",
+     "printed": 130,
+     "ours": 130.0,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "both %",
+     "printed": 22.3,
+     "ours": 22.3,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "both low",
+     "printed": 19.1,
+     "ours": 18.98,
+     "label": "close"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "both high",
+     "printed": 25.9,
+     "ours": 25.9,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "sens %",
+     "printed": 73.4,
+     "ours": 73.45,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "sens low",
+     "printed": 66.3,
+     "ours": 66.3,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "sens high",
+     "printed": 79.8,
+     "ours": 79.79,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "spec %",
+     "printed": 81.0,
+     "ours": 81.03,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "spec low",
+     "printed": 76.9,
+     "ours": 76.88,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "spec high",
+     "printed": 84.7,
+     "ours": 84.73,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "ppv %",
+     "printed": 62.8,
+     "ours": 62.8,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "ppv low",
+     "printed": 55.8,
+     "ours": 55.83,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "ppv high",
+     "printed": 69.4,
+     "ours": 69.4,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "npv %",
+     "printed": 87.5,
+     "ours": 87.5,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "npv low",
+     "printed": 83.7,
+     "ours": 83.73,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "npv high",
+     "printed": 90.7,
+     "ours": 90.67,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "auroc %",
+     "printed": 77.2,
+     "ours": 77.24,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "auroc low",
+     "printed": 73.5,
+     "ours": 73.46,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "auroc high",
+     "printed": 81.0,
+     "ours": 81.02,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "LR+",
+     "printed": 3.87,
+     "ours": 3.873,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "LR-",
+     "printed": 0.32,
+     "ours": 0.328,
+     "label": "close"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "DOR",
+     "printed": 11.8,
+     "ours": 11.82,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "systolic difference mean",
+     "printed": 0.35,
+     "ours": 0.352,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "systolic difference low",
+     "printed": -0.69,
+     "ours": -0.687,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "systolic difference high",
+     "printed": 1.39,
+     "ours": 1.39,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "limit of agreement low",
+     "printed": -25.2,
+     "ours": -24.66,
+     "label": "missed"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "limit of agreement high",
+     "printed": 25.9,
+     "ours": 25.37,
+     "label": "missed"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "correlation, systolic",
+     "printed": -0.083,
+     "ours": -0.0831,
+     "label": "matched"
+    },
+    {
+     "site": "The Gambia",
+     "kind": "crude",
+     "what": "correlation, diastolic",
+     "printed": -0.09,
+     "ours": -0.0898,
+     "label": "matched"
+    }
+   ],
+   "tally": {
+    "crude": {
+     "matched": 103,
+     "close": 11,
+     "missed": 4
+    },
+    "standardized": {
+     "matched": 0,
+     "close": 0,
+     "missed": 0
+    }
+   },
+   "good": 114,
+   "total": 118,
+   "go_on": true
+  },
+  "groups": {
+   "women, against men": {
+    "systolic difference": {
+     "n": [
+      805,
+      474
+     ],
+     "est": -2.8763663383983906,
+     "lo": -4.316890215808641,
+     "hi": -1.4358424609881406,
+     "se": 0.7340689042691803,
+     "df": 982.1205321720768,
+     "margin": 2.0,
+     "label": "unclear",
+     "wide": [
+      -4.887921282397049,
+      -0.864811394399732
+     ],
+     "label_wide": "unclear"
+    },
+    "diastolic difference": {
+     "n": [
+      805,
+      474
+     ],
+     "est": -0.21289888229853804,
+     "lo": -1.0679582013343643,
+     "hi": 0.6421604367372883,
+     "se": 0.43572513253872586,
+     "df": 982.1205321720768,
+     "margin": 2.0,
+     "label": "consistent",
+     "wide": [
+      -1.4069081087966284,
+      0.9811103441995523
+     ],
+     "label_wide": "consistent"
+    },
+    "sensitivity": {
+     "n": [
+      204,
+      158
+     ],
+     "est": 1.325085405692603,
+     "lo": -6.986617587530988,
+     "hi": 9.636788398916194,
+     "se": 4.225032561021672,
+     "df": 326.69985683064283,
+     "margin": 5.0,
+     "label": "unclear",
+     "wide": [
+      -10.303106414117572,
+      12.953277225502777
+     ],
+     "label_wide": "unclear"
+    },
+    "specificity": {
+     "n": [
+      601,
+      316
+     ],
+     "est": 5.137700275359267,
+     "lo": -0.5731686085979311,
+     "hi": 10.848569159316465,
+     "se": 2.90808082069746,
+     "df": 620.7335242889638,
+     "margin": 5.0,
+     "label": "unclear",
+     "wide": [
+      -2.8412992500464673,
+      13.116699800765002
+     ],
+     "label_wide": "unclear"
+    }
+   },
+   "Kenya, against The Gambia": {
+    "systolic difference": {
+     "n": [
+      696,
+      583
+     ],
+     "est": 3.944876713279509,
+     "lo": 2.5843846474446295,
+     "hi": 5.305368779114389,
+     "se": 0.6934627143144172,
+     "df": 1237.9803414436788,
+     "margin": 2.0,
+     "label": "gap",
+     "wide": [
+      2.0454428096627693,
+      5.844310616896249
+     ],
+     "label_wide": "gap"
+    },
+    "diastolic difference": {
+     "n": [
+      696,
+      583
+     ],
+     "est": 2.0743111758566477,
+     "lo": 1.2673123982217622,
+     "hi": 2.881309953491533,
+     "se": 0.4113390859385026,
+     "df": 1237.9803414436788,
+     "margin": 2.0,
+     "label": "unclear",
+     "wide": [
+      0.9476299721141437,
+      3.2009923795991515
+     ],
+     "label_wide": "unclear"
+    },
+    "sensitivity": {
+     "n": [
+      185,
+      177
+     ],
+     "est": 12.49961826233012,
+     "lo": 4.238614103434109,
+     "hi": 20.76062242122613,
+     "se": 4.20067755388551,
+     "df": 359.2938507043762,
+     "margin": 5.0,
+     "label": "unclear",
+     "wide": [
+      0.945294275122313,
+      24.053942249537926
+     ],
+     "label_wide": "unclear"
+    },
+    "specificity": {
+     "n": [
+      511,
+      406
+     ],
+     "est": -2.365206829070824,
+     "lo": -7.589472408160174,
+     "hi": 2.8590587500185256,
+     "se": 2.6617769793912873,
+     "df": 868.7309109089972,
+     "margin": 5.0,
+     "label": "unclear",
+     "wide": [
+      -9.661281914786239,
+      4.93086825664459
+     ],
+     "label_wide": "unclear"
+    }
+   }
+  },
+  "own": {
+   "women": {
+    "systolic": {
+     "n": 805,
+     "est": 0.820621054658385,
+     "lo": 0.00476191821415628,
+     "hi": 1.6364801911026137,
+     "label": "close"
+    },
+    "diastolic": {
+     "n": 805,
+     "est": 3.8077019875776403,
+     "lo": 3.3306968533532832,
+     "hi": 4.284707121801997,
+     "label": "off"
+    },
+    "sensitivity": {
+     "n": 204,
+     "est": [
+      79.90196078431373,
+      73.73871044102526,
+      85.17435501241953
+     ]
+    },
+    "specificity": {
+     "n": 601,
+     "est": [
+      81.36439267886855,
+      78.01659908262016,
+      84.40030537093965
+     ]
+    },
+    "sd": 11.792632256097777
+   },
+   "men": {
+    "systolic": {
+     "n": 474,
+     "est": 3.4500001202531636,
+     "lo": 2.252036355681131,
+     "hi": 4.647963884825196,
+     "label": "off"
+    },
+    "diastolic": {
+     "n": 474,
+     "est": 3.8951476054852328,
+     "lo": 3.182695425866286,
+     "hi": 4.6075997851041794,
+     "label": "off"
+    },
+    "sensitivity": {
+     "n": 158,
+     "est": [
+      79.74683544303798,
+      72.62865775061117,
+      85.71523026291972
+     ]
+    },
+    "specificity": {
+     "n": 316,
+     "est": [
+      76.58227848101266,
+      71.51737135138238,
+      81.14112631270302
+     ]
+    },
+    "sd": 13.273090844645376
+   },
+   "Kenya": {
+    "systolic": {
+     "n": 696,
+     "est": 3.5932471695402293,
+     "lo": 2.7119553427865015,
+     "hi": 4.474538996293957,
+     "label": "off"
+    },
+    "diastolic": {
+     "n": 696,
+     "est": 4.785632119252875,
+     "lo": 4.297666581555574,
+     "hi": 5.273597656950176,
+     "label": "off"
+    },
+    "sensitivity": {
+     "n": 185,
+     "est": [
+      85.94594594594595,
+      80.08938833178787,
+      90.60956722811116
+     ]
+    },
+    "specificity": {
+     "n": 511,
+     "est": [
+      78.6692759295499,
+      74.85868199658674,
+      82.14437819296249
+     ]
+    },
+    "sd": 11.841842951412428
+   },
+   "The Gambia": {
+    "systolic": {
+     "n": 583,
+     "est": -0.3516295437392794,
+     "lo": -1.3898139649436954,
+     "hi": 0.6865548774651367,
+     "label": "close"
+    },
+    "diastolic": {
+     "n": 583,
+     "est": 2.711320943396226,
+     "lo": 2.0675707568999533,
+     "hi": 3.355071129892499,
+     "label": "off"
+    },
+    "sensitivity": {
+     "n": 177,
+     "est": [
+      73.44632768361582,
+      66.29860103605311,
+      79.79093174551424
+     ]
+    },
+    "specificity": {
+     "n": 406,
+     "est": [
+      81.03448275862068,
+      76.87673162928415,
+      84.73280876148388
+     ]
+    },
+    "sd": 12.763112568461832
+   }
+  },
+  "everybody": {
+   "systolic": {
+    "n": 1279,
+    "est": 1.7950742814698986,
+    "lo": 1.11365388303737,
+    "hi": 2.4764946799024274,
+    "label": "unclear"
+   },
+   "diastolic": {
+    "n": 1279,
+    "est": 3.8401095113369816,
+    "lo": 3.440864113424605,
+    "hi": 4.239354909249358,
+    "label": "off"
+   },
+   "sd": 12.42197962963047,
+   "sensitivity": {
+    "n": 362,
+    "est": [
+     79.8342541436464,
+     75.32576780227123,
+     83.84693972419623
+    ]
+   },
+   "specificity": {
+    "n": 917,
+    "est": [
+     79.7164667393675,
+     76.96571355578023,
+     82.27478450940178
+    ]
+   }
+  },
+  "main_labels": {
+   "consistent": 1,
+   "gap": 1,
+   "unclear": 6
+  },
+  "main_labels_all_together": {
+   "consistent": 1,
+   "gap": 1,
+   "unclear": 6
+  },
+  "age_bands": {},
+  "claims": {
+   "a": {
+    "value": {
+     "n": 696,
+     "est": 3.5932471695402293,
+     "lo": 2.7119553427865015,
+     "hi": 4.474538996293957,
+     "label": "off"
+    },
+    "outcome": "holds"
+   },
+   "c Kenya": {
+    "value": [
+     0.1387484694144103,
+     0.06510415965254462,
+     0.21088956008205084
+    ],
+    "outcome": "holds"
+   },
+   "d Kenya": {
+    "value": [
+     85.94594594594595,
+     80.08938833178787,
+     90.60956722811116
+    ],
+    "outcome": "holds"
+   },
+   "b": {
+    "value": {
+     "n": 583,
+     "est": -0.3516295437392794,
+     "lo": -1.3898139649436954,
+     "hi": 0.6865548774651367,
+     "label": "close"
+    },
+    "outcome": "holds"
+   },
+   "c The Gambia": {
+    "value": [
+     0.08312478948910253,
+     0.0019339659615279976,
+     0.16322687695498544
+    ],
+    "outcome": "holds"
+   },
+   "d The Gambia": {
+    "value": [
+     73.44632768361582,
+     66.29860103605311,
+     79.79093174551424
+    ],
+    "outcome": "unclear"
+   },
+   "e": {
+    "value": [
+     "unclear",
+     "unclear"
+    ],
+    "outcome": "unclear"
+   }
+  },
+  "left_out": {
+   "records_without_age_or_sex": 0,
+   "all": {
+    "n": 1377,
+    "est": [
+     7.116920842411038,
+     5.815301480083536,
+     8.604909237947005
+    ]
+   },
+   "women": {
+    "n": [
+     860,
+     517
+    ],
+    "est": -1.2977234306177472,
+    "lo": -4.140254413545737,
+    "hi": 1.544807552310243,
+    "se": 1.4486644025417588,
+    "df": 1074.8233076957129,
+    "margin": 5.0,
+    "label": "consistent"
+   },
+   "kenya": {
+    "n": [
+     713,
+     664
+    ],
+    "est": -9.814503455617704,
+    "lo": -12.548507899747683,
+    "hi": -7.080499011487724,
+    "se": 1.393691736350673,
+    "df": 1368.0518341236927,
+    "margin": 5.0,
+    "label": "gap"
+   }
+  },
+  "message": {
+   "135/85 both": {
+    "people": 1279,
+    "get_it": {
+     "n": 1279,
+     "est": [
+      3.596559812353401,
+      2.6449342308641874,
+      4.768369644507517
+     ]
+    },
+    "high_in_window": {
+     "n": 46,
+     "est": [
+      28.26086956521739,
+      15.986670192490262,
+      43.46040777842509
+     ]
+    },
+    "high_below": {
+     "n": 758,
+     "est": [
+      7.915567282321899,
+      6.094501929136483,
+      10.071701917661171
+     ]
+    },
+    "found_without": {
+     "n": 362,
+     "est": [
+      79.8342541436464,
+      75.32576780227123,
+      83.84693972419623
+     ]
+    },
+    "found_with": {
+     "n": 362,
+     "est": [
+      83.42541436464089,
+      79.18645944407106,
+      87.10711232868172
+     ]
+    },
+    "works": true
+   },
+   "135/85 Kenya": {
+    "people": 696,
+    "get_it": {
+     "n": 696,
+     "est": [
+      3.5919540229885056,
+      2.337758583745675,
+      5.2569545203292
+     ]
+    },
+    "high_in_window": {
+     "n": 25,
+     "few": "fewer than 11 people high or not high"
+    },
+    "high_below": {
+     "n": 403,
+     "est": [
+      5.2109181141439205,
+      3.2542155501404775,
+      7.8553821693531685
+     ]
+    },
+    "found_without": {
+     "n": 185,
+     "est": [
+      85.94594594594595,
+      80.08938833178787,
+      90.60956722811116
+     ]
+    },
+    "found_with": {
+     "n": 185,
+     "few": "not shown"
+    },
+    "works": false
+   },
+   "135/85 The Gambia": {
+    "people": 583,
+    "get_it": {
+     "n": 583,
+     "est": [
+      3.6020583190394513,
+      2.2433009636247374,
+      5.453593272453559
+     ]
+    },
+    "high_in_window": {
+     "n": 21,
+     "few": "fewer than 11 people high or not high"
+    },
+    "high_below": {
+     "n": 355,
+     "est": [
+      10.985915492957746,
+      7.92959942107507,
+      14.711180848492425
+     ]
+    },
+    "found_without": {
+     "n": 177,
+     "est": [
+      73.44632768361582,
+      66.29860103605311,
+      79.79093174551424
+     ]
+    },
+    "found_with": {
+     "n": 177,
+     "few": "not shown"
+    },
+    "works": false
+   },
+   "130/80 both": {
+    "people": 1279,
+    "get_it": {
+     "n": 1279,
+     "est": [
+      3.205629397967162,
+      2.310034604191778,
+      4.323843845555884
+     ]
+    },
+    "high_in_window": {
+     "n": 41,
+     "few": "fewer than 11 people high or not high"
+    },
+    "high_below": {
+     "n": 550,
+     "est": [
+      11.818181818181818,
+      9.240486547030901,
+      14.81422158782564
+     ]
+    },
+    "found_without": {
+     "n": 541,
+     "est": [
+      86.32162661737523,
+      83.13494134550103,
+      89.10461959838297
+     ]
+    },
+    "found_with": {
+     "n": 541,
+     "few": "not shown"
+    },
+    "works": false
+   },
+   "130/80 Kenya": {
+    "people": 696,
+    "get_it": {
+     "n": 696,
+     "est": [
+      2.8735632183908044,
+      1.7638940246339208,
+      4.4032160891191365
+     ]
+    },
+    "high_in_window": {
+     "n": 20,
+     "few": "fewer than 11 people high or not high"
+    },
+    "high_below": {
+     "n": 293,
+     "est": [
+      7.167235494880546,
+      4.491102106941018,
+      10.747399026265187
+     ]
+    },
+    "found_without": {
+     "n": 273,
+     "est": [
+      90.84249084249085,
+      86.77871550701947,
+      93.9858720221116
+     ]
+    },
+    "found_with": {
+     "n": 273,
+     "few": "not shown"
+    },
+    "works": false
+   },
+   "130/80 The Gambia": {
+    "people": 583,
+    "get_it": {
+     "n": 583,
+     "est": [
+      3.6020583190394513,
+      2.2433009636247374,
+      5.453593272453559
+     ]
+    },
+    "high_in_window": {
+     "n": 21,
+     "few": "fewer than 11 people high or not high"
+    },
+    "high_below": {
+     "n": 257,
+     "est": [
+      17.120622568093385,
+      12.724014608624582,
+      22.293790195930896
+     ]
+    },
+    "found_without": {
+     "n": 268,
+     "est": [
+      81.71641791044776,
+      76.55907994904165,
+      86.15688539620298
+     ]
+    },
+    "found_with": {
+     "n": 268,
+     "few": "not shown"
+    },
+    "works": false
+   }
+  },
+  "bands": {
+   "under 120": {
+    "n": 589,
+    "est": [
+     5.942275042444821,
+     4.173545560333561,
+     8.167679999204676
+    ]
+   },
+   "120-129": {
+    "n": 268,
+    "est": [
+     22.01492537313433,
+     17.201795741073752,
+     27.45854748936213
+    ]
+   },
+   "130-134": {
+    "n": 90,
+    "est": [
+     40.0,
+     29.81139155703176,
+     50.865868169656025
+    ]
+   },
+   "135-139": {
+    "n": 70,
+    "est": [
+     47.142857142857146,
+     35.08784552156775,
+     59.44723992452159
+    ]
+   },
+   "140-149": {
+    "n": 104,
+    "est": [
+     69.23076923076923,
+     59.42159847050736,
+     77.91128107798505
+    ]
+   },
+   "150 or more": {
+    "n": 158,
+    "est": [
+     80.37974683544304,
+     73.32185729142881,
+     86.26257175050026
+    ]
+   }
+  }
+ },
+ "Rule as in the paper's text (20 and 7; second way)": {
+  "labels": {
+   "women, against men, systolic difference": "unclear",
+   "women, against men, diastolic difference": "consistent",
+   "women, against men, sensitivity": "unclear",
+   "women, against men, specificity": "unclear",
+   "Kenya, against The Gambia, systolic difference": "gap",
+   "Kenya, against The Gambia, diastolic difference": "unclear",
+   "Kenya, against The Gambia, sensitivity": "unclear",
+   "Kenya, against The Gambia, specificity": "unclear",
+   "women, against men, systolic difference, all together": "unclear",
+   "women, against men, diastolic difference, all together": "consistent",
+   "women, against men, sensitivity, all together": "unclear",
+   "women, against men, specificity, all together": "unclear",
+   "Kenya, against The Gambia, systolic difference, all together": "unclear",
+   "Kenya, against The Gambia, diastolic difference, all together": "unclear",
+   "Kenya, against The Gambia, sensitivity, all together": "unclear",
+   "Kenya, against The Gambia, specificity, all together": "unclear",
+   "claim a": "holds",
+   "claim c Kenya": "holds",
+   "claim d Kenya": "holds",
+   "claim b": "holds",
+   "claim c The Gambia": "holds",
+   "claim d The Gambia": "unclear",
+   "claim e": "unclear",
+   "message 135/85 both works": true,
+   "message 135/85 Kenya works": false,
+   "message 135/85 The Gambia works": false,
+   "message 130/80 both works": false,
+   "message 130/80 Kenya works": false,
+   "message 130/80 The Gambia works": false,
+   "left out, women": "unclear",
+   "left out, kenya": "gap"
+  },
+  "differ": {
+   "Kenya, against The Gambia, systolic difference, all together": [
+    "gap",
+    "unclear"
+   ],
+   "left out, women": [
+    "consistent",
+    "unclear"
+   ]
+  }
+ }
+}

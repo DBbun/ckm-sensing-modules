@@ -1,9 +1,9 @@
 {
  "module": "7. Automated cuff against mercury",
- "version": "0.4.1",
+ "version": "0.4.2",
  "date": "2026-12-30",
  "status": "complete, reproduction only",
- "status_meaning": "Every part exists. Not validated. In open data on another device (247 clinic patients; OSC-AUS-BPM, doi:10.5281/zenodo.20627164) none of five main findings held: three were contradicted, two undecided. Clinic device; home cuffs are untested.",
+ "status_meaning": "Every part exists. Not validated. In open data on another device (247 clinic patients; OSC-AUS-BPM, doi:10.5281/zenodo.20627164) none of five main findings held: three were contradicted, two undecided. Clinic device. One home cuff was compared with a daytime monitor in rural Kenya and The Gambia (../open_cuffs); US home cuffs are untested.",
  "release_rule": {
   "checks 1, 2 and 4 pass": true,
   "check 3 misses, published": [],
@@ -93,9 +93,9 @@
    "companion.py": "7023c862622ccf5b889480f23ec64cf8ac864f75ab99ebb373e5bac728131d29",
    "automated_cuff.py": "7ca010b960dd0170b839bbb0bc7479b11247edbbd5b45dc48b8fcc6a57fc8908",
    "message_test.py": "30293d72deff91fa1450becb72bc2a8d1c09033d4d4a8611858538c23abd72db",
-   "fhir_export.py": "7acce64736d9f255230f00fbfb62fe64cb1cc4e200342403a8e5f469f3a8cf48",
-   "make_docs.py": "41d8bb48f70221b4e0a5397a75f84e93bd5c0163f716b77685006c5f11853104",
-   "build_module.py": "956a961e66f0a30e6e91b36769b5c17b33682fc2bde4f78453b1dcd7a03b3726"
+   "fhir_export.py": "c05c43a87317709e51241b56d8713d052ca87d5177cc1c4ac2b8b923664c395b",
+   "make_docs.py": "45aa3618aa7efe51401e619e288cb0579953d0326fb37a51eae30503b974dd65",
+   "build_module.py": "0641fcf773477c8ba24d1d475a072c7fabe7433453559435c232fb79e6db0b3c"
   },
   "source's reported numbers, with where each was read": {
    "source_ir.json": "812ff77cfea305260b9444dc6e5b29fdaa9b1c6002f699363275e7bbfbd13308"
@@ -125,22 +125,22 @@
    "companion.py": "7023c862622ccf5b889480f23ec64cf8ac864f75ab99ebb373e5bac728131d29"
   },
   "FHIR export, people and population result": {
-   "fhir/SYNTHETIC_people_bundle.json": "e3a230bc08aca412f7d261eda4ff08cdaa8bd9625814b585bd7007feed9f28d9",
-   "fhir/population_result_bundle.json": "5a2d283df4c9bac2f592d8311aaf994050103fb5279692734fbb1b6e05b28a6e",
-   "fhir/definitions/Measure-automated-cuff-vs-mercury.json": "b8b15c36f68a2916945727deb9a9979fa5f0f3b151214aa007f850e792c8e7b0",
-   "fhir/definitions/CodeSystem-cuff-module-codes.json": "b7d67ab7354b855029632cc35332d827e567ca28387b3289cf25aa646496b44b",
-   "fhir/definitions/StructureDefinition-group-label.json": "783022e443ebd7597bca11b5de1a76fbcae30768b17db0e4249e46471f9f7391",
-   "fhir/validation.json": "a5d4a5a6995a083407e6842fa200951fb1884850be38d3a621d3d99c371587e9"
+   "fhir/SYNTHETIC_people_bundle.json": "5488b67f45b10435cea241d567c0d6bf8bcbe4c85929774ec60eea0b73615beb",
+   "fhir/population_result_bundle.json": "ca8e6ddbabbd2214a8a262b29c1d2bb2a5dd353de9ed7caac6a5aceeb9a6bd1f",
+   "fhir/definitions/Measure-automated-cuff-vs-mercury.json": "cdff12c85bdead161218f467a7a3445b05fb78b460cbc332eecee5c5cd22e59a",
+   "fhir/definitions/CodeSystem-cuff-module-codes.json": "8159dd1f8605026e14b4f9169be8dac872423d897610807ff359b6ef7153d6e3",
+   "fhir/definitions/StructureDefinition-group-label.json": "ee6004d9c2769cc8d7194949b868052a83db3f3e7a6d0e4fd48a3f2a0073d5ff",
+   "fhir/validation.json": "405a3f283e54445868c9a6937c9ac6f84c0fb7f739b70bf6fdbb81c2606cfca3"
   },
   "data dictionary": {
    "synthetic/data_dictionary.csv": "11d0d4defb6b0e09198fb21040979556ce7d3e05444e5e50010dd89157a3113e"
   },
   "datasheet": {
-   "synthetic/DATASHEET.md": "220914269769a2d5cfee40e25055c7882801f47e3540c04ed1e7b98c4f7b258b"
+   "synthetic/DATASHEET.md": "f60dfb07102e2b6a8c619b724d9d1afa758b7e99fe9f1321db0419a38d07b858"
   },
   "report a person can read": {
-   "report/module7_report.html": "287be4a297dd6f98998439e1a464bd2b84f48e9c267c7532296fa166fde5cfd5",
-   "report/module7_report.pdf": "cd62c5e848c20e2b458fd60994cb0dc466d9541d095734c1efff1cc022949758"
+   "report/module7_report.html": "c4b0824c759842075342d6d8045a6f58d4538eb49d9de6e2d399e1d845e71671",
+   "report/module7_report.pdf": "fea514fd81f9bbb2dbf96b68223b7d1ffd9f0c7bdc9ae5b83691f4b17b1f14b2"
   },
   "real-data files with checksums": {
    "data_manifest.tsv": "7ecd898dfa41e012a3b006582942970d1b78956b29e6a59bf7e5855875c3bb67"
@@ -152,8 +152,8 @@
   }
  },
  "not_included": [
-  "independent check (no open data)",
-  "home cuffs (no open data)",
+  "independent check of this device (no open data; another device: ../open_cuffs)",
+  "home cuffs (one, in Kenya and The Gambia: ../open_cuffs; no open US data found)",
   "a web address for the function (Phase II)",
   "mapping to common data elements (Phase II)"
  ]

@@ -6,7 +6,7 @@
  },
  "id": "automated-cuff-vs-mercury",
  "url": "https://dbbun.com/fhir/Measure/automated-cuff-vs-mercury",
- "version": "0.4.1",
+ "version": "0.4.2",
  "name": "AutomatedCuffVersusMercury",
  "title": "Automated cuff against mercury, by group",
  "status": "draft",

@@ -4,7 +4,7 @@ DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assista
 
 **Start here:** `report/module7_report.pdf`, two pages.
 
-**Complete, not validated.** Every part of a finished module exists and is made by one command (`build_module.py`; the list is in `module.json`). In open data on another device and other people (247 clinic patients; OSC-AUS-BPM, doi:10.5281/zenodo.20627164), none of its five main findings held: three were contradicted, two undecided. So they hold for this device and this survey only, and nothing here says how a home cuff performs. Rules, and what did not go by them: `complete_module_protocol.md`. Version 0.3 corrects an error: see "By the automated device's own cuff".
+**Complete, not validated.** Every part of a finished module exists and is made by one command (`build_module.py`; the list is in `module.json`). In open data on another device and other people (247 clinic patients; OSC-AUS-BPM, doi:10.5281/zenodo.20627164), none of its five main findings held: three were contradicted, two undecided. So they hold for this device and this survey only, and nothing here says how a home cuff performs (one home cuff is checked in `../open_cuffs`). Rules, and what did not go by them: `complete_module_protocol.md`. Version 0.3 corrects an error: see "By the automated device's own cuff".
 
 **Why this module.** Home blood-pressure cuffs are automated oscillometric devices. Before a home cuff reading enters a CKM model, it should be known how close it is to a reference reading, and whether the gap is the same in every group. NHANES 2017-2018 measured the same adults with both methods, in random order. The data are public.
 

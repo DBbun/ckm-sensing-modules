@@ -1,6 +1,6 @@
 # Module card: Automated cuff against mercury
 
-DBbun LLC. Module `bp_cuff`, version 0.4.1. Status: complete, reproduction only. This card is written by `make_cards.py` from the module's result files; do not edit it by hand.
+DBbun LLC. Module `bp_cuff`, version 0.4.2. Status: complete, reproduction only. This card is written by `make_cards.py` from the module's result files; do not edit it by hand.
 
 How far an automated upper-arm blood pressure cuff reads from a mercury device in the same person, and whether the distance is the same in every group.
 

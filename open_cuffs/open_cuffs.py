@@ -182,10 +182,11 @@ def step1_home(v):
         cr = lambda w, o, q, k: add(site, "crude", w, o, q, k)
         cr("people", n, p["n"], 0)
         cr("men", int((~x["female"]).sum()), p["male"], 0)
-        for w, o, q in zip(("age, median", "age, 25%", "age, 75%"), np.percentile(np.floor(age), [50, 25, 75]), p["age"]):
-            cr(w, o, q, 0)
-        for (a, b), q in zip(BANDS, p["bands"]):
-            cr(f"ages from {a}", int(((age >= a) & (age < b)).sum()), q, 0)
+        if age.notna().all():
+            for w, o, q in zip(("age, median", "age, 25%", "age, 75%"), np.percentile(np.floor(age), [50, 25, 75]), p["age"]):
+                cr(w, o, q, 0)
+            for (a, b), q in zip(BANDS, p["bands"]):
+                cr(f"ages from {a}", int(((age >= a) & (age < b)).sum()), q, 0)
         for k in ("hs", "ms", "hd", "md"):
             cr(f"{k} mean", x[k].mean(), p[k][0], 0)
             cr(f"{k} SD", x[k].std(), p[k][1], 0)
@@ -213,6 +214,8 @@ def step1_home(v):
             cr(f"limit of agreement {w}", o, q, 1)
         cr("correlation, systolic", np.corrcoef(d, x["ms"] + x["hs"])[0, 1], p["r"][0], 3)
         cr("correlation, diastolic", np.corrcoef(x["md"] - x["hd"], x["md"] + x["hd"])[0, 1], p["r"][1], 3)
+        if not age.notna().all():
+            continue                                                       # the published files hold no age
         for k in ("hs", "ms", "hd", "md"):
             add(site, "standardized", f"{k} mean", standard(x[k], age), p["std"][k], 0)
         for k, s_ in sets.items():
@@ -225,15 +228,18 @@ def step1_home(v):
     return dict(rows=rows, tally=tally, good=good, total=len(crude), go_on=bool(good >= .9 * len(crude)))
 
 
-def home(d):
+def home(d, stop=True):
     v = d[d["valid"]].reset_index(drop=True)
     out = dict(records=len(d), valid=len(v), step1=step1_home(v))
-    if not out["step1"]["go_on"]:
+    if stop and not out["step1"]["go_on"]:
         return out
     ds, dd = v["hs"] - v["ms"], v["hd"] - v["md"]
     H, M, ken = high(v["hs"], v["hd"]), high(v["ms"], v["md"]), (v["site"] == "Kenya").to_numpy()
     G = {"women, against men": (v["female"].to_numpy(), [ken]), "60 or older, against under 60": ((v["age"] >= 60).to_numpy(), [ken]),
          "Kenya, against The Gambia": (ken, [])}
+    aged = bool(v["age"].notna().all())
+    if not aged:
+        G.pop("60 or older, against under 60")
     rows, own = {}, {}
     for g, (z, adj) in G.items():
         sub = lambda y, k, m: diff(y[k], z[k], m, [a[k] for a in adj])
@@ -247,7 +253,7 @@ def home(d):
     widen(main)
     out["groups"], out["own"], out["everybody"] = rows, own, dict(systolic=mean(ds), diastolic=mean(dd), sd=float(ds.std()), sensitivity=share(H[M]), specificity=share(~H[~M]))
     out["main_labels"], out["main_labels_all_together"] = count(main, "label"), count(main, "label_wide")
-    out["age_bands"] = {f"{a} to {b - 1}" if b < 200 else f"{a} or older": diff(ds, (v["age"] >= a) & (v["age"] < b), MM, [ken]) for a, b in BANDS}
+    out["age_bands"] = {} if not aged else {f"{a} to {b - 1}" if b < 200 else f"{a} or older": diff(ds, (v["age"] >= a) & (v["age"] < b), MM, [ken]) for a, b in BANDS}
     # claims
     c = {}
     for site, k in (("Kenya", ken), ("The Gambia", ~ken)):
@@ -257,16 +263,16 @@ def home(d):
         c[f"c {site}"] = dict(value=r, outcome=direction(r[1], r[2], 1))
         s = exact(int((H & M)[k].sum()), int(M[k].sum()))
         c[f"d {site}"] = dict(value=s, outcome="holds" if s[1] > 70 else "contradicted" if s[2] <= 70 else "unclear")
-    L = [rows[g][q]["label"] for g in list(rows)[:2] for q in ("sensitivity", "specificity")]
+    L = [rows[g][q]["label"] for g in list(rows)[:-1] for q in ("sensitivity", "specificity")]
     c["e"] = dict(value=L, outcome="holds" if set(L) == {"consistent"} else "contradicted" if "gap" in L else "unclear")
     out["claims"] = c
     # who is left out, among the records in the file
-    k = (d["age"].notna() & d["female"].notna()).to_numpy()
+    k = (d["female"].notna() & (d["age"].notna() | (not aged))).to_numpy()
     q = d[k]
     kq = (q["site"] == "Kenya").to_numpy()
     y = 100.0 * (~q["valid"].astype(bool)).to_numpy()
     out["left_out"] = dict(records_without_age_or_sex=int((~k).sum()), all=share(y > 0), women=diff(y, q["female"].astype(bool), PTS, [kq]),
-                           sixty_or_older=diff(y, q["age"] >= 60, PTS, [kq]), kenya=diff(y, kq, PTS))
+                           kenya=diff(y, kq, PTS), **(dict(sixty_or_older=diff(y, q["age"] >= 60, PTS, [kq])) if aged else {}))
     # readings just under the limit
     out["message"] = {}
     for lim in ((135, 85), (130, 80)):
@@ -428,6 +434,10 @@ def test():
     say([round(k, 1) for k in r] == [85.9, 80.1, 90.6], f"exact interval, 159 of 185: {r[0]:.1f} ({r[1]:.1f}-{r[2]:.1f})")
     say("under 11" == share(np.ones(10))["n"] and "est" not in share(np.ones(10)), "fewer than 11 people are not shown")
     say(abs(sum(WHO.values()) - 49.265) < .01, "WHO weights, ages 30 and over, add up to 49.27")
+    keep, step1_home = step1_home, lambda v: dict(go_on=True)
+    h = home(fake_home(rng, same=True).assign(age=np.nan))
+    step1_home = keep
+    say(h["main_labels"]["consistent"] == 8 and len(h["claims"]["e"]["value"]) == 2, "extra: without ages, 8 main labels, claim e for sex only")
     say(dob_test(), "5. dates of birth become ages and do not leave the reader")
     print(f"{sum(ok)} of {len(ok)} hold. SYNTHETIC data only.")
     return all(ok)
@@ -477,6 +487,68 @@ def read_clinic(folder):
     return d
 
 
+HOME_FILE = "Accuracy of HBPM_Dataset_anon.csv"
+
+
+def raw_home(folder):
+    return pd.read_csv(os.path.join(folder, HOME_FILE))
+
+
+def read_home(folder, day=10, night=5):
+    r = raw_home(folder)
+    d = pd.DataFrame(dict(site=r["country"].map({"Kenya": "Kenya", "Gambia": "The Gambia"}), female=r["sex"] == "f", age=np.nan, hs=r["overall_home_sbp"], hd=r["overall_home_dbp"],
+                          ms=r["sbp_awake"].astype(float), md=r["dbp_awake"].astype(float)))
+    d["valid"] = r["overall_home_sbp"].notna() & (r["overall_home_readings"] >= 6) & (r["awake_readings"] >= day) & (r["asleep_readings"] >= night)
+    return d
+
+
+def few(v):
+    """True if a share stands for 1 to 10 people, on either side."""
+    k = round(v["n"] * v["est"][0] / 100) if "est" in v else 0
+    return "est" in v and (0 < k < SUPPRESS or 0 < v["n"] - k < SUPPRESS)
+
+
+def tidy(o):
+    """Shares that stand for fewer than 11 people are not stored, nor a share they could be worked out from."""
+    for m in o.get("message", {}).values():
+        if few(m["high_in_window"]):
+            m["high_in_window"] = dict(n=m["high_in_window"]["n"], few="fewer than 11 people high or not high")
+            m["found_with"] = dict(n=m["found_with"]["n"], few="not shown")
+    return o
+
+
+def labels(o):
+    return {**{f"{g}, {q}": v["label"] for g, x in o["groups"].items() for q, v in x.items()}, **{f"{g}, {q}, all together": v["label_wide"] for g, x in o["groups"].items() for q, v in x.items()},
+            **{f"claim {k}": v["outcome"] for k, v in o["claims"].items()}, **{f"message {k} works": v["works"] for k, v in o["message"].items()},
+            **{f"left out, {k}": v["label"] for k, v in o["left_out"].items() if isinstance(v, dict) and "label" in v}}
+
+
+def pc(v):
+    if "few" in v:
+        return f"{v['few']}, n={v['n']}"
+    return f"{v['est'][0]:.1f}% ({v['est'][1]:.1f} to {v['est'][2]:.1f}), n={v['n']}" if "est" in v else f"n={v['n']}"
+
+
+def text_home(o, w):
+    s = o["step1"]
+    L = [f"A cuff used at home against a daytime monitor (doi:10.7910/DVN/5EEUGH, CC BY-NC 4.0; Lucinde et al., 2026, PMID 42994443). Home minus monitor. {w}. Rules: protocol.md",
+         f"{o['records']} records, {o['valid']} valid", "", f"STEP 1. Printed values: {s['tally']['crude']} of {s['total']}"]
+    L += [f"  {r['label']}: {r['site']}, {r['what']}: printed {r['printed']}, here {r['ours']}" for r in s["rows"] if r["label"] != "matched"]
+    if "claims" not in o:
+        return "\n".join(L + ["Stopped: fewer than 90% matched or close."])
+    E = o["everybody"]
+    L += ["", "STEP 2. The paper's claims"] + [f"  {k}: {v['outcome']}; " + (show(v["value"]) if isinstance(v["value"], dict) else str([round(float(x), 2) if isinstance(x, float) else x for x in v["value"]])) for k, v in o["claims"].items()]
+    L += ["", "STEP 3. Groups", f"  everybody: systolic {show(E['systolic'])}, SD {E['sd']:.1f}; diastolic {show(E['diastolic'])}; found {pc(E['sensitivity'])}; right when not high {pc(E['specificity'])}"]
+    L += [f"  {g}, {q}: {show(v)}" for g, x in o["groups"].items() for q, v in x.items()]
+    L += [f"  own, {g}: systolic {show(v['systolic'])}, SD {v['sd']:.1f}; diastolic {show(v['diastolic'])}; found {pc(v['sensitivity'])}; right when not high {pc(v['specificity'])}" for g, v in o["own"].items()]
+    L += [f"  Main labels: {o['main_labels']}; all together: {o['main_labels_all_together']}", "", "STEP 4. Left out of the records in the file: " + pc(o["left_out"]["all"])]
+    L += [f"  {k}: {show(v)}" for k, v in o["left_out"].items() if isinstance(v, dict) and "label" in v]
+    L += ["", "STEP 5. Readings just under the limit (within 5 mm Hg)"]
+    for k, v in o["message"].items():
+        L.append(f"  {k}: works {v['works']}; get it {pc(v['get_it'])}; high in the window {pc(v['high_in_window'])}; high below it {pc(v['high_below'])}; found without {pc(v['found_without'])}, with {pc(v['found_with'])}")
+    return "\n".join(L + ["  High on the monitor by home systolic band: " + "; ".join(f"{k}: {pc(v)}" for k, v in o["bands"].items())])
+
+
 def show(v):
     if "est" not in v:
         return f"n={'/'.join(map(str, v['n'])) if isinstance(v['n'], list) else v['n']} [{v['label']}]"
@@ -509,17 +581,27 @@ def main(a):
         sys.exit(0 if test() else 1)
     if len(a) != 3 or a[0] not in ("read", "run") or a[1] not in ("home", "clinic"):
         raise SystemExit(__doc__)
-    if a[1] == "home":
-        raise SystemExit("The home files are not downloaded yet; their reader is written after their columns are known.")
     if a[0] == "read":
-        return structure(raw_clinic(a[2]))
-    o = clinic(read_clinic(a[2]))
-    txt = text_clinic(o)
+        return structure((raw_clinic if a[1] == "clinic" else raw_home)(a[2]))
+    if a[1] == "clinic":
+        o = clinic(read_clinic(a[2]))
+        txt = text_clinic(o)
+    else:
+        ways = {"Rule for a valid monitor as in the authors' code (10 daytime and 5 night readings; main)": (10, 5), "Rule as in the paper's text (20 and 7; second way)": (20, 7)}
+        (w1, k1), (w2, k2) = ways.items()
+        o = {w1: home(read_home(a[2], *k1))}
+        o[w2] = home(read_home(a[2], *k2), stop=not o[w1]["step1"]["go_on"])
+        o = {w: tidy(v) for w, v in o.items()}
+        txt = text_home(o[w1], w1)
+        if "claims" in o[w1]:                                              # the two ways differ by few people: only the labels of the second are stored
+            one, two = labels(o[w1]), labels(o[w2])
+            o[w2] = dict(labels=two, differ={k: [one[k], two[k]] for k in one if one[k] != two[k]})
+            txt += f"\n\n{w2}: {len(one) - len(o[w2]['differ'])} of {len(one)} outcomes are the same. Different: " + "; ".join(f"{k}: {a} -> {b}" for k, (a, b) in o[w2]["differ"].items())
     print(txt)
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
-    with open(os.path.join(HERE, "results", "clinic.txt"), "w", encoding="utf-8", newline="\n") as f:
+    with open(os.path.join(HERE, "results", a[1] + ".txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write(txt + "\n")
-    with open(os.path.join(HERE, "results", "clinic.json"), "w", encoding="utf-8", newline="\n") as f:
+    with open(os.path.join(HERE, "results", a[1] + ".json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(o, f, indent=1, default=lambda v: v.item())
 
 

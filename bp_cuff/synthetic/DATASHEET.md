@@ -10,4 +10,4 @@
 - **Do not use it** to estimate how common high blood pressure is, to compare population groups, to train a clinical model, or as evidence that a cuff is accurate.
 - **Privacy.** Nothing was copied from a survey record. The inputs are group averages.
 - **Terms.** Free to use with the module's code under the same license. NHANES is a public-use survey of CDC/NCHS, which did not review this work.
-- **Version.** 0.4.1, 2026-12-30. The same seed gives the same file.
+- **Version.** 0.4.2, 2026-12-30. The same seed gives the same file.

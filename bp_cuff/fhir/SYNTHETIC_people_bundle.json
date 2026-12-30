@@ -29,7 +29,7 @@
     "resourceType": "Device",
     "text": {
      "status": "generated",
-     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun cuff module 0.4.1</div>"
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun cuff module 0.4.2</div>"
     },
     "status": "active",
     "owner": {
@@ -43,7 +43,7 @@
     ],
     "version": [
      {
-      "value": "0.4.1"
+      "value": "0.4.2"
      }
     ],
     "type": {
