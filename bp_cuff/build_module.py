@@ -23,7 +23,7 @@ import make_docs     # noqa: E402
 import message_test  # noqa: E402
 import run           # noqa: E402
 
-VERSION = "0.4.0"
+VERSION = "0.4.1"
 FHIR = ["fhir/SYNTHETIC_people_bundle.json", "fhir/population_result_bundle.json", "fhir/definitions/Measure-automated-cuff-vs-mercury.json",
         "fhir/definitions/CodeSystem-cuff-module-codes.json", "fhir/definitions/StructureDefinition-group-label.json"]
 PARTS = {                                           # what a finished module contains (section 1 of the rules): files that hold it
@@ -85,8 +85,8 @@ def manifest(v):
             "same error for everyone: groups that were close are no longer close": S["same error for everyone"]["second_label_close_mean"] < S["baseline"]["second_label_close_mean"] / 10,
             "FHIR validator: 0 errors": v["errors"] == 0}
     A, M = load("results/automated_cuff.json")["by_automated_cuff"], load("results/message_test.json")
-    m = dict(module="7. Automated cuff against mercury", version=VERSION, date="2026-12-29", status="complete, reproduction only",
-             status_meaning="Every part exists. Not independently validated: no other open dataset has both kinds of reading. Clinic device; home cuffs are untested.",
+    m = dict(module="7. Automated cuff against mercury", version=VERSION, date="2026-12-30", status="complete, reproduction only",
+             status_meaning="Every part exists. Not validated. In open data on another device (247 clinic patients; OSC-AUS-BPM, doi:10.5281/zenodo.20627164) none of five main findings held: three were contradicted, two undecided. Clinic device; home cuffs are untested.",
              release_rule={"checks 1, 2 and 4 pass": ok("1") and ok("2") and ok("4"), "check 3 misses, published": [c["check"] for c in R["checks"] if c["check"].startswith("3") and c["result"] != "consistent"],
                            "check 5 labels (never block)": labels("label"), "labels against the reference (added after the first results)": labels("reference_label")},
              correction_2026_12_24=dict(what="texts and the message now go by the automated device's own cuff size, not the mercury cuff's (automated_cuff_protocol.md)",

@@ -116,7 +116,7 @@ def cuff():
         groups=by_group(LABELS["Automated cuff against mercury (mm Hg)"], 1, "mm Hg", "The systolic difference by group, limit 2 mm Hg"),
         unclear="Unclear: " + names(LABELS["Automated cuff against mercury (mm Hg)"], "unclear") + ".",
         missing="American Indian and Alaska Native adults and Native Hawaiian and Pacific Islander adults are inside \"other or multiracial\". Rural adults are not marked. Children are not included.",
-        limits=["Reproduction only: no other open dataset found has both kinds of reading.",
+        limits=["Reproduction only. In open data on another device its main findings did not carry over: they hold for this device and this survey only (see the module's README).",
                 "The share of high readings that are truly high (precision) is not given: the source does not report it.",
                 "Corrected twice: which cuff the text speaks about (2026-12-24) and the group labels (2026-12-29)."],
         made="Code written by Claude Code (claude-opus-5-5, claude-opus-5-6); no language model runs inside the module.")

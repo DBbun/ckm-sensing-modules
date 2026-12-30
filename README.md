@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.9, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.10, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -14,7 +14,7 @@ Challenge. Not a medical device; no clinical advice.
 |---|---|---|---|
 | [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 and 2011-2014 step counts and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial), then an independent check on 6,088 adults the source did not use (NHANES 2011-2014, wrist monitor) |
 | [`cgm_gmi`](cgm_gmi/) | Bergenstal et al., Diabetes Care 2018 (PMID 30224348); Battelino et al., Diabetes Care 2019 (PMID 31177185): GMI and time in range | BIG IDEAs and CGMacros (PhysioNet, open access) | A rerun on open data the sources did not use |
-| [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (no open paired dataset exists for a rerun). Complete end to end: synthetic people, scenarios, FHIR export and a two-page [report](bp_cuff/report/module7_report.pdf) |
+| [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (its findings did not carry over to another device: see [`open_cuffs`](open_cuffs/)). Complete end to end: synthetic people, scenarios, FHIR export and a two-page [report](bp_cuff/report/module7_report.pdf) |
 
 **Built by the engine.** The modules above were built by hand with AI coding help. [`engine_built/`](engine_built/) holds three that DBbun's
 engine made from a published study with one command, with no file edited by hand: activity at ages 6 to 19 (Belcher et al., 2010, PMID 21084930),
@@ -31,6 +31,11 @@ Each module folder has its own README with the results, the known differences fr
 
 [`module_cards`](module_cards/) (new in version 0.9) has a one-page card for each module: what it is for and not for, its data, results by group and limits.
 It also shows, value by value, which fields of the simulated people match the NIH-endorsed SCHARE/PhenX Core Common Data Elements, and which cannot.
+
+[`open_cuffs`](open_cuffs/) (new in version 0.10) asks whether the findings of `bp_cuff` hold with another automated device in other people: 247 patients
+of one cardiology clinic, with a cardiologist listening during the same deflation (open data, doi:10.5281/zenodo.20627164). None of the five held: three were
+contradicted and two undecided. People, reference and method differ too, so the cause is not known. The error of one cuff should not be moved to another.
+Up to version 0.9, `bp_cuff` said that no other open dataset had both kinds of reading. That was wrong and is corrected.
 
 [`label_audit`](label_audit/) holds the correction of version 0.8 (below): the rules, the code, and every label before and after.
 
@@ -93,7 +98,8 @@ Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/` and the `synt
 
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
-(non-commercial use only).
+(non-commercial use only); OSC-AUS-BPM v2 (Kauzlaričová et al., Zenodo, 2026) is under CC BY 4.0. `open_cuffs` has no `fetch.py`: download its one file from the
+address above.
 
 ## Requirements
 

@@ -1,6 +1,6 @@
 # Module card: Automated cuff against mercury
 
-DBbun LLC. Module `bp_cuff`, version 0.4.0. Status: complete, reproduction only. This card is written by `make_cards.py` from the module's result files; do not edit it by hand.
+DBbun LLC. Module `bp_cuff`, version 0.4.1. Status: complete, reproduction only. This card is written by `make_cards.py` from the module's result files; do not edit it by hand.
 
 How far an automated upper-arm blood pressure cuff reads from a mercury device in the same person, and whether the distance is the same in every group.
 
@@ -37,7 +37,7 @@ Unclear: Non-Hispanic Asian, Non-Hispanic Black, other or multiracial, 4 or more
 American Indian and Alaska Native adults and Native Hawaiian and Pacific Islander adults are inside "other or multiracial". Rural adults are not marked. Children are not included.
 
 ## Limits and corrections
-- Reproduction only: no other open dataset found has both kinds of reading.
+- Reproduction only. In open data on another device its main findings did not carry over: they hold for this device and this survey only (see the module's README).
 - The share of high readings that are truly high (precision) is not given: the source does not report it.
 - Corrected twice: which cuff the text speaks about (2026-12-24) and the group labels (2026-12-29).
 

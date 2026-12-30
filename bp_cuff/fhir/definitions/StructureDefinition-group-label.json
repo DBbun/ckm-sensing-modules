@@ -6,7 +6,7 @@
   "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Two labels for one population group</div>"
  },
  "url": "https://dbbun.com/fhir/StructureDefinition/group-label",
- "version": "0.4.0",
+ "version": "0.4.1",
  "name": "GroupLabel",
  "title": "Fairness and consistency labels of a group",
  "status": "draft",

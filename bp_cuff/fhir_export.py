@@ -29,7 +29,7 @@ import message_test  # noqa: E402
 OUT = os.path.join(HERE, "fhir")
 NS = uuid.UUID("0b0b7a0e-3c55-4b43-9d0c-6f5a7f2f9e07")
 BASE = "https://dbbun.com/fhir/"
-VERSION = "0.4.0"
+VERSION = "0.4.1"
 LOINC, UCUM = "http://loinc.org", "http://unitsofmeasure.org"
 HL7 = "http://terminology.hl7.org/CodeSystem/"
 HTEST = {"system": HL7 + "v3-ActReason", "code": "HTEST", "display": "test health data"}

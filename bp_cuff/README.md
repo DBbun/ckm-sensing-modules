@@ -1,10 +1,10 @@
-# Module 7: automated upper-arm cuff vs mercury sphygmomanometer (v0.3, complete, reproduction only)
+# Module 7: automated upper-arm cuff vs mercury sphygmomanometer (v0.4.1, complete, reproduction only)
 
 DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assistance (Claude Code: claude-opus-5-5 for v0.1, claude-opus-5-6 for v0.2 and v0.3); Uri Kartoun reviews.
 
 **Start here:** `report/module7_report.pdf`, two pages.
 
-**Complete, not validated.** Every part of a finished module exists and is made by one command (`build_module.py`; the list is in `module.json`). There is no independent check, because no other open dataset has both kinds of reading, and nothing here says how a home cuff performs. Rules, and what did not go by them: `complete_module_protocol.md`. Version 0.3 corrects an error: see "By the automated device's own cuff".
+**Complete, not validated.** Every part of a finished module exists and is made by one command (`build_module.py`; the list is in `module.json`). In open data on another device and other people (247 clinic patients; OSC-AUS-BPM, doi:10.5281/zenodo.20627164), none of its five main findings held: three were contradicted, two undecided. So they hold for this device and this survey only, and nothing here says how a home cuff performs. Rules, and what did not go by them: `complete_module_protocol.md`. Version 0.3 corrects an error: see "By the automated device's own cuff".
 
 **Why this module.** Home blood-pressure cuffs are automated oscillometric devices. Before a home cuff reading enters a CKM model, it should be known how close it is to a reference reading, and whether the gap is the same in every group. NHANES 2017-2018 measured the same adults with both methods, in random order. The data are public.
 
@@ -14,7 +14,7 @@ DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assista
 
 Devices in the source: Omron HEM-907XL (automated, health technician) and a mercury sphygmomanometer (physician), 3 readings each.
 
-**Evidence.** A reproduction on the source's own public data: real data, but not an independent check (a rerun on data the source did not use). NHANES stopped mercury readings after 2017-2018, and no other open dataset found so far has paired automated and reference readings in a general population. The module still runs checks 1-5; check 5 asks whether the automated cuff's gap is the same across groups, which the source reports only in part.
+**Evidence.** A reproduction on the source's own public data: real data, but not an independent check (a rerun on data the source did not use). NHANES stopped mercury readings after 2017-2018, and no other open dataset found so far has paired automated and mercury readings in a general population. The module still runs checks 1-5; check 5 asks whether the automated cuff's gap is the same across groups, which the source reports only in part.
 
 ## Files
 | File | Role |
