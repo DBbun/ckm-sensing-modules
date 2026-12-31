@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.12, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.13, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -40,10 +40,16 @@ adults): 114 of 118 printed values are matched or close. The home cuff read 3.6 
 six of eight group labels are insufficient evidence. It says nothing about US homes, and not all of a difference is device error.
 Up to version 0.9, `bp_cuff` said that no other open dataset had both kinds of reading. That was wrong and is corrected.
 
-[`ai_ready`](ai_ready/) (new in version 0.12) turns the public files behind `bp_cuff` into one dataset prepared for machine learning, measured against the seven
+[`ai_ready`](ai_ready/) (version 0.12) turns the public files behind `bp_cuff` into one dataset prepared for machine learning, measured against the seven
 AI-ready criteria on SCHARE's slides (July 2026): 5,533 adults, a reason for every empty value, nothing filled in, a data dictionary, and 12 known biases, each with
 what was done about it (1 corrected, 2 in part, 9 not). The tables are not in this repository; one script makes them from the CDC files, byte for byte (tested on one computer), and the main results of `bp_cuff`
 come out of them alone. SCHARE has not reviewed it, and no model was trained on it.
+
+[`ai_ready_steps`](ai_ready_steps/) (new in version 0.13) does the same for a wearable: the wrist monitor behind the independent check of `steps_mortality`, 7,149 adults
+with nine possible days each. Every day says whether it counts, or why not. On 1,315 days there is not one waking minute with the monitor on; steps are empty there, not 0.
+From 12.6% (non-Hispanic White) to 22.7% (non-Hispanic Asian) of adults are not in the main sample. 14 known biases: 1 corrected, 2 in part, 11 not. The tables are not in this
+repository; one script makes them, and the main results of the independent check come out of them alone. It is a research monitor, not a consumer watch. SCHARE has not reviewed it, and
+no prediction model was trained on it.
 
 [`label_audit`](label_audit/) holds the correction of version 0.8 (below): the rules, the code, and every label before and after.
 
@@ -107,7 +113,7 @@ Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/` and the `synt
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
 (non-commercial use only); OSC-AUS-BPM v2 (Kauzlaričová et al., Zenodo, 2026) is under CC BY 4.0; the home cuff data (Lucinde et al., Harvard Dataverse, 2026,
-doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only). `open_cuffs` has no `fetch.py`: download its files from those records. `ai_ready` uses the files of `bp_cuff/fetch.py`.
+doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only). `open_cuffs` has no `fetch.py`: download its files from those records. `ai_ready` uses the files of `bp_cuff/fetch.py`; the README of `ai_ready_steps` gives the three commands that download and prepare its files.
 
 ## Requirements
 

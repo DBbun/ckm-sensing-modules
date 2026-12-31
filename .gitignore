@@ -8,5 +8,6 @@ __pycache__/
 !engine_built/*/synthetic/*.csv
 !module_cards/cde_map.csv
 !ai_ready/data_dictionary.csv
+!ai_ready_steps/data_dictionary.csv
 *.pkl
 data/

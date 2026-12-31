@@ -1,0 +1,5 @@
+file	bytes	sha256	url
+PAXHD_G.xpt	385280	3b439c38e389c41245202301a33f14dd0942803449202f9c2514d10cb27390be	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/PAXHD_G.xpt
+PAXDAY_G.xpt	6486720	2c2ffafe0896de13658233576661eaf6addc81109aee2b28b2018b940e752079	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/PAXDAY_G.xpt
+PAXHD_H.xpt	438800	4a2d7b6a2f0b038ceaaf718bbb65ffeea62a31d1543b2b657458bc6b5127f7f9	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAXHD_H.xpt
+PAXDAY_H.xpt	7318800	a2938ac350d077091207de706c848461e282984747c83c1f07070f9a04a849f6	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAXDAY_H.xpt

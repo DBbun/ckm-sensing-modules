@@ -1,0 +1,90 @@
+table,name,data type,description,allowed values,minimum,maximum,personal data,required,SCHARE core element,made from
+people,person_id,whole number,Survey participant number,,62161,83731,no,yes,no,"SEQN; public, not a name or address"
+people,dataset_version,text,Version of this dataset,1.0.0,,,no,yes,no,set by the code
+people,survey_cycle,text,Survey years,2011-2012; 2013-2014,,,no,yes,no,file name
+people,survey_weight,decimal,"Number of US adults this person stands for, both cycles together (people)",,0,1000000,no,yes,no,WTMEC2YR / 2
+people,survey_stratum,whole number,Sampling stratum,,90,118,no,yes,no,SDMVSTRA
+people,survey_unit,whole number,Sampling unit in the stratum,,1,3,no,yes,no,SDMVPSU
+people,in_main_sample,whole number,"At least one valid day, and follow-up known",0; 1,0,1,no,yes,no,"days table, linked mortality file"
+people,split,text,"Part for training, validation or test",train; validation; test,,,no,yes,no,"whole sampling units, fixed random order"
+people,age,whole number,Age. SCHARE core element Age (years),,40,80,no,yes,yes,RIDAGEYR; 80 means 80 or over
+people,ageunit,text,SCHARE core element Age Units,Years,,,no,yes,yes,always Years
+people,age_topcoded_flag,whole number,Age is 80 or over,0; 1,0,1,no,yes,no,RIDAGEYR
+people,sex,text,"Sex, as asked in the survey",male; female,,,no,yes,no,RIAGENDR
+people,sexatbirth,text,SCHARE core element Sex at Birth. Partial match: the survey did not ask about birth,Male; Female,,,no,yes,yes,RIAGENDR
+people,race_hispanic_origin,text,"Race and Hispanic origin, the survey's six groups",Mexican American; Other Hispanic; Non-Hispanic White; Non-Hispanic Black; Non-Hispanic Asian; Other or multiracial,,,no,yes,no,RIDRETH3
+people,raceeth,text,SCHARE core element Race/Ethnicity. Partial match: one answer only,"Asian or Asian American; Black or African American; Hispanic, Latino, or Spanish; White",,,no,no,yes,RIDRETH3
+people,raceeth_missing_reason,text,Why raceeth is empty,no_single_core_answer,,,no,no,no,answers and status codes of the survey
+people,education_survey,text,"Highest education, the survey's five answers","Less than 9th grade; 9th to 11th grade, or 12th without a diploma; High school graduate or GED; Some college or associate degree; College graduate or above",,,no,no,no,DMDEDUC2
+people,education_survey_missing_reason,text,Why education_survey is empty,do_not_know; refused,,,no,no,no,answers and status codes of the survey
+people,education,text,"SCHARE core element Education, only where one answer fits",Secondary/High School/Upper Secondary Education (grades 9th through 11th) without a High School diploma,,,no,no,yes,DMDEDUC2
+people,education_missing_reason,text,Why education is empty,do_not_know; no_single_core_answer; refused,,,no,no,no,answers and status codes of the survey
+people,income_to_poverty_ratio,decimal,Family income divided by the poverty line,,0,5,no,no,no,INDFMPIR; 5 means 5 or more
+people,income_to_poverty_ratio_missing_reason,text,Why income_to_poverty_ratio is empty,not_reported,,,no,no,no,answers and status codes of the survey
+people,income_topcoded_flag,whole number,Ratio is 5 or more,0; 1,0,1,no,yes,no,INDFMPIR
+people,bmi_kg_m2,decimal,Body mass index (kg/m2),,10,100,no,no,no,BMXBMI
+people,bmi_kg_m2_missing_reason,text,Why bmi_kg_m2 is empty,no_body_measures_exam; partial_body_measures_exam,,,no,no,no,answers and status codes of the survey
+people,smoking,text,Smoking,never; former; current,,,no,no,no,"SMQ020, SMQ040"
+people,smoking_missing_reason,text,Why smoking is empty,do_not_know; refused,,,no,no,no,answers and status codes of the survey
+people,alcohol,text,"Drinking, past 12 months",never; former; current,,,no,no,no,"ALQ101, ALQ110, ALQ120Q"
+people,alcohol_missing_reason,text,Why alcohol is empty,do_not_know; not_reported; refused,,,no,no,no,answers and status codes of the survey
+people,health_self_rated,text,"General health, in the person's words",excellent; very good; good; fair/poor,,,no,no,no,HSD010
+people,health_self_rated_missing_reason,text,Why health_self_rated is empty,do_not_know; not_reported,,,no,no,no,answers and status codes of the survey
+people,told_diabetes,text,Ever told of diabetes,yes; no; borderline,,,no,no,no,DIQ010
+people,told_diabetes_missing_reason,text,Why told_diabetes is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,walking_difficulty,text,Difficulty walking a quarter mile or up ten steps,yes; no; not asked,,,no,yes,no,"PFQ061B, PFQ061C; asked from age 60 on, and of younger people who reported a limitation"
+people,walking_difficulty_missing_reason,text,Why walking_difficulty is empty,,,,no,no,no,answers and status codes of the survey
+people,told_stroke,text,Ever told of stroke,yes; no,,,no,no,no,MCQ160F
+people,told_stroke_missing_reason,text,Why told_stroke is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,told_coronary_heart_disease,text,Ever told of coronary heart disease,yes; no,,,no,no,no,MCQ160C
+people,told_coronary_heart_disease_missing_reason,text,Why told_coronary_heart_disease is empty,do_not_know; refused,,,no,no,no,answers and status codes of the survey
+people,told_heart_failure,text,Ever told of heart failure,yes; no,,,no,no,no,MCQ160B
+people,told_heart_failure_missing_reason,text,Why told_heart_failure is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,told_emphysema,text,Ever told of emphysema,yes; no,,,no,no,no,MCQ160G
+people,told_emphysema_missing_reason,text,Why told_emphysema is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,told_cancer,text,Ever told of cancer,yes; no,,,no,no,no,MCQ220
+people,told_cancer_missing_reason,text,Why told_cancer is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,bronchitis,text,Chronic bronchitis,never; former; current,,,no,no,no,"MCQ160K, MCQ170K"
+people,bronchitis_missing_reason,text,Why bronchitis is empty,do_not_know,,,no,no,no,answers and status codes of the survey
+people,monitor_data,text,Monitor data exist,yes; no,,,no,yes,no,PAXSTS
+people,monitor_on_nondominant_hand,text,"Worn on the hand that is used less, as asked",yes; no,,,no,no,no,PAXHAND
+people,monitor_on_nondominant_hand_missing_reason,text,Why monitor_on_nondominant_hand is empty,hand_unknown; no_monitor_data,,,no,no,no,answers and status codes of the survey
+people,days_with_record,whole number,Days with any record (days),,0,9,no,yes,no,days table
+people,valid_days,whole number,Valid days (days),,0,7,no,yes,no,"days table, day_status"
+people,steps_main_median_per_day,decimal,"Steps a day, main algorithm (stepcount, SSL version) (steps)",,0,60000,no,no,no,median over valid days
+people,steps_main_median_per_day_missing_reason,text,Why steps_main_median_per_day is empty,no_monitor_data; no_valid_day,,,no,no,no,answers and status codes of the survey
+people,steps_second_median_per_day,decimal,"Steps a day, second algorithm (ActiLife) (steps)",,0,60000,no,no,no,median over valid days
+people,steps_second_median_per_day_missing_reason,text,Why steps_second_median_per_day is empty,no_monitor_data; no_valid_day,,,no,no,no,answers and status codes of the survey
+people,waking_wear_hours_per_day,decimal,Hours awake with the monitor on (hours),,10,24,no,no,no,mean over valid days
+people,waking_wear_hours_per_day_missing_reason,text,Why waking_wear_hours_per_day is empty,no_monitor_data; no_valid_day,,,no,no,no,answers and status codes of the survey
+people,mortality_linked,text,Could be linked to death records,yes; no,,,no,yes,no,ELIGSTAT
+people,outcome_died,text,OUTCOME: died by the end of 2019,yes; no,,,no,no,no,MORTSTAT
+people,outcome_died_missing_reason,text,Why outcome_died is empty,not_eligible_for_linkage,,,no,no,no,answers and status codes of the survey
+people,outcome_followup_months,whole number,OUTCOME: months from the interview to death or the end of 2019 (months),,0,120,no,no,no,PERMTH_INT
+people,outcome_followup_months_missing_reason,text,Why outcome_followup_months is empty,not_eligible_for_linkage,,,no,no,no,answers and status codes of the survey
+people,any_value_filled_in_flag,whole number,A value was filled in; always 0,0; 1,0,1,no,yes,no,set by the code
+people,survey_weight_for_missing,decimal,Survey weight that also makes up for adults who are not in the main sample (people),,0,10000000,no,no,no,"survey_weight times (all / main sample) in the same sex, age group and race and Hispanic origin"
+people,survey_weight_for_missing_missing_reason,text,Why survey_weight_for_missing is empty,not_in_main_sample,,,no,no,no,answers and status codes of the survey
+people,log_bmi_kg_m2,decimal,Natural logarithm of bmi_kg_m2,,2.302585093,4.605170186,no,no,no,ln(bmi_kg_m2); made because its skewness is above 1
+people,log_bmi_kg_m2_missing_reason,text,Why log_bmi_kg_m2 is empty,no_body_measures_exam; partial_body_measures_exam,,,no,no,no,answers and status codes of the survey
+days,person_id,whole number,Survey participant number,,62161,83731,no,yes,no,"SEQN; public, not a name or address"
+days,dataset_version,text,Version of this dataset,1.0.0,,,no,yes,no,set by the code
+days,day_number,whole number,Calendar day of the recording; 1 is the day of the exam,,1,9,no,yes,no,PAXDAYD
+days,day_status,text,"Whether the day counts, or why not",valid; first_or_last_day; under_24_hours_recorded; under_10_hours_awake_and_worn; no_record_for_this_day; no_monitor_data,,,no,yes,no,"minutes_recorded, waking_wear_minutes, PAXSTS"
+days,weekday,text,Day of the week,Sunday; Monday; Tuesday; Wednesday; Thursday; Friday; Saturday,,,no,no,no,PAXDAYWD
+days,weekday_missing_reason,text,Why weekday is empty,no_monitor_data; no_record_for_this_day,,,no,no,no,answers and status codes of the survey
+days,minutes_recorded,whole number,Minutes with a record (minutes),,0,1440,no,no,no,step count files
+days,minutes_recorded_missing_reason,text,Why minutes_recorded is empty,no_monitor_data; no_record_for_this_day,,,no,no,no,answers and status codes of the survey
+days,waking_wear_minutes,whole number,"Minutes awake with the monitor on, without a quality flag (minutes)",,0,1440,no,no,no,"PAXPREDM, PAXFLGSM for each minute"
+days,waking_wear_minutes_missing_reason,text,Why waking_wear_minutes is empty,no_monitor_data; no_record_for_this_day,,,no,no,no,answers and status codes of the survey
+days,sleep_wear_minutes,whole number,Minutes asleep with the monitor on (minutes),,0,1440,no,no,no,"PAXSWMD, CDC day file"
+days,sleep_wear_minutes_missing_reason,text,Why sleep_wear_minutes is empty,no_monitor_data; no_record_for_this_day,,,no,no,no,answers and status codes of the survey
+days,non_wear_minutes,whole number,Minutes with the monitor off (minutes),,0,1440,no,no,no,"PAXNWMD, CDC day file"
+days,non_wear_minutes_missing_reason,text,Why non_wear_minutes is empty,no_monitor_data; no_record_for_this_day,,,no,no,no,answers and status codes of the survey
+days,unknown_wear_minutes,whole number,Minutes that the survey could not classify (minutes),,0,1440,no,no,no,"PAXUMD, CDC day file"
+days,unknown_wear_minutes_missing_reason,text,Why unknown_wear_minutes is empty,no_monitor_data; no_record_for_this_day,,,no,no,no,answers and status codes of the survey
+days,steps_main,decimal,"Steps, main algorithm (stepcount, SSL version) (steps)",,0,80000,no,no,no,scsslsteps for each minute worn and not flagged
+days,steps_main_missing_reason,text,Why steps_main is empty,no_monitor_data; no_record_for_this_day; no_waking_wear,,,no,no,no,answers and status codes of the survey
+days,steps_second,decimal,"Steps, second algorithm (ActiLife) (steps)",,0,80000,no,no,no,actisteps for each minute worn and not flagged
+days,steps_second_missing_reason,text,Why steps_second is empty,no_monitor_data; no_record_for_this_day; no_waking_wear,,,no,no,no,answers and status codes of the survey
+days,over_30000_steps_flag,whole number,"More than 30,000 steps by either algorithm; kept",0; 1,0,1,no,yes,no,"steps_main, steps_second"

@@ -1,0 +1,23 @@
+{
+ "note": "mean and SD of the training part only; not applied to the tables",
+ "income_to_poverty_ratio": {
+  "mean": 2.6206,
+  "sd": 1.6574
+ },
+ "bmi_kg_m2": {
+  "mean": 29.4072,
+  "sd": 6.8797
+ },
+ "steps_main_median_per_day": {
+  "mean": 8399.5437,
+  "sd": 4819.722
+ },
+ "steps_second_median_per_day": {
+  "mean": 11509.3088,
+  "sd": 4417.4304
+ },
+ "waking_wear_hours_per_day": {
+  "mean": 14.9185,
+  "sd": 1.6456
+ }
+}

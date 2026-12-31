@@ -1,0 +1,439 @@
+{
+ "dataset": "DBbun steps module, AI-ready example",
+ "version": "1.0.0",
+ "source": "NHANES 2011-2014 public files; minute-level step counts, doi:10.13026/ram4-kc89",
+ "rows": {
+  "people": 7149,
+  "days": 64341
+ },
+ "columns": {
+  "people": 68,
+  "days": 21
+ },
+ "split": {
+  "train": 4534,
+  "test": 1487,
+  "validation": 1128
+ },
+ "checks": [
+  {
+   "what": "every column is in the dictionary, and only those",
+   "holds": true
+  },
+  {
+   "what": "every value is allowed ",
+   "holds": true
+  },
+  {
+   "what": "every empty value has a reason, and no other has ",
+   "holds": true
+  },
+  {
+   "what": "no sampling unit in two parts of the split",
+   "holds": true
+  },
+  {
+   "what": "second weights add up to the first in every cell",
+   "holds": true
+  },
+  {
+   "what": "nine rows for each person",
+   "holds": true
+  },
+  {
+   "what": "medians in the people table come out of the days table",
+   "holds": true
+  },
+  {
+   "what": "minutes recorded each day equal the CDC day file",
+   "holds": true
+  },
+  {
+   "what": "no steps without a waking minute of wear",
+   "holds": true
+  },
+  {
+   "what": "nothing filled in",
+   "holds": true
+  },
+  {
+   "what": "a second build gives the same bytes",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: examined 7149, module 7149",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: with_monitor_data 6277, module 6277",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: with_a_valid_day 6099, module 6099",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: main_sample 6088, module 6088",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: deaths 802, module 802",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: mean steps, scsslsteps 8626, module 8626",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: scsslsteps, matched, middle [0.489, 0.409, 0.585], module [0.489, 0.409, 0.585]",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: scsslsteps, matched, high [0.372, 0.28, 0.495], module [0.372, 0.28, 0.495]",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: scsslsteps, as_printed, middle [0.514, 0.433, 0.609], module [0.514, 0.433, 0.609]",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: scsslsteps, as_printed, high [0.434, 0.334, 0.565], module [0.434, 0.334, 0.565]",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: mean steps, actisteps 11584, module 11584",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: actisteps, matched, middle [0.644, 0.54, 0.767], module [0.644, 0.54, 0.767]",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: actisteps, matched, high [0.492, 0.374, 0.648], module [0.492, 0.374, 0.648]",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: actisteps, as_printed, middle [0.594, 0.474, 0.744], module [0.594, 0.474, 0.744]",
+   "holds": true
+  },
+  {
+   "what": "from the tables alone: actisteps, as_printed, high [0.396, 0.275, 0.571], module [0.396, 0.275, 0.571]",
+   "holds": true
+  }
+ ],
+ "main_numbers": {
+  "examined": 7149,
+  "with_monitor_data": 6277,
+  "with_a_valid_day": 6099,
+  "main_sample": 6088,
+  "deaths": 802,
+  "mean steps, scsslsteps": 8626,
+  "scsslsteps, matched, middle": [
+   0.489,
+   0.409,
+   0.585
+  ],
+  "scsslsteps, matched, high": [
+   0.372,
+   0.28,
+   0.495
+  ],
+  "scsslsteps, as_printed, middle": [
+   0.514,
+   0.433,
+   0.609
+  ],
+  "scsslsteps, as_printed, high": [
+   0.434,
+   0.334,
+   0.565
+  ],
+  "mean steps, actisteps": 11584,
+  "actisteps, matched, middle": [
+   0.644,
+   0.54,
+   0.767
+  ],
+  "actisteps, matched, high": [
+   0.492,
+   0.374,
+   0.648
+  ],
+  "actisteps, as_printed, middle": [
+   0.594,
+   0.474,
+   0.744
+  ],
+  "actisteps, as_printed, high": [
+   0.396,
+   0.275,
+   0.571
+  ]
+ },
+ "with_the_second_weight": {
+  "examined": 7149,
+  "with_monitor_data": 6277,
+  "with_a_valid_day": 6099,
+  "main_sample": 6088,
+  "deaths": 802,
+  "mean steps, scsslsteps": 8648,
+  "scsslsteps, matched, middle": [
+   0.491,
+   0.41,
+   0.587
+  ],
+  "scsslsteps, matched, high": [
+   0.373,
+   0.28,
+   0.496
+  ]
+ },
+ "facts": {
+  "not_in_main_sample": {
+   "All": 14.8,
+   "Men": 15.7,
+   "Women": 14.0,
+   "40-59": 15.0,
+   "60-69": 14.2,
+   "70+": 15.1,
+   "NH White": 12.6,
+   "NH Black": 12.9,
+   "NH Asian": 22.7,
+   "Mexican American": 17.7,
+   "Other": 15.9,
+   "Income < 1.3": 14.6,
+   "Income 3.5+": 15.0,
+   "Difficulty walking": 13.3
+  },
+  "fewer_than_4_valid_days": {
+   "All": 19.4,
+   "Men": 20.5,
+   "Women": 18.4,
+   "40-59": 20.1,
+   "60-69": 17.5,
+   "70+": 19.9,
+   "NH White": 17.0,
+   "NH Black": 18.7,
+   "NH Asian": 26.4,
+   "Mexican American": 21.1,
+   "Other": 20.4,
+   "Income < 1.3": 19.8,
+   "Income 3.5+": 18.1,
+   "Difficulty walking": 18.5
+  },
+  "no_monitor_data": {
+   "All": 12.2,
+   "Men": 12.9,
+   "Women": 11.6,
+   "40-59": 12.6,
+   "60-69": 11.9,
+   "70+": 11.7,
+   "NH White": 9.9,
+   "NH Black": 10.0,
+   "NH Asian": 20.2,
+   "Mexican American": 15.9,
+   "Other": 12.9,
+   "Income < 1.3": 11.3,
+   "Income 3.5+": 12.9,
+   "Difficulty walking": 9.9
+  },
+  "balance": {
+   "income below 1.3": {
+    "everybody": 20.4,
+    "main_sample": 20.2,
+    "main_sample_second_weight": 20.4
+   },
+   "difficulty walking": {
+    "everybody": 11.3,
+    "main_sample": 11.5,
+    "main_sample_second_weight": 11.5
+   },
+   "fair or poor health": {
+    "everybody": 20.5,
+    "main_sample": 20.1,
+    "main_sample_second_weight": 20.2
+   }
+  },
+  "weight_factor": {
+   "lowest": 1.11,
+   "highest": 1.45
+  },
+  "cells": 30,
+  "day_status": {
+   "valid": 38869,
+   "first_or_last_day": 12352,
+   "no_monitor_data": 7848,
+   "under_10_hours_awake_and_worn": 4352,
+   "no_record_for_this_day": 725,
+   "under_24_hours_recorded": 195
+  },
+  "days_without_waking_wear": 1315,
+  "days_over_30000_steps": 173,
+  "dominant_hand": 79,
+  "median_steps_valid_days": {
+   "main": 7742,
+   "second": 11076
+  },
+  "wake_minutes_equal_cdc_day_file": 96.8,
+  "days_whose_validity_would_change": "under 11",
+  "age_80_or_over": 658,
+  "income_5_or_more": 1260,
+  "income_empty": 8.7,
+  "other_or_multiracial": 151,
+  "health_empty": 9.1,
+  "walking_not_asked": 52.5,
+  "education_core_filled": 14.4,
+  "raceeth_filled": 97.9
+ },
+ "skewness": {
+  "bmi_kg_m2": 1.36,
+  "steps_main_median_per_day": 0.94,
+  "steps_second_median_per_day": 0.69,
+  "waking_wear_hours_per_day": -0.28
+ },
+ "missing_reasons": {
+  "people.raceeth": {
+   "no_single_core_answer": 151
+  },
+  "people.education_survey": {
+   "do_not_know": "under 11",
+   "refused": "under 11"
+  },
+  "people.education": {
+   "no_single_core_answer": 6111,
+   "do_not_know": "under 11",
+   "refused": "under 11"
+  },
+  "people.income_to_poverty_ratio": {
+   "not_reported": 622
+  },
+  "people.bmi_kg_m2": {
+   "no_body_measures_exam": 72,
+   "partial_body_measures_exam": 53
+  },
+  "people.smoking": {
+   "do_not_know": "under 11",
+   "refused": "under 11"
+  },
+  "people.alcohol": {
+   "not_reported": 685,
+   "do_not_know": 17,
+   "refused": "under 11"
+  },
+  "people.health_self_rated": {
+   "not_reported": 651,
+   "do_not_know": "under 11"
+  },
+  "people.told_diabetes": {
+   "do_not_know": "under 11"
+  },
+  "people.walking_difficulty": {},
+  "people.told_stroke": {
+   "do_not_know": "under 11"
+  },
+  "people.told_coronary_heart_disease": {
+   "do_not_know": 32,
+   "refused": "under 11"
+  },
+  "people.told_heart_failure": {
+   "do_not_know": 21
+  },
+  "people.told_emphysema": {
+   "do_not_know": "under 11"
+  },
+  "people.told_cancer": {
+   "do_not_know": "under 11"
+  },
+  "people.bronchitis": {
+   "do_not_know": 13
+  },
+  "people.monitor_on_nondominant_hand": {
+   "no_monitor_data": 872,
+   "hand_unknown": "under 11"
+  },
+  "people.steps_main_median_per_day": {
+   "no_monitor_data": 872,
+   "no_valid_day": 178
+  },
+  "people.steps_second_median_per_day": {
+   "no_monitor_data": 872,
+   "no_valid_day": 178
+  },
+  "people.waking_wear_hours_per_day": {
+   "no_monitor_data": 872,
+   "no_valid_day": 178
+  },
+  "people.outcome_died": {
+   "not_eligible_for_linkage": 14
+  },
+  "people.outcome_followup_months": {
+   "not_eligible_for_linkage": 14
+  },
+  "people.survey_weight_for_missing": {
+   "not_in_main_sample": 1061
+  },
+  "days.weekday": {
+   "no_monitor_data": 7848,
+   "no_record_for_this_day": 725
+  },
+  "days.minutes_recorded": {
+   "no_monitor_data": 7848,
+   "no_record_for_this_day": 725
+  },
+  "days.waking_wear_minutes": {
+   "no_monitor_data": 7848,
+   "no_record_for_this_day": 725
+  },
+  "days.sleep_wear_minutes": {
+   "no_monitor_data": 7848,
+   "no_record_for_this_day": 725
+  },
+  "days.non_wear_minutes": {
+   "no_monitor_data": 7848,
+   "no_record_for_this_day": 725
+  },
+  "days.unknown_wear_minutes": {
+   "no_monitor_data": 7848,
+   "no_record_for_this_day": 725
+  },
+  "days.steps_main": {
+   "no_monitor_data": 7848,
+   "no_waking_wear": 1315,
+   "no_record_for_this_day": 725
+  },
+  "days.steps_second": {
+   "no_monitor_data": 7848,
+   "no_waking_wear": 1315,
+   "no_record_for_this_day": 725
+  }
+ },
+ "sha256": {
+  "people": "a91654566a8aacce0d44f4c5510cd4ff8511b930e7a1b5138066e5cdd5bfbf09",
+  "days": "8e700ded910ccd7dd2ddf2b3827c844a87d19503c09d5d5930ab55f64fb627a2"
+ },
+ "source_sha256": {
+  "DEMO_G.xpt": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d",
+  "DEMO_H.xpt": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+  "BMX_G.xpt": "4814bfc3047ed400b9d43d285f8c3ea7c940ac6489404a9b699579715d158ec3",
+  "BMX_H.xpt": "fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442",
+  "SMQ_G.xpt": "69f2375f036a815082b1e97110e79c505b91e0985c61696f8eaacf94828115dc",
+  "SMQ_H.xpt": "86d74bb8842ce6d60350944417cbd3e9ee39dd5a9fa1bda33426f276b673861f",
+  "ALQ_G.xpt": "5f06ba3506f9d69cedffa0380ad0cecbc15df2d6d9b7a3644ac3e2678aaac5e5",
+  "ALQ_H.xpt": "174e4dd21e05f81df8bc786a6e76253a2cdc07503cd7cde4c7dd1c1b9d3e3098",
+  "DIQ_G.xpt": "a9d5475e0cd66d6a7bc30230345ed0172a9abcbc0a7a4145a35025c827a52a87",
+  "DIQ_H.xpt": "c74c7ccef65e6997dfac1db1e73bc3f63dec67c70b2e322ffc14f14ce27429a9",
+  "MCQ_G.xpt": "7538eb86c72b81fd5e76b56120fcb068ed38149d44650e9e750670ad58658d52",
+  "MCQ_H.xpt": "5c83210e6e1fe929282621322ed0f94d95cdb0a37ccaff36f703ab0b2e7b9dc6",
+  "HSQ_G.xpt": "1f37f1c2c24a7498806713500d7f197e3166040ed78d08619c1e858d751aadf3",
+  "HSQ_H.xpt": "c92493d52a14c527509f4ca2a06d40ac4c748d9c2b5f8f35a68a338dbee3e071",
+  "PFQ_G.xpt": "453ef39e77298921ff9d192cb03d40412e79100edd970e2bda13cf8e95937a10",
+  "PFQ_H.xpt": "f0f396ecc38899933d447ca7b3060cdcb6d8f88c44adfc0a4fcf303d84d2bb9a",
+  "days_2011_2014.pkl": "d9a9128a7fa35d7d23bf3d2e209988544dc7c8cbe49306a5865eed0e1657e243",
+  "NHANES_2011_2012_MORT_2019_PUBLIC.dat": "ff98b6c87172643426b1c6d20f76495592bebd618ea18f742d98a44b84456b30",
+  "NHANES_2013_2014_MORT_2019_PUBLIC.dat": "588acea1d4cdf47a14cc9a35bd56e372739b8788d63ca0af98bf954c70c29905",
+  "PAXHD_G.xpt": "3b439c38e389c41245202301a33f14dd0942803449202f9c2514d10cb27390be",
+  "PAXHD_H.xpt": "4a2d7b6a2f0b038ceaaf718bbb65ffeea62a31d1543b2b657458bc6b5127f7f9",
+  "PAXDAY_G.xpt": "2c2ffafe0896de13658233576661eaf6addc81109aee2b28b2018b940e752079",
+  "PAXDAY_H.xpt": "a2938ac350d077091207de706c848461e282984747c83c1f07070f9a04a849f6"
+ }
+}
