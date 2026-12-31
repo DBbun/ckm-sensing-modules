@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.13, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.14, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -15,6 +15,7 @@ Challenge. Not a medical device; no clinical advice.
 | [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 and 2011-2014 step counts and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial), then an independent check on 6,088 adults the source did not use (NHANES 2011-2014, wrist monitor) |
 | [`cgm_gmi`](cgm_gmi/) | Bergenstal et al., Diabetes Care 2018 (PMID 30224348); Battelino et al., Diabetes Care 2019 (PMID 31177185): GMI and time in range | BIG IDEAs and CGMacros (PhysioNet, open access) | A rerun on open data the sources did not use |
 | [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (its findings did not carry over to another device: see [`open_cuffs`](open_cuffs/)). Complete end to end: synthetic people, scenarios, FHIR export and a two-page [report](bp_cuff/report/module7_report.pdf) |
+| [`resting_hr`](resting_hr/) (new in version 0.14) | Speed et al., PLOS Digit Health 2023 (PMID 37115739) and Quer et al., PLoS One 2020 (PMID 32023264): resting heart rate from a smartwatch | LifeSnaps (Zenodo) and CGMacros (PhysioNet, open access) | A rerun on two groups of people the sources did not study. **Prototype that does not meet DBbun's own release rule:** 5 of 8 claims hold in the larger group, 3 are not certain, none is contradicted |
 
 **Built by the engine.** The modules above were built by hand with AI coding help. [`engine_built/`](engine_built/) holds three that DBbun's
 engine made from a published study with one command, with no file edited by hand: activity at ages 6 to 19 (Belcher et al., 2010, PMID 21084930),
@@ -29,8 +30,12 @@ never arrive change it a little. Delays, absences and wrong messages are simulat
 
 Each module folder has its own README with the results, the known differences from the source, and how to run it.
 
-[`module_cards`](module_cards/) (new in version 0.9) has a one-page card for each module: what it is for and not for, its data, results by group and limits.
+[`module_cards`](module_cards/) (version 0.9) has a one-page card for each module: what it is for and not for, its data, results by group and limits.
 It also shows, value by value, which fields of the simulated people match the NIH-endorsed SCHARE/PhenX Core Common Data Elements, and which cannot.
+
+[`resting_hr`](resting_hr/) computes a daily resting heart rate from a Fitbit Sense by an open rule. On the same dates the maker's own number is 11.2 beats a minute higher
+(95% CI 10.6 to 11.8; 70 people). These are two definitions, not an error of the watch, but they must not be mixed. The data have no outside reference, so accuracy was not tested. One of the two
+open datasets had a fault: in 26 of 71 people the clock of the heart rate was off by whole hours on some or all dates. It is found and corrected from steps, activity and sleep.
 
 [`open_cuffs`](open_cuffs/) holds two checks on open data. **Part B (version 0.10)** asks whether the findings of `bp_cuff` hold with another automated device in other people: 247 patients
 of one cardiology clinic, with a cardiologist listening during the same deflation (open data, doi:10.5281/zenodo.20627164). None of the five held: three were
@@ -45,7 +50,7 @@ AI-ready criteria on SCHARE's slides (July 2026): 5,533 adults, a reason for eve
 what was done about it (1 corrected, 2 in part, 9 not). The tables are not in this repository; one script makes them from the CDC files, byte for byte (tested on one computer), and the main results of `bp_cuff`
 come out of them alone. SCHARE has not reviewed it, and no model was trained on it.
 
-[`ai_ready_steps`](ai_ready_steps/) (new in version 0.13) does the same for a wearable: the wrist monitor behind the independent check of `steps_mortality`, 7,149 adults
+[`ai_ready_steps`](ai_ready_steps/) (version 0.13) does the same for a wearable: the wrist monitor behind the independent check of `steps_mortality`, 7,149 adults
 with nine possible days each. Every day says whether it counts, or why not. On 1,315 days there is not one waking minute with the monitor on; steps are empty there, not 0.
 From 12.6% (non-Hispanic White) to 22.7% (non-Hispanic Asian) of adults are not in the main sample. 14 known biases: 1 corrected, 2 in part, 11 not. The tables are not in this
 repository; one script makes them, and the main results of the independent check come out of them alone. It is a research monitor, not a consumer watch. SCHARE has not reviewed it, and
@@ -112,7 +117,7 @@ Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/` and the `synt
 
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
-(non-commercial use only); OSC-AUS-BPM v2 (Kauzlaričová et al., Zenodo, 2026) is under CC BY 4.0; the home cuff data (Lucinde et al., Harvard Dataverse, 2026,
+(non-commercial use only); LifeSnaps version 4 (Yfantidou et al., Zenodo, 2022, doi:10.5281/zenodo.7229547) is under CC BY 4.0, and its authors ask users to follow a code of conduct (no attempt to identify anyone, no advertising); OSC-AUS-BPM v2 (Kauzlaričová et al., Zenodo, 2026) is under CC BY 4.0; the home cuff data (Lucinde et al., Harvard Dataverse, 2026,
 doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only). `open_cuffs` has no `fetch.py`: download its files from those records. `ai_ready` uses the files of `bp_cuff/fetch.py`; the README of `ai_ready_steps` gives the three commands that download and prepare its files.
 
 ## Requirements

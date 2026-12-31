@@ -172,6 +172,33 @@ def steps():
         made="Code written by Claude Code (claude-opus-5-5, claude-opus-5-6); no language model runs inside the module.")
 
 
+def heart():
+    d, r = J("resting_hr/results/lifesnaps.json"), J("resting_hr/results/rerun.json")
+    a, b, k = d["main"], r["main"], d["maker"]["minus_open_rule"]
+    n = lambda m, v: N(sum(c["verdict"] == v for c in m["claims"]))                                 # noqa: E731
+    g, words = a["groups"], {"consistent": 0, "gap stated": 0, "insufficient evidence": 0}
+    for x in g:
+        words[x["label"]] += 1
+    s4, s3, real = a["claims"][3], a["claims"][2], d["real_nights"]["S3"]
+    return dict(
+        title="Resting heart rate from a consumer smartwatch", version="0.2.0", status="prototype; does not meet DBbun's release rule", folder="resting_hr",
+        what="A daily resting heart rate from a smartwatch by an open, published rule, and how far it lies from the number the maker shows.",
+        use=["To compute the same number from any watch that gives heart rate and activity every minute.", "To see how much the number depends on the formula and on nights without the watch."],
+        dont=["Not for judging one person's heart, and not an alarm.", "Not a test of accuracy: these data have no outside reference.", "Not for mixing the maker's number with the open one: they are two definitions."],
+        data=f"Fitbit Sense in both. LifeSnaps, open on Zenodo: {N(a['people'])} volunteers in Europe, {N(a['valid_dates'])} valid dates. CGMacros, open on PhysioNet: {N(b['people'])} adults in California, {N(b['valid_dates'])} valid dates; non-commercial use only.",
+        source="Speed et al., 2023, PMC10146540, and Quer et al., 2020, PMC7001906",
+        results=[f"LifeSnaps: {n(a, 'holds')} of {N(len(a['claims']))} published claims hold, {n(a, 'not certain')} are unclear, {n(a, 'does not hold')} are contradicted. CGMacros: {n(b, 'holds')}, {n(b, 'not certain')} and {n(b, 'does not hold')}.",
+                 f"The maker's number is {ci(k, 1, 'value')} beats a minute above the open rule, for the same {N(k['n'])} people and dates.",
+                 f"Leaving out the nights raises the open rule's number by {ci(a['night_missing']['change'], 1, 'value')} beats (LifeSnaps) and {ci(b['night_missing']['change'], 1, 'value')} (CGMacros).",
+                 f"Unclear, and in the source's abstract: that most lowest values fall between 03:00 and 07:00 ({N(s4['value'])}%, {N(s4['lo'])} to {N(s4['hi'])}), and that the rate is lower at night than by day ({ci(s3, 1, 'value')} with fixed night hours; {ci(real, 1, 'value')} with the logged sleep)."],
+        groups=[f"**The change when the night is missing (limit 2 beats), the maker's number minus the open rule (limit 2 beats) and the dates dropped by a 20-hour rule (limit 5 points)**, LifeSnaps, by sex, age and body mass index ({N(len(g))} labels): {N(words['consistent'])} consistent, {N(words['gap stated'])} gap, {N(words['insufficient evidence'])} unclear."],
+        unclear=f"Consistent: the two age groups, for the first two measures. CGMacros: all {N(len(b['groups']))} labels are unclear.",
+        missing="LifeSnaps does not record race, ethnicity, skin tone or health conditions; people were recruited around universities, and just over half are under 30. CGMacros does not record skin tone.",
+        limits=["One maker and one model of watch.", f"In {N(d['clock']['people_with_a_shifted_date'])} people of LifeSnaps the clock of the heart rate was off by whole hours on some or all dates; it was corrected by a rule written before the run, from steps, activity and sleep.",
+                "The authors of the open rule worked for the owner of the watch's maker, which paid for their study.", "No simulated people and no standard export yet."],
+        made="Code written by Claude Code (claude-opus-5-6); no language model runs inside the module.")
+
+
 # ---------------------------------------------------------------- the three modules made by the engine
 def engine(folder, title, what, use, dont, data, limits, extra):
     m, r5, v = J(f"{folder}/module.json"), J(f"{folder}/results/check5.json"), J(f"{folder}/results/check3.json")
@@ -225,7 +252,7 @@ def week():
         lambda r: [f"All adults: {s(r, 0)} MIMS units on a weekday, {s(r, 1)} at a weekend."])
 
 
-CARDS = {"steps_mortality": steps, "bp_cuff": cuff, "cgm_gmi": gmi, "activity_youth_6_19": youth, "movement_wrist_age_sex": agesex, "movement_wrist_week": week}
+CARDS = {"steps_mortality": steps, "bp_cuff": cuff, "cgm_gmi": gmi, "resting_hr": heart, "activity_youth_6_19": youth, "movement_wrist_age_sex": agesex, "movement_wrist_week": week}
 SECTIONS = ["What it is for", "What it is not for", "Data", "Main results", "Results by group", "Who is not in the data", "Limits and corrections", "Fields that match SCHARE's core data elements", "How it was made"]
 
 
@@ -251,7 +278,7 @@ def card(folder):
 
 # Numbers that may stand in a card without coming from a result file: years, ages, limits that define a measure, published values of the source, identifiers.
 TYPED = {"95", "2 mm", "1.25", "0.5 points", "130/80", "140/90", "of 100", "30 people", "11 people", "4 valid", "7 days", "8 to 10 days", "8,000 against 4,000", "0.49", "28%",
-         "ages 6 to 19", "ages 16 to 19", "aged 20", "30 to 39", "20 to 29", "adults 40 and over", "below 1 in", "limit 5 points", "HEM-907", "Dexcom G6", "HbA1c", "100 people", "100 who", "from age 3,", "from age 20 it is 19.3%", "4 valid days"}
+         "ages 6 to 19", "ages 16 to 19", "aged 20", "30 to 39", "20 to 29", "adults 40 and over", "below 1 in", "limit 5 points", "HEM-907", "Dexcom G6", "HbA1c", "100 people", "100 who", "03:00 and 07:00", "2 beats", "20-hour", "5 points", "under 30", "from age 3,", "from age 20 it is 19.3%", "4 valid days"}
 PATTERNS = [r"PMC\d+", r"PMID \d+", r"NHANES \d{4}-\d{4}", r"\b20\d\d-\d\d-\d\d\b", r"\b20(03|05|11|17|18|19|20|21|22)\b(-20\d\d)?", r"claude-opus-5-[56]", r"2003.06|2011.2014", r"activity_youth_6_19"]
 
 

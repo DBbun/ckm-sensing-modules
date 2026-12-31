@@ -1,0 +1,686 @@
+{
+ "module": "4. Resting heart rate from a consumer smartwatch",
+ "label": "real people, open data; aggregates only",
+ "check2": {
+  "people_45": true,
+  "groups_as_published": true,
+  "one_row_a_minute": true,
+  "heart_rate_30_to_220": true
+ },
+ "main": {
+  "people": 45,
+  "people_with_a_value": 44,
+  "people_with_4_values": 42,
+  "valid_dates": 383,
+  "full_dates": 443,
+  "claims": [
+   {
+    "id": "S1",
+    "claim": "Settled after 4 still minutes, by day (fall from minute 3 to 4)",
+    "source": 0.42,
+    "value": 0.23,
+    "lo": 0.124,
+    "hi": 0.335,
+    "n": 45,
+    "verdict": "holds"
+   },
+   {
+    "id": "S2",
+    "claim": "Settled after 4 still minutes, at night",
+    "source": 0.24,
+    "value": 0.41,
+    "lo": 0.249,
+    "hi": 0.578,
+    "n": 45,
+    "verdict": "not certain"
+   },
+   {
+    "id": "S3",
+    "claim": "Lowest rate: day minus night",
+    "source": 3.9,
+    "value": 1.847,
+    "lo": 0.823,
+    "hi": 2.676,
+    "n": 44,
+    "verdict": "holds"
+   },
+   {
+    "id": "S4",
+    "claim": "Lowest value between 03:00 and 06:59, %",
+    "source": 53,
+    "value": 54.716,
+    "lo": 47.959,
+    "hi": 61.446,
+    "n": 43,
+    "verdict": "not certain"
+   },
+   {
+    "id": "S5",
+    "claim": "Least minus most active quarter",
+    "source": 6.7866,
+    "value": 3.39,
+    "lo": -4.064,
+    "hi": 9.073,
+    "verdict": "not certain"
+   },
+   {
+    "id": "S6",
+    "claim": "Daytime lowest: still minus any minute",
+    "source": 0.6,
+    "value": 0.622,
+    "lo": 0.291,
+    "hi": 1.086,
+    "n": 45,
+    "verdict": "not certain"
+   },
+   {
+    "id": "Q1",
+    "claim": "Women minus men",
+    "source": null,
+    "value": 2.622,
+    "lo": -2.142,
+    "hi": 7.375,
+    "verdict": "not certain"
+   },
+   {
+    "id": "Q2",
+    "claim": "Day-to-day SD over SD between people",
+    "source": 0.39350649350649347,
+    "value": 0.336,
+    "lo": 0.267,
+    "hi": 0.445,
+    "verdict": "holds"
+   }
+  ],
+  "values": [
+   {
+    "name": "Daytime lowest",
+    "source": 54.5,
+    "value": 61.23,
+    "lo": 58.97,
+    "hi": 63.59,
+    "n": 45,
+    "matched": false
+   },
+   {
+    "name": "Night lowest",
+    "source": 50.5,
+    "value": 58.83,
+    "lo": 56.5,
+    "hi": 61.32,
+    "n": 44,
+    "matched": false
+   },
+   {
+    "name": "Daily resting rate against the maker's formula",
+    "source": 65.5,
+    "value": 57.84,
+    "lo": 55.67,
+    "hi": 60.27,
+    "n": 44,
+    "matched": false
+   },
+   {
+    "name": "Day-to-day SD",
+    "source": 3.03,
+    "value": 2.43,
+    "lo": 2.1,
+    "hi": 2.78,
+    "n": 42,
+    "matched": false
+   },
+   {
+    "name": "Range within a week, median",
+    "source": 3,
+    "value": 6.0,
+    "lo": 5.0,
+    "hi": 7.0,
+    "n": 42,
+    "matched": false
+   }
+  ],
+  "formulas": [
+   {
+    "formula": "average settled, 03:00-06:59",
+    "against_open_rule": {
+     "value": 7.61,
+     "lo": 6.87,
+     "hi": 8.51,
+     "n": 44
+    }
+   },
+   {
+    "formula": "median settled, 24 hours",
+    "against_open_rule": {
+     "value": 11.32,
+     "lo": 10.51,
+     "hi": 12.24,
+     "n": 44
+    }
+   },
+   {
+    "formula": "lowest settled, day only",
+    "against_open_rule": {
+     "value": 2.82,
+     "lo": 2.31,
+     "hi": 3.34,
+     "n": 44
+    }
+   },
+   {
+    "formula": "average settled, day",
+    "against_open_rule": {
+     "value": 17.33,
+     "lo": 16.24,
+     "hi": 18.44,
+     "n": 44
+    }
+   }
+  ],
+  "night_missing": {
+   "change": {
+    "value": 2.82,
+    "lo": 2.31,
+    "hi": 3.34,
+    "n": 44
+   },
+   "people_moved_3_or_more_pct": {
+    "value": 43.18,
+    "lo": 29.55,
+    "hi": 56.82,
+    "n": 44
+   }
+  },
+  "days_needed": {
+   "within_sd": 2.67,
+   "between_sd": 7.91,
+   "one_day_reliability": 0.897,
+   "days_for_0_9": 2
+  },
+  "left_out": {
+   "days_dropped_20h_pct": {
+    "value": 17.11,
+    "lo": 10.06,
+    "hi": 24.86,
+    "n": 45
+   },
+   "days_dropped_speed_pct": {
+    "value": 13.73,
+    "lo": 7.7,
+    "hi": 20.7,
+    "n": 45
+   },
+   "people_under_4_days_pct": {
+    "value": 6.67,
+    "lo": 0.0,
+    "hi": 15.56,
+    "n": 45
+   }
+  },
+  "groups": [
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "sex",
+    "group": "Men",
+    "n": 15,
+    "value": 2.6,
+    "lo": 1.7,
+    "hi": 3.4,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "sex",
+    "group": "Women",
+    "n": 29,
+    "value": 3.0,
+    "lo": 2.3,
+    "hi": 3.6,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "origin",
+    "group": "All others",
+    "n": "<11",
+    "label": "insufficient evidence",
+    "note": "suppressed"
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "origin",
+    "group": "Hispanic or Latino",
+    "n": 34,
+    "value": 2.8,
+    "lo": 2.2,
+    "hi": 3.4,
+    "label": "insufficient evidence",
+    "label_before_correction": "consistent",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "age",
+    "group": "45-59",
+    "n": 25,
+    "value": 3.4,
+    "lo": 2.7,
+    "hi": 4.1,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "age",
+    "group": "60 and over",
+    "n": "<11",
+    "label": "insufficient evidence",
+    "note": "suppressed"
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "age",
+    "group": "Under 45",
+    "n": 11,
+    "value": 2.4,
+    "lo": 1.4,
+    "hi": 3.4,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "a1c",
+    "group": "5.7-6.4%",
+    "n": 16,
+    "value": 3.7,
+    "lo": 2.9,
+    "hi": 4.4,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "a1c",
+    "group": "6.5% and over",
+    "n": 14,
+    "value": 2.8,
+    "lo": 1.8,
+    "hi": 3.9,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "a1c",
+    "group": "Under 5.7%",
+    "n": 14,
+    "value": 1.9,
+    "lo": 1.2,
+    "hi": 2.6,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "bmi",
+    "group": "30 and over",
+    "n": 23,
+    "value": 3.1,
+    "lo": 2.3,
+    "hi": 3.9,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "bmi",
+    "group": "Under 30",
+    "n": 21,
+    "value": 2.5,
+    "lo": 1.9,
+    "hi": 3.2,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "coding",
+    "group": "Intensity levels",
+    "n": "<11",
+    "label": "insufficient evidence",
+    "note": "suppressed"
+   },
+   {
+    "measure": "change when the night is missing, beats/min",
+    "grouping": "coding",
+    "group": "METs",
+    "n": 34,
+    "value": 2.6,
+    "lo": 2.1,
+    "hi": 3.1,
+    "label": "insufficient evidence",
+    "label_before_correction": "consistent",
+    "people_needed": 30
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "sex",
+    "group": "Men",
+    "n": 16,
+    "value": 21.4,
+    "lo": 7.7,
+    "hi": 38.0,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 161
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "sex",
+    "group": "Women",
+    "n": 29,
+    "value": 14.7,
+    "lo": 7.9,
+    "hi": 23.2,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 72
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "origin",
+    "group": "All others",
+    "n": 11,
+    "value": 29.7,
+    "lo": 11.4,
+    "hi": 51.2,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 195
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "origin",
+    "group": "Hispanic or Latino",
+    "n": 34,
+    "value": 13.0,
+    "lo": 6.9,
+    "hi": 20.5,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 66
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "age",
+    "group": "45-59",
+    "n": 25,
+    "value": 8.8,
+    "lo": 4.8,
+    "hi": 13.2,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "age",
+    "group": "60 and over",
+    "n": "<11",
+    "label": "insufficient evidence",
+    "note": "suppressed"
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "age",
+    "group": "Under 45",
+    "n": 12,
+    "value": 21.9,
+    "lo": 6.7,
+    "hi": 42.1,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 161
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "a1c",
+    "group": "5.7-6.4%",
+    "n": 16,
+    "value": 14.1,
+    "lo": 3.8,
+    "hi": 28.3,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 105
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "a1c",
+    "group": "6.5% and over",
+    "n": 14,
+    "value": 11.8,
+    "lo": 6.7,
+    "hi": 16.9,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 30
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "a1c",
+    "group": "Under 5.7%",
+    "n": 15,
+    "value": 25.3,
+    "lo": 9.9,
+    "hi": 43.3,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 176
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "bmi",
+    "group": "30 and over",
+    "n": 23,
+    "value": 12.0,
+    "lo": 6.5,
+    "hi": 17.9,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 33
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "bmi",
+    "group": "Under 30",
+    "n": 22,
+    "value": 22.5,
+    "lo": 10.2,
+    "hi": 37.3,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 170
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "coding",
+    "group": "Intensity levels",
+    "n": 11,
+    "value": 21.9,
+    "lo": 3.0,
+    "hi": 45.5,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 212
+   },
+   {
+    "measure": "days dropped by the 20-hour rule, %",
+    "grouping": "coding",
+    "group": "METs",
+    "n": 34,
+    "value": 15.6,
+    "lo": 9.1,
+    "hi": 23.1,
+    "label": "insufficient evidence",
+    "label_before_correction": "insufficient evidence",
+    "people_needed": 70
+   }
+  ]
+ },
+ "without_the_intensity_files": {
+  "people": 34,
+  "claims": [
+   {
+    "id": "S1",
+    "claim": "Settled after 4 still minutes, by day (fall from minute 3 to 4)",
+    "source": 0.42,
+    "value": 0.195,
+    "lo": 0.07,
+    "hi": 0.316,
+    "n": 34,
+    "verdict": "holds"
+   },
+   {
+    "id": "S2",
+    "claim": "Settled after 4 still minutes, at night",
+    "source": 0.24,
+    "value": 0.39,
+    "lo": 0.211,
+    "hi": 0.574,
+    "n": 34,
+    "verdict": "not certain"
+   },
+   {
+    "id": "S3",
+    "claim": "Lowest rate: day minus night",
+    "source": 3.9,
+    "value": 1.764,
+    "lo": 1.053,
+    "hi": 2.442,
+    "n": 34,
+    "verdict": "holds"
+   },
+   {
+    "id": "S4",
+    "claim": "Lowest value between 03:00 and 06:59, %",
+    "source": 53,
+    "value": 51.7,
+    "lo": 44.433,
+    "hi": 58.49,
+    "n": 33,
+    "verdict": "not certain"
+   },
+   {
+    "id": "S5",
+    "claim": "Least minus most active quarter",
+    "source": 6.7866,
+    "value": 0.486,
+    "lo": -7.945,
+    "hi": 7.998,
+    "verdict": "not certain"
+   },
+   {
+    "id": "S6",
+    "claim": "Daytime lowest: still minus any minute",
+    "source": 0.6,
+    "value": 0.376,
+    "lo": 0.17,
+    "hi": 0.659,
+    "n": 34,
+    "verdict": "holds"
+   },
+   {
+    "id": "Q1",
+    "claim": "Women minus men",
+    "source": null,
+    "value": 6.979,
+    "lo": 1.693,
+    "hi": 12.058,
+    "verdict": "holds"
+   },
+   {
+    "id": "Q2",
+    "claim": "Day-to-day SD over SD between people",
+    "source": 0.39350649350649347,
+    "value": 0.319,
+    "lo": 0.248,
+    "hi": 0.439,
+    "verdict": "holds"
+   }
+  ],
+  "values": [
+   {
+    "name": "Daytime lowest",
+    "source": 54.5,
+    "value": 60.36,
+    "lo": 57.61,
+    "hi": 63.34,
+    "n": 34,
+    "matched": false
+   },
+   {
+    "name": "Night lowest",
+    "source": 50.5,
+    "value": 58.32,
+    "lo": 55.5,
+    "hi": 61.34,
+    "n": 34,
+    "matched": false
+   },
+   {
+    "name": "Daily resting rate against the maker's formula",
+    "source": 65.5,
+    "value": 57.49,
+    "lo": 54.77,
+    "hi": 60.41,
+    "n": 34,
+    "matched": false
+   },
+   {
+    "name": "Day-to-day SD",
+    "source": 3.03,
+    "value": 2.46,
+    "lo": 2.09,
+    "hi": 2.9,
+    "n": 33,
+    "matched": false
+   },
+   {
+    "name": "Range within a week, median",
+    "source": 3,
+    "value": 6.0,
+    "lo": 5.0,
+    "hi": 7.0,
+    "n": 33,
+    "matched": false
+   }
+  ],
+  "night_missing": {
+   "change": {
+    "value": 2.57,
+    "lo": 2.05,
+    "hi": 3.09,
+    "n": 34
+   },
+   "people_moved_3_or_more_pct": {
+    "value": 35.29,
+    "lo": 20.59,
+    "hi": 50.0,
+    "n": 34
+   }
+  }
+ }
+}
