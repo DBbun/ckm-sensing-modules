@@ -1,6 +1,6 @@
 {
   "module": "steps_mortality",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "built_by": "Claude Code (claude-opus-5-5), drafted for DBbun LLC; Uri Kartoun reviews",
   "note": "Intermediate representation: what the source reports, with where each number was read. Extracted by hand from the PubMed abstract (E-utilities, 2026-12-19) and the PMC full text (PMC7093766, read 2026-12-19). In the full engine a language model drafts this file and a second provider's model reviews it; here it is the hand-made reference for module 1.",
   "source": {

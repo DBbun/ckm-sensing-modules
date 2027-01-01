@@ -1,0 +1,164 @@
+{
+ "module": "1. Daily steps and mortality",
+ "version": "0.2.0",
+ "date": "2027-01-01",
+ "status": "complete, with an independent check",
+ "status_meaning": "Every part exists. All four of the source's claims hold in people it did not use, with two step algorithms; the size agrees with the source for one algorithm at the middle level and is unclear otherwise. A link, not proof of an effect. Research monitors, not phones or consumer watches.",
+ "release_rule": {
+  "check 1 passes": true,
+  "check 2 passes": true,
+  "check 4 passes": true,
+  "check 3, rerun on the source's survey": {
+   "matched": 8,
+   "of": 15
+  },
+  "check 3 misses, published": {
+   "mean_followup_years": "the people of 2003-2004, followed about two years longer, are not in the rerun",
+   "hr_8000": "likely, not shown: the rerun has one of the source's two survey cycles, without its imputed steps",
+   "hr_12000": "likely, not shown: the rerun has one of the source's two survey cycles, without its imputed steps",
+   "deaths per 1,000 person-years, 8000-11999": "likely, not shown: the rerun has one of the source's two survey cycles, without its imputed steps",
+   "deaths per 1,000 person-years, >=12000": "likely, not shown: the rerun has one of the source's two survey cycles, without its imputed steps",
+   "c_statistic_covariates": "likely: the source does not say how it computed C; here it is Harrell's, weighted, in the full sample",
+   "c_statistic_with_steps": "likely: the source does not say how it computed C; here it is Harrell's, weighted, in the full sample"
+  }
+ },
+ "independent_check": {
+  "stepcount, SSL version (main)": {
+   "people": 6088,
+   "deaths": 802,
+   "claims_that_hold": "4 of 4",
+   "size_against_the_source": {
+    "middle": "consistent",
+    "high": "insufficient evidence"
+   },
+   "check_5_labels": {
+    "consistent": 0,
+    "gap stated": 0,
+    "insufficient evidence": 16
+   }
+  },
+  "ActiLife (second)": {
+   "people": 6088,
+   "deaths": 802,
+   "claims_that_hold": "4 of 4",
+   "size_against_the_source": {
+    "middle": "insufficient evidence",
+    "high": "insufficient evidence"
+   },
+   "check_5_labels": {
+    "consistent": 2,
+    "gap stated": 0,
+    "insufficient evidence": 14
+   }
+  }
+ },
+ "conditions_set_in_advance": {
+  "30% fewer steps: at the same places the hazard ratio moves by less than 0.01 in every draw": true,
+  "no effect: the average hazard ratio is between 0.90 and 1.10": true,
+  "no effect: the interval excludes 1 in at most 3 of 20 draws": true,
+  "entry errors: check 2 fails in every draw": true,
+  "every other scenario: check 2 passes in every draw (added after the first run)": true,
+  "FHIR validator: 0 errors": true
+ },
+ "synthetic_people": {
+  "held out": {
+   "matched": 7,
+   "of": 11
+  },
+  "built from": {
+   "matched": 4,
+   "of": 4
+  }
+ },
+ "fhir_validation": {
+  "tool": "official HL7 FHIR validator 7.0.10",
+  "terminology_checking": "on",
+  "errors": 0,
+  "warnings": 12
+ },
+ "model_calls": {
+  "by_this_code": "none: no part of the module calls a language model when it runs",
+  "used_to_write_it": [
+   "Claude Code, claude-opus-5-5 (version 0.1)",
+   "Claude Code, claude-opus-5-6 (the independent check, and version 0.2)"
+  ],
+  "reviewed_by": "Uri Kartoun"
+ },
+ "parts": {
+  "code": {
+   "wear.py": "c6e72cabd8290259dd64daccac6ac606d4571bcea77e2c6af79e0b633f5a16fd",
+   "cox.py": "1a5186269f6f6ec1385b5e6a1fd8b3afa8722754afcf546da96d4b0521d33265",
+   "run.py": "83a186c44216db774c899d32fea12be4338bfba21c709ce90e3988015724fc64",
+   "check5.py": "da82ad076e61e2d8586a57e9e5f0865490bddd0265c1ae375123a5ece20c607d",
+   "independent.py": "70c9fe98e032abedfb52355b605869787645902997fe57368e66aeda24043c06",
+   "fetch.py": "561e852d4d3205d5fb705ea22c521afcdea4f40e92270f34ed7f62946d949b9f",
+   "fetch_2011_2014.py": "7a342db4912a3b9e3dbad58de7a1a28b43a01baa8453854f0d5958dc3aaab3ab",
+   "companion.py": "c76ba3cbc6043561d30eb42a5ec2f7b2e1bd890e9851aa9a5f76bfcdeb0e84cf",
+   "fhir_export.py": "2a1b3e8f9984d455662fbc930ba95d99891375fdc00f981a5ae3a8f1f0804789",
+   "make_docs.py": "e836d54a4278fb79bf0a6f62847efa9a3fd7ddf3b558de54f03658eba186f6f1",
+   "build_module.py": "03ff25cec07d21a9131a40d9bc0dcebcc6de03f24499dea4c60ab194dc1bc308"
+  },
+  "source's reported numbers, with where each was read": {
+   "source_ir.json": "9eafa35adf0345277c06b58c3c4d31f3eea3290945e1a6b5379d14dfa616f872"
+  },
+  "labeled synthetic data": {
+   "synthetic/SYNTHETIC_people.csv": "f1814196d2754929d7eb8aac5bf8724b72724c0bf0c248562bcef4fcd3c086b0"
+  },
+  "figures": {
+   "report/figure.png": "5a54801ae468c27353a1c1030386b7cc64be549419cbd736119711dc7957a74e"
+  },
+  "scenarios that rerun with other assumptions": {
+   "companion.py": "c76ba3cbc6043561d30eb42a5ec2f7b2e1bd890e9851aa9a5f76bfcdeb0e84cf",
+   "results/scenarios.json": "f3d2235e50360257c1212a3700c9f3992d485a86ab823bf3e443c950ecbd4fc4"
+  },
+  "results of every check": {
+   "results/rerun_2005_2006.json": "8280e65dc783d506b7a5a1dee5968281baa849b59931ecadd2d1482316c84b2d",
+   "results/check3.json": "c589512fa1b1fb47fda79bdbc1b74d1fbad8703b6b0569a85d9125b4111a353d",
+   "results/check5.json": "22c2f2ca8fd140237e1f4b924618cc4c0549e49ca8f9e22a304c3f96208f24f3",
+   "results/independent_2011_2014.json": "31ee30a1edb5477c156d96f3e7b23275444fa1ab69afc2c625e27fcb1cf13be4",
+   "results/diet_sensitivity.json": "b9b18c1ad7888abd3b9af23e3a5b58f8050c3444d80f05f8a55ff8575f380fdf",
+   "results/virtual_cohort.json": "5a0cd24df1b0398b2ac9e0b37399fecf5f90a878a8e4a2daa4be2c75c518065c"
+  },
+  "inputs labeled observed or assumed, results labeled projected": {
+   "results/virtual_cohort.json": "5a0cd24df1b0398b2ac9e0b37399fecf5f90a878a8e4a2daa4be2c75c518065c",
+   "synthetic/data_dictionary.csv": "32a9a88c11e93fcde9abcb329ac61df12bb452574a8f76fe1ea08d529d3db627",
+   "inputs.json": "c17375ba18ef8f4a837cea6f53f5873dd119083ebc47436531562ade95575bd8"
+  },
+  "function other code can call": {
+   "companion.py": "c76ba3cbc6043561d30eb42a5ec2f7b2e1bd890e9851aa9a5f76bfcdeb0e84cf"
+  },
+  "FHIR export, people and population results": {
+   "fhir/SYNTHETIC_people_bundle.json": "97218638fdc5c71c582f775a614b8590bbda7f15584bc0d54454cb69c85a5eb1",
+   "fhir/population_result_bundle.json": "08f10a1ee0d62d22623fe5a869f03d0518da0cc403b3d340e8c37d1df43ecf27",
+   "fhir/definitions/Measure-steps-and-mortality.json": "01f33b6af158e519a017beffe52a5a6a9af87e5e78736161eac5f2bdbd10c502",
+   "fhir/definitions/Measure-steps-and-mortality-by-group.json": "724303cf7ed073df92377348eb85e8a11552785cd28cee30142d28b0872c06a7",
+   "fhir/definitions/CodeSystem-steps-module-codes.json": "79f3adfd96cbf5bb602ec5d87b65372269e311cda320055a8bc046b424786bc9",
+   "fhir/definitions/StructureDefinition-steps-group-label.json": "d2029d6279a0b4b78a570ad71bf654ad32c359c7b2823daf1829d73fd52774ae",
+   "fhir/validation.json": "0bdeedef067c69d434efabe1a4f7a0eea9f6bfc5a2dc5b848a5e671f30e0ea79"
+  },
+  "data dictionary": {
+   "synthetic/data_dictionary.csv": "32a9a88c11e93fcde9abcb329ac61df12bb452574a8f76fe1ea08d529d3db627"
+  },
+  "datasheet": {
+   "synthetic/DATASHEET.md": "d9aeea02b474f10bbcc65f6b9a9eecddb8d2ded3f1131daf83a1e5379d6986c8"
+  },
+  "report a person can read": {
+   "report/module1_report.html": "ce9491e1cfa088158701a5f03c1857a1c203ed3ed0713e19a5905be66c2d6150",
+   "report/module1_report.pdf": "dd9f0e64853965e79174ea04c6f16a60b24f2e49e0bda51d3956d8d197ce105b"
+  },
+  "real-data files with checksums": {
+   "data_manifest.tsv": "0e3ffce7f32c5759b13b9ba9d1a8ce66b227758da3fa36e7783ad1182940b6bf",
+   "data_manifest_2011_2014.tsv": "e3507aa07efbcb67162b0291a16d99f5ed378098f335fb00721d14f727b27ab1",
+   "data_manifest_diet.tsv": "6c65bfdfe9a504e0b8d569c5a94c91adf3c888718fd22c56035ea0992182d32a"
+  },
+  "rules written in advance": {
+   "complete_module_protocol.md": "ca91ccc35dc300ed263ee80c2cfa2bf3e345be53581e282a08e1ce99da8ae5d3",
+   "independent_protocol.md": "ea21084509a596e2ef41fbedd9b64e57a1780a81cc706ca4ad696e602cb7159d"
+  }
+ },
+ "not_included": [
+  "phones and consumer watches (no open data with deaths found)",
+  "the source's 2003-2004 half (its step counts are not public)",
+  "a web address for the function (Phase II)"
+ ]
+}

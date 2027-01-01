@@ -1,0 +1,50 @@
+{
+ "tool": "official HL7 FHIR validator 7.0.10",
+ "fhir": "R4 (4.0.1)",
+ "terminology_checking": "on",
+ "errors": 0,
+ "warnings": 12,
+ "files": {
+  "fhir/SYNTHETIC_people_bundle.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  },
+  "fhir/population_result_bundle.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 48
+  },
+  "fhir/definitions/Measure-steps-and-mortality.json": {
+   "errors": 0,
+   "warnings": 6,
+   "notes": 6
+  },
+  "fhir/definitions/Measure-steps-and-mortality-by-group.json": {
+   "errors": 0,
+   "warnings": 6,
+   "notes": 21
+  },
+  "fhir/definitions/CodeSystem-steps-module-codes.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  },
+  "fhir/definitions/StructureDefinition-steps-group-label.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  }
+ },
+ "warning_texts": [
+  "The expression language text/plain is not supported, so can't be validated"
+ ],
+ "sha256": {
+  "fhir/SYNTHETIC_people_bundle.json": "97218638fdc5c71c582f775a614b8590bbda7f15584bc0d54454cb69c85a5eb1",
+  "fhir/population_result_bundle.json": "08f10a1ee0d62d22623fe5a869f03d0518da0cc403b3d340e8c37d1df43ecf27",
+  "fhir/definitions/Measure-steps-and-mortality.json": "01f33b6af158e519a017beffe52a5a6a9af87e5e78736161eac5f2bdbd10c502",
+  "fhir/definitions/Measure-steps-and-mortality-by-group.json": "724303cf7ed073df92377348eb85e8a11552785cd28cee30142d28b0872c06a7",
+  "fhir/definitions/CodeSystem-steps-module-codes.json": "79f3adfd96cbf5bb602ec5d87b65372269e311cda320055a8bc046b424786bc9",
+  "fhir/definitions/StructureDefinition-steps-group-label.json": "d2029d6279a0b4b78a570ad71bf654ad32c359c7b2823daf1829d73fd52774ae"
+ }
+}

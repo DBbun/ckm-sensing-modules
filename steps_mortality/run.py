@@ -136,14 +136,16 @@ def wmean(x, w):
     return float(np.sum(x * w) / np.sum(w))
 
 
-def build(d):
-    days = pd.read_pickle(os.path.join(d, "pax_days_D.pkl"))
+def build(d, read=None, days=None, mort=None):
+    """The public files in folder d; or, for synthetic people, the same tables handed over in memory (read, days, mort)."""
+    days = pd.read_pickle(os.path.join(d, "pax_days_D.pkl")) if days is None else days
     full = days[days["minutes"] == 1440]
     valid = full[full["wear_min"] >= 600]
     per = valid.groupby("SEQN").agg(valid_days=("steps", "size"), steps=("steps", "median"),
+                                    most_steps_in_a_day=("steps", "max"),
                                     wear_hours=("wear_min", lambda s: s.mean() / 60)).reset_index()
-    cov = code_covariates(d)
-    mort = read_mortality(d)
+    cov = code_covariates(d, read=read)
+    mort = read_mortality(d) if mort is None else mort
     base = cov[(cov["age"] >= 40) & (cov["RIDSTATR"] == 2)].copy()
     base["has_pax"] = base["SEQN"].isin(days["SEQN"].unique())
     base = base.merge(per, on="SEQN", how="left").merge(mort, on="SEQN", how="left")
@@ -216,16 +218,20 @@ def _hr_per_unit(fr, i):
     return dict(hr=round(float(np.exp(b)), 3), lo=round(float(np.exp(b - q * se)), 3), hi=round(float(np.exp(b + q * se)), 3))
 
 
+def ranges_ok(base, months=200):
+    """Check 2. Since 2027-01-01 every valid day is looked at, not only the person's median, which hides one wrong day."""
+    a = base[base["valid_ge1"]]
+    return bool(a["steps"].between(0, 60000).all() and a["most_steps_in_a_day"].between(0, 60000).all()
+                and a["wear_hours"].between(10, 24).all() and a["age"].between(40, 85).all() and (a["WTMEC2YR"] > 0).all()
+                and base["PERMTH_INT"].dropna().between(0, months).all())
+
+
 def checks(res, base, src):
     """Checks 1-4 of the module (check 1 = it ran; 2 = types and ranges; 3 = statistics vs source; 4 = claims)."""
     out = []
     out.append(("1 runs", "pass", "pipeline completed on public NHANES 2005-2006 data"))
-    a = base[base["valid_ge1"]]
-    rng_ok = (a["steps"].between(0, 60000).all() and a["wear_hours"].between(10, 24).all()
-              and a["age"].between(40, 85).all() and (a["WTMEC2YR"] > 0).all()
-              and base["PERMTH_INT"].dropna().between(0, 200).all())
-    out.append(("2 types and ranges", "pass" if rng_ok else "FAIL",
-                "steps 0-60000/day, wear 10-24 h on valid days, age 40-85, weights > 0, follow-up 0-200 months"))
+    out.append(("2 types and ranges", "pass" if ranges_ok(base) else "FAIL",
+                "steps 0-60000 on every valid day, wear 10-24 h on valid days, age 40-85, weights > 0, follow-up 0-200 months"))
     s = src["results"]
 
     def rel(ours, theirs, tol):

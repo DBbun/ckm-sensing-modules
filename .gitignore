@@ -5,6 +5,7 @@ __pycache__/
 *.zip
 *.csv
 !bp_cuff/synthetic/*.csv
+!steps_mortality/synthetic/*.csv
 !engine_built/*/synthetic/*.csv
 !module_cards/cde_map.csv
 !ai_ready/data_dictionary.csv

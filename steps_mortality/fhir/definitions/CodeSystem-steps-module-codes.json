@@ -1,0 +1,76 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "steps-module-codes",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Names of the statistics and groupings of the steps module</div>"
+ },
+ "url": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+ "version": "0.2.0",
+ "name": "StepsModuleCodes",
+ "title": "Codes of the steps module",
+ "status": "draft",
+ "experimental": false,
+ "date": "2027-01-01",
+ "publisher": "DBbun LLC",
+ "description": "Names of the statistics and the groupings the steps module reports.",
+ "caseSensitive": true,
+ "content": "complete",
+ "concept": [
+  {
+   "code": "middle-hr",
+   "display": "Hazard ratio of death, middle against low step level",
+   "definition": "Hazard ratio of death, middle against low step level"
+  },
+  {
+   "code": "middle-lo",
+   "display": "Lower 95% confidence limit of the hazard ratio, middle against low step level",
+   "definition": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+  },
+  {
+   "code": "middle-hi",
+   "display": "Upper 95% confidence limit of the hazard ratio, middle against low step level",
+   "definition": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+  },
+  {
+   "code": "high-hr",
+   "display": "Hazard ratio of death, high against low step level",
+   "definition": "Hazard ratio of death, high against low step level"
+  },
+  {
+   "code": "high-lo",
+   "display": "Lower 95% confidence limit of the hazard ratio, high against low step level",
+   "definition": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+  },
+  {
+   "code": "high-hi",
+   "display": "Upper 95% confidence limit of the hazard ratio, high against low step level",
+   "definition": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+  },
+  {
+   "code": "by-age",
+   "display": "Age",
+   "definition": "Grouping: Age"
+  },
+  {
+   "code": "by-sex",
+   "display": "Sex",
+   "definition": "Grouping: Sex"
+  },
+  {
+   "code": "by-race-and-hispanic-origin",
+   "display": "Race and Hispanic origin",
+   "definition": "Grouping: Race and Hispanic origin"
+  },
+  {
+   "code": "by-income-pir",
+   "display": "Income (PIR)",
+   "definition": "Grouping: Income (PIR)"
+  },
+  {
+   "code": "by-valid-days",
+   "display": "Valid days",
+   "definition": "Grouping: Valid days"
+  }
+ ]
+}

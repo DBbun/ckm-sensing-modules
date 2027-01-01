@@ -1,0 +1,329 @@
+{
+ "label": "projected (synthetic people); not evidence",
+ "people": 4840,
+ "scenarios": {
+  "baseline": {
+   "changed": {},
+   "seeds": 20,
+   "deaths_mean": 752.4,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.496,
+     "lowest": 0.427,
+     "highest": 0.573,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.357,
+     "lowest": 0.304,
+     "highest": 0.426,
+     "draws_interval_excludes_1": 20
+    }
+   }
+  },
+  "counts 30% fewer steps": {
+   "changed": {
+    "counted": 0.7
+   },
+   "seeds": 20,
+   "deaths_mean": 752.4,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.509,
+     "lowest": 0.455,
+     "highest": 0.568,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.48,
+     "lowest": 0.338,
+     "highest": 0.683,
+     "draws_interval_excludes_1": 20
+    }
+   },
+   "same_places": {
+    "middle": {
+     "mean": 0.496,
+     "lowest": 0.427,
+     "highest": 0.572,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.357,
+     "lowest": 0.304,
+     "highest": 0.426,
+     "draws_interval_excludes_1": 20
+    }
+   }
+  },
+  "misses steps in people with difficulty walking": {
+   "changed": {
+    "counted_if_difficulty_walking": 0.4
+   },
+   "seeds": 20,
+   "deaths_mean": 752.4,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.478,
+     "lowest": 0.426,
+     "highest": 0.546,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.352,
+     "lowest": 0.298,
+     "highest": 0.4,
+     "draws_interval_excludes_1": 20
+    }
+   }
+  },
+  "one worn day": {
+   "changed": {
+    "worn_days": 1
+   },
+   "seeds": 20,
+   "deaths_mean": 752.4,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.617,
+     "lowest": 0.554,
+     "highest": 0.679,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.481,
+     "lowest": 0.431,
+     "highest": 0.552,
+     "draws_interval_excludes_1": 20
+    }
+   }
+  },
+  "no effect, hidden illness (10%, 3 times the risk)": {
+   "changed": {
+    "hazard_ratio_8000": 1.0,
+    "hazard_ratio_12000": 1.0,
+    "ill": 0.1,
+    "ill_risk": 3.0,
+    "ill_steps": 0.5
+   },
+   "seeds": 20,
+   "deaths_mean": 761.5,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.787,
+     "lowest": 0.701,
+     "highest": 0.87,
+     "draws_interval_excludes_1": 18
+    },
+    "high": {
+     "mean": 0.708,
+     "lowest": 0.626,
+     "highest": 0.819,
+     "draws_interval_excludes_1": 18
+    }
+   }
+  },
+  "the same, first 24 months left out": {
+   "changed": {
+    "hazard_ratio_8000": 1.0,
+    "hazard_ratio_12000": 1.0,
+    "ill": 0.1,
+    "ill_risk": 3.0,
+    "ill_steps": 0.5,
+    "skip_months": 24
+   },
+   "seeds": 20,
+   "deaths_mean": 630.9,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.788,
+     "lowest": 0.687,
+     "highest": 0.902,
+     "draws_interval_excludes_1": 18
+    },
+    "high": {
+     "mean": 0.708,
+     "lowest": 0.591,
+     "highest": 0.839,
+     "draws_interval_excludes_1": 18
+    }
+   }
+  },
+  "no effect, hidden illness (20%, 5 times the risk)": {
+   "changed": {
+    "hazard_ratio_8000": 1.0,
+    "hazard_ratio_12000": 1.0,
+    "ill": 0.2,
+    "ill_risk": 5.0,
+    "ill_steps": 0.5
+   },
+   "seeds": 20,
+   "deaths_mean": 764.5,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.577,
+     "lowest": 0.486,
+     "highest": 0.646,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.433,
+     "lowest": 0.345,
+     "highest": 0.486,
+     "draws_interval_excludes_1": 20
+    }
+   }
+  },
+  "the same (20%, 5 times), first 24 months left out": {
+   "changed": {
+    "hazard_ratio_8000": 1.0,
+    "hazard_ratio_12000": 1.0,
+    "ill": 0.2,
+    "ill_risk": 5.0,
+    "ill_steps": 0.5,
+    "skip_months": 24
+   },
+   "seeds": 20,
+   "deaths_mean": 623.5,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.586,
+     "lowest": 0.497,
+     "highest": 0.667,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.439,
+     "lowest": 0.322,
+     "highest": 0.508,
+     "draws_interval_excludes_1": 20
+    }
+   }
+  },
+  "no effect, nothing hidden": {
+   "changed": {
+    "hazard_ratio_8000": 1.0,
+    "hazard_ratio_12000": 1.0
+   },
+   "seeds": 20,
+   "deaths_mean": 762.8,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 1.015,
+     "lowest": 0.923,
+     "highest": 1.204,
+     "draws_interval_excludes_1": 1
+    },
+    "high": {
+     "mean": 1.033,
+     "lowest": 0.875,
+     "highest": 1.312,
+     "draws_interval_excludes_1": 1
+    }
+   }
+  },
+  "no effect in men": {
+   "changed": {
+    "no_effect_in": "men"
+   },
+   "seeds": 20,
+   "deaths_mean": 758.0,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.724,
+     "lowest": 0.652,
+     "highest": 0.858,
+     "draws_interval_excludes_1": 19
+    },
+    "high": {
+     "mean": 0.666,
+     "lowest": 0.581,
+     "highest": 0.814,
+     "draws_interval_excludes_1": 19
+    }
+   },
+   "planted_group": {
+    "group": "Men",
+    "n_mean": 2247.0,
+    "hr_mean": 0.992,
+    "called": {
+     "gap stated": 19,
+     "insufficient evidence": 1,
+     "consistent": 0
+    }
+   }
+  },
+  "no effect in non-Hispanic Black adults": {
+   "changed": {
+    "no_effect_in": "non-Hispanic Black adults"
+   },
+   "seeds": 20,
+   "deaths_mean": 751.6,
+   "check2_failed_in": 0,
+   "printed": {
+    "middle": {
+     "mean": 0.54,
+     "lowest": 0.483,
+     "highest": 0.632,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.408,
+     "lowest": 0.359,
+     "highest": 0.493,
+     "draws_interval_excludes_1": 20
+    }
+   },
+   "planted_group": {
+    "group": "NH black",
+    "n_mean": 525.0,
+    "hr_mean": 1.048,
+    "called": {
+     "gap stated": 14,
+     "insufficient evidence": 6,
+     "consistent": 0
+    }
+   }
+  },
+  "entry errors": {
+   "changed": {
+    "entry_errors": 0.01
+   },
+   "seeds": 20,
+   "deaths_mean": 752.4,
+   "check2_failed_in": 20,
+   "printed": {
+    "middle": {
+     "mean": 0.498,
+     "lowest": 0.439,
+     "highest": 0.559,
+     "draws_interval_excludes_1": 20
+    },
+    "high": {
+     "mean": 0.358,
+     "lowest": 0.302,
+     "highest": 0.432,
+     "draws_interval_excludes_1": 20
+    }
+   }
+  }
+ },
+ "largest_move_at_the_same_places": 0.00088,
+ "must_hold": {
+  "30% fewer steps: at the same places the hazard ratio moves by less than 0.01 in every draw": true,
+  "no effect: the average hazard ratio is between 0.90 and 1.10": true,
+  "no effect: the interval excludes 1 in at most 3 of 20 draws": true,
+  "entry errors: check 2 fails in every draw": true,
+  "every other scenario: check 2 passes in every draw (added after the first run)": true
+ }
+}

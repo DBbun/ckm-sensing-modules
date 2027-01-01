@@ -1,0 +1,548 @@
+{
+ "about": "Weighted aggregates measured by DBbun in the public NHANES 2005-2006 files because the paper does not report them. No count under 30 people.",
+ "n": 2376,
+ "cell_minimum": 30,
+ "skewness_of_steps": {
+  "logarithm": -1.34,
+  "cube root": -0.46,
+  "square root": -0.16
+ },
+ "scale_of_steps": "square root",
+ "age_within_sex": {
+  "Women|40-44": 0.168,
+  "Women|45-49": 0.1583,
+  "Women|50-54": 0.1716,
+  "Women|55-59": 0.1198,
+  "Women|60-64": 0.0951,
+  "Women|65-69": 0.0913,
+  "Women|70-74": 0.0726,
+  "Women|75-79": 0.051,
+  "Women|80-85": 0.0722,
+  "Men|40-44": 0.1634,
+  "Men|45-49": 0.1869,
+  "Men|50-54": 0.1683,
+  "Men|55-59": 0.1305,
+  "Men|60-64": 0.103,
+  "Men|65-69": 0.083,
+  "Men|70-74": 0.0611,
+  "Men|75-79": 0.0516,
+  "Men|80-85": 0.0522
+ },
+ "steps_on_that_scale": {
+  "40-49|Women": {
+   "n": 336,
+   "mean": 98.32,
+   "sd": 19.85
+  },
+  "40-49|Men": {
+   "n": 322,
+   "mean": 105.11,
+   "sd": 19.29
+  },
+  "50-59|Women": {
+   "n": 269,
+   "mean": 94.79,
+   "sd": 19.32
+  },
+  "50-59|Men": {
+   "n": 253,
+   "mean": 101.3,
+   "sd": 21.2
+  },
+  "60-69|Women": {
+   "n": 285,
+   "mean": 85.87,
+   "sd": 20.13
+  },
+  "60-69|Men": {
+   "n": 274,
+   "mean": 94.59,
+   "sd": 21.67
+  },
+  "70-79|Women": {
+   "n": 169,
+   "mean": 78.2,
+   "sd": 20.24
+  },
+  "70-79|Men": {
+   "n": 204,
+   "mean": 78.48,
+   "sd": 20.66
+  },
+  "80+|Women": {
+   "n": 131,
+   "mean": 63.28,
+   "sd": 18.04
+  },
+  "80+|Men": {
+   "n": 133,
+   "mean": 71.61,
+   "sd": 20.57
+  }
+ },
+ "sd_between_days": 14.55,
+ "valid_days": {
+  "1": 0.0412,
+  "2": 0.0393,
+  "3": 0.0636,
+  "4": 0.0752,
+  "5": 0.1596,
+  "6": 0.2129,
+  "7": 0.4083
+ },
+ "hours_worn": {
+  "mean": 14.03,
+  "sd": 1.77
+ },
+ "covariates": {
+  "race": {
+   "everyone": {
+    "Mexican American": 0.0533,
+    "NH black": 0.1036,
+    "NH white": 0.7754,
+    "Other": 0.0676
+   },
+   "40-59": {
+    "Mexican American": 0.0624,
+    "NH black": 0.1151,
+    "NH white": 0.745,
+    "Other": 0.0774
+   },
+   "60-69": {
+    "Mexican American": 0.0407,
+    "NH black": 0.0925,
+    "NH white": 0.7908,
+    "Other": 0.0761
+   }
+  },
+  "educ": {
+   "everyone": {
+    "<HS": 0.17,
+    ">HS": 0.5713,
+    "HS": 0.2587
+   },
+   "40-59": {
+    "<HS": 0.1254,
+    ">HS": 0.6377,
+    "HS": 0.2369
+   },
+   "40-59|few": {
+    "<HS": 0.1082,
+    ">HS": 0.6489,
+    "HS": 0.2429
+   },
+   "40-59|middle": {
+    "<HS": 0.1308,
+    ">HS": 0.6777,
+    "HS": 0.1914
+   },
+   "40-59|many": {
+    "<HS": 0.1371,
+    ">HS": 0.5867,
+    "HS": 0.2763
+   },
+   "60-69": {
+    "<HS": 0.2029,
+    ">HS": 0.5183,
+    "HS": 0.2788
+   },
+   "60-69|few": {
+    "<HS": 0.2549,
+    ">HS": 0.5153,
+    "HS": 0.2297
+   },
+   "60-69|middle": {
+    "<HS": 0.182,
+    ">HS": 0.5102,
+    "HS": 0.3078
+   },
+   "60-69|many": {
+    "<HS": 0.1721,
+    ">HS": 0.5292,
+    "HS": 0.2987
+   },
+   "70+": {
+    "<HS": 0.2921,
+    ">HS": 0.3937,
+    "HS": 0.3143
+   },
+   "70+|few": {
+    "<HS": 0.3305,
+    ">HS": 0.3429,
+    "HS": 0.3266
+   },
+   "70+|middle": {
+    "<HS": 0.2988,
+    ">HS": 0.3876,
+    "HS": 0.3136
+   },
+   "70+|many": {
+    "<HS": 0.2472,
+    ">HS": 0.4501,
+    "HS": 0.3027
+   }
+  },
+  "alcohol": {
+   "everyone": {
+    "current": 0.6431,
+    "former": 0.1983,
+    "never": 0.1013,
+    "unknown": 0.0574
+   },
+   "40-59": {
+    "current": 0.6997,
+    "former": 0.1706,
+    "never": 0.0748,
+    "unknown": 0.0549
+   },
+   "40-59|middle": {
+    "current": 0.7031,
+    "former": 0.1473,
+    "never": 0.0887,
+    "unknown": 0.0609
+   },
+   "70+": {
+    "current": 0.4883,
+    "former": 0.2752,
+    "never": 0.1723,
+    "unknown": 0.0641
+   }
+  },
+  "smoke": {
+   "everyone": {
+    "current": 0.2115,
+    "former": 0.3121,
+    "never": 0.4764
+   },
+   "40-59": {
+    "current": 0.2519,
+    "former": 0.2487,
+    "never": 0.4993
+   },
+   "40-59|few": {
+    "current": 0.2872,
+    "former": 0.2141,
+    "never": 0.4987
+   },
+   "40-59|middle": {
+    "current": 0.2213,
+    "former": 0.2528,
+    "never": 0.5259
+   },
+   "40-59|many": {
+    "current": 0.2474,
+    "former": 0.2791,
+    "never": 0.4734
+   },
+   "60-69": {
+    "current": 0.2055,
+    "former": 0.3858,
+    "never": 0.4086
+   },
+   "60-69|few": {
+    "current": 0.2817,
+    "former": 0.3598,
+    "never": 0.3585
+   },
+   "60-69|middle": {
+    "current": 0.1865,
+    "former": 0.3424,
+    "never": 0.471
+   },
+   "60-69|many": {
+    "current": 0.1488,
+    "former": 0.4548,
+    "never": 0.3964
+   },
+   "70+": {
+    "current": 0.0768,
+    "former": 0.4575,
+    "never": 0.4657
+   }
+  },
+  "bmi_cat": {
+   "everyone": {
+    "normal": 0.2904,
+    "obese": 0.3748,
+    "overweight": 0.3348
+   },
+   "40-59": {
+    "normal": 0.282,
+    "obese": 0.4024,
+    "overweight": 0.3156
+   },
+   "40-59|few": {
+    "normal": 0.1886,
+    "obese": 0.5224,
+    "overweight": 0.289
+   },
+   "40-59|middle": {
+    "normal": 0.2698,
+    "obese": 0.4067,
+    "overweight": 0.3235
+   },
+   "40-59|many": {
+    "normal": 0.3861,
+    "obese": 0.2799,
+    "overweight": 0.3339
+   },
+   "60-69": {
+    "normal": 0.2448,
+    "obese": 0.3801,
+    "overweight": 0.375
+   },
+   "60-69|few": {
+    "normal": 0.1783,
+    "obese": 0.5505,
+    "overweight": 0.2711
+   },
+   "60-69|middle": {
+    "normal": 0.2361,
+    "obese": 0.3445,
+    "overweight": 0.4194
+   },
+   "60-69|many": {
+    "normal": 0.319,
+    "obese": 0.2477,
+    "overweight": 0.4333
+   },
+   "70+": {
+    "normal": 0.3665,
+    "obese": 0.2732,
+    "overweight": 0.3603
+   },
+   "70+|few": {
+    "normal": 0.3522,
+    "obese": 0.3688,
+    "overweight": 0.279
+   },
+   "70+|middle": {
+    "normal": 0.3063,
+    "obese": 0.2819,
+    "overweight": 0.4118
+   },
+   "70+|many": {
+    "normal": 0.4405,
+    "obese": 0.1705,
+    "overweight": 0.3891
+   }
+  },
+  "health": {
+   "everyone": {
+    "excellent": 0.0972,
+    "fair/poor": 0.1754,
+    "good": 0.3612,
+    "unknown": 0.0536,
+    "very good": 0.3126
+   },
+   "40-59": {
+    "excellent": 0.0975,
+    "fair/poor": 0.1613,
+    "good": 0.363,
+    "unknown": 0.0522,
+    "very good": 0.3259
+   },
+   "70+": {
+    "excellent": 0.0839,
+    "fair/poor": 0.2252,
+    "good": 0.3423,
+    "unknown": 0.0527,
+    "very good": 0.296
+   }
+  },
+  "mobility": {
+   "everyone": {
+    "no": 0.3144,
+    "no limitations": 0.5744,
+    "yes": 0.1112
+   },
+   "40-59": {
+    "no": 0.1215,
+    "no limitations": 0.8188,
+    "yes": 0.0597
+   },
+   "40-59|few": {
+    "no": 0.1399,
+    "no limitations": 0.7573,
+    "yes": 0.1029
+   },
+   "60-69": {
+    "no": 0.7071,
+    "no limitations": 0.1184,
+    "yes": 0.1745
+   },
+   "60-69|few": {
+    "no": 0.425,
+    "no limitations": 0.2743,
+    "yes": 0.3007
+   },
+   "70+": {
+    "no": 0.5829,
+    "no limitations": 0.1913,
+    "yes": 0.2258
+   },
+   "70+|few": {
+    "no": 0.2662,
+    "no limitations": 0.4128,
+    "yes": 0.3209
+   }
+  },
+  "diabetes": {
+   "everyone": {
+    "borderline": 0.0199,
+    "no": 0.8712,
+    "yes": 0.109
+   }
+  },
+  "stroke": {
+   "everyone": {
+    "no": 0.9607,
+    "yes": 0.0393
+   },
+   "60-69": {
+    "no": 0.9408,
+    "yes": 0.0592
+   },
+   "70+": {
+    "no": 0.9008,
+    "yes": 0.0992
+   },
+   "70+|few": {
+    "no": 0.8189,
+    "yes": 0.1811
+   }
+  },
+  "chd": {
+   "everyone": {
+    "no": 0.9485,
+    "yes": 0.0515
+   },
+   "60-69": {
+    "no": 0.9182,
+    "yes": 0.0818
+   },
+   "70+": {
+    "no": 0.8629,
+    "yes": 0.1371
+   },
+   "70+|few": {
+    "no": 0.8259,
+    "yes": 0.1741
+   },
+   "70+|middle": {
+    "no": 0.8381,
+    "yes": 0.1619
+   }
+  },
+  "chf": {
+   "everyone": {
+    "no": 0.9613,
+    "yes": 0.0387
+   },
+   "60-69": {
+    "no": 0.9404,
+    "yes": 0.0596
+   },
+   "70+": {
+    "no": 0.8988,
+    "yes": 0.1012
+   },
+   "70+|few": {
+    "no": 0.8017,
+    "yes": 0.1983
+   }
+  },
+  "emphysema": {
+   "everyone": {
+    "no": 0.9737,
+    "yes": 0.0263
+   },
+   "70+": {
+    "no": 0.9403,
+    "yes": 0.0597
+   }
+  },
+  "cancer": {
+   "everyone": {
+    "no": 0.8768,
+    "yes": 0.1232
+   },
+   "40-59": {
+    "no": 0.9266,
+    "yes": 0.0734
+   },
+   "40-59|few": {
+    "no": 0.8968,
+    "yes": 0.1032
+   },
+   "60-69": {
+    "no": 0.8564,
+    "yes": 0.1436
+   },
+   "60-69|few": {
+    "no": 0.8197,
+    "yes": 0.1803
+   },
+   "70+": {
+    "no": 0.7244,
+    "yes": 0.2756
+   },
+   "70+|few": {
+    "no": 0.7334,
+    "yes": 0.2666
+   },
+   "70+|middle": {
+    "no": 0.6931,
+    "yes": 0.3069
+   },
+   "70+|many": {
+    "no": 0.7468,
+    "yes": 0.2532
+   }
+  },
+  "bronchitis": {
+   "everyone": {
+    "current": 0.0375,
+    "former": 0.0392,
+    "never": 0.9233
+   },
+   "40-59": {
+    "current": 0.0328,
+    "former": 0.0355,
+    "never": 0.9317
+   }
+  }
+ },
+ "hazard_ratio_of_each_covariate": {
+  "age": 1.069,
+  "female": 0.66,
+  "race=Mexican American": 0.684,
+  "race=NH black": 0.734,
+  "race=Other": 0.483,
+  "educ=<HS": 1.423,
+  "educ=HS": 1.003,
+  "alcohol=former": 1.522,
+  "alcohol=never": 0.973,
+  "alcohol=unknown": 1.041,
+  "smoke=current": 1.836,
+  "smoke=former": 1.418,
+  "bmi_cat=obese": 0.519,
+  "bmi_cat=overweight": 0.752,
+  "health=excellent": 0.718,
+  "health=fair/poor": 1.362,
+  "health=unknown": 1.91,
+  "health=very good": 0.859,
+  "mobility=no": 0.934,
+  "mobility=yes": 0.974,
+  "diabetes=borderline": 1.441,
+  "diabetes=yes": 1.222,
+  "stroke=yes": 1.522,
+  "chd=yes": 0.79,
+  "chf=yes": 1.982,
+  "emphysema=yes": 1.564,
+  "cancer=yes": 1.282,
+  "bronchitis=current": 1.132,
+  "bronchitis=former": 0.961
+ },
+ "deaths_per_1000_person_years": 15.46
+}

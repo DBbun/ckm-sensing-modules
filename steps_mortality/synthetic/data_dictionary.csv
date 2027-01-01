@@ -1,0 +1,30 @@
+column,meaning,unit,"observed, assumed or projected"
+synthetic,1 in every row: not a real person,,marker
+id,"Synthetic number, from 9000001 up; no survey number is that high",,marker
+sex,"Men, Women",,observed share (paper)
+age,Whole years; 85 means 85 or over,years,"observed share by five-year group (DBbun, public files)"
+race,"Race and Hispanic origin: NH white, NH black, Mexican American, Other (NH: non-Hispanic)",,"observed share by age group and step level (DBbun, public files)"
+educ,"Education: <HS, HS, >HS (HS: high school)",,"observed share by age group and step level (DBbun, public files)"
+alcohol,"Drinking: current, former, never, unknown",,"observed share by age group and step level (DBbun, public files)"
+smoke,"Smoking: current, former, never",,"observed share by age group and step level (DBbun, public files)"
+bmi_cat,"Body mass index: normal (under 25), overweight (25-29.9), obese (30 or more)",,"observed share by age group and step level (DBbun, public files)"
+health,"Health in the person's own words: excellent, very good, good, fair/poor, unknown",,"observed share by age group and step level (DBbun, public files)"
+mobility,"Difficulty walking: yes, no, no limitations (the survey did not ask this person)",,"observed share by age group and step level (DBbun, public files)"
+diabetes,"Diabetes: yes, no, borderline",,"observed share by age group and step level (DBbun, public files)"
+stroke,"Ever had a stroke: yes, no",,"observed share by age group and step level (DBbun, public files)"
+chd,"Coronary heart disease: yes, no",,"observed share by age group and step level (DBbun, public files)"
+chf,"Heart failure: yes, no",,"observed share by age group and step level (DBbun, public files)"
+emphysema,"Emphysema: yes, no",,"observed share by age group and step level (DBbun, public files)"
+cancer,"Cancer: yes, no",,"observed share by age group and step level (DBbun, public files)"
+bronchitis,"Chronic bronchitis: current, former, never",,"observed share by age group and step level (DBbun, public files)"
+half_year,"Half-year in which the person entered, 1 (January 2003) to 8",,assumed: even over four years
+died,1 if the person died by the end of 2019,,projected
+months,Months from entry to death or to the end of 2019,months,projected
+steps_day1,Steps on day 1; empty if the monitor was not worn for 10 hours,steps,projected
+steps_day2,Steps on day 2; empty if the monitor was not worn for 10 hours,steps,projected
+steps_day3,Steps on day 3; empty if the monitor was not worn for 10 hours,steps,projected
+steps_day4,Steps on day 4; empty if the monitor was not worn for 10 hours,steps,projected
+steps_day5,Steps on day 5; empty if the monitor was not worn for 10 hours,steps,projected
+steps_day6,Steps on day 6; empty if the monitor was not worn for 10 hours,steps,projected
+steps_day7,Steps on day 7; empty if the monitor was not worn for 10 hours,steps,projected
+hours_worn,"Hours a day the monitor was worn, on valid days",hours,"observed mean and spread (DBbun, public files)"

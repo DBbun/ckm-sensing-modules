@@ -1,4 +1,37 @@
 module,column,own_value,element,tinyId,element_value,nci_code,match,note
+steps_mortality,sex,Men,Sex at Birth,rGEh0ckdmr,Male,C20197,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+steps_mortality,sex,Women,Sex at Birth,rGEh0ckdmr,Female,C16576,partial,"The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
+steps_mortality,age,any,Age,PDjBiGXjO,a number,,partial,"Whole years. 85 means 85 or over, as in the survey."
+steps_mortality,race,Mexican American,Race/Ethnicity Self-Identification,LakF0YkywC,"Hispanic, Latino, or Spanish",C17459,partial,The survey's groups: one group for each person. The element lets a person choose several. Mexican American only.
+steps_mortality,race,NH black,Race/Ethnicity Self-Identification,LakF0YkywC,Black or African American,C16352,partial,The survey's groups: one group for each person. The element lets a person choose several.
+steps_mortality,race,NH white,Race/Ethnicity Self-Identification,LakF0YkywC,White,C41261,partial,The survey's groups: one group for each person. The element lets a person choose several.
+steps_mortality,race,Other,Race/Ethnicity Self-Identification,LakF0YkywC,,,none,"Several groups together, among them other Hispanic, Asian, and American Indian and Alaska Native people."
+steps_mortality,educ,<HS,Education,E8BIucWzGm,,,none,Less than high school covers four values of the element.
+steps_mortality,educ,>HS,Education,E8BIucWzGm,,,none,Above high school covers four values of the element.
+steps_mortality,educ,HS,Education,E8BIucWzGm,,,none,High school covers two values of the element: a diploma and a GED.
+steps_mortality,alcohol,any,,,,,not compared,Outside the 11 core elements read on 2026-12-30; one of the other 17 may fit.
+steps_mortality,smoke,current,Health Conditions - Disease Disorders,hbgYw7HPpXW,Smoking,C17934,partial,"The survey asked whether the person smokes, not whether a health care provider said so."
+steps_mortality,smoke,former,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,The element asks about now.
+steps_mortality,smoke,never,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
+steps_mortality,bmi_cat,any,,,,,no element,As for body mass index.
+steps_mortality,health,any,,,,,not compared,Outside the 11 core elements read on 2026-12-30; one of the other 17 may fit.
+steps_mortality,mobility,any,,,,,not compared,Outside the 11 core elements read on 2026-12-30; one of the other 17 may fit.
+steps_mortality,diabetes,borderline,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,The element has no value for borderline diabetes.
+steps_mortality,diabetes,no,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
+steps_mortality,diabetes,yes,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,The type of diabetes is not recorded; the element has one value for each type.
+steps_mortality,stroke,no,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
+steps_mortality,stroke,yes,Health Conditions - Disease Disorders,hbgYw7HPpXW,Stroke,C3390,partial,The survey asked if a doctor or other health professional ever said so; the element asks what applies now.
+steps_mortality,chd,no,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
+steps_mortality,chd,yes,Health Conditions - Disease Disorders,hbgYw7HPpXW,Coronary heart disease,C26732,partial,The survey asked if a doctor or other health professional ever said so; the element asks what applies now.
+steps_mortality,chf,no,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
+steps_mortality,chf,yes,Health Conditions - Disease Disorders,hbgYw7HPpXW,Heart failure,C50577,partial,The survey asked if a doctor or other health professional ever said so; the element asks what applies now.
+steps_mortality,emphysema,no,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
+steps_mortality,emphysema,yes,Health Conditions - Disease Disorders,hbgYw7HPpXW,"Other chronic respiratory disease (e.g., COPD, emphysema)",C17649 : C14141 : C12779 : C2991,partial,The survey asked if a doctor or other health professional ever said so; the element asks what applies now. The element's value is wider.
+steps_mortality,cancer,no,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
+steps_mortality,cancer,yes,Health Conditions - Disease Disorders,hbgYw7HPpXW,Cancer,C9305,partial,"The survey asked if a doctor or other health professional ever said so; the element asks what applies now. Any cancer, also a past one."
+steps_mortality,bronchitis,current,Health Conditions - Disease Disorders,hbgYw7HPpXW,"Other chronic respiratory disease (e.g., COPD, emphysema)",C17649 : C14141 : C12779 : C2991,partial,The element's value is wider.
+steps_mortality,bronchitis,former,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,The element asks about now.
+steps_mortality,bronchitis,never,Health Conditions - Disease Disorders,hbgYw7HPpXW,,,none,"The element has no value for ""does not have it""."
 bp_cuff,race,Hispanic,Race/Ethnicity Self-Identification,LakF0YkywC,"Hispanic, Latino, or Spanish",C17459,partial,The survey's groups: one group for each person. The element lets a person choose several.
 bp_cuff,race,Non-Hispanic Asian,Race/Ethnicity Self-Identification,LakF0YkywC,Asian or Asian American,C41260,partial,The survey's groups: one group for each person. The element lets a person choose several.
 bp_cuff,race,Non-Hispanic Black,Race/Ethnicity Self-Identification,LakF0YkywC,Black or African American,C16352,partial,The survey's groups: one group for each person. The element lets a person choose several.

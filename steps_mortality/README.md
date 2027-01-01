@@ -1,6 +1,10 @@
-# Module 1: daily steps and mortality (prototype v0.1)
+# Module 1: daily steps and mortality (v0.2.0, complete, with an independent check)
 
-DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assistance (Claude Code, claude-opus-5-5; the independent check, claude-opus-5-6); Uri Kartoun reviews.
+DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assistance (Claude Code, claude-opus-5-5; the independent check and version 0.2, claude-opus-5-6); Uri Kartoun reviews.
+
+**Start here:** `report/module1_report.pdf`, two pages.
+
+**Complete, with an independent check.** Every part of a finished module exists and is made by one command (`build_module.py`; the list is in `module.json`). All four of the source's claims hold in 6,088 people it did not use. This is a link, not proof that walking prevents death, and the monitors were made for research: nothing here speaks for a phone or a consumer watch. Rules, and what did not go by them: `complete_module_protocol.md`.
 
 **Source:** Saint-Maurice PF et al. Association of Daily Step Count and Step Intensity With Mortality Among US Adults. JAMA 2020;323(12):1151-1160. PMID 32207799, doi:10.1001/jama.2020.1382.
 
@@ -20,6 +24,15 @@ DBbun LLC, SCHARE Smart Devices, Phase I prototype. Code written with AI assista
 | `data_manifest_diet.tsv` | Manifest of the diet files (downloaded 2026-12-19) |
 | `independent_protocol.md`, `independent.py` | The independent check on NHANES 2011-2014: its rules, and its code (self-test on synthetic people); writes `results/independent_2011_2014.*` |
 | `fetch_2011_2014.py`, `data_manifest_2011_2014.tsv` | Downloads the 22 public files of that check and compares each with the recorded SHA-256 |
+| `build_module.py` | Makes everything below with one command and stops if a part is missing |
+| `companion.py` | Synthetic people, scenarios, and `run_companion(...)`, a function other code can call; scores the rerun by the stricter rule (`results/check3.json`) |
+| `fhir_export.py` | FHIR R4: six synthetic people, and the real results as MeasureReports |
+| `make_docs.py` | Report, figure, datasheet, data dictionary |
+| `inputs.json` | Aggregates the paper does not report, measured in the public files; no count under 30 people |
+| `synthetic/` | **Synthetic** people, data dictionary, datasheet |
+| `results/virtual_cohort.json`, `scenarios.json` | Score of the synthetic people, stress tests |
+| `fhir/`, `report/`, `module.json` | The export with the validator's result (0 errors); the report; the parts with checksums |
+| `test_module.py` | Tests of these parts |
 | `results/rerun_2005_2006.txt`, `.json` | Aggregates only; counts below 11 suppressed |
 
 ## Run
@@ -36,6 +49,9 @@ python -I steps_mortality/fetch_2011_2014.py <data_dir>/nhanes_2011_steps
 python -I steps_mortality/independent.py test
 python -I steps_mortality/independent.py days <data_dir>/nhanes_2011_steps
 python -I steps_mortality/independent.py run <data_dir>/nhanes_2011_steps <data_dir>/nhanes_2011_steps <data_dir>/nhanes_2005
+python -I steps_mortality/build_module.py <data_dir>/nhanes_2005 --java <java> --validator <validator_cli.jar>
+python -I steps_mortality/companion.py --set counted=0.7 --set worn_days=1
+python -I steps_mortality/test_module.py
 ```
 Run time: under 2 minutes after the download for 2005-2006; a few minutes for the independent check, which also needs the 2005-2006 files (for the step percentiles).
 
@@ -93,6 +109,24 @@ in the population: the percentiles that 4,000, 8,000 and 12,000 steps have in 20
 - **Limits:** observational, so illness can lower steps, and leaving out the first two years weakens the link a little. A wrist research monitor is not a phone or a consumer watch. No diet covariate. Koffman et al. (PMID 39589008) had already shown that steps predict mortality in these data;
   new here are the source's own model, matched levels, and results by group. Tests on synthetic people: `independent.py test`.
 
+## Synthetic people and scenarios (added 2027-01-01; synthetic, not evidence)
+4,840 made-up adults in the layout of the survey files, run through the real-data code. They match the 4 values they were built from and 7 of 11 held out; too few of the least active die (56 against 77 per 1,000 person-years). Twenty draws for each change:
+
+| What was changed | Hazard ratio, 8,000 against 4,000 recorded steps |
+|---|---|
+| Nothing | 0.50 |
+| The device counts 30% fewer steps | 0.51; at the same places in the population 0.50 |
+| One worn day instead of up to seven | 0.62 |
+| **Steps do nothing;** a hidden illness (10% of people, 3 times the risk of death) halves steps | 0.79; without the first 24 months 0.79 |
+| **Steps do nothing;** the same in 20%, 5 times the risk | 0.58; without the first 24 months 0.59 |
+| Steps do nothing, nothing hidden | 1.01 |
+
+- **A hidden illness alone could give a link near the real one** (0.49 and 0.64). The data cannot rule this out, and leaving out the first two years does not settle it.
+- **Would check 5 see a real gap?** With no effect in men: in 19 of 20 draws. With no effect in non-Hispanic Black adults (about 525 people): in 14 of 20.
+
+## Check 3 by the stricter rule (2027-01-01)
+Version 0.1 called a value consistent if the intervals overlapped or if it was within 5% to 15%. By the one rule of all modules (each value inside the other's interval; 5% without one) **8 of 15 values match**. Missed: both hazard ratios, two of the four death rates, the length of follow-up and both C statistics. The likely cause is that the rerun has one of the source's two survey cycles. Causes: `results/check3.json`.
+
 ## Known differences from the source
 - 2005-2006 only; the source added imputed 2003-2004 steps (5 imputations).
 - Main analysis without diet quality; HEI-2005 is added in a sensitivity analysis (FPED in place of MPED), which leaves the HRs unchanged.
@@ -104,4 +138,4 @@ in the population: the percentiles that 4,000, 8,000 and 12,000 steps have in 20
 ## Notes
 - pandas reads SAS transport zeros as about 5.4e-79; both readers round them to 0 (this matters for the non-wear rule, which looks for zero counts).
 - Impossible minutes (count at the monitor's maximum of 32,767, 300 or more steps in a minute, or no step value) are left as recorded in the main run. Setting them to missing changes none of the reported numbers (2026-12-24; rules written before the run, in DBbun's private repository).
-- No data files are committed. Synthetic data appear only in the self-tests and are labeled as such.
+- No files with data from real people are committed. Synthetic data appear in the self-tests, in `synthetic/` and in the persons of `fhir/`, and are labeled as such.

@@ -14,7 +14,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-FILES = ["bp_cuff", "activity_youth_6_19", "movement_wrist_age_sex", "movement_wrist_week"]     # modules with a data dictionary
+FILES = ["steps_mortality", "bp_cuff", "activity_youth_6_19", "movement_wrist_age_sex", "movement_wrist_week"]     # modules with a data dictionary
 ASKED = "The survey behind the numbers asked for sex, not for sex at birth on a birth certificate."
 RACE = "The survey's groups: one group for each person. The element lets a person choose several."
 PIR = "Income against the poverty line. Dollars and household size are not in this file, so no dollar range can be given."
@@ -25,7 +25,33 @@ B = "Black or African American"
 H = "Hispanic, Latino, or Spanish"
 W = "White"
 AGE = ("Age", {"*": ("a number", "partial", "Whole years. 80 means 80 or over, as in the survey.")})
+TOLD = "The survey asked if a doctor or other health professional ever said so; the element asks what applies now."
+NOT_SAID = (None, "none", "The element has no value for \"does not have it\".")
+yes = lambda to, note=TOLD: ("Conditions", {"yes": (to, "partial", note), "no": NOT_SAID})             # noqa: E731
 MAP = {
+    ("steps_mortality", "age"): ("Age", {"*": ("a number", "partial", "Whole years. 85 means 85 or over, as in the survey.")}),
+    ("steps_mortality", "sex"): ("Sex", {"Women": ("Female", "partial", ASKED), "Men": ("Male", "partial", ASKED)}),
+    ("steps_mortality", "race"): ("Race", {
+        "Mexican American": (H, "partial", RACE + " Mexican American only."), "NH black": (B, "partial", RACE), "NH white": (W, "partial", RACE),
+        "Other": (None, "none", "Several groups together, among them other Hispanic, Asian, and American Indian and Alaska Native people.")}),
+    ("steps_mortality", "educ"): ("Education", {
+        "<HS": (None, "none", "Less than high school covers four values of the element."),
+        "HS": (None, "none", "High school covers two values of the element: a diploma and a GED."),
+        ">HS": (None, "none", "Above high school covers four values of the element.")}),
+    ("steps_mortality", "diabetes"): ("Conditions", {
+        "yes": (None, "none", "The type of diabetes is not recorded; the element has one value for each type."),
+        "borderline": (None, "none", "The element has no value for borderline diabetes."), "no": NOT_SAID}),
+    ("steps_mortality", "stroke"): yes("Stroke"),
+    ("steps_mortality", "chd"): yes("Coronary heart disease"),
+    ("steps_mortality", "chf"): yes("Heart failure"),
+    ("steps_mortality", "cancer"): yes("Cancer", TOLD + " Any cancer, also a past one."),
+    ("steps_mortality", "emphysema"): yes("Other chronic respiratory disease (e.g., COPD, emphysema)", TOLD + " The element's value is wider."),
+    ("steps_mortality", "bronchitis"): ("Conditions", {
+        "current": ("Other chronic respiratory disease (e.g., COPD, emphysema)", "partial", "The element's value is wider."),
+        "former": (None, "none", "The element asks about now."), "never": NOT_SAID}),
+    ("steps_mortality", "smoke"): ("Conditions", {
+        "current": ("Smoking", "partial", "The survey asked whether the person smokes, not whether a health care provider said so."),
+        "former": (None, "none", "The element asks about now."), "never": NOT_SAID}),
     ("bp_cuff", "age"): AGE,
     ("movement_wrist_age_sex", "age_years"): AGE,
     ("movement_wrist_week", "age_years"): AGE,
@@ -61,7 +87,9 @@ MAP = {
 # Columns about a person that have no element, so that nobody has to look for them again.
 NO_ELEMENT = {"visits": "How often care was used. The nearest element asks where care is usually sought, which is another question.",
               "bmi": "No element for body mass index. Obesity is a value of the health conditions element, but as a diagnosis told by a health care provider.",
-              "weight_group": "As for body mass index.", "cuff": "Arm size and cuff size: no element."}
+              "weight_group": "As for body mass index.", "bmi_cat": "As for body mass index.", "cuff": "Arm size and cuff size: no element."}
+# Columns outside the 11 core elements read so far (core_elements.json); one of the other 17 may fit.
+NOT_COMPARED = ("alcohol", "health", "mobility")
 FORMAT = ["module", "column", "own_value", "element", "tinyId", "element_value", "nci_code", "match", "note"]
 
 
@@ -100,6 +128,8 @@ def rows():
                     out.append([m, c, "any" if v == "*" else v, el[key]["name"], el[key]["tinyId"], to or "", code or "", match, note])
             elif c in NO_ELEMENT:
                 out.append([m, c, "any", "", "", "", "", "no element", NO_ELEMENT[c]])
+            elif c in NOT_COMPARED:
+                out.append([m, c, "any", "", "", "", "", "not compared", "Outside the 11 core elements read on 2026-12-30; one of the other 17 may fit."])
     return out
 
 

@@ -1,0 +1,3037 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "type": "collection",
+ "timestamp": "2027-01-01T12:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29642915-f633-58a3-bef1-693303ed470b",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun steps module 0.2.0</div>"
+    },
+    "status": "active",
+    "owner": {
+     "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+    },
+    "deviceName": [
+     {
+      "name": "DBbun steps module",
+      "type": "user-friendly-name"
+     }
+    ],
+    "version": [
+     {
+      "value": "0.2.0"
+     }
+    ],
+    "type": {
+     "text": "Software"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b",
+   "resource": {
+    "resourceType": "Device",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Hip-worn step monitor (simulated)</div>"
+    },
+    "status": "active",
+    "deviceName": [
+     {
+      "name": "Hip-worn step monitor (simulated)",
+      "type": "user-friendly-name"
+     }
+    ],
+    "type": {
+     "text": "Activity monitor worn at the hip"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:07e7c7fc-28ad-58c3-8f17-cefed76dc6c8",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000034"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1946"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f9e354a5-870b-5c0b-a8f6-342bad193817",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 1: no valid record (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:07e7c7fc-28ad-58c3-8f17-cefed76dc6c8"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-01T00:00:00Z",
+     "end": "2027-03-02T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Monitor not worn for 10 hours this day; left out, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0528ab8e-6310-54ba-8a8e-af89710fc3e3",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 2: no valid record (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:07e7c7fc-28ad-58c3-8f17-cefed76dc6c8"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02T00:00:00Z",
+     "end": "2027-03-03T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Monitor not worn for 10 hours this day; left out, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6682913f-9994-51a8-a923-3329e5e8dceb",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 3: 1,559</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:07e7c7fc-28ad-58c3-8f17-cefed76dc6c8"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03T00:00:00Z",
+     "end": "2027-03-04T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 1559,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0186a773-3a28-5932-8444-ce52742db595",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 4: 2,845</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:07e7c7fc-28ad-58c3-8f17-cefed76dc6c8"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04T00:00:00Z",
+     "end": "2027-03-05T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 2845,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4aa7423f-f217-5995-96b3-a756a8ba64da",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 5: 4,139</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:07e7c7fc-28ad-58c3-8f17-cefed76dc6c8"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05T00:00:00Z",
+     "end": "2027-03-06T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4139,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:356ac77e-e3fc-54b7-a677-1334939bcdc5",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 6: no valid record (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:07e7c7fc-28ad-58c3-8f17-cefed76dc6c8"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06T00:00:00Z",
+     "end": "2027-03-07T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Monitor not worn for 10 hours this day; left out, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:877cebd2-b1a2-52a4-bbf6-cec491b95b1f",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 7: 3,154</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:07e7c7fc-28ad-58c3-8f17-cefed76dc6c8"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07T00:00:00Z",
+     "end": "2027-03-08T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 3154,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1541efd6-f626-5956-9419-6b5440994d79",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000014"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1951"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:744d100a-0a46-5abf-9e31-19ac378beb62",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 1: 4,256</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:1541efd6-f626-5956-9419-6b5440994d79"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-01T00:00:00Z",
+     "end": "2027-03-02T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4256,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eec9fecc-998d-5b26-b591-5e8fe157128d",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 2: 7,093</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:1541efd6-f626-5956-9419-6b5440994d79"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02T00:00:00Z",
+     "end": "2027-03-03T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7093,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bc9ed50d-b9b4-54a4-8b76-39489987de5c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 3: 10,211</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:1541efd6-f626-5956-9419-6b5440994d79"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03T00:00:00Z",
+     "end": "2027-03-04T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 10211,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8ca800a6-f142-59ac-aba7-a615f0c6ad9c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 4: 4,879</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:1541efd6-f626-5956-9419-6b5440994d79"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04T00:00:00Z",
+     "end": "2027-03-05T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 4879,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cf4d179a-6f2e-5086-aa0c-b4a8ca4c1004",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 5: no valid record (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:1541efd6-f626-5956-9419-6b5440994d79"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05T00:00:00Z",
+     "end": "2027-03-06T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Monitor not worn for 10 hours this day; left out, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5b2850c8-6cda-503c-bc04-5edb551a5e81",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 6: 7,194</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:1541efd6-f626-5956-9419-6b5440994d79"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06T00:00:00Z",
+     "end": "2027-03-07T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7194,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8de44553-2522-521a-84af-5be9bd5143b6",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 7: 2,891</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:1541efd6-f626-5956-9419-6b5440994d79"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07T00:00:00Z",
+     "end": "2027-03-08T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 2891,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc5a6bd5-0566-587d-8c04-bb3a5c6c62c3",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000002"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1962"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:539acc40-4ac3-5846-be43-ba3f40e43a2c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 1: 7,498</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc5a6bd5-0566-587d-8c04-bb3a5c6c62c3"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-01T00:00:00Z",
+     "end": "2027-03-02T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7498,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:584ee6d9-7633-5800-a565-eb47db8c0411",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 2: 10,113</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc5a6bd5-0566-587d-8c04-bb3a5c6c62c3"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02T00:00:00Z",
+     "end": "2027-03-03T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 10113,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:de575021-b130-5276-abb4-aa1926eebf24",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 3: 13,754</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc5a6bd5-0566-587d-8c04-bb3a5c6c62c3"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03T00:00:00Z",
+     "end": "2027-03-04T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 13754,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:15784a32-a87b-549d-94ba-82fd4c66ef53",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 4: 10,136</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc5a6bd5-0566-587d-8c04-bb3a5c6c62c3"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04T00:00:00Z",
+     "end": "2027-03-05T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 10136,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:13e0de8b-4223-52fc-adcf-7652994c4cad",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 5: 7,122</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc5a6bd5-0566-587d-8c04-bb3a5c6c62c3"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05T00:00:00Z",
+     "end": "2027-03-06T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7122,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5a280631-d29a-5706-a421-90016f93f413",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 6: 7,583</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc5a6bd5-0566-587d-8c04-bb3a5c6c62c3"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06T00:00:00Z",
+     "end": "2027-03-07T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7583,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:480a02d9-c3a3-5ed4-9b6d-70c09004bc74",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 7: 7,900</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc5a6bd5-0566-587d-8c04-bb3a5c6c62c3"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07T00:00:00Z",
+     "end": "2027-03-08T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 7900,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ff6da447-0230-5032-9c10-3be317866767",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000001"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1978"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b1b0687c-462b-5373-ae9b-daa9bbb514ce",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 1: 9,295</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:ff6da447-0230-5032-9c10-3be317866767"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-01T00:00:00Z",
+     "end": "2027-03-02T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 9295,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b90ac6eb-35b3-51ae-aa17-32379d51bd27",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 2: 10,611</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:ff6da447-0230-5032-9c10-3be317866767"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02T00:00:00Z",
+     "end": "2027-03-03T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 10611,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d10c60b7-b476-5ae8-b8aa-82c50f9122a6",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 3: 14,619</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:ff6da447-0230-5032-9c10-3be317866767"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03T00:00:00Z",
+     "end": "2027-03-04T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 14619,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c991b0cd-f5c2-50b8-9635-3cf5249a4279",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 4: no valid record (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:ff6da447-0230-5032-9c10-3be317866767"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04T00:00:00Z",
+     "end": "2027-03-05T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Monitor not worn for 10 hours this day; left out, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:58166aa8-0be2-5927-afd0-e28f5728b19c",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 5: 9,982</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:ff6da447-0230-5032-9c10-3be317866767"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05T00:00:00Z",
+     "end": "2027-03-06T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 9982,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c9617d31-51a0-5a08-8a30-7199fdaed0cb",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 6: 9,725</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:ff6da447-0230-5032-9c10-3be317866767"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06T00:00:00Z",
+     "end": "2027-03-07T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 9725,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f5af73e9-70fc-50d1-9629-daaf65bd51ff",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 7: 12,899</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:ff6da447-0230-5032-9c10-3be317866767"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07T00:00:00Z",
+     "end": "2027-03-08T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 12899,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b446d148-4876-5eb2-a41e-e09af31cc513",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000004"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1978"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:17c46aa1-7db4-584c-98cb-4a2f4d063e2e",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 1: 17,000</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:b446d148-4876-5eb2-a41e-e09af31cc513"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-01T00:00:00Z",
+     "end": "2027-03-02T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 17000,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:22ab6bf3-b6b2-569e-83fe-35a59b23ac2a",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 2: 16,266</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:b446d148-4876-5eb2-a41e-e09af31cc513"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02T00:00:00Z",
+     "end": "2027-03-03T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 16266,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0d37a8b6-1665-56c7-9a4a-8d673c248b83",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 3: 8,682</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:b446d148-4876-5eb2-a41e-e09af31cc513"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03T00:00:00Z",
+     "end": "2027-03-04T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 8682,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cb1e1ac7-a1a5-5894-9b0f-13e10c7ba09e",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 4: no valid record (not zero)</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:b446d148-4876-5eb2-a41e-e09af31cc513"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04T00:00:00Z",
+     "end": "2027-03-05T00:00:00Z"
+    },
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-performed",
+       "display": "Not Performed"
+      }
+     ],
+     "text": "Monitor not worn for 10 hours this day; left out, not counted as zero"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:43698386-eaf8-5392-9f84-baf019602834",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 5: 14,141</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:b446d148-4876-5eb2-a41e-e09af31cc513"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05T00:00:00Z",
+     "end": "2027-03-06T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 14141,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f79f9529-196a-5224-8e80-37dee61f6131",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 6: 14,614</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:b446d148-4876-5eb2-a41e-e09af31cc513"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06T00:00:00Z",
+     "end": "2027-03-07T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 14614,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2e9e628a-286d-54ab-85a9-2f0db20f5748",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 7: 9,928</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:b446d148-4876-5eb2-a41e-e09af31cc513"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07T00:00:00Z",
+     "end": "2027-03-08T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 9928,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8f0c99e6-b78b-5abb-9b7d-05a4c4c0c579",
+   "resource": {
+    "resourceType": "Patient",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC person (test health data), not a real patient</div>"
+    },
+    "identifier": [
+     {
+      "system": "https://dbbun.com/fhir/synthetic-person",
+      "value": "9000007"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1968"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:64294105-359e-5cbf-b9ec-0a4f8877801a",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 1: 8,060</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f0c99e6-b78b-5abb-9b7d-05a4c4c0c579"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-01T00:00:00Z",
+     "end": "2027-03-02T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 8060,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c033d6de-e747-5dc6-bfa6-2125d10fe894",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 2: 8,115</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f0c99e6-b78b-5abb-9b7d-05a4c4c0c579"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-02T00:00:00Z",
+     "end": "2027-03-03T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 8115,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cbd0c864-a417-52c4-9967-05bb5c74f853",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 3: 12,439</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f0c99e6-b78b-5abb-9b7d-05a4c4c0c579"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-03T00:00:00Z",
+     "end": "2027-03-04T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 12439,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:687f3f4b-1188-5548-92a9-21021f2f4f69",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 4: 10,998</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f0c99e6-b78b-5abb-9b7d-05a4c4c0c579"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-04T00:00:00Z",
+     "end": "2027-03-05T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 10998,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c68229c7-541f-54e3-8c8c-40f219984037",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 5: 13,880</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f0c99e6-b78b-5abb-9b7d-05a4c4c0c579"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-05T00:00:00Z",
+     "end": "2027-03-06T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 13880,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:03602477-750d-5433-aca0-62eef859d5da",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 6: 13,543</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f0c99e6-b78b-5abb-9b7d-05a4c4c0c579"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-06T00:00:00Z",
+     "end": "2027-03-07T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 13543,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5ff66553-3899-551d-910b-fe11f3aa8994",
+   "resource": {
+    "resourceType": "Observation",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">SYNTHETIC. Steps on day 7: 10,826</div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "activity",
+        "display": "Activity"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "41950-7",
+       "display": "Number of steps in 24 hour Measured"
+      }
+     ],
+     "text": "Number of steps in 24 hour Measured"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f0c99e6-b78b-5abb-9b7d-05a4c4c0c579"
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+     }
+    ],
+    "device": {
+     "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+    },
+    "effectivePeriod": {
+     "start": "2027-03-07T00:00:00Z",
+     "end": "2027-03-08T00:00:00Z"
+    },
+    "valueQuantity": {
+     "value": 10826,
+     "unit": "steps/day",
+     "system": "http://unitsofmeasure.org",
+     "code": "/d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d0f27dec-84ea-571e-a879-9323e0b470ba",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance: simulated daily steps, written by the DBbun steps module</div>"
+    },
+    "target": [
+     {
+      "reference": "urn:uuid:f9e354a5-870b-5c0b-a8f6-342bad193817"
+     },
+     {
+      "reference": "urn:uuid:0528ab8e-6310-54ba-8a8e-af89710fc3e3"
+     },
+     {
+      "reference": "urn:uuid:6682913f-9994-51a8-a923-3329e5e8dceb"
+     },
+     {
+      "reference": "urn:uuid:0186a773-3a28-5932-8444-ce52742db595"
+     },
+     {
+      "reference": "urn:uuid:4aa7423f-f217-5995-96b3-a756a8ba64da"
+     },
+     {
+      "reference": "urn:uuid:356ac77e-e3fc-54b7-a677-1334939bcdc5"
+     },
+     {
+      "reference": "urn:uuid:877cebd2-b1a2-52a4-bbf6-cec491b95b1f"
+     },
+     {
+      "reference": "urn:uuid:744d100a-0a46-5abf-9e31-19ac378beb62"
+     },
+     {
+      "reference": "urn:uuid:eec9fecc-998d-5b26-b591-5e8fe157128d"
+     },
+     {
+      "reference": "urn:uuid:bc9ed50d-b9b4-54a4-8b76-39489987de5c"
+     },
+     {
+      "reference": "urn:uuid:8ca800a6-f142-59ac-aba7-a615f0c6ad9c"
+     },
+     {
+      "reference": "urn:uuid:cf4d179a-6f2e-5086-aa0c-b4a8ca4c1004"
+     },
+     {
+      "reference": "urn:uuid:5b2850c8-6cda-503c-bc04-5edb551a5e81"
+     },
+     {
+      "reference": "urn:uuid:8de44553-2522-521a-84af-5be9bd5143b6"
+     },
+     {
+      "reference": "urn:uuid:539acc40-4ac3-5846-be43-ba3f40e43a2c"
+     },
+     {
+      "reference": "urn:uuid:584ee6d9-7633-5800-a565-eb47db8c0411"
+     },
+     {
+      "reference": "urn:uuid:de575021-b130-5276-abb4-aa1926eebf24"
+     },
+     {
+      "reference": "urn:uuid:15784a32-a87b-549d-94ba-82fd4c66ef53"
+     },
+     {
+      "reference": "urn:uuid:13e0de8b-4223-52fc-adcf-7652994c4cad"
+     },
+     {
+      "reference": "urn:uuid:5a280631-d29a-5706-a421-90016f93f413"
+     },
+     {
+      "reference": "urn:uuid:480a02d9-c3a3-5ed4-9b6d-70c09004bc74"
+     },
+     {
+      "reference": "urn:uuid:b1b0687c-462b-5373-ae9b-daa9bbb514ce"
+     },
+     {
+      "reference": "urn:uuid:b90ac6eb-35b3-51ae-aa17-32379d51bd27"
+     },
+     {
+      "reference": "urn:uuid:d10c60b7-b476-5ae8-b8aa-82c50f9122a6"
+     },
+     {
+      "reference": "urn:uuid:c991b0cd-f5c2-50b8-9635-3cf5249a4279"
+     },
+     {
+      "reference": "urn:uuid:58166aa8-0be2-5927-afd0-e28f5728b19c"
+     },
+     {
+      "reference": "urn:uuid:c9617d31-51a0-5a08-8a30-7199fdaed0cb"
+     },
+     {
+      "reference": "urn:uuid:f5af73e9-70fc-50d1-9629-daaf65bd51ff"
+     },
+     {
+      "reference": "urn:uuid:17c46aa1-7db4-584c-98cb-4a2f4d063e2e"
+     },
+     {
+      "reference": "urn:uuid:22ab6bf3-b6b2-569e-83fe-35a59b23ac2a"
+     },
+     {
+      "reference": "urn:uuid:0d37a8b6-1665-56c7-9a4a-8d673c248b83"
+     },
+     {
+      "reference": "urn:uuid:cb1e1ac7-a1a5-5894-9b0f-13e10c7ba09e"
+     },
+     {
+      "reference": "urn:uuid:43698386-eaf8-5392-9f84-baf019602834"
+     },
+     {
+      "reference": "urn:uuid:f79f9529-196a-5224-8e80-37dee61f6131"
+     },
+     {
+      "reference": "urn:uuid:2e9e628a-286d-54ab-85a9-2f0db20f5748"
+     },
+     {
+      "reference": "urn:uuid:64294105-359e-5cbf-b9ec-0a4f8877801a"
+     },
+     {
+      "reference": "urn:uuid:c033d6de-e747-5dc6-bfa6-2125d10fe894"
+     },
+     {
+      "reference": "urn:uuid:cbd0c864-a417-52c4-9967-05bb5c74f853"
+     },
+     {
+      "reference": "urn:uuid:687f3f4b-1188-5548-92a9-21021f2f4f69"
+     },
+     {
+      "reference": "urn:uuid:c68229c7-541f-54e3-8c8c-40f219984037"
+     },
+     {
+      "reference": "urn:uuid:03602477-750d-5433-aca0-62eef859d5da"
+     },
+     {
+      "reference": "urn:uuid:5ff66553-3899-551d-910b-fe11f3aa8994"
+     }
+    ],
+    "recorded": "2027-01-01T12:00:00Z",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "performer",
+         "display": "Performer"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:4fcdb702-a8cd-5867-8d7e-cd6b0af0e90b"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "assembler",
+         "display": "Assembler"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:29642915-f633-58a3-bef1-693303ed470b"
+      },
+      "onBehalfOf": {
+       "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

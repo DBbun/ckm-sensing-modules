@@ -15,17 +15,17 @@ python -I -X utf8 module_cards/make_cards.py test     # builds them again and ch
 - A card is only as good as the module: it adds no new evidence.
 
 ## The match with the core elements
-`core_elements.json`: 11 of the 28 SCHARE/PhenX Core Common Data Elements, read from the NIH CDE Repository on 2026-12-30. `cde_map.csv`: every value of every matching column in the four modules that have a data dictionary.
+`core_elements.json`: 11 of the 28 SCHARE/PhenX Core Common Data Elements, read from the NIH CDE Repository on 2026-12-30. `cde_map.csv`: every value of every matching column in the five modules that have a data dictionary. (The steps module joined on 2027-01-01.)
 
-18 columns correspond to a core element:
+30 columns correspond to a core element:
 
 | Result | Columns | Which |
 |---|---|---|
 | Exact | 1 | age (youth module) |
-| Partial | 8 | age of adults (80 stands for 80 or over), sex (the survey did not ask about the birth certificate), race and ethnicity (youth module) |
-| Partial, and some values fit nothing | 3 | race and ethnicity where a group is mixed ("other or multiracial", "Black and others"), medicine for blood pressure |
-| No value fits | 6 | education, income, living with a partner, diabetes |
+| Partial | 10 | age of adults (80 or 85 stands for that age or over), sex (the survey did not ask about the birth certificate), race and ethnicity (youth module) |
+| Partial, and some values fit nothing | 11 | race and ethnicity where a group is mixed ("other or multiracial", "Black and others"), medicine for blood pressure, and in the steps module smoking and six illnesses (the survey asked "ever told", the element asks about now) |
+| No value fits | 8 | education, income, living with a partner, diabetes |
 
 **What this shows.** The groups of the published studies are too coarse. "High school or less" covers six values of the element, and income against the poverty line cannot be turned back into dollars. Nothing was guessed to fill these. Data collected in Phase II should therefore record the element's own answer first and make the study's groups from it: education, income range and household size, type of diabetes, and race and ethnicity with more than one choice.
 
-**Limits.** The match was made by reading the definitions, once, by the AI assistant; no second person has checked it. The simulated people take their groups from the papers, so a better match needs the survey files, not better code. The repository's own rules for accepting data may ask for more.
+**Limits.** The match was made by reading the definitions, once, by the AI assistant; no second person has checked it. The simulated people take their groups from the papers, so a better match needs the survey files, not better code. Three columns of the steps module (drinking, health in the person's own words, difficulty walking) were not compared: one of the 17 elements not read yet may fit. The repository's own rules for accepting data may ask for more.

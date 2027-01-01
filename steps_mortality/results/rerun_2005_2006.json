@@ -1,6 +1,6 @@
 {
   "module": "steps_mortality",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "data": "NHANES 2005-2006 (public), linked mortality public-use file through 2019-12-31",
   "flow": {
     "examined_age40": 2934,
@@ -115,7 +115,8 @@
         "deaths": 32,
         "rate_per_1000py": 4.1
       }
-    ]
+    ],
+    "extra_hr": {}
   },
   "sensitivity_2019": {
     "follow": "2019",
@@ -224,7 +225,8 @@
         "deaths": 54,
         "rate_per_1000py": 5.6
       }
-    ]
+    ],
+    "extra_hr": {}
   },
   "checks": [
     {
@@ -235,7 +237,7 @@
     {
       "check": "2 types and ranges",
       "result": "pass",
-      "detail": "steps 0-60000/day, wear 10-24 h on valid days, age 40-85, weights > 0, follow-up 0-200 months"
+      "detail": "steps 0-60000 on every valid day, wear 10-24 h on valid days, age 40-85, weights > 0, follow-up 0-200 months"
     },
     {
       "check": "3 mean_age",
@@ -300,10 +302,10 @@
   ],
   "known_differences": [
     "2005-2006 only (no imputed 2003-2004 steps): about half the sample.",
-    "Diet quality (HEI-2005) not computed in version 0.1 (needs 24-hour recall scoring); model is adjusted for all other listed covariates.",
+    "Diet quality (HEI-2005) not in the main model; added in a sensitivity analysis (diet_sensitivity.py, scored with USDA FPED 2005-2006 in place of MPED), which leaves the HRs unchanged (8000 vs 4000: 0.40 without and with diet).",
     "Public linked mortality files run to 2019-12-31; the source's 2015-12-31 cutoff is approximated (exact interview dates are not public).",
     "Non-wear rule implemented from its published description, not the source's code."
   ],
   "note": "Aggregates only; counts below 11 suppressed. Level 1 evidence (reproducing the source, partial).",
-  "seconds": 1.6
+  "seconds": 4.8
 }

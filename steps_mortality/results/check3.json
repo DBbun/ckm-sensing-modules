@@ -1,0 +1,140 @@
+{
+ "rule": "a value with a 95% interval matches if each value lies inside the other's interval; one without, if it is within 5% (complete_module_protocol.md, section 2)",
+ "evidence": "real public data, the source's own survey (one of its two cycles)",
+ "counts": {
+  "check 3": {
+   "matched": 8,
+   "of": 15
+  }
+ },
+ "values": [
+  {
+   "value": "mean_age",
+   "kind": "check 3",
+   "here": 56.9,
+   "paper": 56.8,
+   "matched": true
+  },
+  {
+   "value": "pct_women",
+   "kind": "check 3",
+   "here": 54.1,
+   "paper": 53.5,
+   "matched": true
+  },
+  {
+   "value": "mean_valid_days",
+   "kind": "check 3",
+   "here": 5.54,
+   "paper": 5.7,
+   "matched": true
+  },
+  {
+   "value": "mean_wear_hours",
+   "kind": "check 3",
+   "here": 14.03,
+   "paper": 14.4,
+   "matched": true
+  },
+  {
+   "value": "pct_ge3_valid_days",
+   "kind": "check 3",
+   "here": 91.9,
+   "paper": 94,
+   "matched": true
+  },
+  {
+   "value": "mean_steps",
+   "kind": "check 3",
+   "here": 9225.0,
+   "paper": 9124,
+   "matched": true
+  },
+  {
+   "value": "mean_followup_years",
+   "kind": "check 3",
+   "here": 9.38,
+   "paper": 10.1,
+   "matched": false,
+   "cause": "the people of 2003-2004, followed about two years longer, are not in the rerun"
+  },
+  {
+   "value": "hr_8000",
+   "kind": "check 3",
+   "here": 0.396,
+   "paper": 0.49,
+   "here_95ci": [
+    0.318,
+    0.493
+   ],
+   "paper_95ci": [
+    0.44,
+    0.55
+   ],
+   "matched": false,
+   "cause": "likely, not shown: the rerun has one of the source's two survey cycles, without its imputed steps"
+  },
+  {
+   "value": "hr_12000",
+   "kind": "check 3",
+   "here": 0.264,
+   "paper": 0.35,
+   "here_95ci": [
+    0.173,
+    0.403
+   ],
+   "paper_95ci": [
+    0.28,
+    0.45
+   ],
+   "matched": false,
+   "cause": "likely, not shown: the rerun has one of the source's two survey cycles, without its imputed steps"
+  },
+  {
+   "value": "deaths per 1,000 person-years, <4000",
+   "kind": "check 3",
+   "here": 73.8,
+   "paper": 76.7,
+   "matched": true
+  },
+  {
+   "value": "deaths per 1,000 person-years, 4000-7999",
+   "kind": "check 3",
+   "here": 20.5,
+   "paper": 21.4,
+   "matched": true
+  },
+  {
+   "value": "deaths per 1,000 person-years, 8000-11999",
+   "kind": "check 3",
+   "here": 6.1,
+   "paper": 6.9,
+   "matched": false,
+   "cause": "likely, not shown: the rerun has one of the source's two survey cycles, without its imputed steps"
+  },
+  {
+   "value": "deaths per 1,000 person-years, >=12000",
+   "kind": "check 3",
+   "here": 4.1,
+   "paper": 4.8,
+   "matched": false,
+   "cause": "likely, not shown: the rerun has one of the source's two survey cycles, without its imputed steps"
+  },
+  {
+   "value": "c_statistic_covariates",
+   "kind": "check 3",
+   "here": 0.861,
+   "paper": 0.787,
+   "matched": false,
+   "cause": "likely: the source does not say how it computed C; here it is Harrell's, weighted, in the full sample"
+  },
+  {
+   "value": "c_statistic_with_steps",
+   "kind": "check 3",
+   "here": 0.876,
+   "paper": 0.824,
+   "matched": false,
+   "cause": "likely: the source does not say how it computed C; here it is Harrell's, weighted, in the full sample"
+  }
+ ]
+}

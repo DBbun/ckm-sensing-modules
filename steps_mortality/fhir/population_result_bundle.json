@@ -1,0 +1,3771 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2027-01-01T12:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7eaaa892-cdaf-5fee-b10d-c2ec45f839d4",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates, NHANES 2005-2006 (public files), a rerun on the source&#x27;s own survey: 2376 adults, 486 deaths. Hazard ratio, 8,000 against 4,000 steps a day: 0.40 (0.32 to 0.49). An association, not an effect.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/steps-and-mortality|0.2.0",
+    "date": "2027-01-01T12:00:00Z",
+    "reporter": {
+     "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+    },
+    "period": {
+     "start": "2005",
+     "end": "2015"
+    },
+    "group": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-hr",
+         "display": "Hazard ratio of death, middle against low step level"
+        }
+       ],
+       "text": "Hazard ratio of death, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 2376
+       }
+      ],
+      "measureScore": {
+       "value": 0.396,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-lo",
+         "display": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+        }
+       ],
+       "text": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 2376
+       }
+      ],
+      "measureScore": {
+       "value": 0.318,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-hi",
+         "display": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+        }
+       ],
+       "text": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 2376
+       }
+      ],
+      "measureScore": {
+       "value": 0.493,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-hr",
+         "display": "Hazard ratio of death, high against low step level"
+        }
+       ],
+       "text": "Hazard ratio of death, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 2376
+       }
+      ],
+      "measureScore": {
+       "value": 0.264,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-lo",
+         "display": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+        }
+       ],
+       "text": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 2376
+       }
+      ],
+      "measureScore": {
+       "value": 0.173,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-hi",
+         "display": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+        }
+       ],
+       "text": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 2376
+       }
+      ],
+      "measureScore": {
+       "value": 0.403,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:524931f2-d695-5e4d-b1e8-450d0e82fa1d",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates, NHANES 2011-2014 (public files), people the source did not use: 6088 adults, 802 deaths. Step algorithm: stepcount, SSL version (main). Low, middle and high level: 3,290, 7,169, 11,522 steps a day. Hazard ratio, middle against low: 0.49 (0.41 to 0.58). An association, not an effect.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/steps-and-mortality-by-group|0.2.0",
+    "date": "2027-01-01T12:00:00Z",
+    "reporter": {
+     "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+    },
+    "period": {
+     "start": "2011",
+     "end": "2019"
+    },
+    "group": [
+     {
+      "extension": [
+       {
+        "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+        "valueString": "size against the source: consistent"
+       }
+      ],
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-hr",
+         "display": "Hazard ratio of death, middle against low step level"
+        }
+       ],
+       "text": "Hazard ratio of death, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.489,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3124
+           }
+          ],
+          "measureScore": {
+           "value": 0.395,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "60-69"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1533
+           }
+          ],
+          "measureScore": {
+           "value": 0.533,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "70+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1431
+           }
+          ],
+          "measureScore": {
+           "value": 0.521,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2889
+           }
+          ],
+          "measureScore": {
+           "value": 0.543,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3199
+           }
+          ],
+          "measureScore": {
+           "value": 0.445,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "NH white"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2565
+           }
+          ],
+          "measureScore": {
+           "value": 0.479,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "NH black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1501
+           }
+          ],
+          "measureScore": {
+           "value": 0.579,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "NH Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 662
+           }
+          ],
+          "measureScore": {
+           "value": 0.323,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 647
+           }
+          ],
+          "measureScore": {
+           "value": 0.572,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Other"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 713
+           }
+          ],
+          "measureScore": {
+           "value": 0.394,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-income-pir",
+            "display": "Income (PIR)"
+           }
+          ],
+          "text": "Income (PIR)"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "<1.30"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1801
+           }
+          ],
+          "measureScore": {
+           "value": 0.545,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "1.30-3.49"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1995
+           }
+          ],
+          "measureScore": {
+           "value": 0.521,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "3.50+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1814
+           }
+          ],
+          "measureScore": {
+           "value": 0.436,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "not reported"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 478
+           }
+          ],
+          "measureScore": {
+           "value": 0.411,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-valid-days",
+            "display": "Valid days"
+           }
+          ],
+          "text": "Valid days"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "1-3 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 336
+           }
+          ],
+          "measureScore": {
+           "value": 0.567,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "4-7 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5752
+           }
+          ],
+          "measureScore": {
+           "value": 0.493,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-lo",
+         "display": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+        }
+       ],
+       "text": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.409,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3124
+           }
+          ],
+          "measureScore": {
+           "value": 0.264,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "60-69"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1533
+           }
+          ],
+          "measureScore": {
+           "value": 0.384,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "70+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1431
+           }
+          ],
+          "measureScore": {
+           "value": 0.45,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2889
+           }
+          ],
+          "measureScore": {
+           "value": 0.432,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3199
+           }
+          ],
+          "measureScore": {
+           "value": 0.367,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "NH white"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2565
+           }
+          ],
+          "measureScore": {
+           "value": 0.386,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "NH black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1501
+           }
+          ],
+          "measureScore": {
+           "value": 0.457,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "NH Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 662
+           }
+          ],
+          "measureScore": {
+           "value": 0.187,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 647
+           }
+          ],
+          "measureScore": {
+           "value": 0.394,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Other"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 713
+           }
+          ],
+          "measureScore": {
+           "value": 0.267,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-income-pir",
+            "display": "Income (PIR)"
+           }
+          ],
+          "text": "Income (PIR)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "<1.30"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1801
+           }
+          ],
+          "measureScore": {
+           "value": 0.438,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "1.30-3.49"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1995
+           }
+          ],
+          "measureScore": {
+           "value": 0.42,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "3.50+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1814
+           }
+          ],
+          "measureScore": {
+           "value": 0.345,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "not reported"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 478
+           }
+          ],
+          "measureScore": {
+           "value": 0.227,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-valid-days",
+            "display": "Valid days"
+           }
+          ],
+          "text": "Valid days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "1-3 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 336
+           }
+          ],
+          "measureScore": {
+           "value": 0.359,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "4-7 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5752
+           }
+          ],
+          "measureScore": {
+           "value": 0.408,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-hi",
+         "display": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+        }
+       ],
+       "text": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.585,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3124
+           }
+          ],
+          "measureScore": {
+           "value": 0.592,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "60-69"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1533
+           }
+          ],
+          "measureScore": {
+           "value": 0.74,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "70+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1431
+           }
+          ],
+          "measureScore": {
+           "value": 0.603,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2889
+           }
+          ],
+          "measureScore": {
+           "value": 0.682,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3199
+           }
+          ],
+          "measureScore": {
+           "value": 0.54,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "NH white"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2565
+           }
+          ],
+          "measureScore": {
+           "value": 0.595,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "NH black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1501
+           }
+          ],
+          "measureScore": {
+           "value": 0.734,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "NH Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 662
+           }
+          ],
+          "measureScore": {
+           "value": 0.556,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 647
+           }
+          ],
+          "measureScore": {
+           "value": 0.83,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Other"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 713
+           }
+          ],
+          "measureScore": {
+           "value": 0.58,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-income-pir",
+            "display": "Income (PIR)"
+           }
+          ],
+          "text": "Income (PIR)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "<1.30"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1801
+           }
+          ],
+          "measureScore": {
+           "value": 0.678,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "1.30-3.49"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1995
+           }
+          ],
+          "measureScore": {
+           "value": 0.645,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "3.50+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1814
+           }
+          ],
+          "measureScore": {
+           "value": 0.55,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "not reported"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 478
+           }
+          ],
+          "measureScore": {
+           "value": 0.743,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-valid-days",
+            "display": "Valid days"
+           }
+          ],
+          "text": "Valid days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "1-3 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 336
+           }
+          ],
+          "measureScore": {
+           "value": 0.894,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "4-7 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5752
+           }
+          ],
+          "measureScore": {
+           "value": 0.595,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "extension": [
+       {
+        "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+        "valueString": "size against the source: insufficient evidence"
+       }
+      ],
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-hr",
+         "display": "Hazard ratio of death, high against low step level"
+        }
+       ],
+       "text": "Hazard ratio of death, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.372,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-lo",
+         "display": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+        }
+       ],
+       "text": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.28,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-hi",
+         "display": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+        }
+       ],
+       "text": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.495,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0a0ff05d-191b-5771-a46d-0169500e26fd",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates, NHANES 2011-2014 (public files), people the source did not use: 6088 adults, 802 deaths. Step algorithm: ActiLife (second). Low, middle and high level: 6,644, 10,410, 14,247 steps a day. Hazard ratio, middle against low: 0.64 (0.54 to 0.77). An association, not an effect.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/steps-and-mortality-by-group|0.2.0",
+    "date": "2027-01-01T12:00:00Z",
+    "reporter": {
+     "reference": "urn:uuid:c47e0b9e-ff1e-572f-b618-84586756e3b4"
+    },
+    "period": {
+     "start": "2011",
+     "end": "2019"
+    },
+    "group": [
+     {
+      "extension": [
+       {
+        "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+        "valueString": "size against the source: insufficient evidence"
+       }
+      ],
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-hr",
+         "display": "Hazard ratio of death, middle against low step level"
+        }
+       ],
+       "text": "Hazard ratio of death, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.644,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3124
+           }
+          ],
+          "measureScore": {
+           "value": 0.47,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "60-69"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1533
+           }
+          ],
+          "measureScore": {
+           "value": 0.632,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "70+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1431
+           }
+          ],
+          "measureScore": {
+           "value": 0.688,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: consistent"
+           }
+          ],
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2889
+           }
+          ],
+          "measureScore": {
+           "value": 0.637,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: consistent"
+           }
+          ],
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3199
+           }
+          ],
+          "measureScore": {
+           "value": 0.656,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "NH white"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2565
+           }
+          ],
+          "measureScore": {
+           "value": 0.655,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "NH black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1501
+           }
+          ],
+          "measureScore": {
+           "value": 0.615,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "NH Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 662
+           }
+          ],
+          "measureScore": {
+           "value": 0.72,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 647
+           }
+          ],
+          "measureScore": {
+           "value": 0.673,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Other"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 713
+           }
+          ],
+          "measureScore": {
+           "value": 0.523,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-income-pir",
+            "display": "Income (PIR)"
+           }
+          ],
+          "text": "Income (PIR)"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "<1.30"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1801
+           }
+          ],
+          "measureScore": {
+           "value": 0.708,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "1.30-3.49"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1995
+           }
+          ],
+          "measureScore": {
+           "value": 0.657,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "3.50+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1814
+           }
+          ],
+          "measureScore": {
+           "value": 0.565,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "not reported"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 478
+           }
+          ],
+          "measureScore": {
+           "value": 0.667,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-valid-days",
+            "display": "Valid days"
+           }
+          ],
+          "text": "Valid days"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "1-3 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 336
+           }
+          ],
+          "measureScore": {
+           "value": 0.985,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "4-7 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5752
+           }
+          ],
+          "measureScore": {
+           "value": 0.633,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-lo",
+         "display": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+        }
+       ],
+       "text": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.54,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3124
+           }
+          ],
+          "measureScore": {
+           "value": 0.32,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "60-69"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1533
+           }
+          ],
+          "measureScore": {
+           "value": 0.402,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "70+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1431
+           }
+          ],
+          "measureScore": {
+           "value": 0.589,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2889
+           }
+          ],
+          "measureScore": {
+           "value": 0.516,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3199
+           }
+          ],
+          "measureScore": {
+           "value": 0.543,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "NH white"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2565
+           }
+          ],
+          "measureScore": {
+           "value": 0.531,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "NH black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1501
+           }
+          ],
+          "measureScore": {
+           "value": 0.475,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "NH Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 662
+           }
+          ],
+          "measureScore": {
+           "value": 0.422,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 647
+           }
+          ],
+          "measureScore": {
+           "value": 0.407,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Other"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 713
+           }
+          ],
+          "measureScore": {
+           "value": 0.326,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-income-pir",
+            "display": "Income (PIR)"
+           }
+          ],
+          "text": "Income (PIR)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "<1.30"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1801
+           }
+          ],
+          "measureScore": {
+           "value": 0.562,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "1.30-3.49"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1995
+           }
+          ],
+          "measureScore": {
+           "value": 0.531,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "3.50+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1814
+           }
+          ],
+          "measureScore": {
+           "value": 0.458,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "not reported"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 478
+           }
+          ],
+          "measureScore": {
+           "value": 0.348,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-valid-days",
+            "display": "Valid days"
+           }
+          ],
+          "text": "Valid days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "1-3 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 336
+           }
+          ],
+          "measureScore": {
+           "value": 0.644,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "4-7 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5752
+           }
+          ],
+          "measureScore": {
+           "value": 0.528,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "middle-hi",
+         "display": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+        }
+       ],
+       "text": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.767,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-age",
+            "display": "Age"
+           }
+          ],
+          "text": "Age"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "40-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3124
+           }
+          ],
+          "measureScore": {
+           "value": 0.692,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "60-69"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1533
+           }
+          ],
+          "measureScore": {
+           "value": 0.993,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "70+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1431
+           }
+          ],
+          "measureScore": {
+           "value": 0.805,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2889
+           }
+          ],
+          "measureScore": {
+           "value": 0.786,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 3199
+           }
+          ],
+          "measureScore": {
+           "value": 0.792,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-race-and-hispanic-origin",
+            "display": "Race and Hispanic origin"
+           }
+          ],
+          "text": "Race and Hispanic origin"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "NH white"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 2565
+           }
+          ],
+          "measureScore": {
+           "value": 0.807,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "NH black"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1501
+           }
+          ],
+          "measureScore": {
+           "value": 0.796,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "NH Asian"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 662
+           }
+          ],
+          "measureScore": {
+           "value": 1.229,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Mexican American"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 647
+           }
+          ],
+          "measureScore": {
+           "value": 1.112,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "Other"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 713
+           }
+          ],
+          "measureScore": {
+           "value": 0.838,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-income-pir",
+            "display": "Income (PIR)"
+           }
+          ],
+          "text": "Income (PIR)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "<1.30"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1801
+           }
+          ],
+          "measureScore": {
+           "value": 0.892,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "1.30-3.49"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1995
+           }
+          ],
+          "measureScore": {
+           "value": 0.813,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "3.50+"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 1814
+           }
+          ],
+          "measureScore": {
+           "value": 0.697,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "not reported"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 478
+           }
+          ],
+          "measureScore": {
+           "value": 1.279,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+            "code": "by-valid-days",
+            "display": "Valid days"
+           }
+          ],
+          "text": "Valid days"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "1-3 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 336
+           }
+          ],
+          "measureScore": {
+           "value": 1.508,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         },
+         {
+          "value": {
+           "text": "4-7 valid days"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 5752
+           }
+          ],
+          "measureScore": {
+           "value": 0.758,
+           "unit": "hazard ratio",
+           "system": "http://unitsofmeasure.org",
+           "code": "1"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "extension": [
+       {
+        "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+        "valueString": "size against the source: insufficient evidence"
+       }
+      ],
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-hr",
+         "display": "Hazard ratio of death, high against low step level"
+        }
+       ],
+       "text": "Hazard ratio of death, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.492,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-lo",
+         "display": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+        }
+       ],
+       "text": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.374,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+         "code": "high-hi",
+         "display": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+        }
+       ],
+       "text": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 6088
+       }
+      ],
+      "measureScore": {
+       "value": 0.648,
+       "unit": "hazard ratio",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

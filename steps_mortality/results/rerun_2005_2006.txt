@@ -1,4 +1,4 @@
-Module 1 (steps and mortality) rerun on NHANES 2005-2006; 2026-12-19
+Module 1 (steps and mortality) rerun on NHANES 2005-2006; 2027-01-01
 Flow: {'examined_age40': 2934, 'with_monitor_record': 2481, 'with_ge1_valid_day': 2376, 'mortality_eligible_and_valid': 2376}
 
 Main (censored about 2015-12-31, as the source)
@@ -15,7 +15,7 @@ Sensitivity (follow-up to 2019-12-31)
 
 Checks (main analysis):
   [pass] 1 runs: pipeline completed on public NHANES 2005-2006 data
-  [pass] 2 types and ranges: steps 0-60000/day, wear 10-24 h on valid days, age 40-85, weights > 0, follow-up 0-200 months
+  [pass] 2 types and ranges: steps 0-60000 on every valid day, wear 10-24 h on valid days, age 40-85, weights > 0, follow-up 0-200 months
   [consistent] 3 mean_age: ours 56.9 vs source 56.8 (tolerance 5%)
   [consistent] 3 pct_women: ours 54.1 vs source 53.5 (tolerance 5%)
   [consistent] 3 mean_valid_days: ours 5.54 vs source 5.7 (tolerance 10%)
@@ -31,6 +31,6 @@ Checks (main analysis):
 
 Known differences from the source:
   - 2005-2006 only (no imputed 2003-2004 steps): about half the sample.
-  - Diet quality (HEI-2005) not computed in version 0.1 (needs 24-hour recall scoring); model is adjusted for all other listed covariates.
+  - Diet quality (HEI-2005) not in the main model; added in a sensitivity analysis (diet_sensitivity.py, scored with USDA FPED 2005-2006 in place of MPED), which leaves the HRs unchanged (8000 vs 4000: 0.40 without and with diet).
   - Public linked mortality files run to 2019-12-31; the source's 2015-12-31 cutoff is approximated (exact interview dates are not public).
   - Non-wear rule implemented from its published description, not the source's code.

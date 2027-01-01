@@ -149,12 +149,13 @@ def gmi():
 def steps():
     i, c, r = J("steps_mortality/results/independent_2011_2014.json")["results"], J("steps_mortality/results/check5.json"), J("steps_mortality/results/rerun_2005_2006.json")
     a, b = i["scsslsteps"]["matched"], i["actisteps"]["matched"]
+    s, HID = J("steps_mortality/results/scenarios.json")["scenarios"], "no effect, hidden illness (20%, 5 times the risk)"
     p = LABELS["Steps and mortality, 2011-2014, main step method (ratio of hazard ratios)"]
     out = {(x["grouping"], x["group"]): x["standard"] for x in c["panel_a_excluded"]}
     e = lambda k: f"{N(out[k]['pct'])}%"                                                            # noqa: E731
     hr = lambda d: ci(d, 2, "hr")                                                                   # noqa: E731
     return dict(
-        title="Daily steps and mortality", version=r["version"], status="prototype, with an independent check", folder="steps_mortality",
+        title="Daily steps and mortality", version=r["version"], status="complete, with an independent check", folder="steps_mortality",
         what="How strongly the number of daily steps goes together with the risk of dying in the years after, in adults 40 and over.",
         use=["To test whether the published link holds in other people, years and devices.", "To see whom a rule for valid days leaves out, before using it in a study."],
         dont=["Not for predicting how long a person will live, and not for telling a person how many steps to take.",
@@ -168,7 +169,7 @@ def steps():
                ["", f"**Whom the usual rule (4 valid days) leaves out:** {e(('All', 'All'))} of adults 40 and over; {e(('Income (PIR)', '<1.30'))} of those with low income against {e(('Income (PIR)', '3.50+'))} with high; {e(('Race and ethnicity', 'NH black'))} of non-Hispanic Black against {e(('Race and ethnicity', 'NH white'))} of non-Hispanic White adults."],
         unclear="Unclear means that the data cannot tell. The hazard ratio is below 1 in every group.",
         missing="American Indian and Alaska Native adults, Native Hawaiian and Pacific Islander adults and rural adults cannot be told apart in the public files. People who used a wheelchair or could not walk got no monitor in 2005-2006.",
-        limits=["Observational data.", "The rerun uses one of the source's two survey cycles.", "No simulated people and no standard export yet.", "Group labels corrected on 2026-12-29."],
+        limits=["Observational data.", "The rerun uses one of the source's two survey cycles.", f"Simulated people show that a hidden illness alone, with no effect of steps, could give a hazard ratio of {N(s[HID]["printed"]["middle"]["mean"], 2)}. The data cannot rule this out.", "Group labels corrected on 2026-12-29."],
         made="Code written by Claude Code (claude-opus-5-5, claude-opus-5-6); no language model runs inside the module.")
 
 

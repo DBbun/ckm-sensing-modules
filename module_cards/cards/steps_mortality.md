@@ -1,6 +1,6 @@
 # Module card: Daily steps and mortality
 
-DBbun LLC. Module `steps_mortality`, version 0.1.0. Status: prototype, with an independent check. This card is written by `make_cards.py` from the module's result files; do not edit it by hand.
+DBbun LLC. Module `steps_mortality`, version 0.2.0. Status: complete, with an independent check. This card is written by `make_cards.py` from the module's result files; do not edit it by hand.
 
 How strongly the number of daily steps goes together with the risk of dying in the years after, in adults 40 and over.
 
@@ -36,11 +36,11 @@ American Indian and Alaska Native adults, Native Hawaiian and Pacific Islander a
 ## Limits and corrections
 - Observational data.
 - The rerun uses one of the source's two survey cycles.
-- No simulated people and no standard export yet.
+- Simulated people show that a hidden illness alone, with no effect of steps, could give a hazard ratio of 0.58. The data cannot rule this out.
 - Group labels corrected on 2026-12-29.
 
 ## Fields that match SCHARE's core data elements
-This module has no person-level file, so there is nothing to map.
+Simulated people file: `sex` to Sex at Birth: partial; `age` to Age: partial; `race` to Race/Ethnicity Self-Identification: partial, some values not at all; `educ` to Education: no value fits; `smoke` to Health Conditions - Disease Disorders: partial, some values not at all; `diabetes` to Health Conditions - Disease Disorders: no value fits; `stroke` to Health Conditions - Disease Disorders: partial, some values not at all; `chd` to Health Conditions - Disease Disorders: partial, some values not at all; `chf` to Health Conditions - Disease Disorders: partial, some values not at all; `emphysema` to Health Conditions - Disease Disorders: partial, some values not at all; `cancer` to Health Conditions - Disease Disorders: partial, some values not at all; `bronchitis` to Health Conditions - Disease Disorders: partial, some values not at all. Value by value: `../cde_map.csv`.
 
 ## How it was made
 Code written by Claude Code (claude-opus-5-5, claude-opus-5-6); no language model runs inside the module. Uri Kartoun reviews.

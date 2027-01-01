@@ -1,0 +1,63 @@
+{
+ "resourceType": "StructureDefinition",
+ "id": "steps-group-label",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">The label of a result or of one population group</div>"
+ },
+ "url": "https://dbbun.com/fhir/StructureDefinition/steps-group-label",
+ "version": "0.2.0",
+ "name": "StepsGroupLabel",
+ "title": "Label of a result or a group",
+ "status": "draft",
+ "date": "2027-01-01",
+ "publisher": "DBbun LLC",
+ "description": "The label of a result: for a group, check 5 (the ratio of its hazard ratio to everybody else's); for the whole sample, the size against the source's.",
+ "fhirVersion": "4.0.1",
+ "kind": "complex-type",
+ "abstract": false,
+ "context": [
+  {
+   "type": "element",
+   "expression": "MeasureReport.group"
+  },
+  {
+   "type": "element",
+   "expression": "MeasureReport.group.stratifier.stratum"
+  }
+ ],
+ "type": "Extension",
+ "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+ "derivation": "constraint",
+ "differential": {
+  "element": [
+   {
+    "id": "Extension",
+    "path": "Extension",
+    "short": "Label",
+    "definition": "The label in words.",
+    "max": "1"
+   },
+   {
+    "id": "Extension.extension",
+    "path": "Extension.extension",
+    "max": "0"
+   },
+   {
+    "id": "Extension.url",
+    "path": "Extension.url",
+    "fixedUri": "https://dbbun.com/fhir/StructureDefinition/steps-group-label"
+   },
+   {
+    "id": "Extension.value[x]",
+    "path": "Extension.value[x]",
+    "min": 1,
+    "type": [
+     {
+      "code": "string"
+     }
+    ]
+   }
+  ]
+ }
+}

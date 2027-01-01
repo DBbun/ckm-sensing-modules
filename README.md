@@ -5,14 +5,14 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.16, January 2027. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.17, January 2027. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
 
 | Module | Source | Open data | What the rerun is |
 |---|---|---|---|
-| [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 and 2011-2014 step counts and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial), then an independent check on 6,088 adults the source did not use (NHANES 2011-2014, wrist monitor) |
+| [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 and 2011-2014 step counts and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial), then an independent check on 6,088 adults the source did not use (NHANES 2011-2014, wrist monitor). Complete end to end since version 0.17: synthetic people, scenarios, FHIR export and a two-page [report](steps_mortality/report/module1_report.pdf) |
 | [`cgm_gmi`](cgm_gmi/) | Bergenstal et al., Diabetes Care 2018 (PMID 30224348); Battelino et al., Diabetes Care 2019 (PMID 31177185): GMI and time in range | BIG IDEAs and CGMacros (PhysioNet, open access) | A rerun on open data the sources did not use |
 | [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (its findings did not carry over to another device: see [`open_cuffs`](open_cuffs/)). Complete end to end: synthetic people, scenarios, FHIR export and a two-page [report](bp_cuff/report/module7_report.pdf) |
 | [`resting_hr`](resting_hr/) (version 0.14) | Speed et al., PLOS Digit Health 2023 (PMID 37115739) and Quer et al., PLoS One 2020 (PMID 32023264): resting heart rate from a smartwatch | LifeSnaps (Zenodo) and CGMacros (PhysioNet, open access) | A rerun on two groups of people the sources did not study. **Prototype that does not meet DBbun's own release rule:** 5 of 8 claims hold in the larger group, 3 are not certain, none is contradicted |
@@ -22,6 +22,11 @@ engine made from a published study with one command, with no file edited by hand
 and movement of adults from a wrist monitor by age and sex (Belcher et al., 2021, PMID 34115727) and on weekdays and weekend days (To et al.,
 2022, PMID 35813401). The model that wrote the code was not shown the results; the code matched all 213 published values that were compared. They are reproductions
 on the studies' own public data, not independent checks. Their faults are listed there, and `engine_built/run.py` reruns them.
+
+**What the finished steps module says (new in 0.17).** All four claims of the source hold in people it did not use. At the matched middle level the hazard ratio is 0.49 (95% CI 0.41 to 0.58) with the main step
+algorithm and 0.64 (0.54 to 0.77) with a second one; the source has 0.49. This is a link, not proof that walking prevents death. In simulated people for whom steps do nothing, a hidden illness in one person of five (half the steps, five times
+the risk of death) gave 0.58 by itself, and leaving out the first two years did not remove it: the data cannot rule this out. The link cannot be shown to be equally strong in any group. In the rerun on the source's own survey, which has one of its two
+cycles, 8 of 15 values match by the stricter rule. The monitors were made for research, not for consumers. Version 0.17 also corrects check 2 of this module, which looked only at each person's middle day and could miss one impossible day; it now looks at every day, and no result changed.
 
 [`live_replay`](live_replay/) is not a module of its own: it sends the recorded readings of BIG IDEAs one by one, as HL7
 FHIR messages, to a small receiver on the same computer that keeps the measures of `cgm_gmi` up to date. For all 16 people
@@ -122,7 +127,7 @@ were known (`reference_label_protocol.md`).
 No files with data from real people are in this repository. Each module's `fetch.py` (for `engine_built/`, its `run.py`) downloads the public files it needs into a folder you
 choose and writes a SHA-256 manifest; the `data_manifest*.tsv` files list the exact files behind the results, so a new
 download whose hashes differ shows that the publisher changed a file. Results in `results/` are aggregates only.
-Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/` and the `synthetic/` folders in `engine_built/`) are labeled as such.
+Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/`, `steps_mortality/synthetic/`, the examples of persons in the `fhir/` folders, and the `synthetic/` folders in `engine_built/`) are labeled as such.
 
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0

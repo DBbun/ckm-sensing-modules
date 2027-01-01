@@ -1,0 +1,201 @@
+{
+ "resourceType": "Measure",
+ "id": "steps-and-mortality",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Measure: Daily steps and mortality</div>"
+ },
+ "url": "https://dbbun.com/fhir/Measure/steps-and-mortality",
+ "version": "0.2.0",
+ "name": "StepsAndMortality",
+ "title": "Daily steps and mortality",
+ "status": "draft",
+ "date": "2027-01-01",
+ "publisher": "DBbun LLC",
+ "description": "Hazard ratio of death for a middle and a high level of daily steps against a low one, adjusted, with 95% confidence limits. After Saint-Maurice et al., 2020. An association, not an effect.",
+ "scoring": {
+  "coding": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
+    "code": "continuous-variable",
+    "display": "Continuous Variable"
+   }
+  ]
+ },
+ "group": [
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+      "code": "middle-hr",
+      "display": "Hazard ratio of death, middle against low step level"
+     }
+    ],
+    "text": "Hazard ratio of death, middle against low step level"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 40 and over with at least one valid day of monitor wear and follow-up for deaths"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+      "code": "middle-lo",
+      "display": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+     }
+    ],
+    "text": "Lower 95% confidence limit of the hazard ratio, middle against low step level"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 40 and over with at least one valid day of monitor wear and follow-up for deaths"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+      "code": "middle-hi",
+      "display": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+     }
+    ],
+    "text": "Upper 95% confidence limit of the hazard ratio, middle against low step level"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 40 and over with at least one valid day of monitor wear and follow-up for deaths"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+      "code": "high-hr",
+      "display": "Hazard ratio of death, high against low step level"
+     }
+    ],
+    "text": "Hazard ratio of death, high against low step level"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 40 and over with at least one valid day of monitor wear and follow-up for deaths"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+      "code": "high-lo",
+      "display": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+     }
+    ],
+    "text": "Lower 95% confidence limit of the hazard ratio, high against low step level"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 40 and over with at least one valid day of monitor wear and follow-up for deaths"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:78cffaeb-f32b-5c87-8038-1f6144ee4b3e",
+      "code": "high-hi",
+      "display": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+     }
+    ],
+    "text": "Upper 95% confidence limit of the hazard ratio, high against low step level"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults 40 and over with at least one valid day of monitor wear and follow-up for deaths"
+     }
+    }
+   ]
+  }
+ ]
+}
