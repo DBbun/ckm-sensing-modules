@@ -1,0 +1,334 @@
+{
+ "label": "projected (synthetic people); not evidence",
+ "people": 1279,
+ "scenarios": {
+  "baseline": {
+   "changed": {},
+   "seeds": 20,
+   "people": 1279.0,
+   "difference": {
+    "Kenya": 3.56,
+    "The Gambia": -0.39
+   },
+   "found": 77.63,
+   "found_lowest": 74.33,
+   "found_highest": 80.66,
+   "right_when_not_high": 76.6,
+   "high_at_home": 41.4,
+   "check2_failed_in": 0
+  },
+  "three days": {
+   "changed": {
+    "days": 3
+   },
+   "seeds": 20,
+   "people": 1279.0,
+   "difference": {
+    "Kenya": 3.57,
+    "The Gambia": -0.34
+   },
+   "found": 76.95,
+   "found_lowest": 73.17,
+   "found_highest": 79.95,
+   "right_when_not_high": 74.74,
+   "high_at_home": 42.42,
+   "check2_failed_in": 0
+  },
+  "one day, the first": {
+   "changed": {
+    "first_day_only": true,
+    "first_day_higher": 5.0
+   },
+   "seeds": 20,
+   "people": 1279.0,
+   "difference": {
+    "Kenya": 8.39,
+    "The Gambia": 4.58
+   },
+   "found": 87.44,
+   "found_lowest": 84.62,
+   "found_highest": 89.61,
+   "right_when_not_high": 54.38,
+   "high_at_home": 59.5,
+   "check2_failed_in": 0
+  },
+  "the first day is kept": {
+   "changed": {
+    "keep_first_day": true,
+    "first_day_higher": 5.0
+   },
+   "seeds": 20,
+   "people": 1279.0,
+   "difference": {
+    "Kenya": 4.28,
+    "The Gambia": 0.53
+   },
+   "found": 80.42,
+   "found_lowest": 75.99,
+   "found_highest": 83.25,
+   "right_when_not_high": 73.98,
+   "high_at_home": 44.08,
+   "check2_failed_in": 0
+  },
+  "cuff reads 5 low": {
+   "changed": {
+    "cuff_shift": -5.0
+   },
+   "seeds": 20,
+   "people": 1279.0,
+   "difference": {
+    "Kenya": -1.43,
+    "The Gambia": -5.39
+   },
+   "found": 59.95,
+   "found_lowest": 56.58,
+   "found_highest": 64.8,
+   "right_when_not_high": 88.85,
+   "high_at_home": 27.35,
+   "check2_failed_in": 0
+  },
+  "one regular cuff, US arm sizes": {
+   "changed": {
+    "one_cuff_for_all": true
+   },
+   "seeds": 20,
+   "people": 1279.0,
+   "difference": {
+    "Kenya": 10.08,
+    "The Gambia": 6.1
+   },
+   "found": 83.27,
+   "found_lowest": 79.72,
+   "found_highest": 86.95,
+   "right_when_not_high": 66.78,
+   "high_at_home": 49.83,
+   "check2_failed_in": 0
+  },
+  "no rest in half the people": {
+   "changed": {
+    "no_rest": 0.5
+   },
+   "seeds": 20,
+   "people": 1279.0,
+   "difference": {
+    "Kenya": 6.07,
+    "The Gambia": 2.09
+   },
+   "found": 84.13,
+   "found_lowest": 80.89,
+   "found_highest": 86.15,
+   "right_when_not_high": 66.89,
+   "high_at_home": 50.04,
+   "check2_failed_in": 0
+  },
+  "only the nicer readings": {
+   "changed": {
+    "high_readings_lost": 0.25
+   },
+   "seeds": 20,
+   "people": 1239.4,
+   "difference": {
+    "Kenya": -2.11,
+    "The Gambia": -5.49
+   },
+   "found": 65.54,
+   "found_lowest": 61.94,
+   "found_highest": 69.69,
+   "right_when_not_high": 85.93,
+   "high_at_home": 31.14,
+   "check2_failed_in": 0
+  },
+  "typing errors": {
+   "changed": {
+    "typing_errors": 0.001
+   },
+   "seeds": 20,
+   "people": 1279.0,
+   "difference": {
+    "Kenya": 4.73,
+    "The Gambia": 0.76
+   },
+   "found": 77.86,
+   "found_lowest": 74.33,
+   "found_highest": 80.88,
+   "right_when_not_high": 75.72,
+   "high_at_home": 42.07,
+   "check2_failed_in": 20
+  }
+ },
+ "groups": [
+  {
+   "people_in_each": 50,
+   "true_difference": 0.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 2,
+    "unclear": 198
+   }
+  },
+  {
+   "people_in_each": 50,
+   "true_difference": 2.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 7,
+    "unclear": 193
+   }
+  },
+  {
+   "people_in_each": 50,
+   "true_difference": 4.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 29,
+    "unclear": 171
+   }
+  },
+  {
+   "people_in_each": 200,
+   "true_difference": 0.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 0,
+    "unclear": 200
+   }
+  },
+  {
+   "people_in_each": 200,
+   "true_difference": 2.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 6,
+    "unclear": 194
+   }
+  },
+  {
+   "people_in_each": 200,
+   "true_difference": 4.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 75,
+    "unclear": 125
+   }
+  },
+  {
+   "people_in_each": 500,
+   "true_difference": 0.0,
+   "draws": 200,
+   "called": {
+    "consistent": 82,
+    "gap": 0,
+    "unclear": 118
+   }
+  },
+  {
+   "people_in_each": 500,
+   "true_difference": 2.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 6,
+    "unclear": 194
+   }
+  },
+  {
+   "people_in_each": 500,
+   "true_difference": 4.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 143,
+    "unclear": 57
+   }
+  },
+  {
+   "people_in_each": 1000,
+   "true_difference": 0.0,
+   "draws": 200,
+   "called": {
+    "consistent": 176,
+    "gap": 0,
+    "unclear": 24
+   }
+  },
+  {
+   "people_in_each": 1000,
+   "true_difference": 2.0,
+   "draws": 200,
+   "called": {
+    "consistent": 5,
+    "gap": 8,
+    "unclear": 187
+   }
+  },
+  {
+   "people_in_each": 1000,
+   "true_difference": 4.0,
+   "draws": 200,
+   "called": {
+    "consistent": 0,
+    "gap": 187,
+    "unclear": 13
+   }
+  }
+ ],
+ "must_hold": {
+  "nothing changed: the average difference is within 0.3 of what was built in, in each country": true,
+  "nothing changed: the interval holds it in at least 16 of 20 draws": true,
+  "cuff 5 low: the average difference moves by 5.0, within 0.1, in every draw": true,
+  "typing errors: check 2 fails in every draw": true,
+  "every other scenario: check 2 passes in every draw": true,
+  "no true difference: called a gap in at most 5% of draws at every size": true,
+  "a true difference of 2: called consistent, or a gap, each in at most 5%": true
+ },
+ "overestimates_high": {
+  "question": "Does the correlation of difference and mean show a cuff that reads high pressures too high? (complete_module_protocol.md, section 5)",
+  "countries": {
+   "Kenya": {
+    "chance_error_mm_hg": {
+     "home": 10.42621216283955,
+     "monitor": 5.718907243918488,
+     "difference": 11.891669358382225
+    },
+    "draws": 100,
+    "correlation": 0.18019593456735955,
+    "middle_95_of_draws": [
+     0.11261759074274315,
+     0.24376443847466514
+    ],
+    "real": [
+     0.1387484694144103,
+     0.06510415965254462,
+     0.21088956008205084
+    ],
+    "inside_the_real_interval": true
+   },
+   "The Gambia": {
+    "chance_error_mm_hg": {
+     "home": 9.961608552589231,
+     "monitor": 8.014589506332742,
+     "difference": 12.785432722831004
+    },
+    "draws": 100,
+    "correlation": 0.09074453259317342,
+    "middle_95_of_draws": [
+     0.010464886546088969,
+     0.1851910899119321
+    ],
+    "real": [
+     0.08312478948910253,
+     0.0019339659615279976,
+     0.16322687695498544
+    ],
+    "inside_the_real_interval": true
+   }
+  },
+  "does_not_show_it": true
+ }
+}

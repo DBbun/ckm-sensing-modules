@@ -8,7 +8,7 @@ python -I -X utf8 module_cards/make_cards.py test     # builds them again and ch
 ```
 
 ## The cards
-`cards/`: one page for each of the seven public modules. What it is for and not for, the data, the main results, results by group, who is not in the data, limits and corrections, how it was made. The idea of a card for every model is from Mitchell et al., "Model Cards for Model Reporting", 2019 (doi:10.1145/3287560.3287596). These modules are measures that were rerun and checked, not models trained to predict, so the training sections are left out.
+`cards/`: one page for each of the eight public modules. What it is for and not for, the data, the main results, results by group, who is not in the data, limits and corrections, how it was made. The idea of a card for every model is from Mitchell et al., "Model Cards for Model Reporting", 2019 (doi:10.1145/3287560.3287596). These modules are measures that were rerun and checked, not models trained to predict, so the training sections are left out.
 
 - Results are read from each module's result files. The test fails if a number stands in a card and is neither read from a file nor in a short list of typed ones (years, ages, limits, published values).
 - Group labels and claims are the corrected ones of `../label_audit/`. The files of the engine-built modules still hold the earlier ones and are not edited by hand.

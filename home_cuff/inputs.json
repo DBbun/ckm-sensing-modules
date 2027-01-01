@@ -1,0 +1,80 @@
+{
+ "about": "Aggregates measured by DBbun in the open file (doi:10.7910/DVN/5EEUGH) because the paper does not report them. No count under 30 people.",
+ "correlations": {
+  "order": [
+   "home systolic (log)",
+   "home diastolic",
+   "monitor systolic (log)",
+   "monitor diastolic"
+  ],
+  "Kenya": [
+   [
+    1.0,
+    0.789,
+    0.808,
+    0.547
+   ],
+   [
+    0.789,
+    1.0,
+    0.683,
+    0.793
+   ],
+   [
+    0.808,
+    0.683,
+    1.0,
+    0.743
+   ],
+   [
+    0.547,
+    0.793,
+    0.743,
+    1.0
+   ]
+  ],
+  "The Gambia": [
+   [
+    1.0,
+    0.782,
+    0.731,
+    0.426
+   ],
+   [
+    0.782,
+    1.0,
+    0.601,
+    0.626
+   ],
+   [
+    0.731,
+    0.601,
+    1.0,
+    0.741
+   ],
+   [
+    0.426,
+    0.626,
+    0.741,
+    1.0
+   ]
+  ]
+ },
+ "between_sessions": {
+  "people": 1174,
+  "note": "from morning minus evening averages of one person; at most, because a lasting difference between morning and evening counts as chance",
+  "sd_systolic": 12.99,
+  "sd_diastolic": 8.23,
+  "correlation": 0.793,
+  "morning_minus_evening": {
+   "Kenya": [
+    -0.54,
+    -0.15
+   ],
+   "The Gambia": [
+    -1.25,
+    -0.51
+   ]
+  }
+ }
+}

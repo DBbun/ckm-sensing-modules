@@ -1,0 +1,863 @@
+{
+ "source": "Lucinde RK et al., Community health worker-led home blood pressure monitoring in rural sub-Saharan Africa: a diagnostic accuracy study. Lancet Glob Health 2026;14(12):104097. PMID 42994443. PMC13852338. CC BY 4.0",
+ "read": "full text, 2026-12-30 and 2027-01-01; appendix 2 (mmc2.pdf, 561,824 bytes, md5 7f14cd225732dc1e24b3edf826818961), 2027-01-01",
+ "device": "Omron M7 Intelli IT, upper arm",
+ "reference": "daytime average (0600 to 2200) of a Spacelabs OnTrak 90227 24-hour monitor",
+ "limit_mm_hg": [
+  135,
+  85
+ ],
+ "rule": {
+  "home": "two sessions a day, three readings a session averaged by the device; first day left out; at least 3 days",
+  "monitor": "at least 20 daytime and 7 night readings in the text; 10 and 5 in the authors' code, which gives the printed numbers"
+ },
+ "where_read": {
+  "n": "Table 1",
+  "age": "Table 1 (median, quartiles)",
+  "bands": "Table 1 (ages 30-39 to 70 or older)",
+  "male": "Table 1",
+  "hs": "Table 2, home systolic, average and SD",
+  "ms": "Table 2, daytime monitor systolic",
+  "hd": "Table 2, home diastolic",
+  "md": "Table 2, daytime monitor diastolic",
+  "high_home": "Table 2 (number, %, 95% CI)",
+  "high_mon": "Table 2",
+  "neither": "Table 2",
+  "home_only": "Table 2",
+  "mon_only": "Table 2",
+  "both": "Table 2",
+  "sens": "Table 3 (crude, %, 95% CI)",
+  "spec": "Table 3",
+  "ppv": "Table 3",
+  "npv": "Table 3",
+  "auroc": "Table 3",
+  "lrp": "Table 3",
+  "lrn": "Table 3",
+  "dor": "Table 3",
+  "bias": "Results, text on Bland-Altman analysis: monitor minus home (95% CI)",
+  "loa": "Results, limits of agreement",
+  "r": "Results, legend of Figure 2 (systolic, diastolic)",
+  "std": "Tables 2 and 3, age-standardized (cannot be computed: no age in the file)",
+  "days": "Table 1, people who measured on 3, 4, 5, 6 and 7 days",
+  "readings": "Table 1, median and quartiles of the number of readings",
+  "high_24h": "Results, text on the 24-hour average",
+  "found_24h": "Results, text on the 24-hour average"
+ },
+ "printed": {
+  "Kenya": {
+   "n": 696,
+   "age": [
+    55,
+    43,
+    68
+   ],
+   "bands": [
+    136,
+    136,
+    138,
+    141,
+    145
+   ],
+   "male": 240,
+   "hs": [
+    127,
+    20
+   ],
+   "ms": [
+    123,
+    18
+   ],
+   "hd": [
+    81,
+    10
+   ],
+   "md": [
+    76,
+    10
+   ],
+   "high_home": [
+    268,
+    38.5,
+    34.9,
+    42.2
+   ],
+   "high_mon": [
+    185,
+    26.6,
+    23.3,
+    30.0
+   ],
+   "neither": [
+    402,
+    57.8,
+    54.0,
+    61.4
+   ],
+   "home_only": [
+    109,
+    15.7,
+    13.1,
+    18.6
+   ],
+   "mon_only": [
+    26,
+    3.7,
+    2.6,
+    5.4
+   ],
+   "both": [
+    159,
+    22.8,
+    19.9,
+    26.1
+   ],
+   "sens": [
+    85.9,
+    80.1,
+    90.6
+   ],
+   "spec": [
+    78.7,
+    74.9,
+    82.1
+   ],
+   "ppv": [
+    59.3,
+    53.2,
+    65.3
+   ],
+   "npv": [
+    93.9,
+    91.2,
+    96.0
+   ],
+   "auroc": [
+    82.3,
+    79.2,
+    85.4
+   ],
+   "lrp": 4.03,
+   "lrn": 0.18,
+   "dor": 22.6,
+   "bias": [
+    -3.59,
+    -4.48,
+    -2.71
+   ],
+   "loa": [
+    -27.3,
+    20.1
+   ],
+   "r": [
+    -0.139,
+    -0.101
+   ],
+   "std": {
+    "hs": 123,
+    "ms": 121,
+    "hd": 80,
+    "md": 76,
+    "high_home": 32.5,
+    "high_mon": 23.1,
+    "neither": 63.6,
+    "home_only": 13.5,
+    "mon_only": 4.1,
+    "both": 19.0,
+    "sens": 82.6,
+    "spec": 82.4,
+    "ppv": 58.6,
+    "npv": 94.0
+   },
+   "lrp_ci": [
+    3.38,
+    4.81
+   ],
+   "lrn_ci": [
+    0.13,
+    0.26
+   ],
+   "dor_ci": [
+    14.2,
+    35.8
+   ],
+   "days": [
+    4,
+    13,
+    22,
+    59,
+    598
+   ],
+   "readings": [
+    15,
+    14,
+    16
+   ],
+   "high_24h": 213,
+   "found_24h": 178
+  },
+  "The Gambia": {
+   "n": 583,
+   "age": [
+    53,
+    43,
+    65
+   ],
+   "bands": [
+    128,
+    122,
+    117,
+    111,
+    105
+   ],
+   "male": 234,
+   "hs": [
+    124,
+    18
+   ],
+   "ms": [
+    125,
+    17
+   ],
+   "hd": [
+    81,
+    9
+   ],
+   "md": [
+    78,
+    9
+   ],
+   "high_home": [
+    207,
+    35.5,
+    31.6,
+    39.5
+   ],
+   "high_mon": [
+    177,
+    30.4,
+    26.6,
+    34.3
+   ],
+   "neither": [
+    329,
+    56.4,
+    52.4,
+    60.4
+   ],
+   "home_only": [
+    77,
+    13.2,
+    10.7,
+    16.2
+   ],
+   "mon_only": [
+    47,
+    8.1,
+    6.1,
+    10.6
+   ],
+   "both": [
+    130,
+    22.3,
+    19.1,
+    25.9
+   ],
+   "sens": [
+    73.4,
+    66.3,
+    79.8
+   ],
+   "spec": [
+    81.0,
+    76.9,
+    84.7
+   ],
+   "ppv": [
+    62.8,
+    55.8,
+    69.4
+   ],
+   "npv": [
+    87.5,
+    83.7,
+    90.7
+   ],
+   "auroc": [
+    77.2,
+    73.5,
+    81.0
+   ],
+   "lrp": 3.87,
+   "lrn": 0.32,
+   "dor": 11.8,
+   "bias": [
+    0.35,
+    -0.69,
+    1.39
+   ],
+   "loa": [
+    -25.2,
+    25.9
+   ],
+   "r": [
+    -0.083,
+    -0.09
+   ],
+   "std": {
+    "hs": 122,
+    "ms": 123,
+    "hd": 80,
+    "md": 78,
+    "high_home": 31.2,
+    "high_mon": 27.1,
+    "neither": 60.6,
+    "home_only": 12.4,
+    "mon_only": 8.3,
+    "both": 18.8,
+    "sens": 68.7,
+    "spec": 83.5,
+    "ppv": 59.9,
+    "npv": 88.1
+   },
+   "lrp_ci": [
+    3.11,
+    4.82
+   ],
+   "lrn_ci": [
+    0.26,
+    0.42
+   ],
+   "dor_ci": [
+    7.8,
+    17.9
+   ],
+   "days": [
+    35,
+    88,
+    101,
+    136,
+    223
+   ],
+   "readings": [
+    13,
+    10,
+    14
+   ],
+   "high_24h": 211,
+   "found_24h": 150
+  }
+ },
+ "claims": [
+  {
+   "claim": "a",
+   "where": "Results, Bland-Altman"
+  },
+  {
+   "claim": "b",
+   "where": "Results, Bland-Altman"
+  },
+  {
+   "claim": "c",
+   "where": "Results, Bland-Altman; Figure 2"
+  },
+  {
+   "claim": "d",
+   "where": "Discussion, first paragraph"
+  },
+  {
+   "claim": "e",
+   "where": "Results, after Table 3; Discussion"
+  },
+  {
+   "claim": "f",
+   "where": "Abstract, Findings; Results"
+  },
+  {
+   "claim": "g",
+   "where": "Discussion, second paragraph"
+  }
+ ],
+ "appendix_2": {
+  "S3: by sex, against the daytime monitor": {
+   "Kenya": {
+    "men": {
+     "high": [
+      37.0,
+      31.0,
+      43.5
+     ],
+     "sens": [
+      84.3,
+      75.0,
+      91.1
+     ],
+     "spec": [
+      71.5,
+      63.6,
+      78.6
+     ],
+     "ppv": [
+      63.6,
+      54.2,
+      72.2
+     ],
+     "npv": [
+      88.5,
+      81.5,
+      93.6
+     ],
+     "auroc": [
+      77.9,
+      72.7,
+      83.1
+     ]
+    },
+    "women": {
+     "high": [
+      21.0,
+      17.0,
+      25.1
+     ],
+     "sens": [
+      87.5,
+      77.3,
+      85.5
+     ],
+     "spec": [
+      81.7,
+      77.3,
+      85.5
+     ],
+     "ppv": [
+      56.0,
+      47.7,
+      64.1
+     ],
+     "npv": [
+      96.1,
+      93.3,
+      98.0
+     ],
+     "auroc": [
+      84.6,
+      80.7,
+      88.5
+     ]
+    }
+   },
+   "The Gambia": {
+    "men": {
+     "high": [
+      29.0,
+      24.0,
+      35.8
+     ],
+     "sens": [
+      73.9,
+      61.9,
+      83.7
+     ],
+     "spec": [
+      81.2,
+      74.4,
+      86.9
+     ],
+     "ppv": [
+      62.2,
+      50.8,
+      72.7
+     ],
+     "npv": [
+      88.2,
+      81.9,
+      92.8
+     ],
+     "auroc": [
+      77.6,
+      71.5,
+      83.6
+     ]
+    },
+    "women": {
+     "high": [
+      31.0,
+      26.0,
+      36.1
+     ],
+     "sens": [
+      73.1,
+      63.8,
+      81.2
+     ],
+     "spec": [
+      80.9,
+      75.4,
+      85.7
+     ],
+     "ppv": [
+      63.2,
+      54.1,
+      71.6
+     ],
+     "npv": [
+      87.1,
+      81.9,
+      91.2
+     ],
+     "auroc": [
+      77.0,
+      72.2,
+      81.9
+     ]
+    }
+   }
+  },
+  "S3: AUROC by sex, standardized for age": {
+   "Kenya": {
+    "men": [
+     77.4,
+     71.6,
+     83.2
+    ],
+    "women": [
+     85.6,
+     81.3,
+     89.8
+    ]
+   },
+   "The Gambia": {
+    "men": [
+     75.6,
+     70.1,
+     81.0
+    ],
+    "women": [
+     77.0,
+     70.5,
+     83.4
+    ]
+   }
+  },
+  "S4 and S5: by age group, 30-39, 40-49, 50-59, 60-69, 70 or older": {
+   "Kenya": {
+    "sens": [
+     [
+      46.7,
+      21.3,
+      73.4
+     ],
+     [
+      87.1,
+      70.2,
+      96.4
+     ],
+     [
+      86.5,
+      71.2,
+      95.5
+     ],
+     [
+      86.4,
+      72.6,
+      94.8
+     ],
+     [
+      94.8,
+      85.6,
+      98.9
+     ]
+    ],
+    "spec": [
+     [
+      87.6,
+      80.4,
+      92.9
+     ],
+     [
+      89.5,
+      82.0,
+      94.7
+     ],
+     [
+      82.2,
+      73.3,
+      89.1
+     ],
+     [
+      70.1,
+      60.0,
+      79.0
+     ],
+     [
+      58.6,
+      47.6,
+      69.1
+     ]
+    ],
+    "auroc": [
+     [
+      67.1,
+      53.7,
+      80.5
+     ],
+     [
+      88.3,
+      81.6,
+      95.0
+     ],
+     [
+      84.3,
+      77.6,
+      91.1
+     ],
+     [
+      78.2,
+      71.4,
+      85.1
+     ],
+     [
+      76.7,
+      70.8,
+      82.7
+     ]
+    ]
+   },
+   "The Gambia": {
+    "sens": [
+     [
+      58.3,
+      36.6,
+      77.9
+     ],
+     [
+      40.9,
+      20.7,
+      63.6
+     ],
+     [
+      79.5,
+      63.5,
+      90.7
+     ],
+     [
+      78.9,
+      62.7,
+      90.4
+     ],
+     [
+      85.2,
+      72.9,
+      93.4
+     ]
+    ],
+    "spec": [
+     [
+      89.4,
+      81.9,
+      94.6
+     ],
+     [
+      84.0,
+      75.3,
+      90.6
+     ],
+     [
+      83.3,
+      73.2,
+      90.8
+     ],
+     [
+      72.6,
+      60.9,
+      82.4
+     ],
+     [
+      66.7,
+      52.1,
+      79.2
+     ]
+    ],
+    "auroc": [
+     [
+      73.9,
+      63.4,
+      84.4
+     ],
+     [
+      62.5,
+      51.3,
+      73.6
+     ],
+     [
+      81.4,
+      73.8,
+      89.1
+     ],
+     [
+      75.8,
+      67.4,
+      84.1
+     ],
+     [
+      75.9,
+      67.8,
+      84.0
+     ]
+    ]
+   }
+  },
+  "S6 and S7: against the 24-hour average": {
+   "Kenya": {
+    "s": [
+     120,
+     18
+    ],
+    "d": [
+     73,
+     10
+    ],
+    "high_mon": [
+     30.5,
+     27.1,
+     34.0
+    ],
+    "neither": [
+     56.5,
+     52.7,
+     60.1
+    ],
+    "home_only": [
+     12.9,
+     10.6,
+     15.6
+    ],
+    "mon_only": [
+     5.0,
+     3.6,
+     6.9
+    ],
+    "both": [
+     25.6,
+     22.5,
+     29.0
+    ],
+    "sens": [
+     83.6,
+     77.9,
+     88.3
+    ],
+    "spec": [
+     81.4,
+     77.6,
+     84.7
+    ],
+    "ppv": [
+     66.4,
+     60.4,
+     72.0
+    ],
+    "npv": [
+     91.8,
+     88.8,
+     94.2
+    ],
+    "auroc": [
+     82.5,
+     79.4,
+     85.5
+    ],
+    "lrp": [
+     4.48,
+     3.69,
+     5.45
+    ],
+    "lrn": [
+     0.2,
+     0.15,
+     0.27
+    ],
+    "dor": [
+     22.2,
+     14.5,
+     34.0
+    ]
+   },
+   "The Gambia": {
+    "s": [
+     122,
+     18
+    ],
+    "d": [
+     75,
+     9
+    ],
+    "high_mon": [
+     36.4,
+     32.5,
+     40.4
+    ],
+    "neither": [
+     54.0,
+     50.0,
+     58.0
+    ],
+    "home_only": [
+     9.8,
+     7.6,
+     12.5
+    ],
+    "mon_only": [
+     10.5,
+     8.2,
+     13.2
+    ],
+    "both": [
+     25.7,
+     22.3,
+     29.4
+    ],
+    "sens": [
+     71.1,
+     64.5,
+     77.1
+    ],
+    "spec": [
+     84.7,
+     80.6,
+     88.2
+    ],
+    "ppv": [
+     72.5,
+     65.8,
+     78.4
+    ],
+    "npv": [
+     83.8,
+     79.7,
+     87.4
+    ],
+    "auroc": [
+     77.9,
+     74.3,
+     81.5
+    ],
+    "lrp": [
+     4.64,
+     3.6,
+     5.98
+    ],
+    "lrn": [
+     0.34,
+     0.28,
+     0.42
+    ],
+    "dor": [
+     13.6,
+     9.02,
+     20.5
+    ]
+   }
+  },
+  "misprint": "Table S3, Kenya, women, sensitivity: 87.5 with interval 77.3 to 85.5, which is the interval of the specificity in the next row"
+ }
+}

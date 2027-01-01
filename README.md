@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.18, January 2027. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.19, January 2027. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -15,6 +15,7 @@ Challenge. Not a medical device; no clinical advice.
 | [`steps_mortality`](steps_mortality/) | Saint-Maurice et al., JAMA 2020 (PMID 32207799): daily steps and mortality | NHANES 2005-2006 and 2011-2014 step counts and public-use linked mortality | The source's analysis rerun on one of its two survey cycles (partial), then an independent check on 6,088 adults the source did not use (NHANES 2011-2014, wrist monitor). Complete end to end since version 0.17: synthetic people, scenarios, FHIR export and a two-page [report](steps_mortality/report/module1_report.pdf) |
 | [`cgm_gmi`](cgm_gmi/) | Bergenstal et al., Diabetes Care 2018 (PMID 30224348); Battelino et al., Diabetes Care 2019 (PMID 31177185): GMI and time in range | BIG IDEAs and CGMacros (PhysioNet, open access) | A rerun on 60 people the sources did not study, most of them without diabetes; the sources' own data are not public. Complete end to end since version 0.18: synthetic people, scenarios, FHIR export and a two-page [report](cgm_gmi/report/module5_report.pdf) |
 | [`bp_cuff`](bp_cuff/) | Ostchega et al., Am J Hypertens 2022 (PMID 35333925) and NCHS Series 2 No. 187: automated cuff vs mercury sphygmomanometer | NHANES 2017-2018 | A reproduction on the source's own public data (its findings did not carry over to another device: see [`open_cuffs`](open_cuffs/)). Complete end to end: synthetic people, scenarios, FHIR export and a two-page [report](bp_cuff/report/module7_report.pdf) |
+| [`home_cuff`](home_cuff/) | Lucinde et al., Lancet Glob Health 2026 (PMID 42994443): a cuff used at home vs a daytime 24-hour monitor, rural Kenya and The Gambia | The study's own open data (Harvard Dataverse; non-commercial license) | A reproduction on the source's own public data: 78 of 78 printed values match. No open data from US homes were found. Complete end to end since version 0.19: synthetic people, scenarios, FHIR export and a two-page [report](home_cuff/report/module8_report.pdf) |
 | [`resting_hr`](resting_hr/) (version 0.14) | Speed et al., PLOS Digit Health 2023 (PMID 37115739) and Quer et al., PLoS One 2020 (PMID 32023264): resting heart rate from a smartwatch | LifeSnaps (Zenodo) and CGMacros (PhysioNet, open access) | A rerun on two groups of people the sources did not study. **Prototype that does not meet DBbun's own release rule:** 5 of 8 claims hold in the larger group, 3 are not certain, none is contradicted |
 
 **Built by the engine.** The modules above were built by hand with AI coding help. [`engine_built/`](engine_built/) holds three that DBbun's
@@ -23,7 +24,13 @@ and movement of adults from a wrist monitor by age and sex (Belcher et al., 2021
 2022, PMID 35813401). The model that wrote the code was not shown the results; the code matched all 213 published values that were compared. They are reproductions
 on the studies' own public data, not independent checks. Their faults are listed there, and `engine_built/run.py` reruns them.
 
-**What the finished glucose module says (new in 0.18).** The source's four claims hold in the 60 people, but only 1 of 11 published values matches: GMI, the estimate from the sensor, was 0.48 points (95% CI 0.36 to 0.61) above the
+**What the finished home cuff module says (new in 0.19).** Of 10 people with high daytime pressure the home cuff finds about 8. These are 1,279 adults in rural Kenya and The Gambia, trained by community
+health workers, with one cuff model: not US homes, and not proof that home cuffs are accurate. One sentence of the source is wider than its own numbers: that accuracy does not differ by sex or age group. In Kenya AUROC is 6.7 points higher in
+women (95% CI 0.2 to 13.2; it may be chance), and of people without high pressure the cuff is right for 88% at ages 30-39 and 59% at 70 or older. The module failed its own release rule on that sentence at first; the status changed when the source's
+appendix, read afterwards, printed the same difference. The rule, and what speaks against the decision, are in `home_cuff/complete_module_protocol.md`. Who is worse off is not known in advance: the clinic cuff of `bp_cuff` was right in men and 3.0
+mm Hg low in women, and this home cuff was close in women (0.8 high) and 3.5 high in men. The synthetic people are not close: 12 of 21 held-out values match.
+
+**What the finished glucose module says (version 0.18).** The source's four claims hold in the 60 people, but only 1 of 11 published values matches: GMI, the estimate from the sensor, was 0.48 points (95% CI 0.36 to 0.61) above the
 laboratory HbA1c on average. Why is not known. In 43% of people the two differ by 0.5 points or more; the source has 28%. 13 of 15 group labels are insufficient evidence. This does not mean that GMI is accurate or that it can replace an HbA1c test.
 **Two corrections, both made after the results were known.** (1) Up to version 0.17 each difference was rounded to 0.1 before it was counted, which does not fit the source's own table. Without that, the share at 0.5 or more goes from 52% to 43%; no check,
 label or conclusion changed. (2) The statement that the formula fits people with normal glucose worse is withdrawn: sorting people by HbA1c makes that pattern by itself, as synthetic people with the same error for everyone show. The opposite is not proven either.
@@ -133,12 +140,12 @@ were known (`reference_label_protocol.md`).
 No files with data from real people are in this repository. Each module's `fetch.py` (for `engine_built/`, its `run.py`) downloads the public files it needs into a folder you
 choose and writes a SHA-256 manifest; the `data_manifest*.tsv` files list the exact files behind the results, so a new
 download whose hashes differ shows that the publisher changed a file. Results in `results/` are aggregates only.
-Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/`, `steps_mortality/synthetic/`, `cgm_gmi/synthetic/`, the examples of persons in the `fhir/` folders, and the `synthetic/` folders in `engine_built/`) are labeled as such.
+Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/`, `steps_mortality/synthetic/`, `cgm_gmi/synthetic/`, `home_cuff/synthetic/`, the examples of persons in the `fhir/` folders, and the `synthetic/` folders in `engine_built/`) are labeled as such.
 
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
 (non-commercial use only); LifeSnaps version 4 (Yfantidou et al., Zenodo, 2022, doi:10.5281/zenodo.7229547) is under CC BY 4.0, and its authors ask users to follow a code of conduct (no attempt to identify anyone, no advertising); OSC-AUS-BPM v2 (Kauzlaričová et al., Zenodo, 2026) is under CC BY 4.0; the home cuff data (Lucinde et al., Harvard Dataverse, 2026,
-doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only); the treadmill data of `low_activity` (Mora-Gonzalez et al., 2022, doi:10.1186/s12966-022-01350-9) and OxWalk (Khalid et al., University of Oxford, 2022, doi:10.5287/bodleian:orq2abnbr) are under CC BY 4.0; the Mobilise-D technical validation study (Küderle, Zenodo, 2024, doi:10.5281/zenodo.15861907) is under CC BY-NC-ND 4.0 (non-commercial use only, adapted data may not be shared). `open_cuffs` and `low_activity` have no `fetch.py`: their READMEs name the files. For `open_cuffs`, download the files from those records. `ai_ready` uses the files of `bp_cuff/fetch.py`; the README of `ai_ready_steps` gives the three commands that download and prepare its files.
+doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only); the treadmill data of `low_activity` (Mora-Gonzalez et al., 2022, doi:10.1186/s12966-022-01350-9) and OxWalk (Khalid et al., University of Oxford, 2022, doi:10.5287/bodleian:orq2abnbr) are under CC BY 4.0; the Mobilise-D technical validation study (Küderle, Zenodo, 2024, doi:10.5281/zenodo.15861907) is under CC BY-NC-ND 4.0 (non-commercial use only, adapted data may not be shared). `open_cuffs`, `home_cuff` and `low_activity` have no `fetch.py`: their READMEs name the files. For `open_cuffs` and `home_cuff`, download the files from those records. `ai_ready` uses the files of `bp_cuff/fetch.py`; the README of `ai_ready_steps` gives the three commands that download and prepare its files.
 
 ## Requirements
 

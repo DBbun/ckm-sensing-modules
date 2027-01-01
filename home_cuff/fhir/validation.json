@@ -1,0 +1,50 @@
+{
+ "tool": "official HL7 FHIR validator 7.0.10",
+ "fhir": "R4 (4.0.1)",
+ "terminology_checking": "on",
+ "errors": 0,
+ "warnings": 12,
+ "files": {
+  "fhir/SYNTHETIC_people_bundle.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 168
+  },
+  "fhir/population_result_bundle.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 36
+  },
+  "fhir/definitions/Measure-home-cuff-against-monitor.json": {
+   "errors": 0,
+   "warnings": 6,
+   "notes": 18
+  },
+  "fhir/definitions/Measure-home-cuff-found.json": {
+   "errors": 0,
+   "warnings": 6,
+   "notes": 18
+  },
+  "fhir/definitions/CodeSystem-home-cuff-module-codes.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  },
+  "fhir/definitions/StructureDefinition-home-cuff-group-label.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  }
+ },
+ "warning_texts": [
+  "The expression language text/plain is not supported, so can't be validated"
+ ],
+ "sha256": {
+  "fhir/SYNTHETIC_people_bundle.json": "f5937be723b2e3c659e17f9f5fec34b162c9ed43215903aecc7e9052fc8869cd",
+  "fhir/population_result_bundle.json": "f35288b008fbbfc0770f474340690857e0f88158859f4b878b43acfaff2338a3",
+  "fhir/definitions/Measure-home-cuff-against-monitor.json": "7994d977523605a44abe18b8c10b14d84e729900f29b0d49fb636896a880322c",
+  "fhir/definitions/Measure-home-cuff-found.json": "4a5fd8e5fddfc0c934c8edacb81b0736ff04d6cbd8c21831d0dd5ccfa4e533ac",
+  "fhir/definitions/CodeSystem-home-cuff-module-codes.json": "6a3945343f3e43e1fd9116be2e46673cebe559f7765b7aff4617616511686ef8",
+  "fhir/definitions/StructureDefinition-home-cuff-group-label.json": "d982a66414b4b0f91a5ef4bc17551e146c1ee23baa862607f1ca2ffcfe3a985a"
+ }
+}

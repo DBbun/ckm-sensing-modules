@@ -1,0 +1,14 @@
+column,meaning,unit,"observed, assumed or projected"
+synthetic,1 in every row: not a real person,,marker
+id,"Synthetic number, from 9000001 up",,marker
+country,Which of the paper's two groups the person is modeled on,,number of people observed (paper)
+sex,woman or man,,share observed (paper)
+days_measured,"Days with home readings, the first included",days,distribution observed (paper)
+readings_used,"Home sessions in the average, the first day left out",,projected
+home_systolic,"Average of the home sessions, systolic",mm Hg,"projected, from average and spread in the paper"
+home_diastolic,"Average of the home sessions, diastolic",mm Hg,"projected, from average and spread in the paper"
+monitor_systolic,"Daytime average of a 24-hour monitor, systolic",mm Hg,"projected, from average and spread in the paper"
+monitor_diastolic,"Daytime average of a 24-hour monitor, diastolic",mm Hg,"projected, from average and spread in the paper"
+high_at_home,"1: home average 135 or more systolic, or 85 or more diastolic",,projected
+high_on_monitor,1: the same limits on the monitor,,projected
+message,1: the message for an average just under the limit applies,,projected

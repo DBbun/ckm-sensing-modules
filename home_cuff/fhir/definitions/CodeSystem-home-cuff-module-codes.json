@@ -1,0 +1,91 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "home-cuff-module-codes",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Names of the statistics and groupings of the home cuff module</div>"
+ },
+ "url": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+ "version": "0.2.0",
+ "name": "HomeCuffModuleCodes",
+ "title": "Codes of the home cuff module",
+ "status": "draft",
+ "experimental": false,
+ "date": "2027-01-01",
+ "publisher": "DBbun LLC",
+ "description": "Names of the statistics and the groupings the home cuff module reports.",
+ "caseSensitive": true,
+ "content": "complete",
+ "concept": [
+  {
+   "code": "systolic-est",
+   "display": "Home average minus daytime monitor, systolic",
+   "definition": "Home average minus daytime monitor, systolic"
+  },
+  {
+   "code": "systolic-lo",
+   "display": "Lower 95% confidence limit: Home average minus daytime monitor, systolic",
+   "definition": "Lower 95% confidence limit: Home average minus daytime monitor, systolic"
+  },
+  {
+   "code": "systolic-hi",
+   "display": "Upper 95% confidence limit: Home average minus daytime monitor, systolic",
+   "definition": "Upper 95% confidence limit: Home average minus daytime monitor, systolic"
+  },
+  {
+   "code": "diastolic-est",
+   "display": "Home average minus daytime monitor, diastolic",
+   "definition": "Home average minus daytime monitor, diastolic"
+  },
+  {
+   "code": "diastolic-lo",
+   "display": "Lower 95% confidence limit: Home average minus daytime monitor, diastolic",
+   "definition": "Lower 95% confidence limit: Home average minus daytime monitor, diastolic"
+  },
+  {
+   "code": "diastolic-hi",
+   "display": "Upper 95% confidence limit: Home average minus daytime monitor, diastolic",
+   "definition": "Upper 95% confidence limit: Home average minus daytime monitor, diastolic"
+  },
+  {
+   "code": "sensitivity-est",
+   "display": "People with high daytime pressure who are also high at home",
+   "definition": "People with high daytime pressure who are also high at home"
+  },
+  {
+   "code": "sensitivity-lo",
+   "display": "Lower 95% confidence limit: People with high daytime pressure who are also high at home",
+   "definition": "Lower 95% confidence limit: People with high daytime pressure who are also high at home"
+  },
+  {
+   "code": "sensitivity-hi",
+   "display": "Upper 95% confidence limit: People with high daytime pressure who are also high at home",
+   "definition": "Upper 95% confidence limit: People with high daytime pressure who are also high at home"
+  },
+  {
+   "code": "specificity-est",
+   "display": "People without high daytime pressure who are not high at home",
+   "definition": "People without high daytime pressure who are not high at home"
+  },
+  {
+   "code": "specificity-lo",
+   "display": "Lower 95% confidence limit: People without high daytime pressure who are not high at home",
+   "definition": "Lower 95% confidence limit: People without high daytime pressure who are not high at home"
+  },
+  {
+   "code": "specificity-hi",
+   "display": "Upper 95% confidence limit: People without high daytime pressure who are not high at home",
+   "definition": "Upper 95% confidence limit: People without high daytime pressure who are not high at home"
+  },
+  {
+   "code": "by-sex",
+   "display": "Sex",
+   "definition": "Grouping: Sex"
+  },
+  {
+   "code": "by-country",
+   "display": "Country",
+   "definition": "Grouping: Country"
+  }
+ ]
+}

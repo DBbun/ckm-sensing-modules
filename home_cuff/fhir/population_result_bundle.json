@@ -1,0 +1,2074 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2027-01-01T12:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c598905b-661a-530c-a87a-eecfac288fda",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7ac93c7-c13d-5c72-935c-27b440223127",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates from open data (Lucinde et al., 2026; rural Kenya and The Gambia, 1279 adults; not US homes). Home blood pressure against a daytime monitor, by group. Evidence level: reproduction only.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/home-cuff-against-monitor|0.2.0",
+    "date": "2027-01-01T12:00:00Z",
+    "reporter": {
+     "reference": "urn:uuid:c598905b-661a-530c-a87a-eecfac288fda"
+    },
+    "period": {
+     "start": "2023-08-18",
+     "end": "2024-12-13"
+    },
+    "group": [
+     {
+      "extension": [
+       {
+        "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+        "valueString": "the average error against zero: unclear"
+       }
+      ],
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "systolic-est",
+         "display": "Home average minus daytime monitor, systolic"
+        }
+       ],
+       "text": "Home average minus daytime monitor, systolic"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1279
+       }
+      ],
+      "measureScore": {
+       "value": 1.8,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear; the average error against zero: close"
+           }
+          ],
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 805
+           }
+          ],
+          "measureScore": {
+           "value": 0.82,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear; the average error against zero: off"
+           }
+          ],
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 474
+           }
+          ],
+          "measureScore": {
+           "value": 3.45,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: gap; the average error against zero: off"
+           }
+          ],
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 696
+           }
+          ],
+          "measureScore": {
+           "value": 3.59,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: gap; the average error against zero: close"
+           }
+          ],
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 583
+           }
+          ],
+          "measureScore": {
+           "value": -0.35,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "systolic-lo",
+         "display": "Lower 95% confidence limit: Home average minus daytime monitor, systolic"
+        }
+       ],
+       "text": "Lower 95% confidence limit: Home average minus daytime monitor, systolic"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1279
+       }
+      ],
+      "measureScore": {
+       "value": 1.11,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 805
+           }
+          ],
+          "measureScore": {
+           "value": 0.0,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 474
+           }
+          ],
+          "measureScore": {
+           "value": 2.25,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 696
+           }
+          ],
+          "measureScore": {
+           "value": 2.71,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 583
+           }
+          ],
+          "measureScore": {
+           "value": -1.39,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "systolic-hi",
+         "display": "Upper 95% confidence limit: Home average minus daytime monitor, systolic"
+        }
+       ],
+       "text": "Upper 95% confidence limit: Home average minus daytime monitor, systolic"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1279
+       }
+      ],
+      "measureScore": {
+       "value": 2.48,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 805
+           }
+          ],
+          "measureScore": {
+           "value": 1.64,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 474
+           }
+          ],
+          "measureScore": {
+           "value": 4.65,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 696
+           }
+          ],
+          "measureScore": {
+           "value": 4.47,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 583
+           }
+          ],
+          "measureScore": {
+           "value": 0.69,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "extension": [
+       {
+        "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+        "valueString": "the average error against zero: off"
+       }
+      ],
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "diastolic-est",
+         "display": "Home average minus daytime monitor, diastolic"
+        }
+       ],
+       "text": "Home average minus daytime monitor, diastolic"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1279
+       }
+      ],
+      "measureScore": {
+       "value": 3.84,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: consistent; the average error against zero: off"
+           }
+          ],
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 805
+           }
+          ],
+          "measureScore": {
+           "value": 3.81,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: consistent; the average error against zero: off"
+           }
+          ],
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 474
+           }
+          ],
+          "measureScore": {
+           "value": 3.9,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear; the average error against zero: off"
+           }
+          ],
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 696
+           }
+          ],
+          "measureScore": {
+           "value": 4.79,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear; the average error against zero: off"
+           }
+          ],
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 583
+           }
+          ],
+          "measureScore": {
+           "value": 2.71,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "diastolic-lo",
+         "display": "Lower 95% confidence limit: Home average minus daytime monitor, diastolic"
+        }
+       ],
+       "text": "Lower 95% confidence limit: Home average minus daytime monitor, diastolic"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1279
+       }
+      ],
+      "measureScore": {
+       "value": 3.44,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 805
+           }
+          ],
+          "measureScore": {
+           "value": 3.33,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 474
+           }
+          ],
+          "measureScore": {
+           "value": 3.18,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 696
+           }
+          ],
+          "measureScore": {
+           "value": 4.3,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 583
+           }
+          ],
+          "measureScore": {
+           "value": 2.07,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "diastolic-hi",
+         "display": "Upper 95% confidence limit: Home average minus daytime monitor, diastolic"
+        }
+       ],
+       "text": "Upper 95% confidence limit: Home average minus daytime monitor, diastolic"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 1279
+       }
+      ],
+      "measureScore": {
+       "value": 4.24,
+       "unit": "mmHg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 805
+           }
+          ],
+          "measureScore": {
+           "value": 4.28,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 474
+           }
+          ],
+          "measureScore": {
+           "value": 4.61,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 696
+           }
+          ],
+          "measureScore": {
+           "value": 5.27,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         },
+         {
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 583
+           }
+          ],
+          "measureScore": {
+           "value": 3.36,
+           "unit": "mmHg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mm[Hg]"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fb35a37a-e55f-5fa8-a79d-0fe7a76f3a52",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates from open data (Lucinde et al., 2026; rural Kenya and The Gambia, 1279 adults; not US homes). High blood pressure found at home, by group, at 135/85. Evidence level: reproduction only.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/home-cuff-against-monitor-found|0.2.0",
+    "date": "2027-01-01T12:00:00Z",
+    "reporter": {
+     "reference": "urn:uuid:c598905b-661a-530c-a87a-eecfac288fda"
+    },
+    "period": {
+     "start": "2023-08-18",
+     "end": "2024-12-13"
+    },
+    "group": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "sensitivity-est",
+         "display": "People with high daytime pressure who are also high at home"
+        }
+       ],
+       "text": "People with high daytime pressure who are also high at home"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 362
+       }
+      ],
+      "measureScore": {
+       "value": 0.798
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear"
+           }
+          ],
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 204
+           }
+          ],
+          "measureScore": {
+           "value": 0.799
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear"
+           }
+          ],
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 158
+           }
+          ],
+          "measureScore": {
+           "value": 0.797
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear"
+           }
+          ],
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 185
+           }
+          ],
+          "measureScore": {
+           "value": 0.859
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear"
+           }
+          ],
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 177
+           }
+          ],
+          "measureScore": {
+           "value": 0.734
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "sensitivity-lo",
+         "display": "Lower 95% confidence limit: People with high daytime pressure who are also high at home"
+        }
+       ],
+       "text": "Lower 95% confidence limit: People with high daytime pressure who are also high at home"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 362
+       }
+      ],
+      "measureScore": {
+       "value": 0.753
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 204
+           }
+          ],
+          "measureScore": {
+           "value": 0.737
+          }
+         },
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 158
+           }
+          ],
+          "measureScore": {
+           "value": 0.726
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 185
+           }
+          ],
+          "measureScore": {
+           "value": 0.801
+          }
+         },
+         {
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 177
+           }
+          ],
+          "measureScore": {
+           "value": 0.663
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "sensitivity-hi",
+         "display": "Upper 95% confidence limit: People with high daytime pressure who are also high at home"
+        }
+       ],
+       "text": "Upper 95% confidence limit: People with high daytime pressure who are also high at home"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 362
+       }
+      ],
+      "measureScore": {
+       "value": 0.838
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 204
+           }
+          ],
+          "measureScore": {
+           "value": 0.852
+          }
+         },
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 158
+           }
+          ],
+          "measureScore": {
+           "value": 0.857
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 185
+           }
+          ],
+          "measureScore": {
+           "value": 0.906
+          }
+         },
+         {
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 177
+           }
+          ],
+          "measureScore": {
+           "value": 0.798
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "specificity-est",
+         "display": "People without high daytime pressure who are not high at home"
+        }
+       ],
+       "text": "People without high daytime pressure who are not high at home"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 917
+       }
+      ],
+      "measureScore": {
+       "value": 0.797
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear"
+           }
+          ],
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 601
+           }
+          ],
+          "measureScore": {
+           "value": 0.814
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear"
+           }
+          ],
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 316
+           }
+          ],
+          "measureScore": {
+           "value": 0.766
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear"
+           }
+          ],
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 511
+           }
+          ],
+          "measureScore": {
+           "value": 0.787
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/home-cuff-group-label",
+            "valueString": "check 5, against everybody else: unclear"
+           }
+          ],
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 406
+           }
+          ],
+          "measureScore": {
+           "value": 0.81
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "specificity-lo",
+         "display": "Lower 95% confidence limit: People without high daytime pressure who are not high at home"
+        }
+       ],
+       "text": "Lower 95% confidence limit: People without high daytime pressure who are not high at home"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 917
+       }
+      ],
+      "measureScore": {
+       "value": 0.77
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 601
+           }
+          ],
+          "measureScore": {
+           "value": 0.78
+          }
+         },
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 316
+           }
+          ],
+          "measureScore": {
+           "value": 0.715
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 511
+           }
+          ],
+          "measureScore": {
+           "value": 0.749
+          }
+         },
+         {
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 406
+           }
+          ],
+          "measureScore": {
+           "value": 0.769
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+         "code": "specificity-hi",
+         "display": "Upper 95% confidence limit: People without high daytime pressure who are not high at home"
+        }
+       ],
+       "text": "Upper 95% confidence limit: People without high daytime pressure who are not high at home"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 917
+       }
+      ],
+      "measureScore": {
+       "value": 0.823
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Women"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 601
+           }
+          ],
+          "measureScore": {
+           "value": 0.844
+          }
+         },
+         {
+          "value": {
+           "text": "Men"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 316
+           }
+          ],
+          "measureScore": {
+           "value": 0.811
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+            "code": "by-country",
+            "display": "Country"
+           }
+          ],
+          "text": "Country"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Kenya"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 511
+           }
+          ],
+          "measureScore": {
+           "value": 0.821
+          }
+         },
+         {
+          "value": {
+           "text": "The Gambia"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 406
+           }
+          ],
+          "measureScore": {
+           "value": 0.847
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

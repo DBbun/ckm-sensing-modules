@@ -1,0 +1,357 @@
+{
+ "resourceType": "Measure",
+ "id": "home-cuff-against-monitor-found",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Measure: High blood pressure found at home, by group, at 135/85</div>"
+ },
+ "url": "https://dbbun.com/fhir/Measure/home-cuff-against-monitor-found",
+ "version": "0.2.0",
+ "name": "HomeCuffFound",
+ "title": "High blood pressure found at home, by group, at 135/85",
+ "status": "draft",
+ "date": "2027-01-01",
+ "publisher": "DBbun LLC",
+ "description": "A blood pressure cuff used at home against the daytime average of a 24-hour monitor, with 95% confidence limits. After Lucinde et al., 2026 (PMID 42994443).",
+ "scoring": {
+  "coding": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
+    "code": "proportion",
+    "display": "Proportion"
+   }
+  ]
+ },
+ "group": [
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+      "code": "sensitivity-est",
+      "display": "People with high daytime pressure who are also high at home"
+     }
+    ],
+    "text": "People with high daytime pressure who are also high at home"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults aged 30 or older with at least 3 days of home readings and a valid 24-hour monitor; those with (or without) high daytime pressure"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-country",
+        "display": "Country"
+       }
+      ],
+      "text": "Country"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+      "code": "sensitivity-lo",
+      "display": "Lower 95% confidence limit: People with high daytime pressure who are also high at home"
+     }
+    ],
+    "text": "Lower 95% confidence limit: People with high daytime pressure who are also high at home"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults aged 30 or older with at least 3 days of home readings and a valid 24-hour monitor; those with (or without) high daytime pressure"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-country",
+        "display": "Country"
+       }
+      ],
+      "text": "Country"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+      "code": "sensitivity-hi",
+      "display": "Upper 95% confidence limit: People with high daytime pressure who are also high at home"
+     }
+    ],
+    "text": "Upper 95% confidence limit: People with high daytime pressure who are also high at home"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults aged 30 or older with at least 3 days of home readings and a valid 24-hour monitor; those with (or without) high daytime pressure"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-country",
+        "display": "Country"
+       }
+      ],
+      "text": "Country"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+      "code": "specificity-est",
+      "display": "People without high daytime pressure who are not high at home"
+     }
+    ],
+    "text": "People without high daytime pressure who are not high at home"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults aged 30 or older with at least 3 days of home readings and a valid 24-hour monitor; those with (or without) high daytime pressure"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-country",
+        "display": "Country"
+       }
+      ],
+      "text": "Country"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+      "code": "specificity-lo",
+      "display": "Lower 95% confidence limit: People without high daytime pressure who are not high at home"
+     }
+    ],
+    "text": "Lower 95% confidence limit: People without high daytime pressure who are not high at home"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults aged 30 or older with at least 3 days of home readings and a valid 24-hour monitor; those with (or without) high daytime pressure"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-country",
+        "display": "Country"
+       }
+      ],
+      "text": "Country"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+      "code": "specificity-hi",
+      "display": "Upper 95% confidence limit: People without high daytime pressure who are not high at home"
+     }
+    ],
+    "text": "Upper 95% confidence limit: People without high daytime pressure who are not high at home"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "Adults aged 30 or older with at least 3 days of home readings and a valid 24-hour monitor; those with (or without) high daytime pressure"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:ff84fd5c-fbe9-5fbb-841e-ea7066c5e52a",
+        "code": "by-country",
+        "display": "Country"
+       }
+      ],
+      "text": "Country"
+     }
+    }
+   ]
+  }
+ ]
+}

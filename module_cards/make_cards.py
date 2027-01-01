@@ -151,6 +151,38 @@ def gmi():
         made="Code written by Claude Code (claude-opus-5-5, claude-opus-5-6); no language model runs inside the module.")
 
 
+def home():
+    r, m, h = J("home_cuff/results/real.json"), J("home_cuff/module.json"), next(iter(J("open_cuffs/results/home.json").values()))
+    o, g, msg, v = h["own"], h["groups"], h["message"]["135/85 both"], J("home_cuff/results/virtual_cohort.json")["counts"]
+    c4, c3 = r["check4"], r["check3"]
+    e = next(x for x in c4["claims"] if x["claim"] == "e" and x["country"] == "Kenya")["value"]
+    age = next(x["printed"] for x in c4["by_age_from_print_only"] if x["country"] == "Kenya" and x["value"].startswith("specificity"))
+    t3 = lambda q, dec=0: f"{N(q[0], dec)} ({N(q[1], dec)} to {N(q[2], dec)})"                        # noqa: E731
+    pc = lambda q: f"{N(q[0])}% ({N(q[1])} to {N(q[2])})"                                            # noqa: E731
+    L = lambda d: f"{N(d['consistent'])} consistent, {N(d['gap'])} gap, {N(d['unclear'])} unclear"    # noqa: E731
+    k, w = g["Kenya, against The Gambia"]["systolic difference"], g["women, against men"]["systolic difference"]
+    held = [v[x] for x in v if x != "built from"]
+    return dict(
+        title="Blood pressure cuff used at home, against a daytime monitor", version=m["version"], status=m["status"], folder="home_cuff",
+        what="How close the average of a few days of home readings comes to the daytime average of a 24-hour monitor in the same person, and how many people with high pressure it finds.",
+        use=["To turn single home readings into a person's average by the study's rule: the first day left out, at least 3 days.", "To see what an average just under the limit can hide.", "To plan a test of home cuffs in US homes: which groups, and how many people."],
+        dont=["Not for saying how well a cuff works in US homes, or in people who were not trained.", "Not for replacing a 24-hour monitor, and not for diagnosing high blood pressure.", "The data record is licensed for non-commercial use only."],
+        data=f"Harvard Dataverse, doi:10.7910/DVN/5EEUGH; {N(r['people'])} adults aged 30 and over in rural Kenya and The Gambia, trained by community health workers. Cuff: Omron M7 Intelli IT. These are the study's own data: a match shows that the code does what the study did.",
+        source="Lucinde et al., 2026, PMC13852338",
+        results=[f"Home minus monitor, systolic: {ci(h['everybody']['systolic'], 1)} mm Hg; Kenya {ci(o['Kenya']['systolic'], 1)}, The Gambia {ci(o['The Gambia']['systolic'], 1)}.",
+                 f"Of 100 people with high daytime pressure the home cuff finds {t3(h['everybody']['sensitivity']['est'])}; of 100 without, it is right for {t3(h['everybody']['specificity']['est'])}.",
+                 f"Of people less than 5 mm Hg under 135/85 at home, {pc(msg['high_in_window']['est'])} were high on the monitor; of those lower, {pc(msg['high_below']['est'])}.",
+                 f"Printed values matched: {N(c3['all']['matched'])} of {N(c3['all']['of'])}, and {N(c3['appendix']['matched'])} of {N(c3['appendix']['of'])} more from the appendix."],
+        groups=[f"**Home minus monitor and share found, by sex and country:** {L(h['main_labels'])}. With all labels looked at together: the same.",
+                f"- Gap: Kenya, {N(k['est'], 1, True)} mm Hg against The Gambia ({N(k['lo'], 1)} to {N(k['hi'], 1)}), limit 2 mm Hg."],
+        unclear=f"Unclear among others: women, {N(w['est'], 1, True)} mm Hg against men ({N(w['lo'], 1)} to {N(w['hi'], 1)}). Women are read {N(o['women']['systolic']['est'], 1)} and men {N(o['men']['systolic']['est'], 1)} above the monitor.",
+        missing="People in US homes, people who were not trained, and people with fewer than 3 days of readings. The public file holds no age, arm size, race, ethnicity or income.",
+        limits=[f"The study says that accuracy does not differ by sex or age group. Its own numbers do not support that: in Kenya AUROC is {N(e[0], 1)} points higher in women ({N(e[1], 1)} to {N(e[2], 1)}; it may be chance), and among people without high pressure the cuff is right for {N(age['30-39'])}% at ages 30-39 and {N(age['70 or older'])}% at 70 or older (from print only).",
+                "The module failed its own release rule on that sentence at first. The status changed when the study's appendix, read afterwards, printed the same difference.",
+                f"The simulated people are not close: {N(sum(x['matched'] for x in held))} of {N(sum(x['of'] for x in held))} held-out values match. Read the scenarios for direction, not size."],
+        made="Code written by Claude Code (claude-opus-5-6); no language model runs inside the module.")
+
+
 def steps():
     i, c, r = J("steps_mortality/results/independent_2011_2014.json")["results"], J("steps_mortality/results/check5.json"), J("steps_mortality/results/rerun_2005_2006.json")
     a, b = i["scsslsteps"]["matched"], i["actisteps"]["matched"]
@@ -258,7 +290,7 @@ def week():
         lambda r: [f"All adults: {s(r, 0)} MIMS units on a weekday, {s(r, 1)} at a weekend."])
 
 
-CARDS = {"steps_mortality": steps, "bp_cuff": cuff, "cgm_gmi": gmi, "resting_hr": heart, "activity_youth_6_19": youth, "movement_wrist_age_sex": agesex, "movement_wrist_week": week}
+CARDS = {"steps_mortality": steps, "bp_cuff": cuff, "home_cuff": home, "cgm_gmi": gmi, "resting_hr": heart, "activity_youth_6_19": youth, "movement_wrist_age_sex": agesex, "movement_wrist_week": week}
 SECTIONS = ["What it is for", "What it is not for", "Data", "Main results", "Results by group", "Who is not in the data", "Limits and corrections", "Fields that match SCHARE's core data elements", "How it was made"]
 
 
@@ -266,6 +298,8 @@ def fields(folder):
     s = {c: (e, v) for (m, c, e), v in cde_map.summary().items() if m == folder}
     if folder == "cgm_gmi":
         return "The simulated people file has no age, sex or other trait, because the paper reports nothing by group. HbA1c and the sensor's measures were not compared: one of the core elements not read yet may fit."
+    if folder == "home_cuff":
+        return "The simulated people file has one trait, sex, as woman or man. It is not yet in `../cde_map.csv`; in the other modules this column matches the core element in part."
     if not s:
         return "This module has no person-level file, so there is nothing to map."
     word = {"exact": "exact", "partial": "partial", "partial, some values not at all": "partial, some values not at all", "none": "no value fits"}
@@ -285,7 +319,7 @@ def card(folder):
 
 
 # Numbers that may stand in a card without coming from a result file: years, ages, limits that define a measure, published values of the source, identifiers.
-TYPED = {"95", "2 mm", "1.25", "0.5 points", "0.4 points", "300 people", "130/80", "140/90", "of 100", "30 people", "11 people", "4 valid", "7 days", "8 to 10 days", "8,000 against 4,000", "0.49", "28%",
+TYPED = {"95", "135/85", "at least 3 days", "fewer than 3 days", "aged 30", "24-hour", "ages 30-39", "at 70 or older", "less than 5 mm Hg", "10.7910/DVN/5EEUGH", "Omron M7", "2 mm", "1.25", "0.5 points", "0.4 points", "300 people", "130/80", "140/90", "of 100", "30 people", "11 people", "4 valid", "7 days", "8 to 10 days", "8,000 against 4,000", "0.49", "28%",
          "ages 6 to 19", "ages 16 to 19", "aged 20", "30 to 39", "20 to 29", "adults 40 and over", "below 1 in", "limit 5 points", "HEM-907", "Dexcom G6", "HbA1c", "100 people", "100 who", "03:00 and 07:00", "2 beats", "20-hour", "5 points", "under 30", "from age 3,", "from age 20 it is 19.3%", "4 valid days"}
 PATTERNS = [r"PMC\d+", r"PMID \d+", r"NHANES \d{4}-\d{4}", r"\b20\d\d-\d\d-\d\d\b", r"\b20(03|05|11|17|18|19|20|21|22)\b(-20\d\d)?", r"claude-opus-5-[56]", r"2003.06|2011.2014", r"activity_youth_6_19"]
 

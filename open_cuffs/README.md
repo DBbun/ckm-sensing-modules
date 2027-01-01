@@ -56,6 +56,7 @@ Home minus daytime monitor, mm Hg, 95% interval.
 5. **Readings just under the limit:** at 135/85 the message *works* by the rule: 46 people (3.6%) would get it, and 28.3% of them (16.0 to 43.5) were high on the monitor, against 7.9% (6.1 to 10.1) of those with lower home readings. **At 130/80, the US limit, it does not pass** (41 people; the intervals overlap). In each country alone fewer than 30 people would get it, too few to say.
 
 **Second way** (the paper's text asks for more monitor readings than the authors' code): 29 of 31 outcomes are the same. The country gap is a gap only when looked at alone, and the share of women left out becomes unclear.
+**Added 2027-01-01 (from `../home_cuff/`):** by the paper's own measure of accuracy, AUROC, women and men do differ in Kenya: 6.7 points higher in women (0.2 to 13.2); in The Gambia -0.5 (-8.3 to 7.2). It may be chance. The paper's own appendix prints the same difference, so its sentence is wider than its numbers.
 **Separate check:** plain code that reads the file again and resamples people gives the same averages, with interval ends within 0.7 mm Hg or points for the groups and 1.4 points for the message.
 
 **What it means.** One home cuff, in trained users of two rural communities, was right on average in one country and not in the other. It says nothing about US homes, about untrained users or about other cuffs. A difference is not all device error: time of day, activity and number of readings differ too.

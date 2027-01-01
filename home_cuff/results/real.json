@@ -1,0 +1,2316 @@
+{
+ "data": "Harvard Dataverse, doi:10.7910/DVN/5EEUGH; Lucinde et al., 2026 (PMID 42994443)",
+ "evidence": "reproduction only: the paper's own data, rural Kenya and The Gambia, people trained by community health workers; not US homes",
+ "people": 1279,
+ "check1": {
+  "result": "pass",
+  "what": "the code runs, and every number of ../open_cuffs/results/home.json comes out the same"
+ },
+ "check2": {
+  "result": "pass",
+  "parts": {
+   "home averages possible": true,
+   "monitor averages possible": true,
+   "at least 6 home readings": true,
+   "each person once": true
+  }
+ },
+ "check3": {
+  "counts": {
+   "check 3": {
+    "matched": 58,
+    "of": 58
+   },
+   "check 3, new": {
+    "matched": 20,
+    "of": 20
+   }
+  },
+  "all": {
+   "matched": 78,
+   "of": 78
+  },
+  "values": [
+   {
+    "country": "Kenya",
+    "value": "monitor minus home, systolic, mm Hg",
+    "kind": "check 3",
+    "here": -3.593,
+    "paper": -3.59,
+    "matched": true,
+    "here_95ci": [
+     -4.475,
+     -2.712
+    ],
+    "paper_95ci": [
+     -4.48,
+     -2.71
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "high at home, %",
+    "kind": "check 3",
+    "here": 38.506,
+    "paper": 38.5,
+    "matched": true,
+    "here_95ci": [
+     34.874,
+     42.235
+    ],
+    "paper_95ci": [
+     34.9,
+     42.2
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "high on the daytime monitor, %",
+    "kind": "check 3",
+    "here": 26.58,
+    "paper": 26.6,
+    "matched": true,
+    "here_95ci": [
+     23.332,
+     30.029
+    ],
+    "paper_95ci": [
+     23.3,
+     30.0
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "high on neither, %",
+    "kind": "check 3",
+    "here": 57.759,
+    "paper": 57.8,
+    "matched": true,
+    "here_95ci": [
+     53.991,
+     61.46
+    ],
+    "paper_95ci": [
+     54.0,
+     61.4
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "high at home only, %",
+    "kind": "check 3",
+    "here": 15.661,
+    "paper": 15.7,
+    "matched": true,
+    "here_95ci": [
+     13.039,
+     18.577
+    ],
+    "paper_95ci": [
+     13.1,
+     18.6
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "high on the monitor only, %",
+    "kind": "check 3",
+    "here": 3.736,
+    "paper": 3.7,
+    "matched": true,
+    "here_95ci": [
+     2.454,
+     5.426
+    ],
+    "paper_95ci": [
+     2.6,
+     5.4
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "high on both, %",
+    "kind": "check 3",
+    "here": 22.845,
+    "paper": 22.8,
+    "matched": true,
+    "here_95ci": [
+     19.775,
+     26.147
+    ],
+    "paper_95ci": [
+     19.9,
+     26.1
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "sensitivity, %",
+    "kind": "check 3",
+    "here": 85.946,
+    "paper": 85.9,
+    "matched": true,
+    "here_95ci": [
+     80.089,
+     90.61
+    ],
+    "paper_95ci": [
+     80.1,
+     90.6
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "specificity, %",
+    "kind": "check 3",
+    "here": 78.669,
+    "paper": 78.7,
+    "matched": true,
+    "here_95ci": [
+     74.859,
+     82.144
+    ],
+    "paper_95ci": [
+     74.9,
+     82.1
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "positive predictive value, %",
+    "kind": "check 3",
+    "here": 59.328,
+    "paper": 59.3,
+    "matched": true,
+    "here_95ci": [
+     53.184,
+     65.264
+    ],
+    "paper_95ci": [
+     53.2,
+     65.3
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "negative predictive value, %",
+    "kind": "check 3",
+    "here": 93.925,
+    "paper": 93.9,
+    "matched": true,
+    "here_95ci": [
+     91.225,
+     95.994
+    ],
+    "paper_95ci": [
+     91.2,
+     96.0
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "AUROC, %",
+    "kind": "check 3",
+    "here": 82.308,
+    "paper": 82.3,
+    "matched": true,
+    "here_95ci": [
+     79.231,
+     85.384
+    ],
+    "paper_95ci": [
+     79.2,
+     85.4
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "likelihood ratio, positive",
+    "kind": "check 3",
+    "here": 4.029,
+    "paper": 4.03,
+    "matched": true,
+    "here_95ci": [
+     3.378,
+     4.807
+    ],
+    "paper_95ci": [
+     3.38,
+     4.81
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "likelihood ratio, negative",
+    "kind": "check 3",
+    "here": 0.179,
+    "paper": 0.18,
+    "matched": true,
+    "here_95ci": [
+     0.125,
+     0.256
+    ],
+    "paper_95ci": [
+     0.13,
+     0.26
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "diagnostic odds ratio",
+    "kind": "check 3",
+    "here": 22.554,
+    "paper": 22.6,
+    "matched": true,
+    "here_95ci": [
+     14.16,
+     35.925
+    ],
+    "paper_95ci": [
+     14.2,
+     35.8
+    ]
+   },
+   {
+    "country": "Kenya",
+    "value": "people",
+    "kind": "check 3",
+    "here": 696.0,
+    "paper": 696,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "men",
+    "kind": "check 3",
+    "here": 240.0,
+    "paper": 240,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "home systolic, average",
+    "kind": "check 3",
+    "here": 126.691,
+    "paper": 127,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "home systolic, standard deviation",
+    "kind": "check 3",
+    "here": 19.951,
+    "paper": 20,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "monitor systolic, average",
+    "kind": "check 3",
+    "here": 123.098,
+    "paper": 123,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "monitor systolic, standard deviation",
+    "kind": "check 3",
+    "here": 18.386,
+    "paper": 18,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "home diastolic, average",
+    "kind": "check 3",
+    "here": 81.059,
+    "paper": 81,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "home diastolic, standard deviation",
+    "kind": "check 3",
+    "here": 10.463,
+    "paper": 10,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "monitor diastolic, average",
+    "kind": "check 3",
+    "here": 76.273,
+    "paper": 76,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "monitor diastolic, standard deviation",
+    "kind": "check 3",
+    "here": 9.837,
+    "paper": 10,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "limit of agreement, lower, mm Hg",
+    "kind": "check 3",
+    "here": -26.803,
+    "paper": -27.3,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "limit of agreement, upper, mm Hg",
+    "kind": "check 3",
+    "here": 19.616,
+    "paper": 20.1,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "correlation of difference and mean, systolic",
+    "kind": "check 3",
+    "here": -0.139,
+    "paper": -0.139,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "correlation of difference and mean, diastolic",
+    "kind": "check 3",
+    "here": -0.101,
+    "paper": -0.101,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "people who measured on 3 days",
+    "kind": "check 3, new",
+    "here": "under 11",
+    "paper": 4,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "people who measured on 4 days",
+    "kind": "check 3, new",
+    "here": 13.0,
+    "paper": 13,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "people who measured on 5 days",
+    "kind": "check 3, new",
+    "here": 22.0,
+    "paper": 22,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "people who measured on 6 days",
+    "kind": "check 3, new",
+    "here": 59.0,
+    "paper": 59,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "people who measured on 7 days",
+    "kind": "check 3, new",
+    "here": 598.0,
+    "paper": 598,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "number of home readings, median",
+    "kind": "check 3, new",
+    "here": 15.0,
+    "paper": 15,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "number of home readings, lower quartile",
+    "kind": "check 3, new",
+    "here": 14.0,
+    "paper": 14,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "number of home readings, upper quartile",
+    "kind": "check 3, new",
+    "here": 16.0,
+    "paper": 16,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "people with a high 24-hour average (130/80)",
+    "kind": "check 3, new",
+    "here": 213.0,
+    "paper": 213,
+    "matched": true
+   },
+   {
+    "country": "Kenya",
+    "value": "of them, found by the home cuff",
+    "kind": "check 3, new",
+    "here": 178.0,
+    "paper": 178,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "monitor minus home, systolic, mm Hg",
+    "kind": "check 3",
+    "here": 0.352,
+    "paper": 0.35,
+    "matched": true,
+    "here_95ci": [
+     -0.687,
+     1.39
+    ],
+    "paper_95ci": [
+     -0.69,
+     1.39
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "high at home, %",
+    "kind": "check 3",
+    "here": 35.506,
+    "paper": 35.5,
+    "matched": true,
+    "here_95ci": [
+     31.618,
+     39.542
+    ],
+    "paper_95ci": [
+     31.6,
+     39.5
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "high on the daytime monitor, %",
+    "kind": "check 3",
+    "here": 30.36,
+    "paper": 30.4,
+    "matched": true,
+    "here_95ci": [
+     26.65,
+     34.271
+    ],
+    "paper_95ci": [
+     26.6,
+     34.3
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "high on neither, %",
+    "kind": "check 3",
+    "here": 56.432,
+    "paper": 56.4,
+    "matched": true,
+    "here_95ci": [
+     52.297,
+     60.502
+    ],
+    "paper_95ci": [
+     52.4,
+     60.4
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "high at home only, %",
+    "kind": "check 3",
+    "here": 13.208,
+    "paper": 13.2,
+    "matched": true,
+    "here_95ci": [
+     10.566,
+     16.229
+    ],
+    "paper_95ci": [
+     10.7,
+     16.2
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "high on the monitor only, %",
+    "kind": "check 3",
+    "here": 8.062,
+    "paper": 8.1,
+    "matched": true,
+    "here_95ci": [
+     5.983,
+     10.576
+    ],
+    "paper_95ci": [
+     6.1,
+     10.6
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "high on both, %",
+    "kind": "check 3",
+    "here": 22.298,
+    "paper": 22.3,
+    "matched": true,
+    "here_95ci": [
+     18.981,
+     25.899
+    ],
+    "paper_95ci": [
+     19.1,
+     25.9
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "sensitivity, %",
+    "kind": "check 3",
+    "here": 73.446,
+    "paper": 73.4,
+    "matched": true,
+    "here_95ci": [
+     66.299,
+     79.791
+    ],
+    "paper_95ci": [
+     66.3,
+     79.8
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "specificity, %",
+    "kind": "check 3",
+    "here": 81.034,
+    "paper": 81.0,
+    "matched": true,
+    "here_95ci": [
+     76.877,
+     84.733
+    ],
+    "paper_95ci": [
+     76.9,
+     84.7
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "positive predictive value, %",
+    "kind": "check 3",
+    "here": 62.802,
+    "paper": 62.8,
+    "matched": true,
+    "here_95ci": [
+     55.83,
+     69.401
+    ],
+    "paper_95ci": [
+     55.8,
+     69.4
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "negative predictive value, %",
+    "kind": "check 3",
+    "here": 87.5,
+    "paper": 87.5,
+    "matched": true,
+    "here_95ci": [
+     83.726,
+     90.669
+    ],
+    "paper_95ci": [
+     83.7,
+     90.7
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "AUROC, %",
+    "kind": "check 3",
+    "here": 77.24,
+    "paper": 77.2,
+    "matched": true,
+    "here_95ci": [
+     73.461,
+     81.02
+    ],
+    "paper_95ci": [
+     73.5,
+     81.0
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "likelihood ratio, positive",
+    "kind": "check 3",
+    "here": 3.873,
+    "paper": 3.87,
+    "matched": true,
+    "here_95ci": [
+     3.109,
+     4.824
+    ],
+    "paper_95ci": [
+     3.11,
+     4.82
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "likelihood ratio, negative",
+    "kind": "check 3",
+    "here": 0.328,
+    "paper": 0.32,
+    "matched": true,
+    "here_95ci": [
+     0.255,
+     0.421
+    ],
+    "paper_95ci": [
+     0.26,
+     0.42
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "diagnostic odds ratio",
+    "kind": "check 3",
+    "here": 11.818,
+    "paper": 11.8,
+    "matched": true,
+    "here_95ci": [
+     7.798,
+     17.911
+    ],
+    "paper_95ci": [
+     7.8,
+     17.9
+    ]
+   },
+   {
+    "country": "The Gambia",
+    "value": "people",
+    "kind": "check 3",
+    "here": 583.0,
+    "paper": 583,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "men",
+    "kind": "check 3",
+    "here": 234.0,
+    "paper": 234,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "home systolic, average",
+    "kind": "check 3",
+    "here": 124.202,
+    "paper": 124,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "home systolic, standard deviation",
+    "kind": "check 3",
+    "here": 17.997,
+    "paper": 18,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "monitor systolic, average",
+    "kind": "check 3",
+    "here": 124.554,
+    "paper": 125,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "monitor systolic, standard deviation",
+    "kind": "check 3",
+    "here": 17.009,
+    "paper": 17,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "home diastolic, average",
+    "kind": "check 3",
+    "here": 80.927,
+    "paper": 81,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "home diastolic, standard deviation",
+    "kind": "check 3",
+    "here": 9.443,
+    "paper": 9,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "monitor diastolic, average",
+    "kind": "check 3",
+    "here": 78.216,
+    "paper": 78,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "monitor diastolic, standard deviation",
+    "kind": "check 3",
+    "here": 8.802,
+    "paper": 9,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "limit of agreement, lower, mm Hg",
+    "kind": "check 3",
+    "here": -24.664,
+    "paper": -25.2,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "limit of agreement, upper, mm Hg",
+    "kind": "check 3",
+    "here": 25.367,
+    "paper": 25.9,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "correlation of difference and mean, systolic",
+    "kind": "check 3",
+    "here": -0.083,
+    "paper": -0.083,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "correlation of difference and mean, diastolic",
+    "kind": "check 3",
+    "here": -0.09,
+    "paper": -0.09,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "people who measured on 3 days",
+    "kind": "check 3, new",
+    "here": 35.0,
+    "paper": 35,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "people who measured on 4 days",
+    "kind": "check 3, new",
+    "here": 88.0,
+    "paper": 88,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "people who measured on 5 days",
+    "kind": "check 3, new",
+    "here": 101.0,
+    "paper": 101,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "people who measured on 6 days",
+    "kind": "check 3, new",
+    "here": 136.0,
+    "paper": 136,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "people who measured on 7 days",
+    "kind": "check 3, new",
+    "here": 223.0,
+    "paper": 223,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "number of home readings, median",
+    "kind": "check 3, new",
+    "here": 13.0,
+    "paper": 13,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "number of home readings, lower quartile",
+    "kind": "check 3, new",
+    "here": 10.0,
+    "paper": 10,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "number of home readings, upper quartile",
+    "kind": "check 3, new",
+    "here": 14.0,
+    "paper": 14,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "people with a high 24-hour average (130/80)",
+    "kind": "check 3, new",
+    "here": 211.0,
+    "paper": 211,
+    "matched": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "of them, found by the home cuff",
+    "kind": "check 3, new",
+    "here": 150.0,
+    "paper": 150,
+    "matched": true
+   }
+  ],
+  "appendix": {
+   "matched": 56,
+   "of": 58,
+   "values": [
+    {
+     "country": "Kenya",
+     "value": "men: high on the daytime monitor, %",
+     "kind": "appendix",
+     "here": 37.083,
+     "paper": 37.0,
+     "matched": true,
+     "here_95ci": [
+      30.958,
+      43.532
+     ],
+     "paper_95ci": [
+      31.0,
+      43.5
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "men: sensitivity, %",
+     "kind": "appendix",
+     "here": 84.27,
+     "paper": 84.3,
+     "matched": true,
+     "here_95ci": [
+      75.018,
+      91.125
+     ],
+     "paper_95ci": [
+      75.0,
+      91.1
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "men: specificity, %",
+     "kind": "appendix",
+     "here": 71.523,
+     "paper": 71.5,
+     "matched": true,
+     "here_95ci": [
+      63.618,
+      78.563
+     ],
+     "paper_95ci": [
+      63.6,
+      78.6
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "men: positive predictive value, %",
+     "kind": "appendix",
+     "here": 63.559,
+     "paper": 63.6,
+     "matched": true,
+     "here_95ci": [
+      54.198,
+      72.222
+     ],
+     "paper_95ci": [
+      54.2,
+      72.2
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "men: negative predictive value, %",
+     "kind": "appendix",
+     "here": 88.525,
+     "paper": 88.5,
+     "matched": true,
+     "here_95ci": [
+      81.496,
+      93.582
+     ],
+     "paper_95ci": [
+      81.5,
+      93.6
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "men: AUROC, %",
+     "kind": "appendix",
+     "here": 77.896,
+     "paper": 77.9,
+     "matched": true,
+     "here_95ci": [
+      72.652,
+      83.141
+     ],
+     "paper_95ci": [
+      72.7,
+      83.1
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "women: high on the daytime monitor, %",
+     "kind": "appendix",
+     "here": 21.053,
+     "paper": 21.0,
+     "matched": true,
+     "here_95ci": [
+      17.399,
+      25.086
+     ],
+     "paper_95ci": [
+      17.0,
+      25.1
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "women: sensitivity, %",
+     "kind": "appendix",
+     "here": 87.5,
+     "paper": 87.5,
+     "matched": false,
+     "here_95ci": [
+      79.183,
+      93.371
+     ],
+     "paper_95ci": [
+      77.3,
+      85.5
+     ],
+     "cause": "misprint in the appendix: the printed value lies outside its own printed interval"
+    },
+    {
+     "country": "Kenya",
+     "value": "women: specificity, %",
+     "kind": "appendix",
+     "here": 81.667,
+     "paper": 81.7,
+     "matched": true,
+     "here_95ci": [
+      77.275,
+      85.528
+     ],
+     "paper_95ci": [
+      77.3,
+      85.5
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "women: positive predictive value, %",
+     "kind": "appendix",
+     "here": 56.0,
+     "paper": 56.0,
+     "matched": true,
+     "here_95ci": [
+      47.672,
+      64.087
+     ],
+     "paper_95ci": [
+      47.7,
+      64.1
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "women: negative predictive value, %",
+     "kind": "appendix",
+     "here": 96.078,
+     "paper": 96.1,
+     "matched": true,
+     "here_95ci": [
+      93.25,
+      97.958
+     ],
+     "paper_95ci": [
+      93.3,
+      98.0
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "women: AUROC, %",
+     "kind": "appendix",
+     "here": 84.583,
+     "paper": 84.6,
+     "matched": true,
+     "here_95ci": [
+      80.702,
+      88.464
+     ],
+     "paper_95ci": [
+      80.7,
+      88.5
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24-hour systolic, average",
+     "kind": "appendix",
+     "here": 119.935,
+     "paper": 120,
+     "matched": true
+    },
+    {
+     "country": "Kenya",
+     "value": "24-hour systolic, standard deviation",
+     "kind": "appendix",
+     "here": 18.344,
+     "paper": 18,
+     "matched": true
+    },
+    {
+     "country": "Kenya",
+     "value": "24-hour diastolic, average",
+     "kind": "appendix",
+     "here": 73.131,
+     "paper": 73,
+     "matched": true
+    },
+    {
+     "country": "Kenya",
+     "value": "24-hour diastolic, standard deviation",
+     "kind": "appendix",
+     "here": 9.532,
+     "paper": 10,
+     "matched": true
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: high on the 24-hour monitor, %",
+     "kind": "appendix",
+     "here": 30.603,
+     "paper": 30.5,
+     "matched": true,
+     "here_95ci": [
+      27.196,
+      34.176
+     ],
+     "paper_95ci": [
+      27.1,
+      34.0
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: high on neither, %",
+     "kind": "appendix",
+     "here": 56.466,
+     "paper": 56.5,
+     "matched": true,
+     "here_95ci": [
+      52.689,
+      60.187
+     ],
+     "paper_95ci": [
+      52.7,
+      60.1
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: high at home only, %",
+     "kind": "appendix",
+     "here": 12.931,
+     "paper": 12.9,
+     "matched": true,
+     "here_95ci": [
+      10.528,
+      15.654
+     ],
+     "paper_95ci": [
+      10.6,
+      15.6
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: high on the monitor only, %",
+     "kind": "appendix",
+     "here": 5.029,
+     "paper": 5.0,
+     "matched": true,
+     "here_95ci": [
+      3.527,
+      6.925
+     ],
+     "paper_95ci": [
+      3.6,
+      6.9
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: high on both, %",
+     "kind": "appendix",
+     "here": 25.575,
+     "paper": 25.6,
+     "matched": true,
+     "here_95ci": [
+      22.371,
+      28.987
+     ],
+     "paper_95ci": [
+      22.5,
+      29.0
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: sensitivity, %",
+     "kind": "appendix",
+     "here": 83.568,
+     "paper": 83.6,
+     "matched": true,
+     "here_95ci": [
+      77.895,
+      88.28
+     ],
+     "paper_95ci": [
+      77.9,
+      88.3
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: specificity, %",
+     "kind": "appendix",
+     "here": 81.366,
+     "paper": 81.4,
+     "matched": true,
+     "here_95ci": [
+      77.602,
+      84.742
+     ],
+     "paper_95ci": [
+      77.6,
+      84.7
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: positive predictive value, %",
+     "kind": "appendix",
+     "here": 66.418,
+     "paper": 66.4,
+     "matched": true,
+     "here_95ci": [
+      60.419,
+      72.049
+     ],
+     "paper_95ci": [
+      60.4,
+      72.0
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: negative predictive value, %",
+     "kind": "appendix",
+     "here": 91.822,
+     "paper": 91.8,
+     "matched": true,
+     "here_95ci": [
+      88.81,
+      94.238
+     ],
+     "paper_95ci": [
+      88.8,
+      94.2
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: AUROC, %",
+     "kind": "appendix",
+     "here": 82.467,
+     "paper": 82.5,
+     "matched": true,
+     "here_95ci": [
+      79.427,
+      85.507
+     ],
+     "paper_95ci": [
+      79.4,
+      85.5
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: likelihood ratio, positive",
+     "kind": "appendix",
+     "here": 4.485,
+     "paper": 4.48,
+     "matched": true,
+     "here_95ci": [
+      3.688,
+      5.454
+     ],
+     "paper_95ci": [
+      3.69,
+      5.45
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: likelihood ratio, negative",
+     "kind": "appendix",
+     "here": 0.202,
+     "paper": 0.2,
+     "matched": true,
+     "here_95ci": [
+      0.149,
+      0.274
+     ],
+     "paper_95ci": [
+      0.15,
+      0.27
+     ]
+    },
+    {
+     "country": "Kenya",
+     "value": "24 hours: diagnostic odds ratio",
+     "kind": "appendix",
+     "here": 22.208,
+     "paper": 22.2,
+     "matched": true,
+     "here_95ci": [
+      14.465,
+      34.095
+     ],
+     "paper_95ci": [
+      14.5,
+      34.0
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "men: high on the daytime monitor, %",
+     "kind": "appendix",
+     "here": 29.487,
+     "paper": 29.0,
+     "matched": true,
+     "here_95ci": [
+      23.725,
+      35.778
+     ],
+     "paper_95ci": [
+      24.0,
+      35.8
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "men: sensitivity, %",
+     "kind": "appendix",
+     "here": 73.913,
+     "paper": 73.9,
+     "matched": true,
+     "here_95ci": [
+      61.94,
+      83.748
+     ],
+     "paper_95ci": [
+      61.9,
+      83.7
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "men: specificity, %",
+     "kind": "appendix",
+     "here": 81.212,
+     "paper": 81.2,
+     "matched": true,
+     "here_95ci": [
+      74.405,
+      86.863
+     ],
+     "paper_95ci": [
+      74.4,
+      86.9
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "men: positive predictive value, %",
+     "kind": "appendix",
+     "here": 62.195,
+     "paper": 62.2,
+     "matched": true,
+     "here_95ci": [
+      50.805,
+      72.677
+     ],
+     "paper_95ci": [
+      50.8,
+      72.7
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "men: negative predictive value, %",
+     "kind": "appendix",
+     "here": 88.158,
+     "paper": 88.2,
+     "matched": true,
+     "here_95ci": [
+      81.931,
+      92.828
+     ],
+     "paper_95ci": [
+      81.9,
+      92.8
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "men: AUROC, %",
+     "kind": "appendix",
+     "here": 77.563,
+     "paper": 77.6,
+     "matched": true,
+     "here_95ci": [
+      71.549,
+      83.576
+     ],
+     "paper_95ci": [
+      71.5,
+      83.6
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "women: high on the daytime monitor, %",
+     "kind": "appendix",
+     "here": 30.946,
+     "paper": 31.0,
+     "matched": true,
+     "here_95ci": [
+      26.132,
+      36.086
+     ],
+     "paper_95ci": [
+      26.0,
+      36.1
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "women: sensitivity, %",
+     "kind": "appendix",
+     "here": 73.148,
+     "paper": 73.1,
+     "matched": true,
+     "here_95ci": [
+      63.763,
+      81.222
+     ],
+     "paper_95ci": [
+      63.8,
+      81.2
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "women: specificity, %",
+     "kind": "appendix",
+     "here": 80.913,
+     "paper": 80.9,
+     "matched": true,
+     "here_95ci": [
+      75.374,
+      85.674
+     ],
+     "paper_95ci": [
+      75.4,
+      85.7
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "women: positive predictive value, %",
+     "kind": "appendix",
+     "here": 63.2,
+     "paper": 63.2,
+     "matched": true,
+     "here_95ci": [
+      54.113,
+      71.646
+     ],
+     "paper_95ci": [
+      54.1,
+      71.6
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "women: negative predictive value, %",
+     "kind": "appendix",
+     "here": 87.054,
+     "paper": 87.1,
+     "matched": true,
+     "here_95ci": [
+      81.939,
+      91.155
+     ],
+     "paper_95ci": [
+      81.9,
+      91.2
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "women: AUROC, %",
+     "kind": "appendix",
+     "here": 77.031,
+     "paper": 77.0,
+     "matched": true,
+     "here_95ci": [
+      72.151,
+      81.91
+     ],
+     "paper_95ci": [
+      72.2,
+      81.9
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24-hour systolic, average",
+     "kind": "appendix",
+     "here": 122.031,
+     "paper": 122,
+     "matched": true
+    },
+    {
+     "country": "The Gambia",
+     "value": "24-hour systolic, standard deviation",
+     "kind": "appendix",
+     "here": 17.13,
+     "paper": 18,
+     "matched": true
+    },
+    {
+     "country": "The Gambia",
+     "value": "24-hour diastolic, average",
+     "kind": "appendix",
+     "here": 75.37,
+     "paper": 75,
+     "matched": true
+    },
+    {
+     "country": "The Gambia",
+     "value": "24-hour diastolic, standard deviation",
+     "kind": "appendix",
+     "here": 8.488,
+     "paper": 9,
+     "matched": false,
+     "cause": "likely rounding: the paper prints whole numbers, and a difference of half a unit is more than 5% here"
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: high on the 24-hour monitor, %",
+     "kind": "appendix",
+     "here": 36.192,
+     "paper": 36.4,
+     "matched": true,
+     "here_95ci": [
+      32.284,
+      40.241
+     ],
+     "paper_95ci": [
+      32.5,
+      40.4
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: high on neither, %",
+     "kind": "appendix",
+     "here": 54.031,
+     "paper": 54.0,
+     "matched": true,
+     "here_95ci": [
+      49.888,
+      58.133
+     ],
+     "paper_95ci": [
+      50.0,
+      58.0
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: high at home only, %",
+     "kind": "appendix",
+     "here": 9.777,
+     "paper": 9.8,
+     "matched": true,
+     "here_95ci": [
+      7.489,
+      12.482
+     ],
+     "paper_95ci": [
+      7.6,
+      12.5
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: high on the monitor only, %",
+     "kind": "appendix",
+     "here": 10.463,
+     "paper": 10.5,
+     "matched": true,
+     "here_95ci": [
+      8.098,
+      13.237
+     ],
+     "paper_95ci": [
+      8.2,
+      13.2
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: high on both, %",
+     "kind": "appendix",
+     "here": 25.729,
+     "paper": 25.7,
+     "matched": true,
+     "here_95ci": [
+      22.225,
+      29.481
+     ],
+     "paper_95ci": [
+      22.3,
+      29.4
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: sensitivity, %",
+     "kind": "appendix",
+     "here": 71.09,
+     "paper": 71.1,
+     "matched": true,
+     "here_95ci": [
+      64.469,
+      77.108
+     ],
+     "paper_95ci": [
+      64.5,
+      77.1
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: specificity, %",
+     "kind": "appendix",
+     "here": 84.677,
+     "paper": 84.7,
+     "matched": true,
+     "here_95ci": [
+      80.608,
+      88.184
+     ],
+     "paper_95ci": [
+      80.6,
+      88.2
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: positive predictive value, %",
+     "kind": "appendix",
+     "here": 72.464,
+     "paper": 72.5,
+     "matched": true,
+     "here_95ci": [
+      65.843,
+      78.429
+     ],
+     "paper_95ci": [
+      65.8,
+      78.4
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: negative predictive value, %",
+     "kind": "appendix",
+     "here": 83.777,
+     "paper": 83.8,
+     "matched": true,
+     "here_95ci": [
+      79.654,
+      87.357
+     ],
+     "paper_95ci": [
+      79.7,
+      87.4
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: AUROC, %",
+     "kind": "appendix",
+     "here": 77.884,
+     "paper": 77.9,
+     "matched": true,
+     "here_95ci": [
+      74.312,
+      81.455
+     ],
+     "paper_95ci": [
+      74.3,
+      81.5
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: likelihood ratio, positive",
+     "kind": "appendix",
+     "here": 4.64,
+     "paper": 4.64,
+     "matched": true,
+     "here_95ci": [
+      3.599,
+      5.981
+     ],
+     "paper_95ci": [
+      3.6,
+      5.98
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: likelihood ratio, negative",
+     "kind": "appendix",
+     "here": 0.341,
+     "paper": 0.34,
+     "matched": true,
+     "here_95ci": [
+      0.275,
+      0.424
+     ],
+     "paper_95ci": [
+      0.28,
+      0.42
+     ]
+    },
+    {
+     "country": "The Gambia",
+     "value": "24 hours: diagnostic odds ratio",
+     "kind": "appendix",
+     "here": 13.589,
+     "paper": 13.6,
+     "matched": true,
+     "here_95ci": [
+      9.018,
+      20.478
+     ],
+     "paper_95ci": [
+      9.02,
+      20.5
+     ]
+    }
+   ]
+  }
+ },
+ "check4": {
+  "first_result": {
+   "result": "fail",
+   "date": "2027-01-01",
+   "why": "claim e is contradicted in Kenya; the appendix had not been read (sections 9 and 10 of the rules)"
+  },
+  "wider_than_the_papers_numbers": [
+   "e, Kenya: the paper's own printed numbers contradict the sentence"
+  ],
+  "by_age_from_print_only": [
+   {
+    "country": "Kenya",
+    "value": "sensitivity, %",
+    "printed": {
+     "30-39": 46.7,
+     "40-49": 87.1,
+     "50-59": 86.5,
+     "60-69": 86.4,
+     "70 or older": 94.8
+    },
+    "Q": 13.47,
+    "p": 0.00919,
+    "differs": true
+   },
+   {
+    "country": "Kenya",
+    "value": "specificity, %",
+    "printed": {
+     "30-39": 87.6,
+     "40-49": 89.5,
+     "50-59": 82.2,
+     "60-69": 70.1,
+     "70 or older": 58.6
+    },
+    "Q": 32.67,
+    "p": 0.0,
+    "differs": true
+   },
+   {
+    "country": "Kenya",
+    "value": "AUROC, %",
+    "printed": {
+     "30-39": 67.1,
+     "40-49": 88.3,
+     "50-59": 84.3,
+     "60-69": 78.2,
+     "70 or older": 76.7
+    },
+    "Q": 12.24,
+    "p": 0.01566,
+    "differs": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "sensitivity, %",
+    "printed": {
+     "30-39": 58.3,
+     "40-49": 40.9,
+     "50-59": 79.5,
+     "60-69": 78.9,
+     "70 or older": 85.2
+    },
+    "Q": 16.62,
+    "p": 0.00229,
+    "differs": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "specificity, %",
+    "printed": {
+     "30-39": 89.4,
+     "40-49": 84.0,
+     "50-59": 83.3,
+     "60-69": 72.6,
+     "70 or older": 66.7
+    },
+    "Q": 13.13,
+    "p": 0.01067,
+    "differs": true
+   },
+   {
+    "country": "The Gambia",
+    "value": "AUROC, %",
+    "printed": {
+     "30-39": 73.9,
+     "40-49": 62.5,
+     "50-59": 81.4,
+     "60-69": 75.8,
+     "70 or older": 75.9
+    },
+    "Q": 7.61,
+    "p": 0.10709,
+    "differs": false
+   }
+  ],
+  "result": "pass",
+  "holds": 10,
+  "of": 13,
+  "claims": [
+   {
+    "claim": "a",
+    "in_words": "systolic pressure is higher at home, mm Hg",
+    "country": "Kenya",
+    "value": [
+     3.5932,
+     2.712,
+     4.4745
+    ],
+    "must_lie_above": 0,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": true,
+    "papers_interval": [
+     2.71,
+     4.48
+    ],
+    "fault": false
+   },
+   {
+    "claim": "b",
+    "in_words": "no systolic difference observed, mm Hg",
+    "country": "The Gambia",
+    "value": [
+     -0.3516,
+     -1.3898,
+     0.6866
+    ],
+    "must_lie_above": null,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": null,
+    "papers_interval": null,
+    "fault": false
+   },
+   {
+    "claim": "c",
+    "in_words": "high overestimated and low underestimated, systolic (correlation)",
+    "country": "Kenya",
+    "value": [
+     0.1387,
+     0.0651,
+     0.2109
+    ],
+    "must_lie_above": 0,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": null,
+    "papers_interval": null,
+    "fault": false
+   },
+   {
+    "claim": "c",
+    "in_words": "high overestimated and low underestimated, diastolic (correlation)",
+    "country": "Kenya",
+    "value": [
+     0.1008,
+     0.0267,
+     0.1738
+    ],
+    "must_lie_above": 0,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": null,
+    "papers_interval": null,
+    "fault": false
+   },
+   {
+    "claim": "d",
+    "in_words": "share of people with high daytime pressure who are found, %",
+    "country": "Kenya",
+    "value": [
+     85.9459,
+     80.0894,
+     90.6096
+    ],
+    "must_lie_above": 70,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": true,
+    "papers_interval": [
+     80.1,
+     90.6
+    ],
+    "fault": false
+   },
+   {
+    "claim": "e",
+    "in_words": "AUROC the same in women and men, points (women minus men)",
+    "country": "Kenya",
+    "value": [
+     6.6869,
+     0.1624,
+     13.2114
+    ],
+    "must_lie_above": null,
+    "outcome": "contradicted",
+    "clear_in_the_papers_own_interval": null,
+    "papers_interval": [
+     6.7,
+     0.2,
+     13.2
+    ],
+    "fault": false,
+    "papers_age_standardized": [
+     8.2,
+     1.0,
+     15.4
+    ],
+    "contradicted_in_print": true
+   },
+   {
+    "claim": "f",
+    "in_words": "AUROC, %",
+    "country": "Kenya",
+    "value": [
+     82.3076,
+     79.2312,
+     85.384
+    ],
+    "must_lie_above": 75,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": true,
+    "papers_interval": [
+     79.2,
+     85.4
+    ],
+    "fault": false
+   },
+   {
+    "claim": "c",
+    "in_words": "high overestimated and low underestimated, systolic (correlation)",
+    "country": "The Gambia",
+    "value": [
+     0.0831,
+     0.0019,
+     0.1632
+    ],
+    "must_lie_above": 0,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": null,
+    "papers_interval": null,
+    "fault": false
+   },
+   {
+    "claim": "c",
+    "in_words": "high overestimated and low underestimated, diastolic (correlation)",
+    "country": "The Gambia",
+    "value": [
+     0.0898,
+     0.0087,
+     0.1698
+    ],
+    "must_lie_above": 0,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": null,
+    "papers_interval": null,
+    "fault": false
+   },
+   {
+    "claim": "d",
+    "in_words": "share of people with high daytime pressure who are found, %",
+    "country": "The Gambia",
+    "value": [
+     73.4463,
+     66.2986,
+     79.7909
+    ],
+    "must_lie_above": 70,
+    "outcome": "unclear",
+    "clear_in_the_papers_own_interval": false,
+    "papers_interval": [
+     66.3,
+     79.8
+    ],
+    "fault": false
+   },
+   {
+    "claim": "e",
+    "in_words": "AUROC the same in women and men, points (women minus men)",
+    "country": "The Gambia",
+    "value": [
+     -0.5321,
+     -8.2765,
+     7.2123
+    ],
+    "must_lie_above": null,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": null,
+    "papers_interval": [
+     -0.6,
+     -8.4,
+     7.2
+    ],
+    "fault": false,
+    "papers_age_standardized": [
+     1.4,
+     -7.0,
+     9.8
+    ],
+    "contradicted_in_print": false
+   },
+   {
+    "claim": "f",
+    "in_words": "AUROC, %",
+    "country": "The Gambia",
+    "value": [
+     77.2404,
+     73.4607,
+     81.0201
+    ],
+    "must_lie_above": 75,
+    "outcome": "unclear",
+    "clear_in_the_papers_own_interval": false,
+    "papers_interval": [
+     73.5,
+     81.0
+    ],
+    "fault": false
+   },
+   {
+    "claim": "g",
+    "in_words": "share found, Kenya minus The Gambia, points",
+    "country": "both",
+    "value": [
+     12.4996,
+     4.2386,
+     20.7606
+    ],
+    "must_lie_above": 0,
+    "outcome": "holds",
+    "clear_in_the_papers_own_interval": true,
+    "papers_interval": [
+     3.9,
+     21.1
+    ],
+    "fault": false
+   }
+  ],
+  "by_sex": {
+   "Kenya": {
+    "women": {
+     "auroc": [
+      84.58333333333334,
+      80.70234560324603,
+      88.46432106342066
+     ],
+     "sensitivity": [
+      87.5,
+      79.18281115625382,
+      93.37109042566752
+     ],
+     "specificity": [
+      81.66666666666667,
+      77.27544643755856,
+      85.52786842065136
+     ]
+    },
+    "men": {
+     "auroc": [
+      77.89642086464767,
+      72.65174279409369,
+      83.14109893520164
+     ],
+     "sensitivity": [
+      84.26966292134831,
+      75.01772199900715,
+      91.12456609085754
+     ],
+     "specificity": [
+      71.52317880794702,
+      63.61773734555961,
+      78.56303127614417
+     ]
+    }
+   },
+   "The Gambia": {
+    "women": {
+     "auroc": [
+      77.03050560934379,
+      72.15105679393035,
+      81.90995442475723
+     ],
+     "sensitivity": [
+      73.14814814814815,
+      63.76323213032722,
+      81.22236851986145
+     ],
+     "specificity": [
+      80.91286307053942,
+      75.37401580925044,
+      85.6738109277464
+     ]
+    },
+    "men": {
+     "auroc": [
+      77.56258234519105,
+      71.54872836699732,
+      83.57643632338477
+     ],
+     "sensitivity": [
+      73.91304347826087,
+      61.94037887542964,
+      83.74839186928821
+     ],
+     "specificity": [
+      81.21212121212122,
+      74.40494265327304,
+      86.86315506974051
+     ]
+    }
+   }
+  },
+  "not_clear_in_the_paper_itself": [
+   "d, The Gambia: the paper's own interval does not support the sentence clearly",
+   "f, The Gambia: the paper's own interval does not support the sentence clearly"
+  ],
+  "stricter_reading_of_e": {
+   "where": "../open_cuffs/protocol.md",
+   "rule": "every difference by sex must lie inside 5 points",
+   "outcome": "unclear"
+  },
+  "set_aside": [
+   "accuracy by age: the published file holds no age (read from print only, by_age_from_print_only)",
+   "the home cuff identifies almost as many people as the monitor: no number to test",
+   "results are similar with the 24-hour average as reference: no number to test"
+  ]
+ },
+ "exploratory_sex_by_country": {
+  "about": "asked after the results were known; no rule was set in advance",
+  "systolic": {
+   "Kenya": {
+    "women": {
+     "n": 456,
+     "value": [
+      2.9,
+      1.9,
+      3.9
+     ]
+    },
+    "men": {
+     "n": 240,
+     "value": [
+      4.9,
+      3.2,
+      6.6
+     ]
+    },
+    "women minus men": [
+     -2.0,
+     -4.0,
+     -0.1
+    ]
+   },
+   "The Gambia": {
+    "women": {
+     "n": 349,
+     "value": [
+      -1.9,
+      -3.2,
+      -0.6
+     ]
+    },
+    "men": {
+     "n": 234,
+     "value": [
+      1.9,
+      0.3,
+      3.6
+     ]
+    },
+    "women minus men": [
+     -3.8,
+     -6.0,
+     -1.7
+    ]
+   },
+   "does the difference by sex differ between the countries": [
+    1.8,
+    -1.1,
+    4.7
+   ]
+  },
+  "diastolic": {
+   "Kenya": {
+    "women": {
+     "n": 456,
+     "value": [
+      4.7,
+      4.2,
+      5.3
+     ]
+    },
+    "men": {
+     "n": 240,
+     "value": [
+      4.9,
+      3.9,
+      5.8
+     ]
+    },
+    "women minus men": [
+     -0.1,
+     -1.3,
+     1.0
+    ]
+   },
+   "The Gambia": {
+    "women": {
+     "n": 349,
+     "value": [
+      2.6,
+      1.8,
+      3.4
+     ]
+    },
+    "men": {
+     "n": 234,
+     "value": [
+      2.9,
+      1.9,
+      3.9
+     ]
+    },
+    "women minus men": [
+     -0.3,
+     -1.6,
+     1.0
+    ]
+   },
+   "does the difference by sex differ between the countries": [
+    0.2,
+    -1.6,
+    1.9
+   ]
+  }
+ },
+ "check5": {
+  "labels": {
+   "consistent": 1,
+   "gap": 1,
+   "unclear": 6
+  },
+  "all_looked_at_together": {
+   "consistent": 1,
+   "gap": 1,
+   "unclear": 6
+  },
+  "from_": "../open_cuffs/results/home.json"
+ }
+}

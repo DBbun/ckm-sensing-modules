@@ -1,0 +1,540 @@
+{
+ "label": "projected (synthetic people); not evidence",
+ "people": 1279,
+ "seed": 1,
+ "check2": true,
+ "counts": {
+  "built from": {
+   "matched": 18,
+   "of": 18
+  },
+  "held out, paper": {
+   "matched": 6,
+   "of": 12
+  },
+  "held out, DBbun's analysis of the file": {
+   "matched": 6,
+   "of": 9
+  }
+ },
+ "values": [
+  {
+   "country": "Kenya",
+   "value": "home systolic, average",
+   "kind": "built from",
+   "here": 126.852,
+   "paper": 127,
+   "matched": true
+  },
+  {
+   "country": "Kenya",
+   "value": "home systolic, standard deviation",
+   "kind": "built from",
+   "here": 20.575,
+   "paper": 20,
+   "matched": true
+  },
+  {
+   "country": "Kenya",
+   "value": "monitor systolic, average",
+   "kind": "built from",
+   "here": 122.695,
+   "paper": 123,
+   "matched": true
+  },
+  {
+   "country": "Kenya",
+   "value": "monitor systolic, standard deviation",
+   "kind": "built from",
+   "here": 18.379,
+   "paper": 18,
+   "matched": true
+  },
+  {
+   "country": "Kenya",
+   "value": "home diastolic, average",
+   "kind": "built from",
+   "here": 81.083,
+   "paper": 81,
+   "matched": true
+  },
+  {
+   "country": "Kenya",
+   "value": "home diastolic, standard deviation",
+   "kind": "built from",
+   "here": 9.973,
+   "paper": 10,
+   "matched": true
+  },
+  {
+   "country": "Kenya",
+   "value": "monitor diastolic, average",
+   "kind": "built from",
+   "here": 75.891,
+   "paper": 76,
+   "matched": true
+  },
+  {
+   "country": "Kenya",
+   "value": "monitor diastolic, standard deviation",
+   "kind": "built from",
+   "here": 9.923,
+   "paper": 10,
+   "matched": true
+  },
+  {
+   "country": "Kenya",
+   "value": "monitor minus home, systolic, mm Hg",
+   "kind": "built from",
+   "here": -4.156,
+   "paper": -3.59,
+   "matched": true,
+   "here_95ci": [
+    -5.048,
+    -3.265
+   ],
+   "paper_95ci": [
+    -4.48,
+    -2.71
+   ]
+  },
+  {
+   "country": "Kenya",
+   "value": "high at home, %",
+   "kind": "held out, paper",
+   "here": 42.96,
+   "paper": 38.5,
+   "matched": false,
+   "here_95ci": [
+    39.247,
+    46.733
+   ],
+   "paper_95ci": [
+    34.9,
+    42.2
+   ]
+  },
+  {
+   "country": "Kenya",
+   "value": "high on the daytime monitor, %",
+   "kind": "held out, paper",
+   "here": 30.172,
+   "paper": 26.6,
+   "matched": false,
+   "here_95ci": [
+    26.781,
+    33.733
+   ],
+   "paper_95ci": [
+    23.3,
+    30.0
+   ]
+  },
+  {
+   "country": "Kenya",
+   "value": "sensitivity, %",
+   "kind": "held out, paper",
+   "here": 84.762,
+   "paper": 85.9,
+   "matched": true,
+   "here_95ci": [
+    79.175,
+    89.338
+   ],
+   "paper_95ci": [
+    80.1,
+    90.6
+   ]
+  },
+  {
+   "country": "Kenya",
+   "value": "specificity, %",
+   "kind": "held out, paper",
+   "here": 75.103,
+   "paper": 78.7,
+   "matched": true,
+   "here_95ci": [
+    71.01,
+    78.887
+   ],
+   "paper_95ci": [
+    74.9,
+    82.1
+   ]
+  },
+  {
+   "country": "Kenya",
+   "value": "positive predictive value, %",
+   "kind": "held out, paper",
+   "here": 59.532,
+   "paper": 59.3,
+   "matched": true,
+   "here_95ci": [
+    53.729,
+    65.143
+   ],
+   "paper_95ci": [
+    53.2,
+    65.3
+   ]
+  },
+  {
+   "country": "Kenya",
+   "value": "negative predictive value, %",
+   "kind": "held out, paper",
+   "here": 91.94,
+   "paper": 93.9,
+   "matched": true,
+   "here_95ci": [
+    88.811,
+    94.421
+   ],
+   "paper_95ci": [
+    91.2,
+    96.0
+   ]
+  },
+  {
+   "country": "The Gambia",
+   "value": "home systolic, average",
+   "kind": "built from",
+   "here": 126.133,
+   "paper": 124,
+   "matched": true
+  },
+  {
+   "country": "The Gambia",
+   "value": "home systolic, standard deviation",
+   "kind": "built from",
+   "here": 18.339,
+   "paper": 18,
+   "matched": true
+  },
+  {
+   "country": "The Gambia",
+   "value": "monitor systolic, average",
+   "kind": "built from",
+   "here": 126.419,
+   "paper": 125,
+   "matched": true
+  },
+  {
+   "country": "The Gambia",
+   "value": "monitor systolic, standard deviation",
+   "kind": "built from",
+   "here": 16.832,
+   "paper": 17,
+   "matched": true
+  },
+  {
+   "country": "The Gambia",
+   "value": "home diastolic, average",
+   "kind": "built from",
+   "here": 81.552,
+   "paper": 81,
+   "matched": true
+  },
+  {
+   "country": "The Gambia",
+   "value": "home diastolic, standard deviation",
+   "kind": "built from",
+   "here": 8.954,
+   "paper": 9,
+   "matched": true
+  },
+  {
+   "country": "The Gambia",
+   "value": "monitor diastolic, average",
+   "kind": "built from",
+   "here": 78.551,
+   "paper": 78,
+   "matched": true
+  },
+  {
+   "country": "The Gambia",
+   "value": "monitor diastolic, standard deviation",
+   "kind": "built from",
+   "here": 9.105,
+   "paper": 9,
+   "matched": true
+  },
+  {
+   "country": "The Gambia",
+   "value": "monitor minus home, systolic, mm Hg",
+   "kind": "built from",
+   "here": 0.286,
+   "paper": 0.35,
+   "matched": true,
+   "here_95ci": [
+    -0.83,
+    1.402
+   ],
+   "paper_95ci": [
+    -0.69,
+    1.39
+   ]
+  },
+  {
+   "country": "The Gambia",
+   "value": "high at home, %",
+   "kind": "held out, paper",
+   "here": 42.367,
+   "paper": 35.5,
+   "matched": false,
+   "here_95ci": [
+    38.318,
+    46.494
+   ],
+   "paper_95ci": [
+    31.6,
+    39.5
+   ]
+  },
+  {
+   "country": "The Gambia",
+   "value": "high on the daytime monitor, %",
+   "kind": "held out, paper",
+   "here": 38.422,
+   "paper": 30.4,
+   "matched": false,
+   "here_95ci": [
+    34.455,
+    42.507
+   ],
+   "paper_95ci": [
+    26.6,
+    34.3
+   ]
+  },
+  {
+   "country": "The Gambia",
+   "value": "sensitivity, %",
+   "kind": "held out, paper",
+   "here": 68.75,
+   "paper": 73.4,
+   "matched": true,
+   "here_95ci": [
+    62.237,
+    74.758
+   ],
+   "paper_95ci": [
+    66.3,
+    79.8
+   ]
+  },
+  {
+   "country": "The Gambia",
+   "value": "specificity, %",
+   "kind": "held out, paper",
+   "here": 74.095,
+   "paper": 81.0,
+   "matched": false,
+   "here_95ci": [
+    69.236,
+    78.551
+   ],
+   "paper_95ci": [
+    76.9,
+    84.7
+   ]
+  },
+  {
+   "country": "The Gambia",
+   "value": "positive predictive value, %",
+   "kind": "held out, paper",
+   "here": 62.348,
+   "paper": 62.8,
+   "matched": true,
+   "here_95ci": [
+    55.984,
+    68.412
+   ],
+   "paper_95ci": [
+    55.8,
+    69.4
+   ]
+  },
+  {
+   "country": "The Gambia",
+   "value": "negative predictive value, %",
+   "kind": "held out, paper",
+   "here": 79.167,
+   "paper": 87.5,
+   "matched": false,
+   "here_95ci": [
+    74.427,
+    83.384
+   ],
+   "paper_95ci": [
+    83.7,
+    90.7
+   ]
+  },
+  {
+   "country": "both",
+   "value": "high on the monitor, home systolic under 120, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 11.515,
+   "paper": 5.9,
+   "matched": false,
+   "here_95ci": [
+    8.839,
+    14.661
+   ],
+   "paper_95ci": [
+    4.2,
+    8.2
+   ]
+  },
+  {
+   "country": "both",
+   "value": "high on the monitor, home systolic 120-129, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 24.549,
+   "paper": 22.0,
+   "matched": true,
+   "here_95ci": [
+    19.597,
+    30.054
+   ],
+   "paper_95ci": [
+    17.2,
+    27.5
+   ]
+  },
+  {
+   "country": "both",
+   "value": "high on the monitor, home systolic 130-134, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 42.609,
+   "paper": 40.0,
+   "matched": true,
+   "here_95ci": [
+    33.435,
+    52.172
+   ],
+   "paper_95ci": [
+    29.8,
+    50.9
+   ]
+  },
+  {
+   "country": "both",
+   "value": "high on the monitor, home systolic 135-139, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 54.717,
+   "paper": 47.1,
+   "matched": true,
+   "here_95ci": [
+    44.754,
+    64.41
+   ],
+   "paper_95ci": [
+    35.1,
+    59.4
+   ]
+  },
+  {
+   "country": "both",
+   "value": "high on the monitor, home systolic 140-149, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 55.797,
+   "paper": 69.2,
+   "matched": false,
+   "here_95ci": [
+    47.101,
+    64.239
+   ],
+   "paper_95ci": [
+    59.4,
+    77.9
+   ]
+  },
+  {
+   "country": "both",
+   "value": "high on the monitor, home systolic 150 or more, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 84.459,
+   "paper": 80.4,
+   "matched": true,
+   "here_95ci": [
+    77.6,
+    89.886
+   ],
+   "paper_95ci": [
+    73.3,
+    86.3
+   ]
+  },
+  {
+   "country": "both",
+   "value": "high on the monitor, just under 135/85, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 30.0,
+   "paper": 28.3,
+   "matched": true,
+   "here_95ci": [
+    18.845,
+    43.208
+   ],
+   "paper_95ci": [
+    16.0,
+    43.5
+   ]
+  },
+  {
+   "country": "both",
+   "value": "high on the monitor, lower home readings, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 12.481,
+   "paper": 7.9,
+   "matched": false,
+   "here_95ci": [
+    10.079,
+    15.218
+   ],
+   "paper_95ci": [
+    6.1,
+    10.1
+   ]
+  },
+  {
+   "country": "both",
+   "value": "found at 130/80, %",
+   "kind": "held out, DBbun's analysis of the file",
+   "here": 85.42,
+   "paper": 86.3,
+   "matched": true,
+   "here_95ci": [
+    82.422,
+    88.082
+   ],
+   "paper_95ci": [
+    83.1,
+    89.1
+   ]
+  }
+ ],
+ "caution": "the 12 values held out from the paper follow from three independent counts in each country",
+ "inputs": {
+  "observed_in_the_paper": [
+   "people and share of women, by country",
+   "average and spread of home and daytime pressure",
+   "average systolic difference",
+   "days measured"
+  ],
+  "observed_in_the_open_file_by_DBbun": [
+   "correlations of the four averages, by country (696, 583 people)",
+   "spread between sessions, at most (1174 people)",
+   "morning minus evening, average"
+  ],
+  "assumed": [
+   "systolic pressure is normal on a logarithmic scale, diastolic on a plain one",
+   "the spread between sessions is at its upper limit, the same for everybody, unrelated from one session to the next",
+   "two sessions a day, none missed",
+   "women and men do not differ",
+   "first-day readings 5 mm Hg higher, where a scenario says so",
+   "no rest adds 5 mm Hg, where a scenario says so"
+  ]
+ }
+}

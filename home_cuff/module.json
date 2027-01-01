@@ -1,0 +1,142 @@
+{
+ "module": "8. Blood pressure cuff used at home",
+ "version": "0.2.0",
+ "date": "2027-01-01",
+ "status": "complete, reproduction only",
+ "status_meaning": "Every part exists. The published numbers are reproduced in the paper's own data: 1,279 adults in rural Kenya and The Gambia, trained by community health workers, one cuff model. Not US homes. It does not mean that home cuffs are accurate, that they can replace a 24-hour monitor, or that they work equally well in every group.",
+ "release_rule": {
+  "check 1 passes": true,
+  "check 2 passes": true,
+  "check 4 passes": true
+ },
+ "check_3": {
+  "matched": 78,
+  "of": 78
+ },
+ "check_4_first_result": {
+  "result": "fail",
+  "date": "2027-01-01",
+  "why": "claim e is contradicted in Kenya; the appendix had not been read (sections 9 and 10 of the rules)"
+ },
+ "check_4_sentence_wider_than_its_numbers": [
+  "e, Kenya: the paper's own printed numbers contradict the sentence"
+ ],
+ "check_3_appendix": {
+  "matched": 56,
+  "of": 58
+ },
+ "check_4_not_met": [],
+ "check_5_labels": {
+  "consistent": 1,
+  "gap": 1,
+  "unclear": 6
+ },
+ "conditions_set_in_advance": {
+  "nothing changed: the average difference is within 0.3 of what was built in, in each country": true,
+  "nothing changed: the interval holds it in at least 16 of 20 draws": true,
+  "cuff 5 low: the average difference moves by 5.0, within 0.1, in every draw": true,
+  "typing errors: check 2 fails in every draw": true,
+  "every other scenario: check 2 passes in every draw": true,
+  "no true difference: called a gap in at most 5% of draws at every size": true,
+  "a true difference of 2: called consistent, or a gap, each in at most 5%": true,
+  "FHIR validator: 0 errors": true
+ },
+ "overestimates_high_is_not_shown_to_be_the_cuff": true,
+ "synthetic_people": {
+  "built from": {
+   "matched": 18,
+   "of": 18
+  },
+  "held out, paper": {
+   "matched": 6,
+   "of": 12
+  },
+  "held out, DBbun's analysis of the file": {
+   "matched": 6,
+   "of": 9
+  }
+ },
+ "fhir_validation": {
+  "tool": "official HL7 FHIR validator 7.0.10",
+  "terminology_checking": "on",
+  "errors": 0,
+  "warnings": 12
+ },
+ "model_calls": {
+  "by_this_code": "none: no part of the module calls a language model when it runs",
+  "used_to_write_it": [
+   "Claude Code, claude-opus-5-6"
+  ],
+  "reviewed_by": "Uri Kartoun"
+ },
+ "parts": {
+  "code": {
+   "home_cuff.py": "9e05bd1bc85e505e42b9837356463650dfc9eb79abb426508f286a656ea68814",
+   "run.py": "0b42a6c71f9ce79ce8299e46186a65a49cd56a7ca323117e9e74b7de041da902",
+   "companion.py": "10c7a573ffe27913571b09f76e4937b83453d34cfa8f056f4bb561b8fbe3e23f",
+   "fhir_export.py": "79f5128c11eb9920097fe8b762e200b2268033533c6ef7a9c6e3912f43a5d73b",
+   "make_docs.py": "4bf26e7d8f083cf702b3284b92263cbf039873947af9d3eb0ce0ba35521cfffa",
+   "build_module.py": "252031cd95e716e8aba24f12a4626493682b3ceefbfc65580a04e3a1d482b9cc",
+   "../open_cuffs/open_cuffs.py": "0f9d5abba78c89968849fc3b34eb10df210120c14d81f9fa21a239074864f95c"
+  },
+  "source's reported numbers, with where each was read": {
+   "source_ir.json": "4f055b3051e4abceba85136196c1ec79ce81820458c93beaa9ddb2e3d5bbe04b"
+  },
+  "labeled synthetic data": {
+   "synthetic/SYNTHETIC_people.csv": "884a21a11ef979ffee83dc17bcf8ba5304048d931d50c0949cd24f0c467a9f5e"
+  },
+  "figures": {
+   "report/figure.png": "8fd32595489430ed0b38c6784f1521a2007423a603eb3a5ee4f4d67b445bdef6"
+  },
+  "scenarios that rerun with other assumptions": {
+   "companion.py": "10c7a573ffe27913571b09f76e4937b83453d34cfa8f056f4bb561b8fbe3e23f",
+   "results/scenarios.json": "e423edb996b582cc537ed6c14ded44e83417128df9f0eb2939b6bc97f92f788e"
+  },
+  "results of every check": {
+   "results/real.json": "e1c2bf806779739dab3942d4d3ddf8768bcc936539d7f66d4231515d28a30478",
+   "results/virtual_cohort.json": "ea603b05c125ed8338554a59174daa05901b3fb7c15729aa16aa7534f715d456",
+   "../open_cuffs/results/home.json": "db24df123663d3c2de87ed241e17febe05899fc071678f9a0bdf8012c066410a"
+  },
+  "inputs labeled observed or assumed, results labeled projected": {
+   "results/virtual_cohort.json": "ea603b05c125ed8338554a59174daa05901b3fb7c15729aa16aa7534f715d456",
+   "synthetic/data_dictionary.csv": "e1021ba5fc41a10f8e03976eb2576811f3c5ad5fc88667491269ad1ce1b10a32",
+   "inputs.json": "1ca1d7d4f37b3a41f66360fa2cc1e3bb5a8c910a70a3b3fb6b7ec28d857293f7"
+  },
+  "function other code can call": {
+   "home_cuff.py": "9e05bd1bc85e505e42b9837356463650dfc9eb79abb426508f286a656ea68814",
+   "companion.py": "10c7a573ffe27913571b09f76e4937b83453d34cfa8f056f4bb561b8fbe3e23f"
+  },
+  "FHIR export, people and population results": {
+   "fhir/SYNTHETIC_people_bundle.json": "f5937be723b2e3c659e17f9f5fec34b162c9ed43215903aecc7e9052fc8869cd",
+   "fhir/population_result_bundle.json": "f35288b008fbbfc0770f474340690857e0f88158859f4b878b43acfaff2338a3",
+   "fhir/definitions/Measure-home-cuff-against-monitor.json": "7994d977523605a44abe18b8c10b14d84e729900f29b0d49fb636896a880322c",
+   "fhir/definitions/Measure-home-cuff-found.json": "4a5fd8e5fddfc0c934c8edacb81b0736ff04d6cbd8c21831d0dd5ccfa4e533ac",
+   "fhir/definitions/CodeSystem-home-cuff-module-codes.json": "6a3945343f3e43e1fd9116be2e46673cebe559f7765b7aff4617616511686ef8",
+   "fhir/definitions/StructureDefinition-home-cuff-group-label.json": "d982a66414b4b0f91a5ef4bc17551e146c1ee23baa862607f1ca2ffcfe3a985a",
+   "fhir/validation.json": "9ecd14e8e1d247e712b70cfe6de62a4e3b3035ff8abfeb11a06f7f8c8a420ab5"
+  },
+  "data dictionary": {
+   "synthetic/data_dictionary.csv": "e1021ba5fc41a10f8e03976eb2576811f3c5ad5fc88667491269ad1ce1b10a32"
+  },
+  "datasheet": {
+   "synthetic/DATASHEET.md": "64f4bdcaefeb3fe9cc3ffd0c6199589ed375513dfb4f724c43381af07a7161bb"
+  },
+  "report a person can read": {
+   "report/module8_report.html": "c8f7528d741a4436b6c38b7770dfc18025420cc5e1ab80cbf1fc974d1e960c3c",
+   "report/module8_report.pdf": "997873e615a849b2eb2f23c5755ffead7e47c8dd413a0f058cbadeba6f41f70b"
+  },
+  "real-data files with checksums": {
+   "data_manifest.tsv": "d86c052a3125a333bb1d793aee6b693041b504f55999aab9fccc1812dc7e35ea"
+  },
+  "rules written in advance": {
+   "complete_module_protocol.md": "bbfc2f33b94deac1abbafe3504dbd7ffba10c68de1e2a5ed84161e843e43ac68",
+   "../open_cuffs/protocol.md": "856c48fa44e87bd16527abe97175cd8c34836d20240e9c69b6f735eb189d3d88"
+  }
+ },
+ "not_included": [
+  "the source's data (each user downloads them under their terms)",
+  "people in US homes, and people who were not trained",
+  "age, arm size, race, ethnicity and income: not in the published file (accuracy by age is read from print only)",
+  "a web address for the function (Phase II)"
+ ]
+}
