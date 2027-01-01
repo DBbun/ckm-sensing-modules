@@ -57,6 +57,9 @@ Rules: `everyday_protocol.md`, committed before the download (in the private rep
 - **Also seen:** over all minutes, Oak recorded 117 steps for every 100 true ones, because it also counts when nobody walks. A count can be too high as well as too low; the rule says nothing about that.
 - **Limits:** healthy adults who walk without aids, none ill; a research monitor and open counters, not a product. Nothing here is about people who walk slowly because of illness.
 
+## Next test, announced before the data were downloaded
+`marked_walks_protocol.md`: does the walking rule work when it is known that a walk is on, and in older and ill adults? No result yet.
+
 ## How to run
 ```
 python -I -X utf8 low_activity/low_activity.py test
