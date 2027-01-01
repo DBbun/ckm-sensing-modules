@@ -42,3 +42,25 @@ The walks, silent share, true steps and gaps of a small example worked out by ha
 - If a target is missed or *unclear*, the entry says so.
 
 Everything is reported as it comes. If the files turn out different from what is described here, the change is written in stage 2 before the test half is opened.
+
+---
+
+# Stage 2. The rule with its numbers (2026-12-31, before any result of the test half)
+
+**What was downloaded.** Only the daily-life recordings of the usable people, taken out of the six files one by one (42.1 of 58.4 GB; the checksum of each was compared). The table of people comes from version 1.0.1 of the same record, because version 1.0.2 does not hold it. Usable: **83 people**, 44 in the building half and 39 in the test half. One person without a recorded sex was a group of their own in the division.
+
+**What the files showed (building half).** The wrist sensor and the reference share one clock. The reference knows of some steps that it could not time (0.5% in walks of 30 seconds or more): they are counted as true steps of the walk. 366 walks of at least 30 seconds in 43 people; 37 were not used for gaps. True steps a minute: middle value 90; 22% of the walks were truly under 80.
+
+**What the building half gave** (main counter; 62% of the walks undercounted; chosen by found minus false alarms):
+
+| Rule | Found | False alarms |
+|---|---|---|
+| under 80 recorded steps a minute (unchanged) | 85.9% | 10.5% |
+| silent share from 5% | 46.3% | 3.2% |
+| best pair: under 80, or silent share from 10% | 86.8% | 11.3% |
+
+- **Chosen: the rule unchanged, under 80.** The pair was better by less than 1 point, so the simplest stays. The second counter on its own gives the same cutoff, 80 (91.0% and 5.3%).
+- **One point of the choice made exact:** where two cutoffs are equally in the middle, the one that finds more is taken.
+- **So question 2 now asks:** does the unchanged rule hold in 39 people not looked at? The silent share alone is shown beside it.
+
+**Question 1** is then run on all 83 people. Its building half has been seen, but the rule was fixed before these data were known. The numbers of the test half alone are the ones not seen by anybody.
