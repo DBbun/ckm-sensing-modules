@@ -6,6 +6,7 @@ __pycache__/
 *.csv
 !bp_cuff/synthetic/*.csv
 !steps_mortality/synthetic/*.csv
+!cgm_gmi/synthetic/*.csv
 !engine_built/*/synthetic/*.csv
 !module_cards/cde_map.csv
 !ai_ready/data_dictionary.csv

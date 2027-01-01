@@ -1,0 +1,1606 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2027-01-01T12:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:6333f9c8-eae3-530d-9eca-b349ca8a2888",
+   "resource": {
+    "resourceType": "Organization",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">DBbun LLC</div>"
+    },
+    "name": "DBbun LLC"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1363ad14-0044-54ea-97b4-18bf922bf9e3",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates from open data (BIG IDEAs and CGMacros): 60 people, most without diabetes. GMI is 0.48 points above HbA1c on average (0.36 to 0.61). The period is when DBbun analyzed the files, not when people were measured.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/gmi-against-hba1c|0.2.0",
+    "date": "2027-01-01T12:00:00Z",
+    "reporter": {
+     "reference": "urn:uuid:6333f9c8-eae3-530d-9eca-b349ca8a2888"
+    },
+    "period": {
+     "start": "2026-12-19",
+     "end": "2027-01-01"
+    },
+    "group": [
+     {
+      "extension": [
+       {
+        "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+        "valueString": "the average error against zero: insufficient evidence"
+       }
+      ],
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "difference-est",
+         "display": "GMI minus HbA1c, average"
+        }
+       ],
+       "text": "GMI minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 60
+       }
+      ],
+      "measureScore": {
+       "value": 0.484,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-dataset",
+            "display": "Dataset"
+           }
+          ],
+          "text": "Dataset"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "BIG IDEAs"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 15
+           }
+          ],
+          "measureScore": {
+           "value": 0.29,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "CGMacros"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 45
+           }
+          ],
+          "measureScore": {
+           "value": 0.55,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "female"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 38
+           }
+          ],
+          "measureScore": {
+           "value": 0.48,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "male"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 22
+           }
+          ],
+          "measureScore": {
+           "value": 0.48,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-hba1c-group",
+            "display": "HbA1c group"
+           }
+          ],
+          "text": "HbA1c group"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "5.7-6.4%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 23
+           }
+          ],
+          "measureScore": {
+           "value": 0.42,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "<5.7%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 23
+           }
+          ],
+          "measureScore": {
+           "value": 0.82,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": ">=6.5%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 14
+           }
+          ],
+          "measureScore": {
+           "value": 0.04,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-race-and-ethnicity-cgmacros-only",
+            "display": "Race and ethnicity (CGMacros only)"
+           }
+          ],
+          "text": "Race and ethnicity (CGMacros only)"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "Hispanic or Latino"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 34
+           }
+          ],
+          "measureScore": {
+           "value": 0.45,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-age-cgmacros-only",
+            "display": "Age (CGMacros only)"
+           }
+          ],
+          "text": "Age (CGMacros only)"
+         }
+        ],
+        "stratum": [
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "45-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 25
+           }
+          ],
+          "measureScore": {
+           "value": 0.34,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "extension": [
+           {
+            "url": "https://dbbun.com/fhir/StructureDefinition/gmi-group-label",
+            "valueString": "check 5, against everybody else: insufficient evidence; the average error against zero: insufficient evidence"
+           }
+          ],
+          "value": {
+           "text": "<45"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 12
+           }
+          ],
+          "measureScore": {
+           "value": 1.06,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "difference-lo",
+         "display": "Lower 95% confidence limit: GMI minus HbA1c, average"
+        }
+       ],
+       "text": "Lower 95% confidence limit: GMI minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 60
+       }
+      ],
+      "measureScore": {
+       "value": 0.356,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-dataset",
+            "display": "Dataset"
+           }
+          ],
+          "text": "Dataset"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "BIG IDEAs"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 15
+           }
+          ],
+          "measureScore": {
+           "value": 0.13,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "CGMacros"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 45
+           }
+          ],
+          "measureScore": {
+           "value": 0.39,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "female"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 38
+           }
+          ],
+          "measureScore": {
+           "value": 0.33,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "male"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 22
+           }
+          ],
+          "measureScore": {
+           "value": 0.25,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-hba1c-group",
+            "display": "HbA1c group"
+           }
+          ],
+          "text": "HbA1c group"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "5.7-6.4%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 23
+           }
+          ],
+          "measureScore": {
+           "value": 0.25,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "<5.7%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 23
+           }
+          ],
+          "measureScore": {
+           "value": 0.65,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": ">=6.5%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 14
+           }
+          ],
+          "measureScore": {
+           "value": -0.2,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-race-and-ethnicity-cgmacros-only",
+            "display": "Race and ethnicity (CGMacros only)"
+           }
+          ],
+          "text": "Race and ethnicity (CGMacros only)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Hispanic or Latino"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 34
+           }
+          ],
+          "measureScore": {
+           "value": 0.26,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-age-cgmacros-only",
+            "display": "Age (CGMacros only)"
+           }
+          ],
+          "text": "Age (CGMacros only)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "45-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 25
+           }
+          ],
+          "measureScore": {
+           "value": 0.14,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "<45"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 12
+           }
+          ],
+          "measureScore": {
+           "value": 0.81,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "difference-hi",
+         "display": "Upper 95% confidence limit: GMI minus HbA1c, average"
+        }
+       ],
+       "text": "Upper 95% confidence limit: GMI minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 60
+       }
+      ],
+      "measureScore": {
+       "value": 0.613,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "stratifier": [
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-dataset",
+            "display": "Dataset"
+           }
+          ],
+          "text": "Dataset"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "BIG IDEAs"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 15
+           }
+          ],
+          "measureScore": {
+           "value": 0.46,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "CGMacros"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 45
+           }
+          ],
+          "measureScore": {
+           "value": 0.71,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-sex",
+            "display": "Sex"
+           }
+          ],
+          "text": "Sex"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "female"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 38
+           }
+          ],
+          "measureScore": {
+           "value": 0.64,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "male"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 22
+           }
+          ],
+          "measureScore": {
+           "value": 0.72,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-hba1c-group",
+            "display": "HbA1c group"
+           }
+          ],
+          "text": "HbA1c group"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "5.7-6.4%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 23
+           }
+          ],
+          "measureScore": {
+           "value": 0.58,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "<5.7%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 23
+           }
+          ],
+          "measureScore": {
+           "value": 1.0,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": ">=6.5%"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 14
+           }
+          ],
+          "measureScore": {
+           "value": 0.27,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-race-and-ethnicity-cgmacros-only",
+            "display": "Race and ethnicity (CGMacros only)"
+           }
+          ],
+          "text": "Race and ethnicity (CGMacros only)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "Hispanic or Latino"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 34
+           }
+          ],
+          "measureScore": {
+           "value": 0.64,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       },
+       {
+        "code": [
+         {
+          "coding": [
+           {
+            "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+            "code": "by-age-cgmacros-only",
+            "display": "Age (CGMacros only)"
+           }
+          ],
+          "text": "Age (CGMacros only)"
+         }
+        ],
+        "stratum": [
+         {
+          "value": {
+           "text": "45-59"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 25
+           }
+          ],
+          "measureScore": {
+           "value": 0.53,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         },
+         {
+          "value": {
+           "text": "<45"
+          },
+          "population": [
+           {
+            "code": {
+             "coding": [
+              {
+               "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+               "code": "measure-population",
+               "display": "Measure Population"
+              }
+             ]
+            },
+            "count": 12
+           }
+          ],
+          "measureScore": {
+           "value": 1.3,
+           "unit": "percentage points",
+           "system": "http://unitsofmeasure.org",
+           "code": "%"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "share-est",
+         "display": "People whose GMI and HbA1c differ by 0.5 points or more"
+        }
+       ],
+       "text": "People whose GMI and HbA1c differ by 0.5 points or more"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 60
+       }
+      ],
+      "measureScore": {
+       "value": 43.3,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "share-lo",
+         "display": "Lower 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+        }
+       ],
+       "text": "Lower 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 60
+       }
+      ],
+      "measureScore": {
+       "value": 31.6,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "share-hi",
+         "display": "Upper 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+        }
+       ],
+       "text": "Upper 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 60
+       }
+      ],
+      "measureScore": {
+       "value": 55.9,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:28d82ca0-dfe8-53f1-b35f-cce65b022026",
+   "resource": {
+    "resourceType": "MeasureReport",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Real aggregates from open data (CGMacros): 45 people who wore both sensors. GMI from the Libre minus GMI from the Dexcom: -0.77 points (-0.89 to -0.65). The period is when DBbun analyzed the files, not when people were measured.</div>"
+    },
+    "status": "complete",
+    "type": "summary",
+    "measure": "https://dbbun.com/fhir/Measure/gmi-against-hba1c-two-sensors|0.2.0",
+    "date": "2027-01-01T12:00:00Z",
+    "reporter": {
+     "reference": "urn:uuid:6333f9c8-eae3-530d-9eca-b349ca8a2888"
+    },
+    "period": {
+     "start": "2026-12-19",
+     "end": "2027-01-01"
+    },
+    "group": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "sensors-est",
+         "display": "GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+        }
+       ],
+       "text": "GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": -0.766,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "sensors-lo",
+         "display": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+        }
+       ],
+       "text": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": -0.886,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "sensors-hi",
+         "display": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+        }
+       ],
+       "text": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": -0.646,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "dexcom-est",
+         "display": "GMI from the Dexcom G6 minus HbA1c, average"
+        }
+       ],
+       "text": "GMI from the Dexcom G6 minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": 0.548,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "dexcom-lo",
+         "display": "Lower 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+        }
+       ],
+       "text": "Lower 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": 0.387,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "dexcom-hi",
+         "display": "Upper 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+        }
+       ],
+       "text": "Upper 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": 0.708,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "libre-est",
+         "display": "GMI from the Abbott Libre Pro minus HbA1c, average"
+        }
+       ],
+       "text": "GMI from the Abbott Libre Pro minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": -0.218,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "libre-lo",
+         "display": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+        }
+       ],
+       "text": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": -0.378,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+         "code": "libre-hi",
+         "display": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+        }
+       ],
+       "text": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+      },
+      "population": [
+       {
+        "code": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+           "code": "measure-population",
+           "display": "Measure Population"
+          }
+         ]
+        },
+        "count": 45
+       }
+      ],
+      "measureScore": {
+       "value": -0.059,
+       "unit": "percentage points",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

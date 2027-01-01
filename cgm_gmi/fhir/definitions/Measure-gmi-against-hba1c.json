@@ -1,0 +1,387 @@
+{
+ "resourceType": "Measure",
+ "id": "gmi-against-hba1c",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Measure: GMI against HbA1c, overall and by group</div>"
+ },
+ "url": "https://dbbun.com/fhir/Measure/gmi-against-hba1c",
+ "version": "0.2.0",
+ "name": "GmiAgainstHba1c",
+ "title": "GMI against HbA1c, overall and by group",
+ "status": "draft",
+ "date": "2027-01-01",
+ "publisher": "DBbun LLC",
+ "description": "How far the glucose management indicator (Bergenstal et al., 2018) lies from a laboratory HbA1c, with 95% confidence limits. Percentage points.",
+ "scoring": {
+  "coding": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
+    "code": "continuous-variable",
+    "display": "Continuous Variable"
+   }
+  ]
+ },
+ "group": [
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "difference-est",
+      "display": "GMI minus HbA1c, average"
+     }
+    ],
+    "text": "GMI minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People with 7 or more days of Dexcom G6 readings and a laboratory HbA1c"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-dataset",
+        "display": "Dataset"
+       }
+      ],
+      "text": "Dataset"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-hba1c-group",
+        "display": "HbA1c group"
+       }
+      ],
+      "text": "HbA1c group"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-race-and-ethnicity-cgmacros-only",
+        "display": "Race and ethnicity (CGMacros only)"
+       }
+      ],
+      "text": "Race and ethnicity (CGMacros only)"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-age-cgmacros-only",
+        "display": "Age (CGMacros only)"
+       }
+      ],
+      "text": "Age (CGMacros only)"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "difference-lo",
+      "display": "Lower 95% confidence limit: GMI minus HbA1c, average"
+     }
+    ],
+    "text": "Lower 95% confidence limit: GMI minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People with 7 or more days of Dexcom G6 readings and a laboratory HbA1c"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-dataset",
+        "display": "Dataset"
+       }
+      ],
+      "text": "Dataset"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-hba1c-group",
+        "display": "HbA1c group"
+       }
+      ],
+      "text": "HbA1c group"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-race-and-ethnicity-cgmacros-only",
+        "display": "Race and ethnicity (CGMacros only)"
+       }
+      ],
+      "text": "Race and ethnicity (CGMacros only)"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-age-cgmacros-only",
+        "display": "Age (CGMacros only)"
+       }
+      ],
+      "text": "Age (CGMacros only)"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "difference-hi",
+      "display": "Upper 95% confidence limit: GMI minus HbA1c, average"
+     }
+    ],
+    "text": "Upper 95% confidence limit: GMI minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People with 7 or more days of Dexcom G6 readings and a laboratory HbA1c"
+     }
+    }
+   ],
+   "stratifier": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-dataset",
+        "display": "Dataset"
+       }
+      ],
+      "text": "Dataset"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-sex",
+        "display": "Sex"
+       }
+      ],
+      "text": "Sex"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-hba1c-group",
+        "display": "HbA1c group"
+       }
+      ],
+      "text": "HbA1c group"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-race-and-ethnicity-cgmacros-only",
+        "display": "Race and ethnicity (CGMacros only)"
+       }
+      ],
+      "text": "Race and ethnicity (CGMacros only)"
+     }
+    },
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+        "code": "by-age-cgmacros-only",
+        "display": "Age (CGMacros only)"
+       }
+      ],
+      "text": "Age (CGMacros only)"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "share-est",
+      "display": "People whose GMI and HbA1c differ by 0.5 points or more"
+     }
+    ],
+    "text": "People whose GMI and HbA1c differ by 0.5 points or more"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People with 7 or more days of Dexcom G6 readings and a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "share-lo",
+      "display": "Lower 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+     }
+    ],
+    "text": "Lower 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People with 7 or more days of Dexcom G6 readings and a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "share-hi",
+      "display": "Upper 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+     }
+    ],
+    "text": "Upper 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People with 7 or more days of Dexcom G6 readings and a laboratory HbA1c"
+     }
+    }
+   ]
+  }
+ ]
+}

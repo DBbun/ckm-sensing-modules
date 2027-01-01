@@ -1,0 +1,14 @@
+column,meaning,unit,"observed, assumed or projected"
+synthetic,1 in every row: not a real person,,marker
+id,"Synthetic number, from 9000001 up",,marker
+hba1c,"Laboratory HbA1c: the formula at the person's true mean glucose plus the person's own lasting difference, to 0.1",%,"projected, from the formula and the spread in the paper"
+days_worn,Days of readings,days,assumed shape; mean and range observed (paper)
+n_readings,"Number of readings, one every 5 minutes",,projected
+mean_glucose,Mean of the readings,mg/dL,"projected, from an assumed average and spread"
+cv_pct,Spread of the readings divided by their mean,%,"projected, from an assumed 36%"
+gmi,Glucose management indicator: 3.31 + 0.02392 x mean glucose,%,projected
+tir_pct,Readings from 70 to 180 mg/dL,% of readings,projected
+tbr70_pct,Readings below 70 mg/dL,% of readings,projected
+tbr54_pct,Readings below 54 mg/dL,% of readings,projected
+tar180_pct,Readings above 180 mg/dL,% of readings,projected
+tar250_pct,Readings above 250 mg/dL,% of readings,projected

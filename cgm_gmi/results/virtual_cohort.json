@@ -1,0 +1,198 @@
+{
+ "label": "projected (synthetic people); not evidence",
+ "people": 528,
+ "seed": 1,
+ "counts": {
+  "held out": {
+   "matched": 8,
+   "of": 9
+  },
+  "built from": {
+   "matched": 2,
+   "of": 2
+  }
+ },
+ "values": [
+  {
+   "value": "share that differs by 0.1 or more, %",
+   "kind": "held out",
+   "here": 84.5,
+   "paper": 81,
+   "here_95ci": [
+    81.1,
+    87.3
+   ],
+   "paper_95ci": [
+    78,
+    84
+   ],
+   "matched": false
+  },
+  {
+   "value": "share that differs by 0.2 or more, %",
+   "kind": "held out",
+   "here": 68.9,
+   "paper": 67,
+   "here_95ci": [
+    64.9,
+    72.7
+   ],
+   "paper_95ci": [
+    63,
+    71
+   ],
+   "matched": true
+  },
+  {
+   "value": "share that differs by 0.3 or more, %",
+   "kind": "held out",
+   "here": 53.6,
+   "paper": 51,
+   "here_95ci": [
+    49.3,
+    57.8
+   ],
+   "paper_95ci": [
+    47,
+    55
+   ],
+   "matched": true
+  },
+  {
+   "value": "share that differs by 0.4 or more, %",
+   "kind": "held out",
+   "here": 36.7,
+   "paper": 39,
+   "here_95ci": [
+    32.7,
+    40.9
+   ],
+   "paper_95ci": [
+    34,
+    43
+   ],
+   "matched": true
+  },
+  {
+   "value": "share that differs by 0.5 or more, %",
+   "kind": "built from",
+   "here": 25.0,
+   "paper": 28,
+   "here_95ci": [
+    21.5,
+    28.9
+   ],
+   "paper_95ci": [
+    24,
+    32
+   ],
+   "matched": true
+  },
+  {
+   "value": "share that differs by 0.6 or more, %",
+   "kind": "held out",
+   "here": 18.9,
+   "paper": 19,
+   "here_95ci": [
+    15.8,
+    22.5
+   ],
+   "paper_95ci": [
+    15,
+    22
+   ],
+   "matched": true
+  },
+  {
+   "value": "share that differs by 0.7 or more, %",
+   "kind": "held out",
+   "here": 12.7,
+   "paper": 12,
+   "here_95ci": [
+    10.1,
+    15.8
+   ],
+   "paper_95ci": [
+    9,
+    15
+   ],
+   "matched": true
+  },
+  {
+   "value": "share that differs by 0.8 or more, %",
+   "kind": "held out",
+   "here": 7.6,
+   "paper": 8,
+   "here_95ci": [
+    5.6,
+    10.2
+   ],
+   "paper_95ci": [
+    5,
+    10
+   ],
+   "matched": true
+  },
+  {
+   "value": "share that differs by 0.9 or more, %",
+   "kind": "held out",
+   "here": 5.5,
+   "paper": 4,
+   "here_95ci": [
+    3.9,
+    7.8
+   ],
+   "paper_95ci": [
+    3,
+    6
+   ],
+   "matched": true
+  },
+  {
+   "value": "share that differs by 1.0 or more, %",
+   "kind": "held out",
+   "here": 3.4,
+   "paper": 3,
+   "here_95ci": [
+    2.2,
+    5.3
+   ],
+   "paper_95ci": [
+    2,
+    4
+   ],
+   "matched": true
+  },
+  {
+   "value": "slope, points for each mg/dL",
+   "kind": "built from",
+   "here": 0.0245,
+   "paper": 0.02392,
+   "matched": true
+  }
+ ],
+ "caution": "all shares follow from one spread if the differences are normal, so the held out values test the shape only",
+ "inputs": {
+  "observed_in_the_paper": [
+   "the formula",
+   "28% differ by 0.5 points or more",
+   "days of readings: mean 48, 13 to 89",
+   "number of people"
+  ],
+  "observed_in_open_files_by_DBbun": [
+   "mean_glucose_log",
+   "sd_within_a_day",
+   "sd_between_days",
+   "alike_one_hour_apart",
+   "average_day",
+   "days_worn"
+  ],
+  "assumed": [
+   "the lasting difference between a person's HbA1c and the formula is normal and unrelated to glucose",
+   "mean glucose of the source's people: 165 mg/dL, spread 35",
+   "glucose varies by 36% around a person's mean in people with diabetes",
+   "HbA1c reflects the same three months in everyone",
+   "no reading is missing"
+  ]
+ }
+}

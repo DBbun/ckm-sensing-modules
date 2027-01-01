@@ -1,0 +1,121 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "glucose-module-codes",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Names of the statistics and groupings of the glucose module</div>"
+ },
+ "url": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+ "version": "0.2.0",
+ "name": "GlucoseModuleCodes",
+ "title": "Codes of the glucose module",
+ "status": "draft",
+ "experimental": false,
+ "date": "2027-01-01",
+ "publisher": "DBbun LLC",
+ "description": "Names of the statistics and the groupings the glucose module reports.",
+ "caseSensitive": true,
+ "content": "complete",
+ "concept": [
+  {
+   "code": "difference-est",
+   "display": "GMI minus HbA1c, average",
+   "definition": "GMI minus HbA1c, average"
+  },
+  {
+   "code": "difference-lo",
+   "display": "Lower 95% confidence limit: GMI minus HbA1c, average",
+   "definition": "Lower 95% confidence limit: GMI minus HbA1c, average"
+  },
+  {
+   "code": "difference-hi",
+   "display": "Upper 95% confidence limit: GMI minus HbA1c, average",
+   "definition": "Upper 95% confidence limit: GMI minus HbA1c, average"
+  },
+  {
+   "code": "share-est",
+   "display": "People whose GMI and HbA1c differ by 0.5 points or more",
+   "definition": "People whose GMI and HbA1c differ by 0.5 points or more"
+  },
+  {
+   "code": "share-lo",
+   "display": "Lower 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more",
+   "definition": "Lower 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+  },
+  {
+   "code": "share-hi",
+   "display": "Upper 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more",
+   "definition": "Upper 95% confidence limit: People whose GMI and HbA1c differ by 0.5 points or more"
+  },
+  {
+   "code": "sensors-est",
+   "display": "GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people",
+   "definition": "GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+  },
+  {
+   "code": "sensors-lo",
+   "display": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people",
+   "definition": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+  },
+  {
+   "code": "sensors-hi",
+   "display": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people",
+   "definition": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+  },
+  {
+   "code": "dexcom-est",
+   "display": "GMI from the Dexcom G6 minus HbA1c, average",
+   "definition": "GMI from the Dexcom G6 minus HbA1c, average"
+  },
+  {
+   "code": "dexcom-lo",
+   "display": "Lower 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average",
+   "definition": "Lower 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+  },
+  {
+   "code": "dexcom-hi",
+   "display": "Upper 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average",
+   "definition": "Upper 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+  },
+  {
+   "code": "libre-est",
+   "display": "GMI from the Abbott Libre Pro minus HbA1c, average",
+   "definition": "GMI from the Abbott Libre Pro minus HbA1c, average"
+  },
+  {
+   "code": "libre-lo",
+   "display": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average",
+   "definition": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+  },
+  {
+   "code": "libre-hi",
+   "display": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average",
+   "definition": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+  },
+  {
+   "code": "by-dataset",
+   "display": "Dataset",
+   "definition": "Grouping: Dataset"
+  },
+  {
+   "code": "by-sex",
+   "display": "Sex",
+   "definition": "Grouping: Sex"
+  },
+  {
+   "code": "by-hba1c-group",
+   "display": "HbA1c group",
+   "definition": "Grouping: HbA1c group"
+  },
+  {
+   "code": "by-race-and-ethnicity-cgmacros-only",
+   "display": "Race and ethnicity (CGMacros only)",
+   "definition": "Grouping: Race and ethnicity (CGMacros only)"
+  },
+  {
+   "code": "by-age-cgmacros-only",
+   "display": "Age (CGMacros only)",
+   "definition": "Grouping: Age (CGMacros only)"
+  }
+ ]
+}

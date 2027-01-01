@@ -1,6 +1,6 @@
 {
  "module": "cgm_gmi",
- "version": "0.1.0",
+ "version": "0.2.0",
  "built_by": "Claude Code (claude-opus-5-5), drafted for DBbun LLC; Uri Kartoun reviews",
  "note": "Intermediate representation: what the sources report, with where each number was read. Extracted by hand from the PMC full texts (PMC6196826 and PMC6973648, read 2026-12-19 through NCBI E-utilities). In the full engine a language model drafts this file and a second provider's model reviews it.",
  "sources": [

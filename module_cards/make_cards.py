@@ -124,10 +124,12 @@ def cuff():
 
 def gmi():
     r = J("cgm_gmi/results/rerun.json")
-    ag, s = r["agreement_main"], r["sensor_comparison"]
+    ag, s, was = r["agreement_main"], r["sensor_comparison"], r["agreement_main_before_correction"]
+    th, srt = r["by_mean_glucose"]["thirds_of_mean_glucose"], J("cgm_gmi/results/scenarios.json")
+    G = {(x["people_in_the_group"], x["true_difference"]): x["called"] for x in srt["groups"]}
     p = LABELS["GMI against HbA1c (points)"]
     return dict(
-        title="Glucose management indicator from a glucose sensor", version=r["version"], status="prototype", folder="cgm_gmi",
+        title="Glucose management indicator from a glucose sensor", version=r["version"], status="complete, tested only on people the source did not study", folder="cgm_gmi",
         what="How close the glucose management indicator (GMI), worked out from a continuous glucose sensor, comes to the HbA1c blood test in the same person.",
         use=["To see how often the sensor's number and the blood test disagree, and by how much.", "To compare two sensors worn by the same people.",
              "To plan a larger test by group."],
@@ -137,11 +139,14 @@ def gmi():
         source="Bergenstal et al., 2018, PMC6196826, and Battelino et al., 2019, PMC6973648",
         results=[f"GMI minus HbA1c: {ci(r['bias_gmi_minus_a1c'], 2, 'mean')} points on average.",
                  f"They differ by 0.5 points or more in {N(ag['>=0.5']['pct'])}% of people ({N(ag['>=0.5']['lo'])} to {N(ag['>=0.5']['hi'])}); the source found 28% in people with diabetes.",
+                 f"The difference is about the same at low, middle and high glucose: {N(th['lower']['mean'], 2)}, {N(th['middle']['mean'], 2)} and {N(th['upper']['mean'], 2)} points.",
                  f"In the same {N(s['libre_minus_dexcom_gmi']['n'])} people, Libre gives {N(-s['libre_minus_dexcom_gmi']['mean'], 2)} points less than Dexcom."],
         groups=by_group(p, 2, "points", "GMI minus HbA1c by group, limit 0.5 points"),
         unclear=f"Unclear: all the other groups. In {N(p['too_few'])} of the {N(len(p['rows']))} labels one side has fewer than 30 people.",
         missing="Groups with fewer than 11 people are not shown. People without internet, a phone or a way to join a study are not in the data.",
-        limits=["Records of about 8 to 10 days; the source asks for more.", "HbA1c was measured once, when people joined.", "No simulated people and no standard export yet.",
+        limits=["Records of about 8 to 10 days; the source asks for more.", "HbA1c was measured once, when people joined.",
+                f"The limit for groups is wide: a true difference of 0.4 points between groups would be called consistent in {N(G[300, 0.4]['consistent'])} of 100 simulated draws with 300 people.",
+                f"Corrected on 2027-01-01, after the results were known: differences are no longer rounded before they are counted ({N(was['>=0.5']['pct'])}% before, {N(ag['>=0.5']['pct'])}% now), and the statement that the number is worse for people with normal glucose is withdrawn.",
                 "Group labels corrected on 2026-12-29."],
         made="Code written by Claude Code (claude-opus-5-5, claude-opus-5-6); no language model runs inside the module.")
 
@@ -259,6 +264,8 @@ SECTIONS = ["What it is for", "What it is not for", "Data", "Main results", "Res
 
 def fields(folder):
     s = {c: (e, v) for (m, c, e), v in cde_map.summary().items() if m == folder}
+    if folder == "cgm_gmi":
+        return "The simulated people file has no age, sex or other trait, because the paper reports nothing by group. HbA1c and the sensor's measures were not compared: one of the core elements not read yet may fit."
     if not s:
         return "This module has no person-level file, so there is nothing to map."
     word = {"exact": "exact", "partial": "partial", "partial, some values not at all": "partial, some values not at all", "none": "no value fits"}
@@ -278,7 +285,7 @@ def card(folder):
 
 
 # Numbers that may stand in a card without coming from a result file: years, ages, limits that define a measure, published values of the source, identifiers.
-TYPED = {"95", "2 mm", "1.25", "0.5 points", "130/80", "140/90", "of 100", "30 people", "11 people", "4 valid", "7 days", "8 to 10 days", "8,000 against 4,000", "0.49", "28%",
+TYPED = {"95", "2 mm", "1.25", "0.5 points", "0.4 points", "300 people", "130/80", "140/90", "of 100", "30 people", "11 people", "4 valid", "7 days", "8 to 10 days", "8,000 against 4,000", "0.49", "28%",
          "ages 6 to 19", "ages 16 to 19", "aged 20", "30 to 39", "20 to 29", "adults 40 and over", "below 1 in", "limit 5 points", "HEM-907", "Dexcom G6", "HbA1c", "100 people", "100 who", "03:00 and 07:00", "2 beats", "20-hour", "5 points", "under 30", "from age 3,", "from age 20 it is 19.3%", "4 valid days"}
 PATTERNS = [r"PMC\d+", r"PMID \d+", r"NHANES \d{4}-\d{4}", r"\b20\d\d-\d\d-\d\d\b", r"\b20(03|05|11|17|18|19|20|21|22)\b(-20\d\d)?", r"claude-opus-5-[56]", r"2003.06|2011.2014", r"activity_youth_6_19"]
 

@@ -1,0 +1,51 @@
+{
+ "about": "Aggregates measured by DBbun in BIG IDEAs v1.1.3 and CGMacros v1.0.0 (PhysioNet, open access), Dexcom readings of the people with 7 or more days, because the paper does not report them.",
+ "n": 60,
+ "mean_glucose_log": {
+  "mean": 4.8778,
+  "sd": 0.187
+ },
+ "sd_within_a_day": {
+  "people": 60,
+  "power": 1.808,
+  "constant": -5.681,
+  "sd_of_the_rest_log": 0.212
+ },
+ "sd_between_days": {
+  "people": 59,
+  "power": 1.613,
+  "constant": -5.958,
+  "sd_of_the_rest_log": 0.417
+ },
+ "alike_one_hour_apart": 0.297,
+ "average_day": [
+  1.0348,
+  1.015,
+  0.9896,
+  0.9713,
+  0.9631,
+  0.9681,
+  0.9843,
+  0.986,
+  1.0329,
+  1.0734,
+  1.0445,
+  0.9693,
+  0.9332,
+  0.9691,
+  0.9938,
+  0.9723,
+  0.9606,
+  0.9626,
+  0.9721,
+  1.0035,
+  1.0368,
+  1.0587,
+  1.0596,
+  1.0453
+ ],
+ "days_worn": {
+  "mean": 9.63,
+  "sd": 1.51
+ }
+}

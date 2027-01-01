@@ -1,0 +1,144 @@
+{
+ "module": "5. Glucose management indicator from a glucose sensor",
+ "version": "0.2.0",
+ "date": "2027-01-01",
+ "status": "complete, tested only on people the source did not study",
+ "status_meaning": "Every part exists. The source's claims hold in 60 other people, most without diabetes, but its table of differences does not: in these people GMI is 0.48 points above HbA1c on average, at low and at high glucose alike. It does not mean that GMI is accurate, that it can replace an HbA1c test, or that it works equally well in every group.",
+ "release_rule": {
+  "check 1 passes": true,
+  "check 2 passes": true,
+  "check 4 passes": true,
+  "check 3, people the source did not study": {
+   "matched": 1,
+   "of": 11
+  },
+  "check 3 misses, published": {
+   "share that differs by 0.1 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 0.2 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 0.3 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 0.4 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 0.5 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 0.6 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 0.7 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 0.8 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 0.9 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories",
+   "share that differs by 1.0 or more, %": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  }
+ },
+ "check_5_labels": {
+  "consistent": 0,
+  "gap stated": 2,
+  "insufficient evidence": 13
+ },
+ "conditions_set_in_advance": {
+  "10 mg/dL low: the average GMI moves by 0.239 points, within 0.01, in every draw": true,
+  "nothing changed: the average difference is within 0.05 of 0": true,
+  "nothing changed: the interval excludes 0 in at most 3 of 20 draws": true,
+  "entry and unit errors: check 2 fails in every draw": true,
+  "every other scenario: check 2 passes in every draw": true,
+  "no difference between groups: called a gap in at most 5 of 100 draws at every size": true,
+  "FHIR validator: 0 errors": true
+ },
+ "worse_for_normal_glucose": {
+  "question": "Is the formula worse for people with normal glucose? (complete_module_protocol.md, section 5)",
+  "sorting_alone_falls_inside_all_three_real_intervals": true,
+  "real_slope_of_the_difference_on_glucose_holds_0": true,
+  "sentence_withdrawn": true
+ },
+ "synthetic_people": {
+  "held out": {
+   "matched": 8,
+   "of": 9
+  },
+  "built from": {
+   "matched": 2,
+   "of": 2
+  },
+  "held out, first (blind) run, before the counting was corrected": {
+   "matched": 6,
+   "of": 9
+  }
+ },
+ "fhir_validation": {
+  "tool": "official HL7 FHIR validator 7.0.10",
+  "terminology_checking": "on",
+  "errors": 0,
+  "warnings": 15
+ },
+ "model_calls": {
+  "by_this_code": "none: no part of the module calls a language model when it runs",
+  "used_to_write_it": [
+   "Claude Code, claude-opus-5-5 (version 0.1)",
+   "Claude Code, claude-opus-5-6 (version 0.2)"
+  ],
+  "reviewed_by": "Uri Kartoun"
+ },
+ "parts": {
+  "code": {
+   "cgm.py": "f18822c5d5d1a0ef295ecfe7f703a5c6d9fb5347897ea8f3c71e138138c5c37f",
+   "run.py": "0499b5a375a706f3c74fc6f841ea7b4ab440c287c2991b8b6ef747259b3f5bfe",
+   "fetch.py": "861ea02b5df06ec1386815448ad09184da9fb76f666d25b2f4048dec54c58d03",
+   "companion.py": "c6ab088578c6ceb3f21e7778367d0f9826b65de4c3bc1ece121dff7fadf34759",
+   "fhir_export.py": "cbb940f6231f306c8746d1fb4b7f8709d4d4eb2a6d144ead423bee35b49d6997",
+   "make_docs.py": "bd9218d671f57b8f65e9344b167ddc18f5eee1545ba33c5c957f6ff03639d0a7",
+   "build_module.py": "859624cecb7945b51c5c97d842140dd83c84c70f6818942ba6b1c7233842fdaa"
+  },
+  "source's reported numbers, with where each was read": {
+   "source_ir.json": "a9f9fa740d29eb8db206bd2c154e21c054c5158c8ee7af4161b4181944c472fb"
+  },
+  "labeled synthetic data": {
+   "synthetic/SYNTHETIC_people.csv": "20f4a00b30d2aac07cd66cf40b93b8db641e2c44b7d077d5798cbea4e545a686"
+  },
+  "figures": {
+   "report/figure.png": "ff1f87e4a2b8890396c8a92ac4bad0d3e41bbac7008910be9a01b75f40f5a9e0"
+  },
+  "scenarios that rerun with other assumptions": {
+   "companion.py": "c6ab088578c6ceb3f21e7778367d0f9826b65de4c3bc1ece121dff7fadf34759",
+   "results/scenarios.json": "184f7dcc9e1826df82a45a4f7d125f61f6aa6744a81b4a2f23356e00e862618d"
+  },
+  "results of every check": {
+   "results/rerun.json": "620aded6340489c01105b5454262f654f74d78148cd4868caa657bc0ce26a948",
+   "results/check3.json": "c6d6ea732c808dcbca35f5afa541b39ca38b645f420b75242b64d193bf32ecdf",
+   "results/virtual_cohort.json": "40afe528e881a4571663ee4fe50ffe661155cd62d0f0fdf5c9b1ccf6e0ba352b"
+  },
+  "inputs labeled observed or assumed, results labeled projected": {
+   "results/virtual_cohort.json": "40afe528e881a4571663ee4fe50ffe661155cd62d0f0fdf5c9b1ccf6e0ba352b",
+   "synthetic/data_dictionary.csv": "74a2376b56636509fea52d7926961e39558f91f5907d34719d9628bd30906288",
+   "inputs.json": "56479691464b39af0f5e822f58dac2ccde0ad6aee43bf66d7c16e9314452b2cd"
+  },
+  "function other code can call": {
+   "companion.py": "c6ab088578c6ceb3f21e7778367d0f9826b65de4c3bc1ece121dff7fadf34759"
+  },
+  "FHIR export, people and population results": {
+   "fhir/SYNTHETIC_people_bundle.json": "b200ddf5807bb59cb86bedb50d44f416b813931d624d71e7af2585b1f4649126",
+   "fhir/population_result_bundle.json": "16554afe20070d2fa06513075d906ea7b312d5748364d09e8babd3e55a8a3356",
+   "fhir/definitions/Measure-gmi-against-hba1c.json": "b81c9b6dbead0170076ec5782892804fd05bbe578ee9661c0ce6ebb9bd6a8514",
+   "fhir/definitions/Measure-gmi-two-sensors.json": "6012b0cabab9ccc8f68f75f483e64ea156cf9dde35398760dc992efaa7780e6e",
+   "fhir/definitions/CodeSystem-glucose-module-codes.json": "e5c33fb1371c51f2bbf4ca2ac4435caa2b1e4adaa78c487b70418e54093b443a",
+   "fhir/definitions/StructureDefinition-gmi-group-label.json": "ce59d8413f5db19e7ab36292345c791fb38575fa60ec77fe002e3fee080c53aa",
+   "fhir/validation.json": "b16f19d040e26f18e4f80f439d0c6d40715c8d5caf7d1e362e0d9f25d3e1b4ff"
+  },
+  "data dictionary": {
+   "synthetic/data_dictionary.csv": "74a2376b56636509fea52d7926961e39558f91f5907d34719d9628bd30906288"
+  },
+  "datasheet": {
+   "synthetic/DATASHEET.md": "0104ea4ace4eb9d8f70590a1b6950be8973d931083dc8b8232432fc1f4d7497b"
+  },
+  "report a person can read": {
+   "report/module5_report.html": "ec43a32fab3d877eba49d282a27df62fbe05ee610fb73653643d186a6c2d9b59",
+   "report/module5_report.pdf": "a0b5ccd06e5ac2bec09e9333bd29989e0db88e0920af7d50948e767b3a92d3d4"
+  },
+  "real-data files with checksums": {
+   "data_manifest_big_ideas.tsv": "b55e5af614252307ea8bbd6d1a288a5da068c14b22971dccf30f0ec1c9dc2d19",
+   "data_manifest_cgmacros.tsv": "496637bd1a4969efddcec4244324c7ffc37306f54b299e22edd40fb9c71612e3"
+  },
+  "rules written in advance": {
+   "complete_module_protocol.md": "440caee8d15d49fdd495ddcc20c062174f2406de9e472de7532b6d4407e8bc9a"
+  }
+ },
+ "not_included": [
+  "the source's own data (not public)",
+  "enough people to compare groups",
+  "a web address for the function (Phase II)"
+ ]
+}

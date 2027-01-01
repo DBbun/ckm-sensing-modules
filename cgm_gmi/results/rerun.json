@@ -1,6 +1,6 @@
 {
   "module": "cgm_gmi",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "data": "BIG IDEAs v1.1.3 and CGMacros v1.0.0 (PhysioNet, open access)",
   "flow": {
     "people": 61,
@@ -8,6 +8,7 @@
     "with_ge10_days": 2,
     "with_ge14_days": 1
   },
+  "correction_2027_01_01": "version 0.1 rounded each difference to 0.1 before counting; the source did not (see cgm.agreement). The earlier shares are kept as agreement_main_before_correction and pct_diff_ge05_before_correction.",
   "main_set": "Dexcom G6 readings, people with at least 7 days of data",
   "describe": {
     "BIG IDEAs": {
@@ -153,6 +154,85 @@
     "0 to <0.1": {
       "count": "<11",
       "n": 60,
+      "pct": 11.7,
+      "lo": 5.8,
+      "hi": 22.2
+    },
+    ">=0.1": {
+      "count": 53,
+      "n": 60,
+      "pct": 88.3,
+      "lo": 77.8,
+      "hi": 94.2
+    },
+    ">=0.2": {
+      "count": 48,
+      "n": 60,
+      "pct": 80.0,
+      "lo": 68.2,
+      "hi": 88.2
+    },
+    ">=0.3": {
+      "count": 42,
+      "n": 60,
+      "pct": 70.0,
+      "lo": 57.5,
+      "hi": 80.1
+    },
+    ">=0.4": {
+      "count": 35,
+      "n": 60,
+      "pct": 58.3,
+      "lo": 45.7,
+      "hi": 69.9
+    },
+    ">=0.5": {
+      "count": 26,
+      "n": 60,
+      "pct": 43.3,
+      "lo": 31.6,
+      "hi": 55.9
+    },
+    ">=0.6": {
+      "count": 23,
+      "n": 60,
+      "pct": 38.3,
+      "lo": 27.1,
+      "hi": 51.0
+    },
+    ">=0.7": {
+      "count": 18,
+      "n": 60,
+      "pct": 30.0,
+      "lo": 19.9,
+      "hi": 42.5
+    },
+    ">=0.8": {
+      "count": 17,
+      "n": 60,
+      "pct": 28.3,
+      "lo": 18.5,
+      "hi": 40.8
+    },
+    ">=0.9": {
+      "count": 11,
+      "n": 60,
+      "pct": 18.3,
+      "lo": 10.6,
+      "hi": 29.9
+    },
+    ">=1.0": {
+      "count": "<11",
+      "n": 60,
+      "pct": 16.7,
+      "lo": 9.3,
+      "hi": 28.0
+    }
+  },
+  "agreement_main_before_correction": {
+    "0 to <0.1": {
+      "count": "<11",
+      "n": 60,
       "pct": 8.3,
       "lo": 3.6,
       "hi": 18.1
@@ -237,6 +317,42 @@
     "lo": 0.3557435190559875,
     "hi": 0.6126723330094759
   },
+  "by_mean_glucose": {
+    "slope_per_mg_dl": {
+      "slope": 0.00025,
+      "lo": -0.00454,
+      "hi": 0.00504
+    },
+    "sd_around_the_average": 0.497,
+    "thirds_of_mean_glucose": {
+      "lower": {
+        "n": 20,
+        "glucose_mean": 110.0,
+        "mean": 0.44,
+        "lo": 0.25,
+        "hi": 0.64
+      },
+      "middle": {
+        "n": 20,
+        "glucose_mean": 126.5,
+        "mean": 0.53,
+        "lo": 0.29,
+        "hi": 0.76
+      },
+      "upper": {
+        "n": 20,
+        "glucose_mean": 164.7,
+        "mean": 0.49,
+        "lo": 0.21,
+        "hi": 0.76
+      }
+    },
+    "share_ge_05_after_taking_the_average_away": {
+      "pct": 28.3,
+      "lo": 18.5,
+      "hi": 40.8
+    }
+  },
   "regression_a1c_on_mean_glucose": {
     "intercept": 2.8597170914558157,
     "slope": 0.02366634770946809,
@@ -269,51 +385,51 @@
       "0 to <0.1": {
         "count": "<11",
         "n": 45,
-        "pct": 8.9,
-        "lo": 3.5,
-        "hi": 20.7
+        "pct": 11.1,
+        "lo": 4.8,
+        "hi": 23.5
       },
       ">=0.1": {
-        "count": 41,
+        "count": 40,
         "n": 45,
-        "pct": 91.1,
-        "lo": 79.3,
-        "hi": 96.5
+        "pct": 88.9,
+        "lo": 76.5,
+        "hi": 95.2
       },
       ">=0.2": {
-        "count": 37,
+        "count": 31,
         "n": 45,
-        "pct": 82.2,
-        "lo": 68.7,
-        "hi": 90.7
+        "pct": 68.9,
+        "lo": 54.3,
+        "hi": 80.5
       },
       ">=0.3": {
-        "count": 27,
+        "count": 23,
         "n": 45,
-        "pct": 60.0,
-        "lo": 45.5,
-        "hi": 73.0
+        "pct": 51.1,
+        "lo": 37.0,
+        "hi": 65.0
       },
       ">=0.4": {
-        "count": 21,
+        "count": 20,
         "n": 45,
-        "pct": 46.7,
-        "lo": 32.9,
-        "hi": 60.9
+        "pct": 44.4,
+        "lo": 30.9,
+        "hi": 58.8
       },
       ">=0.5": {
-        "count": 18,
+        "count": 15,
         "n": 45,
-        "pct": 40.0,
-        "lo": 27.0,
-        "hi": 54.5
+        "pct": 33.3,
+        "lo": 21.4,
+        "hi": 47.9
       },
       ">=0.6": {
-        "count": 13,
+        "count": 12,
         "n": 45,
-        "pct": 28.9,
-        "lo": 17.7,
-        "hi": 43.4
+        "pct": 26.7,
+        "lo": 16.0,
+        "hi": 41.0
       },
       ">=0.7": {
         "count": "<11",
@@ -332,16 +448,16 @@
       ">=0.9": {
         "count": "<11",
         "n": 45,
-        "pct": 15.6,
-        "lo": 7.7,
-        "hi": 28.8
+        "pct": 13.3,
+        "lo": 6.3,
+        "hi": 26.2
       },
       ">=1.0": {
         "count": "<11",
         "n": 45,
-        "pct": 11.1,
-        "lo": 4.8,
-        "hi": 23.5
+        "pct": 8.9,
+        "lo": 3.5,
+        "hi": 20.7
       }
     }
   },
@@ -359,22 +475,22 @@
     {
       "check": "2 types and ranges",
       "result": "pass",
-      "detail": "mean glucose 40-400 mg/dL, HbA1c 4-15%, days worn > 0, TBR + TIR + TAR = 100%"
+      "detail": "every reading 39-501 mg/dL, HbA1c 2-20%, days worn > 0, TBR + TIR + TAR = 100%"
     },
     {
       "check": "3 share with |GMI - A1C| >=0.3",
       "result": "differs",
-      "detail": "ours 73.3% (61.0-82.9) vs source 51% (47-55); consistent = intervals overlap"
+      "detail": "ours 70.0% (57.5-80.1) vs source 51% (47-55); consistent = intervals overlap"
     },
     {
       "check": "3 share with |GMI - A1C| >=0.5",
-      "result": "differs",
-      "detail": "ours 51.7% (39.3-63.8) vs source 28% (24-32); consistent = intervals overlap"
+      "result": "consistent",
+      "detail": "ours 43.3% (31.6-55.9) vs source 28% (24-32); consistent = intervals overlap"
     },
     {
       "check": "3 share with |GMI - A1C| >=1.0",
       "result": "differs",
-      "detail": "ours 18.3% (10.6-29.9) vs source 3% (2-4); consistent = intervals overlap"
+      "detail": "ours 16.7% (9.3-28.0) vs source 3% (2-4); consistent = intervals overlap"
     },
     {
       "check": "3 slope of A1C on mean glucose",
@@ -382,9 +498,14 @@
       "detail": "ours 0.0237 (0.0189-0.0285) per mg/dL vs source GMI slope 0.02392"
     },
     {
+      "check": "4 claim: each 25 mg/dL adds about 0.6 points",
+      "result": "pass",
+      "detail": "ours 0.59 (0.47-0.71) points of HbA1c for each 25 mg/dL"
+    },
+    {
       "check": "4 claim: GMI and A1C often differ",
       "result": "pass",
-      "detail": "51.7% differ by 0.5 or more (lower 95% limit 39.3%; pass if at least 10%)"
+      "detail": "43.3% differ by 0.5 or more (lower 95% limit 31.6%; pass if at least 10%)"
     },
     {
       "check": "4 claim: higher mean glucose, higher A1C",
@@ -393,7 +514,7 @@
     },
     {
       "check": "4 claim: formula may differ by sensor",
-      "result": "tested",
+      "result": "pass",
       "detail": "Libre minus Dexcom GMI in the same people: -0.77 (-0.89 to -0.65) points, n=45"
     }
   ],
@@ -405,9 +526,10 @@
       "bias": 0.29,
       "bias_lo": 0.13,
       "bias_hi": 0.46,
-      "pct_diff_ge05": 26.7,
-      "pct_lo": 10.9,
-      "pct_hi": 52.0,
+      "pct_diff_ge05": 20.0,
+      "pct_diff_ge05_before_correction": 26.7,
+      "pct_lo": 7.0,
+      "pct_hi": 45.2,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "insufficient evidence",
@@ -420,9 +542,10 @@
       "bias": 0.55,
       "bias_lo": 0.39,
       "bias_hi": 0.71,
-      "pct_diff_ge05": 60.0,
-      "pct_lo": 45.5,
-      "pct_hi": 73.0,
+      "pct_diff_ge05": 51.1,
+      "pct_diff_ge05_before_correction": 60.0,
+      "pct_lo": 37.0,
+      "pct_hi": 65.0,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "consistent",
@@ -435,9 +558,10 @@
       "bias": 0.48,
       "bias_lo": 0.33,
       "bias_hi": 0.64,
-      "pct_diff_ge05": 47.4,
-      "pct_lo": 32.5,
-      "pct_hi": 62.7,
+      "pct_diff_ge05": 39.5,
+      "pct_diff_ge05_before_correction": 47.4,
+      "pct_lo": 25.6,
+      "pct_hi": 55.3,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "consistent",
@@ -450,9 +574,10 @@
       "bias": 0.48,
       "bias_lo": 0.25,
       "bias_hi": 0.72,
-      "pct_diff_ge05": 59.1,
-      "pct_lo": 38.7,
-      "pct_hi": 76.7,
+      "pct_diff_ge05": 50.0,
+      "pct_diff_ge05_before_correction": 59.1,
+      "pct_lo": 30.7,
+      "pct_hi": 69.3,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "insufficient evidence",
@@ -465,9 +590,10 @@
       "bias": 0.42,
       "bias_lo": 0.25,
       "bias_hi": 0.58,
-      "pct_diff_ge05": 47.8,
-      "pct_lo": 29.2,
-      "pct_hi": 67.0,
+      "pct_diff_ge05": 39.1,
+      "pct_diff_ge05_before_correction": 47.8,
+      "pct_lo": 22.2,
+      "pct_hi": 59.2,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "insufficient evidence",
@@ -480,9 +606,10 @@
       "bias": 0.82,
       "bias_lo": 0.65,
       "bias_hi": 1.0,
-      "pct_diff_ge05": 78.3,
-      "pct_lo": 58.1,
-      "pct_hi": 90.3,
+      "pct_diff_ge05": 69.6,
+      "pct_diff_ge05_before_correction": 78.3,
+      "pct_lo": 49.1,
+      "pct_hi": 84.4,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "insufficient evidence",
@@ -495,9 +622,10 @@
       "bias": 0.04,
       "bias_lo": -0.2,
       "bias_hi": 0.27,
-      "pct_diff_ge05": 14.3,
-      "pct_lo": 4.0,
-      "pct_hi": 39.9,
+      "pct_diff_ge05": 7.1,
+      "pct_diff_ge05_before_correction": 14.3,
+      "pct_lo": 1.3,
+      "pct_hi": 31.5,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "insufficient evidence",
@@ -519,9 +647,10 @@
       "bias": 0.45,
       "bias_lo": 0.26,
       "bias_hi": 0.64,
-      "pct_diff_ge05": 50.0,
-      "pct_lo": 34.1,
-      "pct_hi": 65.9,
+      "pct_diff_ge05": 41.2,
+      "pct_diff_ge05_before_correction": 50.0,
+      "pct_lo": 26.4,
+      "pct_hi": 57.8,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "consistent",
@@ -543,9 +672,10 @@
       "bias": 0.34,
       "bias_lo": 0.14,
       "bias_hi": 0.53,
-      "pct_diff_ge05": 44.0,
-      "pct_lo": 26.7,
-      "pct_hi": 62.9,
+      "pct_diff_ge05": 36.0,
+      "pct_diff_ge05_before_correction": 44.0,
+      "pct_lo": 20.2,
+      "pct_hi": 55.5,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "insufficient evidence",
@@ -567,9 +697,10 @@
       "bias": 1.06,
       "bias_lo": 0.81,
       "bias_hi": 1.3,
-      "pct_diff_ge05": 100.0,
-      "pct_lo": 75.8,
-      "pct_hi": 100.0,
+      "pct_diff_ge05": 91.7,
+      "pct_diff_ge05_before_correction": 100.0,
+      "pct_lo": 64.6,
+      "pct_hi": 98.5,
       "difference_from_others": null,
       "label": "insufficient evidence",
       "label_before_correction": "insufficient evidence",
@@ -618,5 +749,5 @@
     "HbA1c was measured once, at enrolment, not at the end of a 2-3 month CGM period as in the source."
   ],
   "note": "Aggregates only; groups with fewer than 11 people suppressed. Level 1 evidence (rerun on open data the module was not tuned on).",
-  "seconds": 1.5
+  "seconds": 0.7
 }

@@ -1,0 +1,179 @@
+{
+ "rule": "a value with a 95% interval matches if each value lies inside the other's interval; one without, if it is within 5% (complete_module_protocol.md, section 2)",
+ "evidence": "real open data, people the source did not study, most without diabetes",
+ "counts": {
+  "check 3": {
+   "matched": 1,
+   "of": 11
+  }
+ },
+ "values": [
+  {
+   "value": "share that differs by 0.1 or more, %",
+   "kind": "check 3",
+   "here": 88.3,
+   "paper": 81,
+   "here_95ci": [
+    77.8,
+    94.2
+   ],
+   "paper_95ci": [
+    78,
+    84
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 0.2 or more, %",
+   "kind": "check 3",
+   "here": 80.0,
+   "paper": 67,
+   "here_95ci": [
+    68.2,
+    88.2
+   ],
+   "paper_95ci": [
+    63,
+    71
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 0.3 or more, %",
+   "kind": "check 3",
+   "here": 70.0,
+   "paper": 51,
+   "here_95ci": [
+    57.5,
+    80.1
+   ],
+   "paper_95ci": [
+    47,
+    55
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 0.4 or more, %",
+   "kind": "check 3",
+   "here": 58.3,
+   "paper": 39,
+   "here_95ci": [
+    45.7,
+    69.9
+   ],
+   "paper_95ci": [
+    34,
+    43
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 0.5 or more, %",
+   "kind": "check 3",
+   "here": 43.3,
+   "paper": 28,
+   "here_95ci": [
+    31.6,
+    55.9
+   ],
+   "paper_95ci": [
+    24,
+    32
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 0.6 or more, %",
+   "kind": "check 3",
+   "here": 38.3,
+   "paper": 19,
+   "here_95ci": [
+    27.1,
+    51.0
+   ],
+   "paper_95ci": [
+    15,
+    22
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 0.7 or more, %",
+   "kind": "check 3",
+   "here": 30.0,
+   "paper": 12,
+   "here_95ci": [
+    19.9,
+    42.5
+   ],
+   "paper_95ci": [
+    9,
+    15
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 0.8 or more, %",
+   "kind": "check 3",
+   "here": 28.3,
+   "paper": 8,
+   "here_95ci": [
+    18.5,
+    40.8
+   ],
+   "paper_95ci": [
+    5,
+    10
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 0.9 or more, %",
+   "kind": "check 3",
+   "here": 18.3,
+   "paper": 4,
+   "here_95ci": [
+    10.6,
+    29.9
+   ],
+   "paper_95ci": [
+    3,
+    6
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "share that differs by 1.0 or more, %",
+   "kind": "check 3",
+   "here": 16.7,
+   "paper": 3,
+   "here_95ci": [
+    9.3,
+    28.0
+   ],
+   "paper_95ci": [
+    2,
+    4
+   ],
+   "matched": false,
+   "cause": "GMI is 0.48 points above HbA1c on average in these people; without that average, 28.3% (18.5 to 40.8) would differ by 0.5 or more. Why it is higher is not known: other people (most without diabetes), a newer sensor, 7 to 14 days instead of 48, other laboratories"
+  },
+  {
+   "value": "slope, points for each mg/dL",
+   "kind": "check 3",
+   "here": 0.02367,
+   "paper": 0.02392,
+   "matched": true
+  }
+ ]
+}

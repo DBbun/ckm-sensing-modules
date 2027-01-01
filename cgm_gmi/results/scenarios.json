@@ -1,0 +1,412 @@
+{
+ "label": "projected (synthetic people); not evidence",
+ "people": 528,
+ "scenarios": {
+  "baseline": {
+   "changed": {},
+   "seeds": 20,
+   "difference_mean": -0.014,
+   "draws_interval_excludes_0": 1,
+   "share_ge_05": 28.977,
+   "share_ge_05_lowest": 25.0,
+   "share_ge_05_highest": 32.765,
+   "share_ge_10": 3.258,
+   "gmi_mean": 7.24,
+   "check2_failed_in": 0
+  },
+  "ten days worn": {
+   "changed": {
+    "worn_days": 10
+   },
+   "seeds": 20,
+   "difference_mean": -0.012,
+   "draws_interval_excludes_0": 1,
+   "share_ge_05": 31.032,
+   "share_ge_05_lowest": 26.136,
+   "share_ge_05_highest": 35.606,
+   "share_ge_10": 4.025,
+   "gmi_mean": 7.241,
+   "check2_failed_in": 0
+  },
+  "ten days unlike the rest": {
+   "changed": {
+    "worn_days": 10,
+    "unlike_days_sd": 15.0
+   },
+   "seeds": 20,
+   "difference_mean": -0.016,
+   "draws_interval_excludes_0": 3,
+   "share_ge_05": 41.25,
+   "share_ge_05_lowest": 35.606,
+   "share_ge_05_highest": 44.697,
+   "share_ge_10": 9.924,
+   "gmi_mean": 7.237,
+   "check2_failed_in": 0
+  },
+  "sensor reads 10 mg/dL low": {
+   "changed": {
+    "sensor_shift": -10.0
+   },
+   "seeds": 20,
+   "difference_mean": -0.25,
+   "draws_interval_excludes_0": 20,
+   "share_ge_05": 35.085,
+   "share_ge_05_lowest": 30.871,
+   "share_ge_05_highest": 38.447,
+   "share_ge_10": 5.938,
+   "gmi_mean": 7.003,
+   "check2_failed_in": 0
+  },
+  "30 of 100 high readings lost": {
+   "changed": {
+    "high_lost": 0.3
+   },
+   "seeds": 20,
+   "difference_mean": -0.106,
+   "draws_interval_excludes_0": 20,
+   "share_ge_05": 30.521,
+   "share_ge_05_lowest": 27.273,
+   "share_ge_05_highest": 34.28,
+   "share_ge_10": 3.816,
+   "gmi_mean": 7.147,
+   "check2_failed_in": 0
+  },
+  "entry errors": {
+   "changed": {
+    "reading_errors": 0.01
+   },
+   "seeds": 20,
+   "difference_mean": -0.014,
+   "draws_interval_excludes_0": 1,
+   "share_ge_05": 28.977,
+   "share_ge_05_lowest": 25.0,
+   "share_ge_05_highest": 32.765,
+   "share_ge_10": 3.258,
+   "gmi_mean": 7.24,
+   "check2_failed_in": 20
+  },
+  "unit errors": {
+   "changed": {
+    "unit_errors": 0.01
+   },
+   "seeds": 20,
+   "difference_mean": -0.457,
+   "draws_interval_excludes_0": 20,
+   "share_ge_05": 29.716,
+   "share_ge_05_lowest": 25.758,
+   "share_ge_05_highest": 33.523,
+   "share_ge_10": 4.167,
+   "gmi_mean": 7.24,
+   "check2_failed_in": 20
+  }
+ },
+ "sorted_by_hba1c": {
+  "formula right for everyone": {
+   "changed": {
+    "people": "the open data's people"
+   },
+   "draws": 100,
+   "difference_mean": -0.0,
+   "by_hba1c_group": {
+    "<5.7%": {
+     "mean": 0.508,
+     "middle_95_of_draws": [
+      0.2,
+      0.8
+     ],
+     "people_mean": 7.02,
+     "real": 0.82,
+     "real_95ci": [
+      0.65,
+      1.0
+     ],
+     "inside_the_real_interval": false
+    },
+    "5.7-6.4%": {
+     "mean": 0.14,
+     "middle_95_of_draws": [
+      -0.01,
+      0.3
+     ],
+     "people_mean": 22.24,
+     "real": 0.42,
+     "real_95ci": [
+      0.25,
+      0.58
+     ],
+     "inside_the_real_interval": false
+    },
+    ">=6.5%": {
+     "mean": -0.216,
+     "middle_95_of_draws": [
+      -0.35,
+      -0.08
+     ],
+     "people_mean": 30.74,
+     "real": 0.04,
+     "real_95ci": [
+      -0.2,
+      0.27
+     ],
+     "inside_the_real_interval": false
+    }
+   },
+   "check2_failed_in": 0
+  },
+  "GMI too high by the same amount for everyone": {
+   "changed": {
+    "people": "the open data's people",
+    "gmi_too_high": 0.48
+   },
+   "draws": 100,
+   "difference_mean": 0.479,
+   "by_hba1c_group": {
+    "<5.7%": {
+     "mean": 0.799,
+     "middle_95_of_draws": [
+      0.62,
+      0.98
+     ],
+     "people_mean": 18.97,
+     "real": 0.82,
+     "real_95ci": [
+      0.65,
+      1.0
+     ],
+     "inside_the_real_interval": true
+    },
+    "5.7-6.4%": {
+     "mean": 0.443,
+     "middle_95_of_draws": [
+      0.31,
+      0.6
+     ],
+     "people_mean": 24.79,
+     "real": 0.42,
+     "real_95ci": [
+      0.25,
+      0.58
+     ],
+     "inside_the_real_interval": true
+    },
+    ">=6.5%": {
+     "mean": 0.163,
+     "middle_95_of_draws": [
+      -0.05,
+      0.36
+     ],
+     "people_mean": 16.24,
+     "real": 0.04,
+     "real_95ci": [
+      -0.2,
+      0.27
+     ],
+     "inside_the_real_interval": true
+    }
+   },
+   "check2_failed_in": 0
+  },
+  "the same, with the spread of the open data": {
+   "changed": {
+    "people": "the open data's people",
+    "gmi_too_high": 0.48,
+    "spread": "open data"
+   },
+   "draws": 100,
+   "difference_mean": 0.48,
+   "by_hba1c_group": {
+    "<5.7%": {
+     "mean": 0.835,
+     "middle_95_of_draws": [
+      0.67,
+      1.0
+     ],
+     "people_mean": 19.31,
+     "real": 0.82,
+     "real_95ci": [
+      0.65,
+      1.0
+     ],
+     "inside_the_real_interval": true
+    },
+    "5.7-6.4%": {
+     "mean": 0.439,
+     "middle_95_of_draws": [
+      0.29,
+      0.62
+     ],
+     "people_mean": 24.13,
+     "real": 0.42,
+     "real_95ci": [
+      0.25,
+      0.58
+     ],
+     "inside_the_real_interval": true
+    },
+    ">=6.5%": {
+     "mean": 0.125,
+     "middle_95_of_draws": [
+      -0.08,
+      0.3
+     ],
+     "people_mean": 16.56,
+     "real": 0.04,
+     "real_95ci": [
+      -0.2,
+      0.27
+     ],
+     "inside_the_real_interval": true
+    }
+   },
+   "check2_failed_in": 0
+  }
+ },
+ "groups": [
+  {
+   "people_in_the_group": 15,
+   "others": 300,
+   "true_difference": 0.0,
+   "draws": 100,
+   "called": {
+    "consistent": 0,
+    "gap stated": 0,
+    "insufficient evidence": 100
+   }
+  },
+  {
+   "people_in_the_group": 15,
+   "others": 300,
+   "true_difference": 0.4,
+   "draws": 100,
+   "called": {
+    "consistent": 0,
+    "gap stated": 0,
+    "insufficient evidence": 100
+   }
+  },
+  {
+   "people_in_the_group": 15,
+   "others": 300,
+   "true_difference": 0.8,
+   "draws": 100,
+   "called": {
+    "consistent": 0,
+    "gap stated": 0,
+    "insufficient evidence": 100
+   }
+  },
+  {
+   "people_in_the_group": 30,
+   "others": 300,
+   "true_difference": 0.0,
+   "draws": 100,
+   "called": {
+    "consistent": 100,
+    "gap stated": 0,
+    "insufficient evidence": 0
+   }
+  },
+  {
+   "people_in_the_group": 30,
+   "others": 300,
+   "true_difference": 0.4,
+   "draws": 100,
+   "called": {
+    "consistent": 29,
+    "gap stated": 0,
+    "insufficient evidence": 71
+   }
+  },
+  {
+   "people_in_the_group": 30,
+   "others": 300,
+   "true_difference": 0.8,
+   "draws": 100,
+   "called": {
+    "consistent": 0,
+    "gap stated": 87,
+    "insufficient evidence": 13
+   }
+  },
+  {
+   "people_in_the_group": 100,
+   "others": 300,
+   "true_difference": 0.0,
+   "draws": 100,
+   "called": {
+    "consistent": 100,
+    "gap stated": 0,
+    "insufficient evidence": 0
+   }
+  },
+  {
+   "people_in_the_group": 100,
+   "others": 300,
+   "true_difference": 0.4,
+   "draws": 100,
+   "called": {
+    "consistent": 57,
+    "gap stated": 0,
+    "insufficient evidence": 43
+   }
+  },
+  {
+   "people_in_the_group": 100,
+   "others": 300,
+   "true_difference": 0.8,
+   "draws": 100,
+   "called": {
+    "consistent": 0,
+    "gap stated": 100,
+    "insufficient evidence": 0
+   }
+  },
+  {
+   "people_in_the_group": 300,
+   "others": 300,
+   "true_difference": 0.0,
+   "draws": 100,
+   "called": {
+    "consistent": 100,
+    "gap stated": 0,
+    "insufficient evidence": 0
+   }
+  },
+  {
+   "people_in_the_group": 300,
+   "others": 300,
+   "true_difference": 0.4,
+   "draws": 100,
+   "called": {
+    "consistent": 77,
+    "gap stated": 0,
+    "insufficient evidence": 23
+   }
+  },
+  {
+   "people_in_the_group": 300,
+   "others": 300,
+   "true_difference": 0.8,
+   "draws": 100,
+   "called": {
+    "consistent": 0,
+    "gap stated": 100,
+    "insufficient evidence": 0
+   }
+  }
+ ],
+ "must_hold": {
+  "10 mg/dL low: the average GMI moves by 0.239 points, within 0.01, in every draw": true,
+  "nothing changed: the average difference is within 0.05 of 0": true,
+  "nothing changed: the interval excludes 0 in at most 3 of 20 draws": true,
+  "entry and unit errors: check 2 fails in every draw": true,
+  "every other scenario: check 2 passes in every draw": true,
+  "no difference between groups: called a gap in at most 5 of 100 draws at every size": true
+ },
+ "worse_for_normal_glucose": {
+  "question": "Is the formula worse for people with normal glucose? (complete_module_protocol.md, section 5)",
+  "sorting_alone_falls_inside_all_three_real_intervals": true,
+  "real_slope_of_the_difference_on_glucose_holds_0": true,
+  "sentence_withdrawn": true
+ }
+}

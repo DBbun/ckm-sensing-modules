@@ -1,4 +1,4 @@
-"""Module 2 rerun: CGM time in range and GMI (Bergenstal 2018; Battelino 2019) on open CGM data.
+"""Module 5 rerun: CGM time in range and GMI (Bergenstal 2018; Battelino 2019) on open CGM data.
 
 DBbun LLC, SCHARE Smart Devices, Phase I prototype. Written with AI assistance (Claude Code, claude-opus-5-5).
 Data: BIG IDEAs v1.1.3 and CGMacros v1.0.0 (PhysioNet, open access). Aggregates only leave this script;
@@ -24,6 +24,8 @@ SUPPRESS = 11
 MIN_N_LABEL = 30          # labeling rule: fewer than 30 people -> "insufficient evidence"
 MARGIN_POINTS = 0.5       # check 5 margin for the difference in GMI - A1C bias between a group and everybody else: the source's own discordance threshold
                           # (Bergenstal et al., 2018: share of people whose GMI and A1C differ by 0.5 points or more)
+READINGS = (39, 501)       # mg/dL: what the two sensors can report (40 to 400, and up to 500)
+A1C_RANGE = (2, 20)        # %: public NHANES files of 2005-2023 hold real values from 2.0 to 17.8; a value in mmol/mol is above 20 (until version 0.1: 4 to 15)
 MIN_DAYS = 7              # main analysis; the source asks for at least 10 (reported as a sensitivity)
 
 
@@ -160,10 +162,10 @@ def describe(df):
                 pct_ge14_days=round(100 * (df["days_worn"] >= 14).mean(), 1))
 
 
-def agreement_table(df):
+def agreement_table(df, rounded=False):
     if len(df) < SUPPRESS:
         return {"suppressed": f"fewer than 11 people (n={show_n(len(df))})"}
-    tab = cgm.agreement(df["gmi"], df["a1c"])
+    tab = cgm.agreement(df["gmi"], df["a1c"], rounded)
     out = {}
     for k, (cnt, n, pct) in tab.items():
         lo, hi = cgm.wilson(cnt, n)
@@ -186,10 +188,10 @@ def group_rows(df, overall_bias):
                 row.update(label="insufficient evidence", label_before_correction="insufficient evidence", reference_label="insufficient evidence", note="fewer than 11 people; estimates suppressed")
             else:
                 b = mean_ci(g["gmi"] - g["a1c"])
-                d05 = int((np.round(np.abs(g["gmi"] - g["a1c"]), 1) >= 0.5).sum())
+                d05, was = (int((cgm.differences(g["gmi"], g["a1c"], q) >= 0.5 - 1e-9).sum()) for q in (False, True))
                 lo, hi = cgm.wilson(d05, n)
                 row.update(bias=round(b["mean"], 2), bias_lo=round(b["lo"], 2), bias_hi=round(b["hi"], 2),
-                           pct_diff_ge05=round(100 * d05 / n, 1), pct_lo=round(lo, 1), pct_hi=round(hi, 1))
+                           pct_diff_ge05=round(100 * d05 / n, 1), pct_diff_ge05_before_correction=round(100 * was / n, 1), pct_lo=round(lo, 1), pct_hi=round(hi, 1))
                 rest = df[(df[col] != lev) & (df[col] != "not reported")]
                 t = against_others(g["gmi"] - g["a1c"], rest["gmi"] - rest["a1c"])
                 row["difference_from_others"] = rounded_difference(t)
@@ -198,6 +200,25 @@ def group_rows(df, overall_bias):
                 row["reference_label"] = reference_label(n, b["lo"], b["hi"], MARGIN_POINTS, min_n=MIN_N_LABEL)
             rows.append(row)
     return rows
+
+
+def ranges_ok(t):
+    """Check 2 on one row per person and sensor. Since version 0.2 every reading is looked at, not only the person's average, which hides one impossible reading."""
+    return bool(t["lowest"].ge(READINGS[0]).all() and t["highest"].le(READINGS[1]).all() and t["a1c"].between(*A1C_RANGE).all()
+                and (t["days_worn"] > 0).all() and t[["tir_pct", "tbr70_pct", "tar180_pct"]].sum(axis=1).between(99.9, 100.1).all())
+
+
+def by_glucose(df):
+    """Is GMI minus HbA1c different at low and at high glucose? Sorted by glucose, not by HbA1c: sorting by HbA1c makes a pattern by itself
+    (complete_module_protocol.md, section 5; added in version 0.2)."""
+    d, g = df["gmi"] - df["a1c"], df["mean_glucose"]
+    s = slope_ci(g, d)
+    third = pd.qcut(g.rank(method="first"), 3, labels=["lower", "middle", "upper"])
+    k = int((np.abs(d - d.mean()) >= 0.5 - 1e-9).sum())
+    lo, hi = cgm.wilson(k, len(d))
+    return dict(slope_per_mg_dl={q: round(s[q], 5) for q in ("slope", "lo", "hi")}, sd_around_the_average=round(float(d.std(ddof=1)), 3),
+                thirds_of_mean_glucose={t: dict(n=show_n(int(m.sum())), glucose_mean=round(float(g[m].mean()), 1), **{q: round(mean_ci(d[m])[q], 2) for q in ("mean", "lo", "hi")}) for t in ("lower", "middle", "upper") for m in [third == t]},
+                share_ge_05_after_taking_the_average_away=dict(pct=round(100 * k / len(d), 1), lo=round(lo, 1), hi=round(hi, 1)))
 
 
 # ---------------------------------------------------------------- main
@@ -235,10 +256,8 @@ def main(big_dir, cgm_dir):
     chk = [("1 runs", "pass", "pipeline completed on open BIG IDEAs and CGMacros data")]
     tab_ok = all(abs(round(float(cgm.gmi(float(k))), 1) - v) < 1e-9 for k, v in src["results"]["gmi_table1"]["value"].items())
     chk.append(("2 formula reproduces source Table 1", "pass" if tab_ok else "FAIL", "GMI for 100-350 mg/dL matches to 0.1"))
-    rng_ok = (allp["mean_glucose"].between(40, 400).all() and allp["a1c"].between(4, 15).all()
-              and (allp["days_worn"] > 0).all() and allp[["tir_pct", "tbr70_pct", "tar180_pct"]].sum(axis=1).between(99.9, 100.1).all())
-    chk.append(("2 types and ranges", "pass" if rng_ok else "FAIL",
-                "mean glucose 40-400 mg/dL, HbA1c 4-15%, days worn > 0, TBR + TIR + TAR = 100%"))
+    chk.append(("2 types and ranges", "pass" if ranges_ok(allp) else "FAIL",
+                f"every reading {READINGS[0]}-{READINGS[1]} mg/dL, HbA1c {A1C_RANGE[0]}-{A1C_RANGE[1]}%, days worn > 0, TBR + TIR + TAR = 100%"))
     for k in (">=0.3", ">=0.5", ">=1.0"):
         o, (est, lo, hi) = agr[k], s[k]
         ok = o["lo"] <= hi and lo <= o["hi"]
@@ -247,12 +266,15 @@ def main(big_dir, cgm_dir):
     sl_ok = reg["lo"] <= 0.02392 <= reg["hi"]
     chk.append(("3 slope of A1C on mean glucose", "consistent" if sl_ok else "differs",
                 f"ours {reg['slope']:.4f} ({reg['lo']:.4f}-{reg['hi']:.4f}) per mg/dL vs source GMI slope 0.02392"))
+    per25 = [25 * reg[q] for q in ("slope", "lo", "hi")]
+    chk.append(("4 claim: each 25 mg/dL adds about 0.6 points", "pass" if 0 < per25[1] <= 0.6 <= per25[2] else "FAIL",
+                f"ours {per25[0]:.2f} ({per25[1]:.2f}-{per25[2]:.2f}) points of HbA1c for each 25 mg/dL"))
     c2 = agr[">=0.5"]
     chk.append(("4 claim: GMI and A1C often differ", "pass" if c2["lo"] >= 10 else "FAIL",
                 f"{c2['pct']}% differ by 0.5 or more (lower 95% limit {c2['lo']}%; pass if at least 10%)"))
     chk.append(("4 claim: higher mean glucose, higher A1C", "pass" if corr.statistic > 0 and corr.pvalue < 0.05 else "FAIL",
                 f"Pearson r = {corr.statistic:.2f}, p = {corr.pvalue:.3g}"))
-    chk.append(("4 claim: formula may differ by sensor", "tested",
+    chk.append(("4 claim: formula may differ by sensor", "pass" if sens["lo"] > 0 or sens["hi"] < 0 else "FAIL",
                 f"Libre minus Dexcom GMI in the same people: {sens['mean']:.2f} ({sens['lo']:.2f} to {sens['hi']:.2f}) points, n={show_n(sens['n'])}"))
 
     groups = group_rows(main_set, bias["mean"])
@@ -269,9 +291,9 @@ def main(big_dir, cgm_dir):
 
     out = dict(module="cgm_gmi", version=src["version"],
                data="BIG IDEAs v1.1.3 and CGMacros v1.0.0 (PhysioNet, open access)",
-               flow=flow, main_set="Dexcom G6 readings, people with at least 7 days of data",
-               describe=desc, agreement_main=agr, agreement_ge10_days=agr10,
-               bias_gmi_minus_a1c=bias, regression_a1c_on_mean_glucose=reg,
+               flow=flow, correction_2027_01_01="version 0.1 rounded each difference to 0.1 before counting; the source did not (see cgm.agreement). The earlier shares are kept as agreement_main_before_correction and pct_diff_ge05_before_correction.", main_set="Dexcom G6 readings, people with at least 7 days of data",
+               describe=desc, agreement_main=agr, agreement_main_before_correction=agreement_table(main_set, True), agreement_ge10_days=agr10,
+               bias_gmi_minus_a1c=bias, by_mean_glucose=by_glucose(main_set), regression_a1c_on_mean_glucose=reg,
                sensor_comparison=dict(libre_minus_dexcom_gmi=sens, bias_by_sensor=sens_bias, agreement_libre=agr_libre),
                checks=[dict(check=a, result=b, detail=c) for a, b, c in chk], check5=groups,
                overall_reference_label=reference_label(bias["n"], bias["lo"], bias["hi"], MARGIN_POINTS, min_n=MIN_N_LABEL),
@@ -292,10 +314,10 @@ def main(big_dir, cgm_dir):
                  f"days {v['days_worn_q']} (>=10 d {v['pct_ge10_days']}%, >=14 d {v['pct_ge14_days']}%); "
                  f"mean glucose {v['mean_glucose_q']}; GMI {v['gmi_q']}; TIR {v['tir_q']}; TBR<70 {v['tbr70_q']}; "
                  f"TAR>180 {v['tar180_q']}; CV {v['cv_q']} (quartiles)")
-    L += ["", "Agreement |GMI - HbA1c| (main set) vs source Table 3:"]
+    L += ["", "Agreement |GMI - HbA1c| (main set) vs source Table 3; corrected 2027-01-01: differences are no longer rounded before counting (the earlier share in brackets):"]
     for k, o in agr.items():
         e = s[k]
-        L.append(f"  {k:>9}: ours {o['pct']:5.1f}% ({o['lo']}-{o['hi']})   source {e[0]}% ({e[1]}-{e[2]})")
+        L.append(f"  {k:>9}: ours {o['pct']:5.1f}% ({o['lo']}-{o['hi']}) [{out['agreement_main_before_correction'][k]['pct']}%]   source {e[0]}% ({e[1]}-{e[2]})")
     L.append(f"  People with 10 or more days (source minimum): {agr10.get('suppressed', 'see rerun.json')}")
     for k, g in main_set.groupby("a1c_grp"):
         a = agreement_table(g)
@@ -303,6 +325,11 @@ def main(big_dir, cgm_dir):
             L.append(f"  HbA1c {k}: |diff|>=0.5 {a['>=0.5']['pct']}% ({a['>=0.5']['lo']}-{a['>=0.5']['hi']}); "
                      f">=1.0 {a['>=1.0']['pct']}%; n={a['>=0.5']['n']}")
     L.append(f"GMI minus HbA1c: mean {bias['mean']:.2f} ({bias['lo']:.2f} to {bias['hi']:.2f}), n={bias['n']}")
+    q = out["by_mean_glucose"]
+    L.append("GMI minus HbA1c by thirds of mean glucose: " + "; ".join(f"{t} ({v['glucose_mean']} mg/dL, n={v['n']}) {v['mean']:+.2f} ({v['lo']:+.2f} to {v['hi']:+.2f})" for t, v in q["thirds_of_mean_glucose"].items())
+             + f". Slope on glucose {q['slope_per_mg_dl']['slope']:+.4f} ({q['slope_per_mg_dl']['lo']:+.4f} to {q['slope_per_mg_dl']['hi']:+.4f}) per mg/dL")
+    v = q["share_ge_05_after_taking_the_average_away"]
+    L.append(f"|GMI - HbA1c| >= 0.5 after the average difference is taken away: {v['pct']}% ({v['lo']}-{v['hi']})")
     L.append(f"HbA1c on mean glucose: HbA1c = {reg['intercept']:.2f} + {reg['slope']:.4f} x glucose "
              f"(slope 95% CI {reg['lo']:.4f}-{reg['hi']:.4f}; r = {reg['r']:.2f}); source GMI = 3.31 + 0.02392 x glucose")
     L.append(f"Sensors (CGMacros): Libre minus Dexcom GMI {sens['mean']:.2f} ({sens['lo']:.2f} to {sens['hi']:.2f}); "

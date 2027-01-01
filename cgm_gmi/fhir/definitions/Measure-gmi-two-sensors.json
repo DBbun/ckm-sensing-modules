@@ -1,0 +1,288 @@
+{
+ "resourceType": "Measure",
+ "id": "gmi-against-hba1c-two-sensors",
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Measure: GMI from two sensors worn by the same people</div>"
+ },
+ "url": "https://dbbun.com/fhir/Measure/gmi-against-hba1c-two-sensors",
+ "version": "0.2.0",
+ "name": "GmiTwoSensors",
+ "title": "GMI from two sensors worn by the same people",
+ "status": "draft",
+ "date": "2027-01-01",
+ "publisher": "DBbun LLC",
+ "description": "How far the glucose management indicator (Bergenstal et al., 2018) lies from a laboratory HbA1c, with 95% confidence limits. Percentage points.",
+ "scoring": {
+  "coding": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
+    "code": "continuous-variable",
+    "display": "Continuous Variable"
+   }
+  ]
+ },
+ "group": [
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "sensors-est",
+      "display": "GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+     }
+    ],
+    "text": "GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "sensors-lo",
+      "display": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+     }
+    ],
+    "text": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "sensors-hi",
+      "display": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+     }
+    ],
+    "text": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus GMI from the Dexcom G6, same people"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "dexcom-est",
+      "display": "GMI from the Dexcom G6 minus HbA1c, average"
+     }
+    ],
+    "text": "GMI from the Dexcom G6 minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "dexcom-lo",
+      "display": "Lower 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+     }
+    ],
+    "text": "Lower 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "dexcom-hi",
+      "display": "Upper 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+     }
+    ],
+    "text": "Upper 95% confidence limit: GMI from the Dexcom G6 minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "libre-est",
+      "display": "GMI from the Abbott Libre Pro minus HbA1c, average"
+     }
+    ],
+    "text": "GMI from the Abbott Libre Pro minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "libre-lo",
+      "display": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+     }
+    ],
+    "text": "Lower 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  },
+  {
+   "code": {
+    "coding": [
+     {
+      "system": "urn:uuid:f43ae290-43e3-55c4-b206-71a42f0d279d",
+      "code": "libre-hi",
+      "display": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+     }
+    ],
+    "text": "Upper 95% confidence limit: GMI from the Abbott Libre Pro minus HbA1c, average"
+   },
+   "population": [
+    {
+     "code": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+        "code": "measure-population",
+        "display": "Measure Population"
+       }
+      ]
+     },
+     "criteria": {
+      "language": "text/plain",
+      "expression": "People who wore both sensors for 7 or more days and had a laboratory HbA1c"
+     }
+    }
+   ]
+  }
+ ]
+}

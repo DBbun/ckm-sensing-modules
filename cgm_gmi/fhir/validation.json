@@ -1,0 +1,50 @@
+{
+ "tool": "official HL7 FHIR validator 7.0.10",
+ "fhir": "R4 (4.0.1)",
+ "terminology_checking": "on",
+ "errors": 0,
+ "warnings": 15,
+ "files": {
+  "fhir/SYNTHETIC_people_bundle.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 6
+  },
+  "fhir/population_result_bundle.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 30
+  },
+  "fhir/definitions/Measure-gmi-against-hba1c.json": {
+   "errors": 0,
+   "warnings": 6,
+   "notes": 21
+  },
+  "fhir/definitions/Measure-gmi-two-sensors.json": {
+   "errors": 0,
+   "warnings": 9,
+   "notes": 9
+  },
+  "fhir/definitions/CodeSystem-glucose-module-codes.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  },
+  "fhir/definitions/StructureDefinition-gmi-group-label.json": {
+   "errors": 0,
+   "warnings": 0,
+   "notes": 1
+  }
+ },
+ "warning_texts": [
+  "The expression language text/plain is not supported, so can't be validated"
+ ],
+ "sha256": {
+  "fhir/SYNTHETIC_people_bundle.json": "b200ddf5807bb59cb86bedb50d44f416b813931d624d71e7af2585b1f4649126",
+  "fhir/population_result_bundle.json": "16554afe20070d2fa06513075d906ea7b312d5748364d09e8babd3e55a8a3356",
+  "fhir/definitions/Measure-gmi-against-hba1c.json": "b81c9b6dbead0170076ec5782892804fd05bbe578ee9661c0ce6ebb9bd6a8514",
+  "fhir/definitions/Measure-gmi-two-sensors.json": "6012b0cabab9ccc8f68f75f483e64ea156cf9dde35398760dc992efaa7780e6e",
+  "fhir/definitions/CodeSystem-glucose-module-codes.json": "e5c33fb1371c51f2bbf4ca2ac4435caa2b1e4adaa78c487b70418e54093b443a",
+  "fhir/definitions/StructureDefinition-gmi-group-label.json": "ce59d8413f5db19e7ab36292345c791fb38575fa60ec77fe002e3fee080c53aa"
+ }
+}

@@ -1,4 +1,4 @@
-"""Module 2 core: CGM metrics (Battelino 2019) and GMI (Bergenstal 2018).
+"""Module 5 core: CGM metrics (Battelino 2019) and GMI (Bergenstal 2018).
 
 Pure functions on one person's readings; no dataset specifics here.
 Readings: a pandas DataFrame with columns `time` (datetime64) and `glucose` (mg/dL).
@@ -44,6 +44,8 @@ def metrics(r, interval=None):
         "days_worn": span_min / 1440,
         "active_pct": 100.0 * n / expected if expected else np.nan,
         "mean_glucose": mean,
+        "lowest": g.min(),
+        "highest": g.max(),
         "sd": g.std(ddof=1) if n > 1 else np.nan,
         "cv_pct": 100.0 * g.std(ddof=1) / mean if n > 1 else np.nan,
         "gmi": float(gmi(mean)),
@@ -55,15 +57,23 @@ def metrics(r, interval=None):
     }
 
 
-def agreement(gmi_values, a1c_values):
+def differences(gmi_values, a1c_values, rounded=False):
+    d = np.abs(np.asarray(gmi_values, float) - np.asarray(a1c_values, float))
+    return np.round(d, 1) if rounded else d
+
+
+def agreement(gmi_values, a1c_values, rounded=False):
     """Share of people at each |GMI - A1C| cut-off, as in Bergenstal 2018 Table 3.
 
-    Differences are rounded to 0.1 first, as GMI and A1C are both reported to
-    one decimal. Returns {label: (n_at_or_above, n, percent)}.
+    Corrected in version 0.2: differences are compared as they are. Version 0.1
+    rounded them to 0.1 first (rounded=True), so a difference of 0.45 counted as 0.5.
+    The source does not say how it counted, but its table fits only the first way:
+    19% of its people differ by less than 0.1; rounding first would give about 9%.
+    Returns {label: (n_at_or_above, n, percent)}.
     """
-    d = np.round(np.abs(np.asarray(gmi_values, float) - np.asarray(a1c_values, float)), 1)
+    d = differences(gmi_values, a1c_values, rounded)
     n = d.size
-    out = {"0 to <0.1": (int((d < 0.1).sum()), n, 100.0 * (d < 0.1).mean() if n else np.nan)}
+    out = {"0 to <0.1": (int((d < 0.1 - 1e-9).sum()), n, 100.0 * (d < 0.1 - 1e-9).mean() if n else np.nan)}
     for c in DIFF_CUTS:
         k = int((d >= c - 1e-9).sum())
         out[f">={c:.1f}"] = (k, n, 100.0 * k / n if n else np.nan)
@@ -103,6 +113,7 @@ def _self_test():
     # agreement table
     a = agreement([7.0, 7.0, 7.0, 7.0], [7.0, 7.3, 7.5, 8.1])
     assert a["0 to <0.1"][0] == 1 and a[">=0.3"][0] == 3 and a[">=0.5"][0] == 2 and a[">=1.0"][0] == 1
+    assert agreement([7.0], [7.46])[">=0.5"][0] == 0 and agreement([7.0], [7.46], rounded=True)[">=0.5"][0] == 1
     lo, hi = wilson(28, 100)
     assert 20.0 < lo < 20.3 and 37.3 < hi < 37.7, (lo, hi)
     print("cgm.py self-test passed (synthetic data)")
