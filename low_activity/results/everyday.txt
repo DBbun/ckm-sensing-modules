@@ -1,0 +1,25 @@
+Everyday walks, true steps from video (OxWalk, 39 people), test half. Rules: everyday_protocol.md. Targets: found at least 80, false alarms at most 20
+Sex {'M': 20, 'F': 19}, age {'19-30': 13, '45-81': 13, '31-44': 13}
+
+Oak (main). QUESTION 1, all people: 39 people, 771 walking minutes, 23% undercounted; recorded for every 100 true steps 99 (all minutes 117)
+  rule B unchanged, under 80: 39 people, 181 undercounted, 590 not; found 81.2 (72.1 to 89.6) [unclear], false alarms 35.1 (26.5 to 48.8) [not met], right when named 41.5 (32.0 to 50.6); of the false alarms 97% truly under 80 steps
+  the same, without undercounted minutes under 20 recorded: 39 people, 144 undercounted, 590 not; found 76.4 (64.5 to 86.4) [unclear], false alarms 35.1 (25.2 to 48.4) [not met], right when named 34.7 (24.7 to 45.1)
+
+Oak (main). QUESTIONS 2 and 3, test half: 18 people, 247 walking minutes, 24% undercounted; recorded for every 100 true steps 102 (all minutes 133)
+  new rule, count under 75: 18 people, 60 undercounted, 187 not; found 88.3 (76.4 to 100.0) [unclear], false alarms 42.2 (29.3 to 62.9) [not met], right when named 40.2 (26.9 to 52.2); of the false alarms 100% truly under 80 steps
+  finer data, pace while stepping under 90: 18 people, 60 undercounted, 187 not; found 83.3 (73.2 to 95.6) [unclear], false alarms 47.1 (30.6 to 70.8) [not met], right when named 36.2 (23.1 to 48.7)
+  marked walks only, under 80: 14 people, 35 undercounted, 108 not; found 80.0 (58.3 to 100.0) [unclear], false alarms 13.0 (3.9 to 29.6) [unclear], right when named 66.7 (52.2 to 83.8)
+  marked walks only, under 90: 14 people, 35 undercounted, 108 not; found 94.3 (87.5 to 100.0) [met], false alarms 21.3 (9.9 to 42.0) [unclear], right when named 58.9 (40.0 to 73.5)
+  walks of 5 minutes or more: 53 of 29 people, 53% under 80; 5 undercounted; found 80.0 (0.0 to 100.0), false alarms 50.0 (33.3 to 68.3)
+
+Verisense (second). QUESTION 1, all people: 39 people, 771 walking minutes, 69% undercounted; recorded for every 100 true steps 78 (all minutes 83)
+  rule B unchanged, under 80: 39 people, 531 undercounted, 240 not; found 74.2 (64.1 to 84.9) [unclear], false alarms 25.0 (15.2 to 42.0) [unclear], right when named 86.8 (81.3 to 91.4); of the false alarms 100% truly under 80 steps
+  the same, without undercounted minutes under 20 recorded: 39 people, 376 undercounted, 240 not; found 63.6 (52.4 to 76.8) [not met], false alarms 25.0 (15.2 to 42.9) [unclear], right when named 79.9 (70.4 to 87.8)
+
+Verisense (second). QUESTIONS 2 and 3, test half: 18 people, 247 walking minutes, 70% undercounted; recorded for every 100 true steps 77 (all minutes 84)
+  new rule, count under 75: 18 people, 173 undercounted, 74 not; found 78.0 (68.0 to 90.2) [unclear], false alarms 36.5 (18.4 to 74.4) [unclear], right when named 83.3 (76.1 to 91.3); of the false alarms 100% truly under 80 steps
+  finer data, pace while stepping under 90: 18 people, 173 undercounted, 74 not; found 83.2 (74.4 to 93.2) [unclear], false alarms 35.1 (17.5 to 68.8) [unclear], right when named 84.7 (77.4 to 92.5)
+  its own cutoff, 90: 18 people, 173 undercounted, 74 not; found 86.7 (79.6 to 94.4) [unclear], false alarms 37.8 (20.5 to 76.4) [not met], right when named 84.3 (76.8 to 91.5); of the false alarms 96% truly under 80 steps
+  marked walks only, under 80: 14 people, 88 undercounted, 55 not; found 60.2 (46.3 to 80.2) [unclear], false alarms 14.5 (0.0 to 52.5) [unclear], right when named 86.9 (73.9 to 100.0)
+  marked walks only, under 90: 14 people, 88 undercounted, 55 not; found 73.9 (61.7 to 86.6) [unclear], false alarms 16.4 (0.0 to 50.0) [unclear], right when named 87.8 (75.3 to 100.0)
+  walks of 5 minutes or more: 42 of 22 people, 50% under 80; 23 undercounted; found 56.5 (33.3 to 80.0), false alarms 42.1 (14.3 to 75.0)

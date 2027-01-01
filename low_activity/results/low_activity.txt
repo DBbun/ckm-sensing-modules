@@ -1,0 +1,86 @@
+Is low activity real? First rule, test half. Rules: protocol.md. Share in %, 95% interval. Targets: found at least 80, false alarms at most 20
+
+PART A. Low days (under 5000 steps); was the monitor off at least 12 of 24 hours? Full days: 22269
+ main algorithm: 7307 low days
+  rule A: 1967 people, 965 yes, 6342 no; found 91.5 (89.2 to 93.5), false alarms 12.0 (10.4 to 13.6), right when named 53.7 (48.8 to 58.6)  [found: met; false alarms: met]
+  habit: zero steps: 1967 people, 965 yes, 6342 no; found 51.8 (46.9 to 56.4), false alarms 3.7 (2.8 to 4.7), right when named 68.1 (61.0 to 75.2)
+  habit: under 1,000 steps: 1967 people, 965 yes, 6342 no; found 74.7 (70.6 to 78.3), false alarms 17.1 (15.1 to 19.2), right when named 39.9 (35.1 to 44.5)
+  rule A, second truth (under 10 waking hours worn): 1967 people, 1943 yes, 5364 no; found 62.1 (58.6 to 65.5), false alarms 8.1 (6.7 to 9.7), right when named 73.4 (69.1 to 77.8)
+ second algorithm, same rule: 2766 low days
+  rule A: 972 people, 881 yes, 1885 no; found 73.8 (69.8 to 77.3), false alarms 0.6 (0.3 to 1.1), right when named 98.2 (97.0 to 99.2)  [found: not met; false alarms: met]
+  habit: zero steps: 972 people, 881 yes, 1885 no; found 27.8 (23.4 to 31.9), false alarms 0.0 (0.0 to 0.0), right when named 100.0 (100.0 to 100.0)
+  habit: under 1,000 steps: 972 people, 881 yes, 1885 no; found 71.6 (67.5 to 75.6), false alarms 4.9 (3.5 to 6.5), right when named 87.3 (83.3 to 90.7)
+  rule A, second truth (under 10 waking hours worn): 972 people, 1676 yes, 1090 no; found 39.5 (35.0 to 43.5), false alarms 0.0 (0.0 to 0.0), right when named 100.0 (100.0 to 100.0)
+ Groups, main algorithm, each against everybody else; margin 10 points
+  age 70 and over, false alarms: people 553 and 1237; 13.2 against 11.1, difference 2.0 (-1.5 to 5.4) [consistent; all together: consistent]
+  age 70 and over, found: people 70 and 310; 91.2 against 91.6, difference -0.4 (-6.8 to 4.9) [consistent; all together: consistent]
+  difficulty walking, false alarms: people 320 and 570; 4.2 against 5.0, difference -0.8 (-3.0 to 1.4) [consistent; all together: consistent]
+  difficulty walking, found: people 41 and 114; 92.2 against 94.1, difference -1.9 (-7.8 to 4.2) [consistent; all together: unclear]
+  women, false alarms: people 1023 and 767; 11.9 against 12.1, difference -0.3 (-3.4 to 2.9) [consistent; all together: consistent]
+  women, found: people 194 and 186; 91.0 against 92.1, difference -1.0 (-5.1 to 3.4) [consistent; all together: consistent]
+  income under 1.3, false alarms: people 567 and 1100; 12.8 against 11.5, difference 1.3 (-2.1 to 5.0) [consistent; all together: consistent]
+  income under 1.3, found: people 112 and 228; 94.3 against 89.1, difference 5.2 (1.0 to 9.5) [consistent; all together: unclear]
+  Mexican American, false alarms: people 167 and 1623; 13.7 against 11.8, difference 1.9 (-4.2 to 8.7) [consistent; all together: unclear]
+  Mexican American, found: people 41 and 339; 92.6 against 91.4, difference 1.3 (-5.4 to 7.2) [consistent; all together: unclear]
+  Non-Hispanic Asian, false alarms: people 148 and 1642; 13.1 against 11.9, difference 1.2 (-4.3 to 7.4) [consistent; all together: unclear]
+  Non-Hispanic Asian, found: people 51 and 329; 86.1 against 92.2, difference -6.1 (-14.8 to 1.3) [unclear; all together: unclear]
+  Non-Hispanic Black, false alarms: people 437 and 1353; 14.5 against 11.1, difference 3.4 (-0.4 to 7.6) [consistent; all together: consistent]
+  Non-Hispanic Black, found: people 94 and 286; 95.0 against 90.2, difference 4.8 (0.6 to 8.8) [consistent; all together: unclear]
+  Non-Hispanic White, false alarms: people 869 and 921; 10.5 against 13.6, difference -3.1 (-6.2 to 0.1) [consistent; all together: consistent]
+  Non-Hispanic White, found: people 156 and 224; 90.0 against 92.6, difference -2.6 (-7.1 to 1.7) [consistent; all together: consistent]
+  Other Hispanic, false alarms: people 131 and 1659; 9.3 against 12.2, difference -2.8 (-7.8 to 2.4) [consistent; all together: unclear]
+  Other Hispanic, found: people 33 and 347; 92.6 against 91.4, difference 1.2 (-6.2 to 7.4) [consistent; all together: unclear]
+  Other or multiracial, false alarms: people 38 and 1752; 15.9 against 11.9, difference 4.0 (-4.8 to 14.9) [unclear; all together: unclear]
+  Other or multiracial, found: people under 11 and 375 [unclear; all together: unclear]
+
+PART B. Walks on a treadmill, nine consumer wrist devices; did the device miss at least 10% of the steps?
+  rule B: 129 people, 976 yes, 1910 no; found 84.2 (80.7 to 87.4), false alarms 7.9 (6.5 to 9.2), right when named 84.6 (81.7 to 87.3)  [found: met; false alarms: met]
+  rule B, without the undercounted walks that left almost no trace: 127 people, 476 yes, 1910 no; found 67.6 (62.3 to 72.8), false alarms 7.9 (6.6 to 9.2), right when named 68.2 (62.5 to 73.6)  [found: not met; false alarms: met]
+  comparison: slower than 2.5 mph: 129 people, 976 yes, 1910 no; found 85.9 (82.7 to 88.5), false alarms 41.5 (39.6 to 43.3), right when named 51.4 (48.4 to 54.2)
+  very slow: 129 people, 716 yes, 132 no; found 98.9 (97.6 to 99.7), false alarms 56.1 (44.4 to 68.1), right when named 90.5 (88.3 to 92.7)
+  slow: 121 people, 122 yes, 660 no; found 71.3 (62.2 to 80.2), false alarms 11.5 (8.5 to 14.8), right when named 53.4 (43.4 to 62.8)
+  normal: 116 people, 118 yes, 1087 no; found 20.3 (12.1 to 29.6), false alarms 0.0 (0.0 to 0.0), right when named 100.0 (100.0 to 100.0)
+  Apple Watch Series 1: 86 people, 173 yes, 391 no; found 88.4 (84.1 to 93.1), false alarms 6.6 (4.4 to 8.9), right when named 85.5 (80.1 to 90.6)
+  Samsung Gear Fit2: 40 people, 98 yes, 209 no; found 92.9 (87.2 to 97.9), false alarms 3.3 (1.4 to 5.7), right when named 92.9 (88.0 to 97.1)
+  Fitbit Ionic: 49 people, 116 yes, 164 no; found 86.2 (78.8 to 94.4), false alarms 3.7 (1.2 to 6.4), right when named 94.3 (89.9 to 98.1)
+  Polar M600: 48 people, 134 yes, 138 no; found 76.1 (68.2 to 85.0), false alarms 2.9 (0.6 to 5.6), right when named 96.2 (92.7 to 99.1)
+  Samsung Gear Fit2 Pro: 49 people, 113 yes, 166 no; found 91.2 (86.8 to 95.6), false alarms 1.8 (0.0 to 4.0), right when named 97.2 (93.5 to 100.0)
+  Garmin vivoactive 3: 49 people, 83 yes, 196 no; found 92.8 (86.2 to 98.7), false alarms 8.2 (4.5 to 12.0), right when named 82.8 (75.0 to 90.4)
+  Garmin vivoactive HR: 38 people, 96 yes, 193 no; found 68.8 (56.0 to 80.5), false alarms 16.6 (12.9 to 20.2), right when named 67.3 (59.2 to 75.3)
+  Garmin vivofit 2: 40 people, 113 yes, 211 no; found 70.8 (63.8 to 78.2), false alarms 14.2 (11.2 to 17.1), right when named 72.7 (67.0 to 78.5)
+  Garmin vivofit 3: 38 people, 50 yes, 242 no; found 100.0 (100.0 to 100.0), false alarms 10.7 (7.8 to 13.4), right when named 65.8 (59.3 to 73.6)
+ The other twelve devices, same cutoff
+  Actical: 126 people, 416 yes, 479 no; found 99.3 (98.3 to 100.0), false alarms 1.3 (0.4 to 2.3), right when named 98.6 (97.3 to 99.5)
+  ActiGraph GT9X, waist: 127 people, 438 yes, 459 no; found 92.7 (90.1 to 95.2), false alarms 2.2 (1.0 to 3.5), right when named 97.6 (96.1 to 98.8)
+  ActiGraph GT9X, wrist: 126 people, 879 yes, 12 no; found 98.5 (97.4 to 99.4), false alarms 8.3 (0.0 to 42.9), right when named 99.9 (99.6 to 100.0)
+  activPAL: 122 people, 115 yes, 747 no; found 97.4 (92.7 to 100.0), false alarms 16.9 (14.8 to 19.1), right when named 47.1 (41.9 to 52.0)
+  GENEActiv, waist: 111 people, 72 yes, 729 no; found 95.8 (89.2 to 100.0), false alarms 19.3 (17.0 to 21.5), right when named 32.9 (27.2 to 38.5)
+  GENEActiv, wrist: 107 people, 214 yes, 559 no; found 58.4 (52.1 to 65.1), false alarms 19.9 (16.9 to 22.9), right when named 53.0 (46.2 to 60.2)
+  NL-1000: 129 people, 348 yes, 564 no; found 95.1 (92.9 to 97.3), false alarms 3.7 (2.4 to 5.2), right when named 94.0 (91.7 to 96.2)
+  Fitbit One: 80 people, 148 yes, 485 no; found 98.6 (95.9 to 100.0), false alarms 10.5 (8.6 to 12.3), right when named 74.1 (70.6 to 78.0)
+  PiezoRx: 49 people, 59 yes, 221 no; found 96.6 (91.8 to 100.0), false alarms 10.4 (7.0 to 14.1), right when named 71.2 (62.7 to 80.5)
+  Digi-Walker SW-200: 129 people, 507 yes, 404 no; found 88.8 (86.2 to 91.4), false alarms 2.2 (1.0 to 3.6), right when named 98.0 (96.6 to 99.2)
+  StepWatch: 126 people, 35 yes, 855 no; found 60.0 (45.8 to 75.0), false alarms 24.1 (22.2 to 26.0), right when named 9.3 (5.9 to 12.9)
+  Fitbit Zip: 49 people, 102 yes, 178 no; found 98.0 (95.3 to 100.0), false alarms 1.1 (0.0 to 2.9), right when named 98.0 (95.0 to 100.0)
+ Groups; margin 10 points
+  age 70 and over, false alarms: people 25 and 99; 3.5 against 9.1, difference -5.6 (-8.3 to -2.8) [unclear; all together: unclear]
+  age 70 and over, found: people 30 and 99; 84.8 against 84.0, difference 0.8 (-6.6 to 7.8) [consistent; all together: unclear]
+  women, false alarms: people 61 and 63; 6.3 against 9.2, difference -2.9 (-5.5 to -0.5) [consistent; all together: consistent]
+  women, found: people 64 and 65; 84.9 against 83.5, difference 1.4 (-5.3 to 7.6) [consistent; all together: unclear]
+  BMI 25 and over, false alarms: people 60 and 64; 7.4 against 8.4, difference -1.1 (-3.9 to 1.5) [consistent; all together: consistent]
+  BMI 25 and over, found: people 65 and 64; 85.7 against 82.5, difference 3.2 (-3.1 to 10.1) [unclear; all together: unclear]
+
+PART C. Demonstration, no truth. Everyday walks of 5 minutes or more under 80 steps a minute: 95%
+  everybody: not worn 22, may be undercounted 43, no walk to judge 33, no reason found to doubt it 2
+  age 70 and over: not worn 18, may be undercounted 39, no walk to judge 41, no reason found to doubt it 1
+  difficulty walking: not worn 11, may be undercounted 50, no walk to judge 37, no reason found to doubt it 1
+  women: not worn 21, may be undercounted 43, no walk to judge 35, no reason found to doubt it 1
+  income under 1.3: not worn 22, may be undercounted 39, no walk to judge 37, no reason found to doubt it 2
+  Mexican American: not worn 26, may be undercounted 45, no walk to judge 28, no reason found to doubt it 1
+  Non-Hispanic Asian: not worn 28, may be undercounted 42, no walk to judge 28, no reason found to doubt it 3
+  Non-Hispanic Black: not worn 26, may be undercounted 42, no walk to judge 31, no reason found to doubt it 2
+  Non-Hispanic White: not worn 19, may be undercounted 44, no walk to judge 35, no reason found to doubt it 1
+  Other Hispanic: not worn 26, may be undercounted 42, no walk to judge 30, no reason found to doubt it 2
+  Other or multiracial: not worn 21, may be undercounted 39, no walk to judge 36, no reason found to doubt it 4
+
+Group labels with enough people: 24
