@@ -57,25 +57,51 @@ Rules: `everyday_protocol.md`, committed before the download (in the private rep
 - **Also seen:** over all minutes, Oak recorded 117 steps for every 100 true ones, because it also counts when nobody walks. A count can be too high as well as too low; the rule says nothing about that.
 - **Limits:** healthy adults who walk without aids, none ill; a research monitor and open counters, not a product. Nothing here is about people who walk slowly because of illness.
 
-## Next test, announced before the data were downloaded
-`marked_walks_protocol.md`: does the walking rule work when it is known that a walk is on, and in older and ill adults? No result yet.
+## Walks known to be walks, in older and ill adults: targets met (2026-12-31)
+Rules: `marked_walks_protocol.md`, made public before the download; stage 2 before the test half was opened. Data: Mobilise-D technical validation study (Küderle, 2024, doi:10.5281/zenodo.15861907, CC BY-NC-ND 4.0; Mazzà et al., 2021, PMID 34857567): 2.5 hours of daily life of older healthy adults and people with Parkinson's disease, multiple sclerosis, hip fracture, COPD or heart failure. True steps come from sensors on the feet (Salis et al., 2023, PMID 37214281), not from a person who counts. The same two open counters play the device on the wrist sensor. Code: `marked_walks.py`. Results: `results/marked_walks.txt`. One test.
+
+Rule B was not changed: under 80 recorded steps a minute over a walk of at least 30 seconds whose start and end are known.
+
+| | Counter | People, walks | Undercounted | Found | False alarms | Right when named |
+|---|---|---|---|---|---|---|
+| **Test half, not looked at before** | Oak (main) | 37, 242 | 57% | 90.6% (83.3-95.9) **met** | 6.8% (2.2-14.4) **met** | 94.7% |
+| | Verisense | 37, 242 | 88% | 91.5% (86.0-95.7) met | 10.3% (0.0-22.2) unclear | 98.5% |
+| All people | Oak | 80, 571 | 60% | 87.8% (81.4-93.2) met | 8.8% (4.8-13.8) met | 93.8% |
+| | Verisense | 80, 571 | 92% | 91.2% (87.0-94.9) met | 8.3% (0.0-15.6) met | 99.2% |
+| Walks of at least 60 seconds | Oak | 77, 254 | 47% | 76.7% (65.2-86.8) unclear | 5.2% (1.5-10.0) met | 92.9% |
+| Every minute with at least 20 true steps | Oak | 83, 2,555 | 43% | 96.3% (93.9-98.2) met | 60.1% (51.4-69.4) **not met** | 54.7% |
+
+**What it means**
+- On a walk that is known to be a walk the rule works, also in people who are older or ill. On everyday minutes it fails again, in other people than before.
+- **The mark must be exact, or its ends left out** (added after the test, descriptive; `results/marked_walks_marks.txt`). If the mark starts 5 seconds early and ends 5 seconds late, false alarms rise from about 10% to 40% (33-48), because standing still looks like missed steps. In walks of at least 60 seconds, with the first and last 15 seconds of the mark left out, false alarms stay between 4% and 6% for marks up to 15 seconds too long at each end; found is then 76% to 81%, about at the target and not clearly above it. This repair was made on the same people and still has to be tested on others.
+- **Truly slow walkers:** of the walks that were counted right and truly under 80 steps a minute, 47% were named; of the others 6%. 27% of all walks were that slow.
+- **Undercounted walks that left a trace** (at least 20 recorded steps a minute): found 84.0% (76.3-91.2), unclear.
+- **Right when named is high because misses are common here** (60% of walks). Where a device misses less, it will be lower.
+- **Women and men,** main counter: both differences unclear.
+
+**Limits:** the start and end came from sensors on the feet, which is better than any mark by a person; an open counter on a research sensor, not a watch on sale; 2.5 hours a person, 37 to 80 people; 69 of 640 walks were not used, because the reference itself had gaps. Results by disease are in the results file as facts about the counters and say nothing about the diseases. The data are for non-commercial use and adapted data may not be shared: only code and totals are here.
 
 ## How to run
 ```
 python -I -X utf8 low_activity/low_activity.py test
 python -I -X utf8 low_activity/everyday.py test
+python -I -X utf8 low_activity/marked_walks.py test
 python -I -X utf8 low_activity/low_activity.py halves <steps folder> <people.csv> <work folder>
 python -I -X utf8 low_activity/low_activity.py final <work folder> <people.csv> <CADENCE file>.xlsx
 <python with ssqueezepy> -I -X utf8 low_activity/counters.py test <oak folder>
 <python with ssqueezepy> -I -X utf8 low_activity/counters.py run <oak folder> <Wrist_100Hz folder> <steps_by_second.npz>
 python -I -X utf8 low_activity/everyday.py final <steps_by_second.npz> <metadata.csv>
+python -I -X utf8 low_activity/marked_walks.py people <participant_information.xlsx> <people.csv>
+<python with ssqueezepy> -I -X utf8 low_activity/marked_walks.py steps <oak folder> <folder with .mat files> <work folder> <people.csv> building|test
+python -I -X utf8 low_activity/marked_walks.py final|marks <work folder> <people.csv>
 ```
-The first two lines need no data. No data are in the repository:
+The first three lines need no data. No data are in the repository:
 - `<steps folder>`: `nhanes_1440_PAXPREDM`, `nhanes_1440_scsslsteps` and `nhanes_1440_actisteps` (`.csv.xz`; Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89). `people.csv` is made by `../ai_ready_steps`.
 - CADENCE file: Additional file 4 of Mora-Gonzalez et al., 2022 (doi:10.1186/s12966-022-01350-9, CC BY 4.0).
 - OxWalk: doi:10.5287/bodleian:orq2abnbr (CC BY 4.0). `<oak folder>`: `analysis.py` and `preprocess.py` of github.com/onnela-lab/forest (`src/forest/oak`, commit 7ba88ee, BSD-3), saved as `oak_analysis.py` and `oak_preprocess.py`.
+- Mobilise-D: doi:10.5281/zenodo.15861907 (CC BY-NC-ND 4.0). Each `<cohort>/<id>/Free-living/data.mat` is saved as `<cohort>_<id>.mat`; the table of people is in version 1.0.1 of the same record.
 
 `final` prints the results again and does not overwrite the ones in `results/`. `cadence_data.py` was taken out of another module after the test, so that this folder runs by itself; the results are the same.
 
 ## Checks
-Synthetic tests: 5 of 5 (`test`). The main numbers of the test half were computed a second time by separate code that reads the files in another way: 16 of 16 agree. For the everyday test: synthetic tests 7 of 7 (`counters.py`) and 6 of 6 (`everyday.py`); 16 of 16 main numbers agree with separate code that reads the video marks again.
+Synthetic tests: 5 of 5 (`test`). The main numbers of the test half were computed a second time by separate code that reads the files in another way: 16 of 16 agree. For the everyday test: synthetic tests 7 of 7 (`counters.py`) and 6 of 6 (`everyday.py`); 16 of 16 main numbers agree with separate code that reads the video marks again. For the walks known to be walks: synthetic tests 11 of 11; the main numbers of both counters, for the test half and for all people, agree with separate code.

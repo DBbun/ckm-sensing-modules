@@ -5,7 +5,7 @@ Executable companions of published studies on consumer and clinical sensing for 
 that reruns or reproduces the source's main result on open data, checks the result against the source, and reports
 how the measure holds up across population groups.
 
-Version 0.15, December 2026. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
+Version 0.16, January 2027. Phase I prototype for the NIMHD SCHARE Smart Devices and Sensing Technologies
 Challenge. Not a medical device; no clinical advice.
 
 ## Modules
@@ -56,11 +56,14 @@ From 12.6% (non-Hispanic White) to 22.7% (non-Hispanic Asian) of adults are not 
 repository; one script makes them, and the main results of the independent check come out of them alone. It is a research monitor, not a consumer watch. SCHARE has not reviewed it, and
 no prediction model was trained on it.
 
-[`low_activity`](low_activity/) (version 0.15) asks whether a day with few steps was really an inactive day. A first rule looks only at the step counts. It was set on half of the people
+[`low_activity`](low_activity/) (version 0.16) asks whether a day with few steps was really an inactive day. A first rule looks only at the step counts. It was set on half of the people
 and tested once on the other half. **Device off:** of low days with a research wrist monitor off for at least 12 hours it found 92%, with 12% false alarms; but of the days it named, only 54% were off, so such a
-day is a reason to ask, never to delete it. **Steps missed, treadmill:** 84% found, 8% false alarms (nine consumer wrist devices). **Steps missed, daily life: the target was missed.** In 39 healthy adults whose steps were
-counted on video, the rule found 81% of the undercounted minutes but gave 35% false alarms, because people pause. Setting it again did not help. It should therefore be used only for walks that are marked as walks.
-Nothing here is about a phone, a current watch, or people who walk slowly because of illness.
+day is a reason to ask, never to delete it. **Steps missed, treadmill:** 84% found, 8% false alarms (nine consumer wrist devices). **Steps missed, any minute of daily life: the target was missed.** In 39 healthy adults whose steps were
+counted on video, the rule found 81% of the undercounted minutes but gave 35% false alarms, because people pause. Setting it again did not help.
+**Steps missed, a walk known to be a walk: both targets were met** (new in 0.16; rules published here before the data were downloaded). In 37 older or ill adults not looked at before, with sensors on the feet as the reference, the same rule
+found 91% (83-96) of the undercounted walks, with 7% (2-14) false alarms. Start and end must be exact: marks 5 seconds too long at each end raised false alarms to 40%, and about half of the truly slow walks that were counted right were still named.
+The rule should therefore be used only for walks that are marked as walks, without their ends; leaving out the ends was tried only on the same people and still has to be tested on others.
+Nothing here is about a phone or a current watch.
 
 [`label_audit`](label_audit/) holds the correction of version 0.8 (below): the rules, the code, and every label before and after.
 
@@ -124,7 +127,7 @@ Synthetic data (self-tests, `reference_app/`, `bp_cuff/synthetic/` and the `synt
 Dataset terms stay with each dataset: NHANES and NCHS files are public-use files of the CDC National Center for Health
 Statistics; the 2011-2014 step counts (Koffman and Muschelli, PhysioNet, doi:10.13026/ram4-kc89) are CC0; BIG IDEAs is under the Open Data Commons Attribution License 1.0; CGMacros is under CC BY-NC-SA 4.0
 (non-commercial use only); LifeSnaps version 4 (Yfantidou et al., Zenodo, 2022, doi:10.5281/zenodo.7229547) is under CC BY 4.0, and its authors ask users to follow a code of conduct (no attempt to identify anyone, no advertising); OSC-AUS-BPM v2 (Kauzlaričová et al., Zenodo, 2026) is under CC BY 4.0; the home cuff data (Lucinde et al., Harvard Dataverse, 2026,
-doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only); the treadmill data of `low_activity` (Mora-Gonzalez et al., 2022, doi:10.1186/s12966-022-01350-9) and OxWalk (Khalid et al., University of Oxford, 2022, doi:10.5287/bodleian:orq2abnbr) are under CC BY 4.0. `open_cuffs` and `low_activity` have no `fetch.py`: their READMEs name the files. For `open_cuffs`, download the files from those records. `ai_ready` uses the files of `bp_cuff/fetch.py`; the README of `ai_ready_steps` gives the three commands that download and prepare its files.
+doi:10.7910/DVN/5EEUGH) are under CC BY-NC 4.0 (non-commercial use only); the treadmill data of `low_activity` (Mora-Gonzalez et al., 2022, doi:10.1186/s12966-022-01350-9) and OxWalk (Khalid et al., University of Oxford, 2022, doi:10.5287/bodleian:orq2abnbr) are under CC BY 4.0; the Mobilise-D technical validation study (Küderle, Zenodo, 2024, doi:10.5281/zenodo.15861907) is under CC BY-NC-ND 4.0 (non-commercial use only, adapted data may not be shared). `open_cuffs` and `low_activity` have no `fetch.py`: their READMEs name the files. For `open_cuffs`, download the files from those records. `ai_ready` uses the files of `bp_cuff/fetch.py`; the README of `ai_ready_steps` gives the three commands that download and prepare its files.
 
 ## Requirements
 

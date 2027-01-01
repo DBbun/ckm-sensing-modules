@@ -1,0 +1,41 @@
+Walks known to be walks, daily life, reference from sensors on the feet (Mobilise-D). Rules: marked_walks_protocol.md. Targets: found at least 80, false alarms at most 20
+
+Oak (main). QUESTION 1, rule unchanged, all people
+ at least 30 s: 571 walks of 80 people, 60% undercounted, 83 recorded for every 100 true steps; true steps a minute 89 (middle half 79 to 99), 27% truly under 80; 69 walks not used for gaps
+  under 80 recorded: 80 people, 344 undercounted, 227 not; found 87.8 (81.4 to 93.2) [met], false alarms 8.8 (4.8 to 13.8) [met], right when named 93.8 (90.6 to 96.6)
+  the same, undercounted walks that left a trace: 78 people, 262 undercounted, 227 not; found 84.0 (76.3 to 91.2) [unclear], false alarms 8.8 (4.8 to 13.9) [met], right when named 91.7 (87.9 to 95.3)
+  of the false alarms 40% truly under 80; false alarms in walks truly under 80: 47%, in the others: 6%
+  COPD: 101 walks of 17 people, 62% undercounted, 66 recorded for every 100 true steps; true steps a minute 82 (middle half 73 to 90), 44% truly under 80; found 97, false alarms 18
+  HA: 140 walks of 17 people, 54% undercounted, 91 recorded for every 100 true steps; true steps a minute 93 (middle half 84 to 104), 17% truly under 80; found 78, false alarms 3
+  MS: 69 walks of 13 people, 55% undercounted, 91 recorded for every 100 true steps; true steps a minute 86 (middle half 79 to 92), 28% truly under 80; found 97, false alarms 13
+  PD: 97 walks of 14 people, 66% undercounted, 86 recorded for every 100 true steps; true steps a minute 95 (middle half 85 to 103), 15% truly under 80; found 80, false alarms 0
+  women minus men, found: -1.5 (-15.8 to 10.3), people [27, 41]: unclear
+  women minus men, false: 5.2 (-3.1 to 15.2), people [26, 38]: unclear
+ at least 60 s: 254 walks of 77 people, 47% undercounted, 87 recorded for every 100 true steps; true steps a minute 95 (middle half 86 to 104), 12% truly under 80; 7 walks not used for gaps
+  under 80 recorded: 77 people, 120 undercounted, 134 not; found 76.7 (65.2 to 86.8) [unclear], false alarms 5.2 (1.5 to 10.0) [met], right when named 92.9 (87.1 to 97.7)
+ at least 10 s: 1760 walks of 83 people, 69% undercounted, 79 recorded for every 100 true steps; true steps a minute 84 (middle half 75 to 94), 36% truly under 80; 633 walks not used for gaps
+  under 80 recorded: 83 people, 1221 undercounted, 539 not; found 93.8 (90.9 to 96.0) [met], false alarms 16.5 (12.0 to 21.5) [unclear], right when named 92.8 (90.6 to 94.7)
+Oak (main). QUESTION 2, test half: 242 walks of 37 people, 57% undercounted, 83 recorded for every 100 true steps; true steps a minute 87 (middle half 74 to 97), 33% truly under 80; 32 walks not used for gaps
+  chosen: under 80 recorded steps a minute (the rule unchanged): 37 people, 139 undercounted, 103 not; found 90.6 (83.3 to 95.9) [met], false alarms 6.8 (2.2 to 14.4) [met], right when named 94.7 (90.2 to 98.2)
+  silent share alone, from 5%: 37 people, 139 undercounted, 103 not; found 68.3 (52.9 to 80.1) [unclear], false alarms 2.9 (0.0 to 7.0) [met], right when named 96.9 (91.9 to 100.0)
+  everyday minutes with at least 20 true steps, rule unchanged, all people: 83 people, 1099 undercounted, 1456 not; found 96.3 (93.9 to 98.2) [met], false alarms 60.1 (51.4 to 69.4) [not met], right when named 54.7 (48.3 to 61.0)
+
+Verisense (second). QUESTION 1, rule unchanged, all people
+ at least 30 s: 571 walks of 80 people, 92% undercounted, 64 recorded for every 100 true steps; true steps a minute 89 (middle half 79 to 99), 27% truly under 80; 69 walks not used for gaps
+  under 80 recorded: 80 people, 523 undercounted, 48 not; found 91.2 (87.0 to 94.9) [met], false alarms 8.3 (0.0 to 15.6) [met], right when named 99.2 (98.0 to 100.0)
+  the same, undercounted walks that left a trace: 74 people, 355 undercounted, 48 not; found 87.0 (81.3 to 92.0) [met], false alarms 8.3 (0.0 to 15.4) [met], right when named 98.7 (97.0 to 100.0)
+  of the false alarms 50% truly under 80; false alarms in walks truly under 80: 100%, in the others: 4%
+  COPD: 101 walks of 17 people, 98% undercounted, 48 recorded for every 100 true steps; true steps a minute 82 (middle half 73 to 90), 44% truly under 80; found 95, false alarms 0
+  HA: 140 walks of 17 people, 91% undercounted, 73 recorded for every 100 true steps; true steps a minute 93 (middle half 84 to 104), 17% truly under 80; found 87, false alarms 0
+  MS: 69 walks of 13 people, 96% undercounted, 65 recorded for every 100 true steps; true steps a minute 86 (middle half 79 to 92), 28% truly under 80; found 91, false alarms 33
+  PD: 97 walks of 14 people, 91% undercounted, 65 recorded for every 100 true steps; true steps a minute 95 (middle half 85 to 103), 15% truly under 80; found 95, false alarms 11
+  women minus men, found: 1.4 (-6.6 to 9.2), people [31, 46]: consistent
+  women minus men, false: -10.3 (-19.5 to 0.0), people [4, 14]: unclear
+ at least 60 s: 254 walks of 77 people, 84% undercounted, 70 recorded for every 100 true steps; true steps a minute 95 (middle half 86 to 104), 12% truly under 80; 7 walks not used for gaps
+  under 80 recorded: 77 people, 214 undercounted, 40 not; found 85.0 (78.8 to 91.0) [unclear], false alarms 5.0 (0.0 to 11.1) [met], right when named 98.9 (96.4 to 100.0)
+ at least 10 s: 1760 walks of 83 people, 96% undercounted, 57 recorded for every 100 true steps; true steps a minute 84 (middle half 75 to 94), 36% truly under 80; 633 walks not used for gaps
+  under 80 recorded: 83 people, 1692 undercounted, 68 not; found 96.5 (94.9 to 97.9) [met], false alarms 14.7 (4.2 to 28.0) [unclear], right when named 99.4 (98.8 to 99.9)
+Verisense (second). QUESTION 2, test half: 242 walks of 37 people, 88% undercounted, 67 recorded for every 100 true steps; true steps a minute 87 (middle half 74 to 97), 33% truly under 80; 32 walks not used for gaps
+  chosen: under 80 recorded steps a minute (the rule unchanged): 37 people, 213 undercounted, 29 not; found 91.5 (86.0 to 95.7) [met], false alarms 10.3 (0.0 to 22.2) [unclear], right when named 98.5 (96.0 to 100.0)
+  silent share alone, from 5%: 37 people, 213 undercounted, 29 not; found 50.2 (36.6 to 62.9) [not met], false alarms 0.0 (0.0 to 0.0) [met], right when named 100.0 (100.0 to 100.0)
+  everyday minutes with at least 20 true steps, rule unchanged, all people: 83 people, 2084 undercounted, 471 not; found 95.1 (92.7 to 97.0) [met], false alarms 41.8 (28.8 to 61.5) [not met], right when named 91.0 (87.5 to 93.9)
